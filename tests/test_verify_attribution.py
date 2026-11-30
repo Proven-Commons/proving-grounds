@@ -610,6 +610,7 @@ class SourcePolicyTests(unittest.TestCase):
             PEVAL + "theorem pEval : (1:Nat) = 1 := rfl": "command #eval",
             "run_cmd pure ()": "keyword run_cmd",
             "#exit": "command #exit",
+            "#math0_settles A.result A.statement": "command #math0_settles",
             "import Lean\ntheorem t : True := trivial": "import Lean",
             "import Mathlib.Tactic": "import Mathlib.Tactic",
             "initialize x : Unit ← pure ()": "keyword initialize",

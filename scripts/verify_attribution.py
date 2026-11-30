@@ -401,7 +401,7 @@ ALLOWED_ATTRIBUTES = frozenset({
 })
 ALLOWED_IMPORT_ROOTS = frozenset({"Init", "Std"})
 _WORD_RE = re.compile(r"[A-Za-z_][A-Za-z0-9_'!?]*")
-_HASH_COMMAND_RE = re.compile(r"#[A-Za-z_]+")
+_HASH_COMMAND_RE = re.compile(r"#[A-Za-z_][A-Za-z0-9_]*")
 _IMPORT_RE = re.compile(r"\bimport\s+([A-Za-z_][A-Za-z0-9_'.]*)")
 _ATTR_OPEN_RE = re.compile(r"@\[|\battribute\s*\[")
 
