@@ -1,0 +1,86 @@
+name: verify-reveal
+
+# Pipeline A. A PR adds one proofs/<problem_id>.lean, puts `nonce: <hex>` on its own
+# line in the PR body, and includes the credits/<problem_id>.json that
+# `verify_attribution.py verify-reveal --apply` produces. This job compiles the
+# proof, computes its kernel hash, finds the PR author's unedited commitment on
+# the Commitments issue, and fails if the credit record differs.
+
+on:
+  pull_request:
+    paths: ["proofs/**"]
+
+permissions:
+  contents: read
+
+env:
+  COMMITMENTS_ISSUE: "1"
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check PR scope and read nonce
+        id: scope
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          set -euo pipefail
+          mapfile -t added < <(git diff --name-only --diff-filter=A "$BASE_SHA...$HEAD_SHA" -- proofs/)
+          if [ "${#added[@]}" -ne 1 ] || [[ ! ${added[0]} =~ ^proofs/([A-Za-z][A-Za-z0-9_]{0,127})\.lean$ ]]; then
+            echo "::error::a reveal PR must add exactly one proofs/<problem_id>.lean"; exit 1
+          fi
+          pid=${BASH_REMATCH[1]}
+          while IFS= read -r f; do
+            if [ "$f" != "proofs/$pid.lean" ] && [ "$f" != "credits/$pid.json" ]; then
+              echo "::error::reveal PRs may only change proofs/$pid.lean and credits/$pid.json (found $f)"; exit 1
+            fi
+          done < <(git diff --name-only "$BASE_SHA...$HEAD_SHA")
+          nonce=$(printf '%s\n' "$PR_BODY" | tr -d '\r' \
+            | sed -n 's/^[[:space:]]*nonce:[[:space:]]*\([0-9a-f]\{32,128\}\)[[:space:]]*$/\1/p' | head -n1)
+          [ -n "$nonce" ] || { echo "::error::PR body needs a line 'nonce: <hex>'"; exit 1; }
+          echo "pid=$pid" >> "$GITHUB_OUTPUT"
+          echo "nonce=$nonce" >> "$GITHUB_OUTPUT"
+      - name: Install elan (toolchain from base lean-toolchain)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build KernelHash from base, compile proof, hash kernel Expr
+        id: khash
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PID: ${{ steps.scope.outputs.pid }}
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/base"
+          git worktree add --detach "$base" "$BASE_SHA"
+          cp "proofs/$PID.lean" "$base/proofs/$PID.lean"
+          mkdir -p "$RUNNER_TEMP/olean"
+          cd "$base"
+          lake build kernel-hash
+          lake env lean --root=proofs -o "$RUNNER_TEMP/olean/$PID.olean" "proofs/$PID.lean"
+          kh=$(lake exe kernel-hash --path "$RUNNER_TEMP/olean" "$PID" "$PID" | sha256sum | cut -d' ' -f1)
+          echo "kernel_expr_sha256=$kh" | tee -a "$GITHUB_OUTPUT"
+      - name: Verify commitment and credit record
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          PID: ${{ steps.scope.outputs.pid }}
+          NONCE: ${{ steps.scope.outputs.nonce }}
+          KH: ${{ steps.khash.outputs.kernel_expr_sha256 }}
+        run: |
+          set -euo pipefail
+          python3 -I -B "$RUNNER_TEMP/base/scripts/verify_attribution.py" verify-reveal \
+            --repo "$GITHUB_REPOSITORY" --issue "$COMMITMENTS_ISSUE" \
+            --pr-author "$PR_AUTHOR" --problem-id "$PID" --nonce "$NONCE" \
+            --file "$GITHUB_WORKSPACE/proofs/$PID.lean" --kernel-expr-sha256 "$KH" \
+            --credits-dir "$GITHUB_WORKSPACE/credits" --base-ref "$BASE_SHA" --check

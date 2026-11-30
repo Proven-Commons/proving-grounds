@@ -1,0 +1,53 @@
+name: verify-prior-art
+
+# Pipeline B. A PR adds one claims/<claim_id>.json and the credits/<problem_id>.json
+# that `verify_attribution.py verify-prior-art --apply` produces from it. This job
+# recomputes that record from GitHub server-side evidence and fails on any mismatch.
+
+on:
+  pull_request:
+    paths: ["claims/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check PR scope
+        id: scope
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          mapfile -t added < <(git diff --name-only --diff-filter=A "$BASE_SHA...$HEAD_SHA" -- claims/)
+          if [ "${#added[@]}" -ne 1 ] || [[ ! ${added[0]} =~ ^claims/[A-Za-z0-9][A-Za-z0-9_-]{0,127}\.json$ ]]; then
+            echo "::error::a claim PR must add exactly one claims/<claim_id>.json"; exit 1
+          fi
+          claim=${added[0]}
+          pid=$(python3 -I -B -c 'import json,sys; print(json.load(open(sys.argv[1]))["problem_id"])' "$claim")
+          [[ $pid =~ ^[A-Za-z][A-Za-z0-9_]{0,127}$ ]] || { echo "::error::invalid problem_id"; exit 1; }
+          while IFS= read -r f; do
+            if [ "$f" != "$claim" ] && [ "$f" != "credits/$pid.json" ]; then
+              echo "::error::claim PRs may only change $claim and credits/$pid.json (found $f)"; exit 1
+            fi
+          done < <(git diff --name-only "$BASE_SHA...$HEAD_SHA")
+          echo "claim=$claim" >> "$GITHUB_OUTPUT"
+      - name: Verify with the base branch's verifier
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          CLAIM: ${{ steps.scope.outputs.claim }}
+        run: |
+          set -euo pipefail
+          git worktree add --detach "$RUNNER_TEMP/base" "$BASE_SHA"
+          python3 -I -B "$RUNNER_TEMP/base/scripts/verify_attribution.py" verify-prior-art \
+            "$GITHUB_WORKSPACE/$CLAIM" \
+            --credits-dir "$GITHUB_WORKSPACE/credits" --base-ref "$BASE_SHA" --check
