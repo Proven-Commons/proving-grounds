@@ -385,7 +385,8 @@ def normalize_lean(source: str) -> str:
 
 # Commands and keywords that define or run metaprograms at elaboration time, run
 # compiled code during elaboration (`native_decide`, `decide +native`, the
-# `reduceBool`/`reduceNat` hooks), or reach `IO`. A proof has no use for any of them.
+# `reduceBool`/`reduceNat` hooks), reach `IO`, or print and panic from pure code
+# (`dbg_trace`, whose string argument is interpolated). A proof needs none of them.
 BANNED_WORDS = frozenset({
     "run_cmd", "run_elab", "run_meta", "run_tac",
     "elab", "elab_rules", "macro", "macro_rules", "syntax", "declare_syntax_cat",
@@ -396,8 +397,11 @@ BANNED_WORDS = frozenset({
     "register_label_attr",
     "native", "native_decide", "bv_decide",
     "ofReduceBool", "reduceBool", "ofReduceNat", "reduceNat",
-    "unsafeBaseIO", "unsafeIO", "unsafeEIO", "unsafePerformIO",
-    "IO", "EIO", "BaseIO",
+    "unsafeBaseIO", "unsafeIO", "unsafeEIO", "unsafePerformIO", "unsafeCast",
+    "IO", "EIO", "BaseIO", "EST", "RealWorld", "lcProof",
+    "dbg_trace", "dbgTrace", "dbgTraceVal", "dbgTraceIfShared", "dbg_sleep", "dbgSleep",
+    "trace", "assert!", "panic!", "unreachable!", "panic", "panicCore", "panicWithPos",
+    "panicWithPosWithDecl", "Lean", "Lake", "System", "Task",
 })
 # Attributes that only affect elaboration hints or instance search.
 ALLOWED_ATTRIBUTES = frozenset({
@@ -418,6 +422,10 @@ _ATTR_OPEN_RE = re.compile(r"@\[|\battribute\s*\[")
 # nested strings that the lexer above would read as the end of the literal.
 _INTERPOLATED_RE = re.compile(r"!\s*\x00")
 _SYNTAX_QUOTE_RE = re.compile(r"`\(")
+# An unescaped `{` in a string: every interpolated string form (`s!`, `dbg_trace`,
+# `throw`-style macros, future sugar) needs one before its first nested quote, so
+# refusing it means no string segment can hide code.
+_STRING_BRACE_RE = re.compile(r"(?<!\\)(?:\\\\)*\{")
 
 
 def _skeleton(source: str) -> str:
@@ -450,6 +458,10 @@ def source_violations(source: str) -> list[str]:
         found.append("interpolated string")
     if _PLACEHOLDER["raw"] in code:
         found.append("raw string literal")
+    if _PLACEHOLDER["name"] in code:
+        found.append("«guillemet» name")
+    if any(kind == "str" and _STRING_BRACE_RE.search(text) for kind, text in _segments(source)):
+        found.append("{ in string literal")
     if _SYNTAX_QUOTE_RE.search(code):
         found.append("syntax quotation")
     if re.search(r"\+\s*native\b", code):

@@ -1,5 +1,5 @@
 name = "proving-grounds"
-defaultTargets = ["kernel-hash"]
+defaultTargets = ["kernel-hash", "check-ast"]
 
 [[lean_lib]]
 name = "KernelHash"
@@ -8,6 +8,17 @@ srcDir = "lean"
 [[lean_exe]]
 name = "kernel-hash"
 root = "KernelHash"
+srcDir = "lean"
+supportInterpreter = true
+
+[[lean_lib]]
+name = "CheckAst"
+srcDir = "lean"
+roots = ["CheckAst"]
+
+[[lean_exe]]
+name = "check-ast"
+root = "CheckAst"
 srcDir = "lean"
 supportInterpreter = true
 

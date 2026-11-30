@@ -4,13 +4,15 @@ name: verify-reveal
 # line in the PR body, and includes the credits/<problem_id>.json that
 # `verify_attribution.py verify-reveal --apply` produces.
 #
-# compile-proof copies the source out of git, deletes the checkout, and compiles
-# with tools/sandbox_compile.sh: no network, no surviving processes, no tokens,
-# no workflow command files. It publishes the .olean and its sha256 as a job
-# output. verify-reveal runs on a fresh runner with only the base branch checked
-# out: it checks the artifact against that sha256, re-derives every input from
-# git and the event payload, re-checks the .olean with leanchecker, hashes it
-# with the base KernelHash, and runs the base verifier.
+# compile-proof copies the source out of git, runs both source gates
+# (`check-source` and the base-built `check-ast`), deletes the checkout, and
+# compiles with tools/sandbox_compile.sh: no network, no surviving processes, no
+# tokens, no workflow command files. It publishes the .olean and its sha256 as a
+# job output. verify-reveal runs on a fresh runner with only the base branch
+# checked out: it re-derives every input from git and the event payload, runs
+# both source gates again, checks the artifact against that sha256, re-checks the
+# .olean with leanchecker, hashes it with the base KernelHash, and runs the base
+# verifier.
 
 on:
   pull_request:
@@ -46,7 +48,12 @@ jobs:
           [ "$(git rev-parse FETCH_HEAD)" = "$HEAD_SHA" ] || { echo "::error::PR head moved"; exit 1; }
           python3 -I -B scripts/verify_attribution.py scope --kind reveal \
             --base "$BASE_SHA" --head "$HEAD_SHA" | tee -a "$GITHUB_OUTPUT"
-      - name: Prepare sandbox and delete the checkout
+      - name: Install elan (toolchain from base lean-toolchain)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Prepare sandbox, run both source gates, delete the checkout
         id: prep
         env:
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
@@ -57,19 +64,14 @@ jobs:
           git -C trusted show "$HEAD_SHA:proofs/$PID.lean" > "$sandbox/$PID.lean"
           cp trusted/lean-toolchain "$sandbox/"
           python3 -I -B trusted/scripts/verify_attribution.py check-source --file "$sandbox/$PID.lean"
+          # Build the base check-ast (this also installs the toolchain while the
+          # network is up), keep it and the sandbox script, then delete the checkout.
+          (cd trusted && lake build check-ast)
           mkdir -p "$RUNNER_TEMP/bin"
-          cp trusted/tools/sandbox_compile.sh "$RUNNER_TEMP/bin/"
+          cp trusted/tools/sandbox_compile.sh trusted/.lake/build/bin/check-ast "$RUNNER_TEMP/bin/"
           rm -rf trusted
+          (cd "$sandbox" && "$RUNNER_TEMP/bin/check-ast" "$sandbox/$PID.lean")
           echo "dir=$sandbox" >> "$GITHUB_OUTPUT"
-      - name: Install elan and the base toolchain (before the network goes away)
-        env:
-          SANDBOX: ${{ steps.prep.outputs.dir }}
-        run: |
-          set -euo pipefail
-          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
-            | sh -s -- -y --default-toolchain none
-          (cd "$SANDBOX" && "$HOME/.elan/bin/lake" --version)
-          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: Compile untrusted proof in the sandbox
         id: compile
         env:
@@ -133,6 +135,14 @@ jobs:
           curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
             | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Run both source gates on the committed source
+        env:
+          PID: ${{ steps.scope.outputs.pid }}
+        run: |
+          set -euo pipefail
+          python3 -I -B scripts/verify_attribution.py check-source --file "$RUNNER_TEMP/src/$PID.lean"
+          lake build check-ast
+          lake exe check-ast "$RUNNER_TEMP/src/$PID.lean"
       - name: Check the artifact is the olean the sandbox hashed
         env:
           PID: ${{ steps.scope.outputs.pid }}

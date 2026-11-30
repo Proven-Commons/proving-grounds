@@ -4,12 +4,14 @@ name: verify-prior-art
 # that `verify_attribution.py verify-prior-art --apply` produces from it.
 #
 # compile-evidence fetches proof_path from evidence_repo at the run's head_sha,
+# runs both source gates (`check-source` and the base-built `check-ast`),
 # deletes both checkouts, and compiles with tools/sandbox_compile.sh: no network,
 # no surviving processes, no tokens, no workflow command files. It publishes the
 # .olean and its sha256 as a job output. verify-prior-art runs on a fresh runner
-# with only the base branch checked out: it checks the artifact against that
-# sha256, re-checks the .olean with leanchecker, hashes it with the base
-# KernelHash, and requires that hash to equal the claimed one.
+# with only the base branch checked out: it fetches the source again, runs both
+# gates, checks the artifact against that sha256, re-checks the .olean with
+# leanchecker, hashes it with the base KernelHash, and requires that hash to
+# equal the claimed one.
 
 on:
   pull_request:
@@ -52,7 +54,12 @@ jobs:
           git show "$HEAD_SHA:$path" > "$claim"
           python3 -I -B scripts/verify_attribution.py claim-info "$claim" | tee -a "$GITHUB_OUTPUT"
           python3 -I -B scripts/verify_attribution.py resolve-evidence "$claim" | tee -a "$GITHUB_OUTPUT"
-      - name: Fetch evidence source into the sandbox and delete the checkouts
+      - name: Install elan (toolchain from base lean-toolchain)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch evidence source, run both source gates, delete the checkouts
         id: prep
         env:
           REPO: ${{ steps.claim.outputs.evidence_repo }}
@@ -67,19 +74,14 @@ jobs:
           git -C "$RUNNER_TEMP/evidence" show "$SHA:$PROOF_PATH" > "$sandbox/$PID.lean"
           cp trusted/lean-toolchain "$sandbox/"
           python3 -I -B trusted/scripts/verify_attribution.py check-source --file "$sandbox/$PID.lean"
+          # Build the base check-ast (this also installs the toolchain while the
+          # network is up), keep it and the sandbox script, then delete the checkout.
+          (cd trusted && lake build check-ast)
           mkdir -p "$RUNNER_TEMP/bin"
-          cp trusted/tools/sandbox_compile.sh "$RUNNER_TEMP/bin/"
+          cp trusted/tools/sandbox_compile.sh trusted/.lake/build/bin/check-ast "$RUNNER_TEMP/bin/"
           rm -rf trusted "$RUNNER_TEMP/evidence"
+          (cd "$sandbox" && "$RUNNER_TEMP/bin/check-ast" "$sandbox/$PID.lean")
           echo "dir=$sandbox" >> "$GITHUB_OUTPUT"
-      - name: Install elan and the base toolchain (before the network goes away)
-        env:
-          SANDBOX: ${{ steps.prep.outputs.dir }}
-        run: |
-          set -euo pipefail
-          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
-            | sh -s -- -y --default-toolchain none
-          (cd "$SANDBOX" && "$HOME/.elan/bin/lake" --version)
-          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: Compile untrusted evidence in the sandbox
         id: compile
         env:
@@ -143,6 +145,24 @@ jobs:
           curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
             | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch the evidence source and run both source gates on it
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CLAIM: ${{ steps.claim.outputs.claim }}
+          PID: ${{ steps.claim.outputs.pid }}
+          REPO: ${{ steps.claim.outputs.evidence_repo }}
+          PROOF_PATH: ${{ steps.claim.outputs.proof_path }}
+        run: |
+          set -euo pipefail
+          sha=$(python3 -I -B scripts/verify_attribution.py resolve-evidence "$CLAIM" | sed -n 's/^head_sha=//p')
+          [[ $sha =~ ^[0-9a-f]{40}$ ]] || { echo "::error::bad evidence commit"; exit 1; }
+          mkdir -p "$RUNNER_TEMP/src"
+          git init -q "$RUNNER_TEMP/evidence"
+          git -C "$RUNNER_TEMP/evidence" fetch -q --depth 1 --no-tags "https://github.com/$REPO" "$sha"
+          git -C "$RUNNER_TEMP/evidence" show "$sha:$PROOF_PATH" > "$RUNNER_TEMP/src/$PID.lean"
+          python3 -I -B scripts/verify_attribution.py check-source --file "$RUNNER_TEMP/src/$PID.lean"
+          lake build check-ast
+          lake exe check-ast "$RUNNER_TEMP/src/$PID.lean"
       - name: Check the artifact is the olean the sandbox hashed
         env:
           PID: ${{ steps.claim.outputs.pid }}

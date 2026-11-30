@@ -637,7 +637,6 @@ class SourcePolicyTests(unittest.TestCase):
             "-- #eval in a comment is fine\n"
             "/- run_cmd too -/\n"
             'def s := "#eval run_cmd macro"\n'
-            "def «run_cmd» := #[1, 2]\n"
             "@[simp high] theorem t : True := trivial\n"
             "attribute [-simp] t\n"
             "attribute [local instance 100] instAddNat\n"
@@ -754,6 +753,65 @@ class SourcePolicyBypassTests(unittest.TestCase):
             "def c := '\"'\ndef s := \"quote \\\" inside\"",
         ]
         for src in ok:
+            with self.subTest(src=src):
+                self.assertEqual(va.source_violations(src), [])
+
+
+# Third-round review H1: `dbg_trace` interpolates its string, the nested quotes
+# end the lexer's string early, and guillemets hide `IO`. Compiling this writes a
+# forged .olean and exits.
+H1_PAYLOAD = (ROOT / "tests" / "check_ast" / "pH1.lean").read_text()
+
+
+class SourcePolicyH1Tests(unittest.TestCase):
+    """Third-round review: `dbg_trace` strings and «guillemet» names (H1, H5)."""
+
+    assert_refused = SourcePolicyBypassTests.assert_refused
+
+    def test_exact_h1_payload_is_refused(self):
+        self.assertIn("dbg_trace", H1_PAYLOAD)
+        found = va.source_violations(H1_PAYLOAD)
+        for want in ["keyword dbg_trace", "{ in string literal"]:
+            self.assertIn(want, found)
+        with self.assertRaises(E):
+            va.check_source(H1_PAYLOAD)
+
+    def test_h1_payload_file_is_refused_by_cli(self):
+        err = io.StringIO()
+        with contextlib.redirect_stderr(err), contextlib.redirect_stdout(io.StringIO()):
+            rc = va.main(["check-source", "--file", str(ROOT / "tests" / "check_ast" / "pH1.lean")])
+        self.assertEqual(rc, 2)
+        self.assertIn("dbg_trace", err.getvalue())
+
+    def test_guillemet_names(self):
+        for src in ["def t : Type := «IO» Unit", "def f := @«unsafeBaseIO»",
+                    "theorem t : 1 = 1 := by «native_decide»", "def x := «Nat».succ 0"]:
+            with self.subTest(src=src):
+                self.assert_refused(src, "«guillemet» name")
+
+    def test_debug_and_panic_forms(self):
+        cases = {
+            'def f : Nat := dbg_trace "x"; 1': "keyword dbg_trace",
+            'def f : Nat := dbgTrace "x" fun _ => 1': "keyword dbgTrace",
+            "def f : Nat := dbgTraceIfShared \"x\" 1": "keyword dbgTraceIfShared",
+            'def f : Nat := trace "x" 1': "keyword trace",
+            "def f : Nat := assert! true; 1": "keyword assert!",
+            'def f : Nat := panic! "x"': "keyword panic!",
+            "def f : Nat := unreachable!": "keyword unreachable!",
+            "def f : Nat := dbg_sleep 1 fun _ => 1": "keyword dbg_sleep",
+            "def f : Nat := dbgSleep 1 fun _ => 1": "keyword dbgSleep",
+            "def f := Lean.Elab.Command.elabCommand": "keyword Lean",
+            "def f := unsafeCast 1": "keyword unsafeCast",
+        }
+        for src, want in cases.items():
+            with self.subTest(src=src):
+                self.assert_refused(src, want)
+
+    def test_brace_in_any_string(self):
+        for src in ['def x := "{1}"', 'def x := foo "a {b} c"', 'def x := "\\\\{y}"']:
+            with self.subTest(src=src):
+                self.assert_refused(src, "{ in string literal")
+        for src in ['def x := "a \\{ b"', 'def x := "no braces"', "def c := '{'"]:
             with self.subTest(src=src):
                 self.assertEqual(va.source_violations(src), [])
 

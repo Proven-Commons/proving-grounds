@@ -14,6 +14,7 @@ Lean 4 core, and GitHub Actions. There are no other dependencies.
 | `proofs/<problem_id>.lean` | Accepted proofs. Each declares a theorem named `<problem_id>` |
 | `config/commitments.json` | Number of the pinned Commitments issue (`2`) |
 | `lean/KernelHash.lean` | Checks a compiled proof's axioms and prints its canonical form |
+| `lean/CheckAst.lean` | Parses an untrusted source with Lean's parser and refuses anything but plain declarations |
 | `scripts/verify_attribution.py` | Verifier: input checks, hashing, GitHub evidence, ledger updates |
 | `tools/commit_proof.sh` | Posts a sealed commitment before a proof goes public |
 | `tools/sandbox_compile.sh` | Compiles one untrusted `.lean` file with no network and no surviving processes |
@@ -52,35 +53,56 @@ Two limits of the commitment check:
 ## Compiling untrusted proofs
 
 Lean can run code while it compiles a file: `#eval`, `run_cmd`, custom `elab`,
-`native_decide`, and string interpolation that hides any of these inside a string.
-Four layers keep that code away from the verdict:
+`native_decide`, and interpolated strings (`s!"..."`, `dbg_trace "..."`) whose
+`{...}` parts are code. Code that runs during the compile can write the `.olean`
+itself and exit, and the result still passes `leanchecker` if it holds some other
+valid proof. That would be a forged credit, so the main defense is refusing such
+source before it compiles. Five layers:
 
-1. `verify_attribution.py check-source` refuses source that uses known compile-time
-   code features: any `#` command, interpolated strings (`s!"..."` and friends), raw
-   strings, syntax quotations, metaprogramming keywords, `native_decide` and other
-   compiled-code evaluation (`ofReduceBool`, `+native`), `IO` and `unsafe*IO` names,
-   attributes outside a small allowlist, and imports outside `Init` and `Std`. It is
-   a token-level denylist, not a proof that compiling runs no code.
-2. The compile job copies the one `.lean` file into an empty directory, deletes the
-   repository checkouts, and runs `tools/sandbox_compile.sh`. That compiles in new
-   network, PID and mount namespaces: only a down loopback interface, no tokens or
-   `GITHUB_*`, `ACTIONS_*` or `RUNNER_*` variables, `$HOME` read-only, the workflow
-   command-file directory and workspace hidden, no capabilities, and no way to gain
-   root through sudo. When the compiler exits the kernel kills every process it
-   started. If the namespaces cannot be created the script refuses to compile.
-3. Right after the namespace is gone the job hashes the `.olean` and publishes that
+1. `verify_attribution.py check-source`, a token-level pre-filter. It refuses `#`
+   commands, metaprogramming keywords, any `{` inside a string literal (which every
+   interpolated form needs), raw strings, «guillemet» names, syntax quotations,
+   `native_decide` and other compiled-code evaluation, `IO`, `dbg_trace`, `panic!`
+   and similar names, attributes outside an allowlist, and imports outside `Init`
+   and `Std`.
+2. `lake exe check-ast` (`lean/CheckAst.lean`), built from the base branch. It
+   parses the file with Lean's own parser and the token tables of exactly the
+   `Init`/`Std` modules it imports, without elaborating or importing the file. Any
+   parse error fails. Each top-level command must be a plain declaration
+   (`theorem`, `def`, `abbrev`, `structure`, `class`, `inductive`, `instance`,
+   `example`) or a scoping command (`namespace`, `section`, `end`, `open`,
+   `variable`, `universe`, `mutual`, `in`, `deriving instance` for a few classes).
+   Every node of the tree is then checked: no interpolated or raw strings,
+   quotations, `dbg_trace`, `native_decide`, `sorry`, `set_option`, `unsafe`,
+   `partial`, `opaque` or `axiom`; attributes from a small allowlist; and no
+   identifier with a banned component such as `IO`, `unsafeBaseIO`, `ofReduceBool`
+   or `Lean`. The parser has already removed guillemets, so `«IO»` is `IO`. `open`
+   or `namespace` that would activate scoped syntax is refused, since the tool does
+   not elaborate those commands.
+3. The compile job runs both gates, deletes the repository checkouts, and runs
+   `tools/sandbox_compile.sh`. That compiles in new network, PID and mount
+   namespaces: only a down loopback interface, no tokens or `GITHUB_*`, `ACTIONS_*`
+   or `RUNNER_*` variables, `$HOME` read-only, the workflow command-file directory
+   and workspace hidden, no capabilities, and no way to gain root through sudo.
+   When the compiler exits the kernel kills every process it started. If the
+   namespaces cannot be created the script refuses to compile.
+4. Right after the namespace is gone the job hashes the `.olean` and publishes that
    sha256 as a job output next to the artifact.
-4. The verify job runs on a fresh runner with only the base branch checked out. It
-   checks the artifact against that sha256, re-derives every input from git and the
-   event, re-checks the `.olean` with `leanchecker --fresh` and hashes it with the
-   base `kernel-hash` (both without workflow command files), and runs the base
-   verifier.
+5. The verify job runs on a fresh runner with only the base branch checked out. It
+   re-derives every input from git and the event, runs both gates again on the
+   committed source, checks the artifact against that sha256, re-checks the `.olean`
+   with `leanchecker --fresh`, hashes it with the base `kernel-hash` (both without
+   workflow command files), and runs the base verifier.
 
-Code that gets past step 1 and runs during the compile can still write the `.olean`
-before the compiler exits, since it shares the sandbox directory. It cannot reach
-the network, the token or any other proof, and the kernel re-check in step 4 still
-rejects an `.olean` that does not type-check. `tests/sandbox_compile_selftest.sh` shows each attack
-working without the sandbox and failing inside it.
+What remains: if a construct the gates allow still runs code during the compile
+(for example through a bug in Lean's parser or elaborator, or in a trusted `Init`
+or `Std` macro or deriving handler), that code could write the `.olean` before
+`lean` exits. The sandbox keeps it from the network, the token and every other
+proof, but the forged `.olean` would pass the later checks. The tests show each
+known attack failing: `tests/check_ast_selftest.sh` (both gates, including a live
+`dbg_trace` payload that forges when compiled directly) and
+`tests/sandbox_compile_selftest.sh` (each sandbox attack working without the
+sandbox and failing inside it).
 
 ## Pipeline A: commit, then reveal
 
@@ -141,7 +163,8 @@ Changing a helper's proof does. `--type` prints the statement instead.
 PYTHONDONTWRITEBYTECODE=1 python3 -I -B tests/test_verify_attribution.py
 PYTHONDONTWRITEBYTECODE=1 python3 -I -O -B tests/test_verify_attribution.py
 PYTHONDONTWRITEBYTECODE=1 python3 -I -B -W error tests/test_verify_attribution.py
-lake build && tests/kernel_hash_selftest.sh
+lake build && tests/kernel_hash_selftest.sh && tests/check_ast_selftest.sh
+lake exe check-ast proof.lean
 tests/commit_proof_selftest.sh
 tests/sandbox_compile_selftest.sh
 scripts/verify_attribution.py verify-prior-art claims/X.json --computed-kernel-hash H
