@@ -42,3 +42,5 @@ jobs:
         run: lake build
       - name: KernelHash self-test
         run: tests/kernel_hash_selftest.sh
+      - name: Sandbox compile self-test
+        run: tests/sandbox_compile_selftest.sh

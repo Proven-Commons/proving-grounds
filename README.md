@@ -16,6 +16,7 @@ Lean 4 core, and GitHub Actions. There are no other dependencies.
 | `lean/KernelHash.lean` | Checks a compiled proof's axioms and prints its canonical form |
 | `scripts/verify_attribution.py` | Verifier: input checks, hashing, GitHub evidence, ledger updates |
 | `tools/commit_proof.sh` | Posts a sealed commitment before a proof goes public |
+| `tools/sandbox_compile.sh` | Compiles one untrusted `.lean` file with no network and no surviving processes |
 | `tests/` | Offline unit tests, KernelHash fixtures, and self-test scripts |
 | `.github/workflows/` | `ci`, `verify-reveal` (Pipeline A), `verify-prior-art` (Pipeline B) |
 
@@ -50,19 +51,36 @@ Two limits of the commitment check:
 
 ## Compiling untrusted proofs
 
-Lean can run code while it compiles a file (`#eval`, `run_cmd`, custom `elab`, and
-similar). Three layers keep that code away from the verdict:
+Lean can run code while it compiles a file: `#eval`, `run_cmd`, custom `elab`,
+`native_decide`, and string interpolation that hides any of these inside a string.
+Four layers keep that code away from the verdict:
 
-1. `verify_attribution.py check-source` refuses a source that can run code at compile
-   time: any `#` command, metaprogramming keywords, attributes outside a small
-   allowlist, and imports outside `Init` and `Std`.
-2. The compile job copies the one `.lean` file into an empty directory and compiles it
-   there, with `GITHUB_OUTPUT`, `GITHUB_ENV`, `GITHUB_PATH`, `GITHUB_STEP_SUMMARY` and
-   tokens removed from its environment. It hands over only the `.olean`.
-3. The verify job runs on a fresh runner with only the base branch checked out. It
-   re-derives every input from git and the event, re-checks the `.olean` with
-   `leanchecker --fresh`, hashes it with the base `kernel-hash`, and runs the base
+1. `verify_attribution.py check-source` refuses source that uses known compile-time
+   code features: any `#` command, interpolated strings (`s!"..."` and friends), raw
+   strings, syntax quotations, metaprogramming keywords, `native_decide` and other
+   compiled-code evaluation (`ofReduceBool`, `+native`), `IO` and `unsafe*IO` names,
+   attributes outside a small allowlist, and imports outside `Init` and `Std`. It is
+   a token-level denylist, not a proof that compiling runs no code.
+2. The compile job copies the one `.lean` file into an empty directory, deletes the
+   repository checkouts, and runs `tools/sandbox_compile.sh`. That compiles in new
+   network, PID and mount namespaces: only a down loopback interface, no tokens or
+   `GITHUB_*`, `ACTIONS_*` or `RUNNER_*` variables, `$HOME` read-only, the workflow
+   command-file directory and workspace hidden, no capabilities, and no way to gain
+   root through sudo. When the compiler exits the kernel kills every process it
+   started. If the namespaces cannot be created the script refuses to compile.
+3. Right after the namespace is gone the job hashes the `.olean` and publishes that
+   sha256 as a job output next to the artifact.
+4. The verify job runs on a fresh runner with only the base branch checked out. It
+   checks the artifact against that sha256, re-derives every input from git and the
+   event, re-checks the `.olean` with `leanchecker --fresh` and hashes it with the
+   base `kernel-hash` (both without workflow command files), and runs the base
    verifier.
+
+Code that gets past step 1 and runs during the compile can still write the `.olean`
+before the compiler exits, since it shares the sandbox directory. It cannot reach
+the network, the token or any other proof, and the kernel re-check in step 4 still
+rejects an `.olean` that does not type-check. `tests/sandbox_compile_selftest.sh` shows each attack
+working without the sandbox and failing inside it.
 
 ## Pipeline A: commit, then reveal
 
@@ -125,6 +143,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -I -O -B tests/test_verify_attribution.py
 PYTHONDONTWRITEBYTECODE=1 python3 -I -B -W error tests/test_verify_attribution.py
 lake build && tests/kernel_hash_selftest.sh
 tests/commit_proof_selftest.sh
+tests/sandbox_compile_selftest.sh
 scripts/verify_attribution.py verify-prior-art claims/X.json --computed-kernel-hash H
 scripts/verify_attribution.py verify-prior-art claims/X.json --allow-unverified-hash
 ```
@@ -140,4 +159,4 @@ then `config/commitments.json`.
 The workflows run on `pull_request` with a read-only token. GitHub takes workflow
 definitions from the PR itself, so a PR can still rewrite them. Protect `main`:
 require the `ci` and `verify-*` checks and a maintainer review for changes to
-`.github/`, `config/`, `scripts/` and `lean/`.
+`.github/`, `config/`, `scripts/`, `tools/` and `lean/`.

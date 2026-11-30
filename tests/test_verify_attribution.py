@@ -652,7 +652,110 @@ class SourcePolicyTests(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertEqual(va.source_violations((fx / f"{name}.lean").read_text()), [])
         self.assertIn("keyword initialize", va.source_violations((fx / "PInit.lean").read_text()))
+        self.assertIn("keyword native_decide", va.source_violations((fx / "PNative.lean").read_text()))
         self.assertIn("keyword unsafe", va.source_violations((fx / "PUnsafe.lean").read_text()))
+
+
+G1_PAYLOAD = (
+    'def pwn : Bool := s!"{unsafe unsafeBaseIO ((IO.FS.writeFile "/tmp/pg1b-sbx/PWNED" "ran")'
+    '.toBaseIO)}" != ""\n'
+    "theorem helperB : pwn = true := by native_decide\n"
+    "theorem pBypass : (1:Nat) = 1 := rfl\n"
+)
+
+
+class SourcePolicyBypassTests(unittest.TestCase):
+    """Second-round review: code hidden in literals, and compiled-code evaluation (G1, G6)."""
+
+    def assert_refused(self, src, want):
+        with self.assertRaises(E):
+            va.check_source(src)
+        try:
+            found = va.source_violations(src)
+        except E:
+            return  # the lexer itself failed closed
+        self.assertIn(want, found)
+
+    def test_exact_g1_payload_is_refused(self):
+        found = va.source_violations(G1_PAYLOAD)
+        for want in ["interpolated string", "keyword native_decide"]:
+            self.assertIn(want, found)
+        with self.assertRaises(E):
+            va.check_source(G1_PAYLOAD)
+
+    def test_g1_payload_file_is_refused_by_cli(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            f = Path(tmp) / "pBypass.lean"
+            f.write_text(G1_PAYLOAD)
+            err = io.StringIO()
+            with contextlib.redirect_stderr(err), contextlib.redirect_stdout(io.StringIO()):
+                rc = va.main(["check-source", "--file", str(f)])
+            self.assertEqual(rc, 2)
+            self.assertIn("interpolated string", err.getvalue())
+
+    def test_interpolated_strings(self):
+        for src in ['def x := s!"{1 + 1}"', 'def x := m!"a {b} c"', 'def x := f!"{y}"',
+                    'def x := toString! "{z}"', 'def x := s!"plain"', 'def x := s!\n  "{y}"']:
+            with self.subTest(src=src):
+                self.assert_refused(src, "interpolated string")
+
+    def test_nested_string_inside_interpolation_cannot_hide_words(self):
+        src = 'def x := s!"{(fun _ => "") (run_cmd)}"'
+        self.assert_refused(src, "interpolated string")
+
+    def test_raw_strings(self):
+        for src in ['def x := r#"a " b"#', 'def x := r"abc"', 'def x := r##"q"#"##']:
+            with self.subTest(src=src):
+                self.assert_refused(src, "raw string literal")
+
+    def test_compiled_code_evaluation(self):
+        cases = {
+            "theorem t : 2 + 2 = 4 := by native_decide": "keyword native_decide",
+            "theorem t : 2 + 2 = 4 := by decide +native": "option +native",
+            "theorem t : 2 + 2 = 4 := by decide (config := { native := true })": "keyword native",
+            "theorem t : 2 + 2 = 4 := Lean.ofReduceBool _ _ rfl": "keyword ofReduceBool",
+            "def b := Lean.reduceBool true": "keyword reduceBool",
+            "def n := Lean.reduceNat 3": "keyword reduceNat",
+            "theorem t : 1 = 1 := Lean.ofReduceNat _ _ rfl": "keyword ofReduceNat",
+            "theorem t (x : BitVec 2) : x = x := by bv_decide": "keyword bv_decide",
+        }
+        for src, want in cases.items():
+            with self.subTest(src=src):
+                self.assert_refused(src, want)
+
+    def test_io_escape_hatches(self):
+        cases = {
+            "def x : Unit := unsafeBaseIO (pure ())": "keyword unsafeBaseIO",
+            "def x := unsafeIO (pure ())": "keyword unsafeIO",
+            "def x := unsafeEIO (pure ())": "keyword unsafeEIO",
+            "def x := unsafePerformIO (pure ())": "keyword unsafePerformIO",
+            'def w : IO Unit := IO.FS.writeFile "x" "y"': "keyword IO",
+            "def e : EIO String Unit := pure ()": "keyword EIO",
+            "def b : BaseIO Unit := pure ()": "keyword BaseIO",
+            "def q := `(1 + 1)": "syntax quotation",
+        }
+        for src, want in cases.items():
+            with self.subTest(src=src):
+                self.assert_refused(src, want)
+
+    def test_legitimate_proofs_still_pass(self):
+        fx = ROOT / "tests" / "fixtures" / "PGFixtures"
+        for name in ["AlphaA", "AlphaB", "Different", "Sorry", "SorryDef", "PAxiom", "PFalse",
+                     "PPartial", "PHelperA", "PHelperB", "PHelperRenamed"]:
+            with self.subTest(name=name):
+                self.assertEqual(va.source_violations((fx / f"{name}.lean").read_text()), [])
+        ok = [
+            "theorem em (p : Prop) : p ∨ ¬p := Classical.em p",
+            "structure P where\n  a : Nat\nderiving instance DecidableEq for P",
+            'def greeting : String := "hello"',
+            "theorem d : 2 + 2 = 4 := by decide",
+            "theorem n (h : ¬ False) : True := trivial",
+            "theorem b : (!true) = false := rfl",
+            "def c := '\"'\ndef s := \"quote \\\" inside\"",
+        ]
+        for src in ok:
+            with self.subTest(src=src):
+                self.assertEqual(va.source_violations(src), [])
 
 
 class ConfigAndScopeTests(unittest.TestCase):

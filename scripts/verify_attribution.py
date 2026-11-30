@@ -301,21 +301,22 @@ _CHAR_LIT_RE = re.compile(r"'(?:\\(?:x[0-9a-fA-F]{2}|u[0-9a-fA-F]{4}|.)|[^\\'\n]
 _RAW_STR_RE = re.compile(r'r(#*)"')
 
 
-def _segments(source: str) -> list[tuple[bool, str]]:
-    """Lex Lean source into `(is_literal, text)` pieces with comments removed.
+def _segments(source: str) -> list[tuple[str, str]]:
+    """Lex Lean source into `(kind, text)` pieces with comments removed.
 
-    String, raw-string and char literals and «guillemet» names are literal
-    pieces, copied verbatim. Each comment or whitespace run becomes one space.
+    Kinds: `code`, `str` (plain string), `raw` (raw string), `char`, and `name`
+    («guillemet» identifiers). Literals are copied verbatim. Each comment or
+    whitespace run becomes one `code` space.
     """
-    out: list[tuple[bool, str]] = []
+    out: list[tuple[str, str]] = []
     i, n = 0, len(source)
 
     def prev_is_ident() -> bool:
         return i > 0 and bool(_IDENT_CHAR_RE.match(source[i - 1]))
 
     def space() -> None:
-        if out and out[-1] != (False, " "):
-            out.append((False, " "))
+        if out and out[-1] != ("code", " "):
+            out.append(("code", " "))
 
     while i < n:
         c = source[i]
@@ -341,7 +342,7 @@ def _segments(source: str) -> list[tuple[bool, str]]:
             if end < 0:
                 raise VerificationError("unterminated raw string literal")
             j = end + 1 + len(m.group(1))
-            out.append((True, source[i:j]))
+            out.append(("raw", source[i:j]))
             i = j
         elif c == '"':
             j = i + 1
@@ -349,23 +350,23 @@ def _segments(source: str) -> list[tuple[bool, str]]:
                 j += 2 if source[j] == "\\" else 1
             if j >= n:
                 raise VerificationError("unterminated string literal")
-            out.append((True, source[i : j + 1]))
+            out.append(("str", source[i : j + 1]))
             i = j + 1
         elif c == "'" and not prev_is_ident() and (m := _CHAR_LIT_RE.match(source, i)):
-            out.append((True, m.group(0)))
+            out.append(("char", m.group(0)))
             i = m.end()
         elif c == "«":
             j = source.find("»", i)
             if j < 0:
                 raise VerificationError("unterminated «name»")
-            out.append((True, source[i : j + 1]))
+            out.append(("name", source[i : j + 1]))
             i = j + 1
         elif c.isspace():
             while i < n and source[i].isspace():
                 i += 1
             space()
         else:
-            out.append((False, c))
+            out.append(("code", c))
             i += 1
     return out
 
@@ -382,7 +383,9 @@ def normalize_lean(source: str) -> str:
 # Source policy: no code may run while a submitted proof compiles
 # ---------------------------------------------------------------------------
 
-# Commands and keywords that define or run metaprograms at elaboration time.
+# Commands and keywords that define or run metaprograms at elaboration time, run
+# compiled code during elaboration (`native_decide`, `decide +native`, the
+# `reduceBool`/`reduceNat` hooks), or reach `IO`. A proof has no use for any of them.
 BANNED_WORDS = frozenset({
     "run_cmd", "run_elab", "run_meta", "run_tac",
     "elab", "elab_rules", "macro", "macro_rules", "syntax", "declare_syntax_cat",
@@ -391,6 +394,10 @@ BANNED_WORDS = frozenset({
     "include_str", "implemented_by", "extern", "export",
     "register_option", "register_builtin_option", "register_simp_attr",
     "register_label_attr",
+    "native", "native_decide", "bv_decide",
+    "ofReduceBool", "reduceBool", "ofReduceNat", "reduceNat",
+    "unsafeBaseIO", "unsafeIO", "unsafeEIO", "unsafePerformIO",
+    "IO", "EIO", "BaseIO",
 })
 # Attributes that only affect elaboration hints or instance search.
 ALLOWED_ATTRIBUTES = frozenset({
@@ -400,15 +407,24 @@ ALLOWED_ATTRIBUTES = frozenset({
     "default_instance", "specialize", "grind", "high", "mid", "low", "default",
 })
 ALLOWED_IMPORT_ROOTS = frozenset({"Init", "Std"})
+# Placeholders that stand in for literals in the code skeleton.
+_PLACEHOLDER = {"str": "\x00", "raw": "\x01", "char": "\x02", "name": "\x03"}
 _WORD_RE = re.compile(r"[A-Za-z_][A-Za-z0-9_'!?]*")
 _HASH_COMMAND_RE = re.compile(r"#[A-Za-z_][A-Za-z0-9_]*")
 _IMPORT_RE = re.compile(r"\bimport\s+([A-Za-z_][A-Za-z0-9_'.]*)")
 _ATTR_OPEN_RE = re.compile(r"@\[|\battribute\s*\[")
+# `s!"..."`, `m!"..."`, `f!"..."` and any other `!` directly before a string:
+# the `{...}` parts of an interpolated string are code, and they can hold
+# nested strings that the lexer above would read as the end of the literal.
+_INTERPOLATED_RE = re.compile(r"!\s*\x00")
+_SYNTAX_QUOTE_RE = re.compile(r"`\(")
 
 
 def _skeleton(source: str) -> str:
-    """Code with every literal replaced by a neutral placeholder."""
-    return "".join(" \x00 " if lit else text for lit, text in _segments(source))
+    """Code with every literal replaced by a placeholder for its kind."""
+    return "".join(
+        text if kind == "code" else f" {_PLACEHOLDER[kind]} " for kind, text in _segments(source)
+    )
 
 
 def _bracket_body(text: str, start: int) -> str:
@@ -422,9 +438,22 @@ def _bracket_body(text: str, start: int) -> str:
 
 
 def source_violations(source: str) -> list[str]:
-    """Reasons this Lean source could run code during compilation, if any."""
+    """Reasons to refuse compiling this Lean source.
+
+    This is a conservative token-level filter, not a proof that compiling the
+    file runs no code. The compile sandbox and the trusted job's checks are the
+    other layers.
+    """
     code = _skeleton(source)
     found: list[str] = []
+    if _INTERPOLATED_RE.search(code):
+        found.append("interpolated string")
+    if _PLACEHOLDER["raw"] in code:
+        found.append("raw string literal")
+    if _SYNTAX_QUOTE_RE.search(code):
+        found.append("syntax quotation")
+    if re.search(r"\+\s*native\b", code):
+        found.append("option +native")
     for m in _HASH_COMMAND_RE.finditer(code):
         found.append(f"command {m.group(0)}")
     for m in _WORD_RE.finditer(code):
@@ -443,7 +472,7 @@ def source_violations(source: str) -> list[str]:
 def check_source(source: str) -> None:
     found = source_violations(source)
     if found:
-        raise VerificationError("source can run code at compile time: " + ", ".join(found))
+        raise VerificationError("source uses features refused before compiling: " + ", ".join(found))
 
 
 def commitment_hash(problem_id: str, handle: str, nonce: str, source: str) -> str:
@@ -898,7 +927,7 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("normalize", help="print normalized Lean source")
     p.add_argument("--file", required=True)
 
-    p = sub.add_parser("check-source", help="reject source that can run code when compiled")
+    p = sub.add_parser("check-source", help="refuse source that uses compile-time code features")
     p.add_argument("--file", required=True)
 
     p = sub.add_parser("hash-commitment", help="print the commitment hash H")
@@ -955,7 +984,7 @@ def main(argv: list[str] | None = None, gh: GitHub | None = None) -> int:
             return 0
         if args.cmd == "check-source":
             check_source(_read_source(args.file))
-            print(f"ok {args.file}: no compile-time code")
+            print(f"ok {args.file}: passes the source policy")
             return 0
         if args.cmd == "hash-commitment":
             print(commitment_hash(args.problem_id, args.handle, args.nonce, _read_source(args.file)))
