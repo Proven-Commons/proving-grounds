@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_005",
+  "title": "P vs. PSPACE, L vs. P & NC vs. P (Time, Space & Parallelism Hierarchy)",
+  "statement": "Does polynomial memory strictly beat polynomial time (P ⊊ PSPACE), does logarithmic space strictly lose to P (L ⊊ P), and are some sequential polynomial problems inherently non-parallelizable (NC ⊊ P)?",
+  "field": "Structural Complexity Theory",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "Walter Savitch / Stephen Cook / Nicholas Pippenger / Ryan Williams"
+  ],
+  "prize": {
+    "label": "Theoretical CS Core Foundations",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-001",
+    "CS-003",
+    "CS-006",
+    "CS-014"
+  ],
+  "related": [],
+  "notes": "formal_expression: L ⊆ NL ⊆ NC ⊆ P ⊆ NP ⊆ PSPACE   (Ryan Williams 2025: TIME[t] ⊆ SPACE[√(t log t)], yet NO adjacent pair is separated!)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — monumental 2024–2025 human breakthroughs by Cook–Mertz (catalytic Tree Evaluation) & Ryan Williams (TIME[t] ⊆ SPACE[√(t log t)])\nregistry_source: Structural Complexity Canon (Arora–Barak / Goldreich)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: In 2024 Cook & Mertz solved Tree Evaluation in O(log n log log n) space using catalytic memory, and in February 2025 Ryan Williams leveraged it to prove TIME[t] ⊆ SPACE[√(t log t)]—the biggest space-simulation advance in 50 years—raising hopes of pushing toward P ≠ PSPACE, while every adjacent inclusion from L to PSPACE remains open\ncompeting_approaches: Ryan Williams (2025) quadratic-ish space simulation TIME[t] ⊆ SPACE[√(t log t)] via Cook–Mertz catalytic computing; Cook–Mertz (2024) O(log n log log n) Tree Evaluation (refuting the leading candidate for L ≠ P!); communication & branching-program lower bounds"
+}

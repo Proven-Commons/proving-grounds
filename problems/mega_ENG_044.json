@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_044",
+  "title": "Predicting Powder-Bed Spreading, Spatter & Keyhole Pore Dynamics in Laser Metal 3D Printing",
+  "statement": "During laser powder-bed fusion, supersonic metal-vapor plumes entrain surrounding powder, eject molten spatter, and violently collapse deep vapor keyholes into trapped gas pores in microseconds; can real-time multiphysics simulations predict defect formation across meter-scale builds?",
+  "field": "Manufacturing Physics & Multiphase Mechanics",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "Lawrence Livermore National Lab / Synchrotron AM Physics Community"
+  ],
+  "prize": {
+    "label": "NIST / LLNL Exascale Additive Manufacturing",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-014",
+    "ENG-001",
+    "HUB:TURBULENCE",
+    "ENG-032",
+    "ENG-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: Coupled Ray-Tracing Laser + Vapor-Recoil Marangoni Free-Surface Flow + Solidification Kinetics (10^6 K/s)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Multiphysics Simulation Frontier (AI surrogate melt models active)\nregistry_source: LLNL / NIST / NSF Advanced Manufacturing\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Ring-shaped beams and synchrotron imaging drastically reduced keyhole spatter in lab alloys, yet simulating billions of powder grains over multi-day builds remains 10^6x too slow for direct full-part prediction\ncompeting_approaches: High-speed synchrotron X-ray imaging of keyhole collapse; shaped Bessel/ring laser beams suppressing vapor instabilities; GPU exascale multiphysics + neural surrogate thermal-fluid solvers"
+}

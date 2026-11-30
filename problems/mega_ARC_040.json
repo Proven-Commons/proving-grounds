@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_040",
+  "title": "Acoustic Landscape (Soundscape) Ecology & Urban Noise Equity Metrics Beyond Decibel Averages",
+  "statement": "Chronic urban noise causes tens of thousands of premature cardiovascular deaths yearly in Europe alone, yet simple A-weighted decibel averages (dBA) fail to capture tonal annoyance, low-frequency rumble, or restorative natural sound; how do we design and regulate cities for restorative acoustic equity?",
+  "field": "Urban Soundscape Design & Environmental Acoustics",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1977,
+  "originators": [
+    "R. Murray Schafer / Jian Kang / ISO 12913 Soundscape Community"
+  ],
+  "prize": {
+    "label": "ISO 12913 Soundscape / WHO Environmental Noise",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-006",
+    "ARC-020",
+    "ARC-014",
+    "ENG-006",
+    "ARC-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: Replace Scalar L_Aeq (dBA) with Multi-Dimensional Psychoacoustic Pleasantness, Eventfulness & Health-Impact Maps\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Psychoacoustic Urban Sensing Frontier (AI acoustic classification active)\nregistry_source: ISO 12913 Soundscape / WHO Environmental Noise Guidelines\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Electrification quiets low-speed engines yet tire-road noise dominates above ~35 km/h (worsened by heavier EVs), while urban planning still relies on outdated static dBA contour maps disconnected from human physiological stress\ncompeting_approaches: City-wide IoT edge-AI acoustic taxonomy sensor arrays; ISO 12913 perceptual soundscape mapping; quiet-pavement porosity & vegetative/water acoustic masking plazas; low-noise zoning protecting vulnerable residential districts"
+}

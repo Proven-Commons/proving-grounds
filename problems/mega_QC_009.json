@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_009",
+  "title": "Exact Theory & Efficient Simulation of Strongly Coupled Non-Markovian Open Quantum Systems",
+  "statement": "How can we predict, characterize, and control the exact multi-time dynamics of quantum systems strongly coupled to structured, finite-memory non-Markovian environments where the memoryless Lindblad master equation breaks down?",
+  "field": "Open Quantum Systems & Decoherence",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Gorini-Kossakowski-Sudarshan-Lindblad / Richard Feynman & Frank Vernon"
+  ],
+  "prize": {
+    "label": "Open Quantum Systems & Quantum Control Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-015",
+    "QC-034",
+    "HUB:QM_MEASUREMENT",
+    "HUB:ARROW_OF_TIME"
+  ],
+  "related": [],
+  "notes": "formal_expression: dρ/dt = -i[H, ρ] + ∫_0^t K(t - τ) ρ(τ) dτ   (Finite-Memory Bath Kernel Breakdown of GKSL Lindblad)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active theoretical-computational frontier; arbitrary multi-qubit 1/f non-Markovian baths defy efficient exact simulation\nregistry_source: Open Quantum Systems & Quantum Decoherence Frontier\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Process-tensor MPOs solve 1D structured baths accurately, yet spatially and temporally correlated solid-state 1/f flux/charge noise and warm biomolecular vibrational baths still resist scalable exact simulation\ncompeting_approaches: Process-tensor Matrix Product Operators (TEMPO / ACE); Hierarchical Equations of Motion (HEOM); non-Markovian dynamical decoupling & optimal control; neural density-matrix & influence-functional solvers"
+}

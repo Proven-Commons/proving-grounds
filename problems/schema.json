@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://proven-commons.github.io/proving-grounds/problems/schema.json",
+  "title": "proving-grounds problem registry entry",
+  "description": "One problems/<id>.json file. Validated by scripts/verify_attribution.py validate_problem (the authoritative validator; this schema is the documentation form) and tools/check_registry.py in CI.",
+  "type": "object",
+  "required": ["schema", "id", "title", "statement", "field", "scores", "verification", "status", "source"],
+  "additionalProperties": true,
+  "properties": {
+    "schema": { "const": "proving-grounds-problem/0.1" },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_]{0,127}$",
+      "description": "Lean-safe identifier; also the proof module and theorem name. Reserved: Init, Std, Lean, Lake, KernelHash, PGFixtures, PGStatements, index, schema."
+    },
+    "title": { "type": "string", "minLength": 1, "maxLength": 300 },
+    "statement": { "type": "string", "minLength": 1, "maxLength": 20000, "description": "Plain-language statement of the problem." },
+    "field": { "type": "string", "maxLength": 200 },
+    "subfields": { "type": "array", "maxItems": 30, "items": { "type": "string", "maxLength": 200 } },
+    "tags": { "type": "array", "maxItems": 30, "items": { "type": "string", "maxLength": 200 } },
+    "year_posed": { "type": ["integer", "null"], "minimum": -5000, "maximum": 3000 },
+    "originators": { "type": "array", "maxItems": 20, "items": { "type": "string", "maxLength": 200 } },
+    "prize": {
+      "type": ["object", "null"],
+      "properties": {
+        "label": { "type": "string", "maxLength": 200 },
+        "amount_usd": { "type": "integer", "minimum": 0 },
+        "offered_by": { "type": "string", "maxLength": 200 },
+        "note": { "type": "string" }
+      },
+      "description": "Prizes are offered by third parties and labelled as such; proving-grounds pays nothing."
+    },
+    "scores": {
+      "type": "object",
+      "required": ["note"],
+      "description": "Scores are editorial estimates carried over from the source; the note must say so."
+    },
+    "verification": {
+      "type": "object",
+      "required": ["contract", "mode", "statement_decl", "type_sha256"],
+      "properties": {
+        "contract": { "enum": ["lean-proof", "listed"], "description": "lean-proof: agents may submit proofs/<id>.lean. listed: recorded for humans, not a Lean target." },
+        "mode": { "enum": ["named-theorem", "pinned-statement"], "description": "named-theorem: theorem <id> in proofs/<id>.lean. pinned-statement: additionally the theorem's type must be defeq to <id>_target in statements/PGStatements/<id>.lean (checked by check-statement)." },
+        "statement_decl": { "type": ["string", "null"] },
+        "type_sha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$" }
+      }
+    },
+    "status": { "enum": ["open", "needs-statement", "listed"], "description": "open: solvable now (named-theorem or pinned). needs-statement: formalize it first (statements/ PR). listed: not a Lean target. 'solved' is derived from credits/, never stored here." },
+    "source": {
+      "type": "object",
+      "required": ["repo", "path", "commit", "license", "url", "authors", "retrieved"],
+      "properties": {
+        "repo": { "type": "string", "pattern": "^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})/[A-Za-z0-9._-]{1,100}$" },
+        "path": { "type": "string", "maxLength": 400 },
+        "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+        "license": { "enum": ["CC BY 4.0", "CC BY-SA 4.0", "CC0 1.0", "Apache-2.0", "MIT", "public-domain"] },
+        "url": { "type": "string", "pattern": "^https://[!-~]{1,500}$" },
+        "authors": { "type": "array", "maxItems": 10, "items": { "type": "string", "maxLength": 300 } },
+        "retrieved": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+      }
+    },
+    "references": { "type": "array", "maxItems": 20, "items": { "type": "string", "maxLength": 500 } },
+    "related": {
+      "type": "array", "maxItems": 50,
+      "items": { "type": "string", "maxLength": 200 },
+      "description": "Cross-source duplicates as '<prefix>:<raw id>' (e.g. 'mega:NT-001'); the duplicate itself is not a registry entry."
+    },
+    "notes": { "type": "string", "maxLength": 4000 }
+  }
+}

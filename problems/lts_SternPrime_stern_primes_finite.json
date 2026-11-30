@@ -1,0 +1,37 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "lts_SternPrime_stern_primes_finite",
+  "title": "Stern Primes — stern primes finite",
+  "statement": "Stern Primes — stern primes finite",
+  "field": "Number Theory",
+  "subfields": [],
+  "tags": [
+    "open"
+  ],
+  "year_posed": null,
+  "originators": [],
+  "prize": null,
+  "scores": {
+    "note": "No scores in source; see upstream lefttosolve.com page."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "lefttosolve2/open-math-agents",
+    "path": "data/external/lefttosolve/items/wikipedia.jsonl (mirror in 0thernes/unsolved-mathematics @ c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e)",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY-SA 4.0",
+    "url": "https://lefttosolve.com/p/SternPrime.stern_primes_finite",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648) (mirror)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": null
+}

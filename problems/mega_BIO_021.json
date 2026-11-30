@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_021",
+  "title": "Origin of Human-Unique Cognitive & Anatomical Traits (Mosaic Hominin Evolution & Ghost Lineages)",
+  "statement": "What exact sequence of polygenic mutations, archaic hominin introgressions (Neanderthal, Denisovan, African ghost lineages), and cultural feedback loops produced modern human symbolic cognition and neocortical expansion?",
+  "field": "Evolutionary Anthropology & Paleogenomics",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1871,
+  "originators": [
+    "Charles Darwin / Svante Pääbo / Chris Stringer"
+  ],
+  "prize": {
+    "label": "Nobel 2022 Paleogenomics Lineage / Max Planck EVA",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-004",
+    "NEURO-040",
+    "NEURO-054",
+    "HUB:ORIGIN_LANGUAGE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Pan-Homo Split (~7 Ma) + Archaic Admixture --> Modern H. sapiens Symbolic Brain & Life History\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Ancient DNA/proteomics & deep-learning admixture detectors find ghost ancestries; missing African fossils limit direct verification\nregistry_source: Science 125 Unsolved Questions / Max Planck Evolutionary Anthropology\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Pan-African genomic modeling (2023–2025) replaced a single East African cradle with weakly structured ancestral stems and ghost admixture, while functional dissection of >3,000 Human Accelerated Regions (HARs) remains in early stages\ncompeting_approaches: Ancient DNA & paleoproteomics (recovering million-year-old enamel proteins); CRISPR-humanized brain organoids testing human-specific genes (NOVA1, TKTL1, ARHGAP11B, HARs); pan-African braided-stream demographic modeling"
+}

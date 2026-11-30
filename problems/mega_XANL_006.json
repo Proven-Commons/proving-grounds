@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XANL_006",
+  "title": "Crouzeix's Conjecture on the Numerical Range of Matrices and Operators (K = 2)",
+  "statement": "For EVERY complex n × n matrix (or bounded Hilbert-space operator) A and EVERY polynomial p(z), does the spectral norm satisfy ‖p(A)‖_2 ≤ 2 · sup_{z ∈ W(A)} |p(z)| over the numerical range (field of values) W(A) = {⟨Ax, x⟩ : ‖x‖ = 1}?",
+  "field": "Operator Theory & Numerical Linear Algebra",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2004,
+  "originators": [
+    "Michel Crouzeix"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XANL-005",
+    "XANL-007",
+    "XANL-008"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀A ∈ M_n(ℂ), ∀ polynomial p:  ‖p(A)‖_2 ≤ 2 · max_{z ∈ W(A)} |p(z)|   (proven constant: 1 + √2 ≈ 2.414)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof of K = 2; Crouzeix & Palencia (2017) achieved the landmark universal bound 1 + √2 ≈ 2.414, while closing the final gap from 2.414 to 2 remains open even for 3 × 3 matrices\nregistry_source: Crouzeix 2004 / Crouzeix–Palencia 2017 / Greenbaum–Overton Survey\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all 2 × 2 matrices, normal matrices, Jordan blocks, matrices with elliptical/disk numerical range, and universally up to 1 + √2 (Crouzeix–Palencia 2017); surprisingly, even general 3 × 3 matrices resist proof of the sharp constant 2 despite massive numerical optimization verifying zero violations\ncompeting_approaches: Crouzeix–Palencia (2017) double-layer Cauchy-integral / Neumann-Poincaré kernel proof (yielded 1 + √2); Bickel–Gorkin–Greenbaum–Ransford–Schwenninger–Wegert extremal 3×3 matrix & Blaschke-product analysis; complete 2-spectral set dilation theory"
+}

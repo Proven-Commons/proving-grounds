@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_013",
+  "title": "Broué's Abelian Defect Group Conjecture",
+  "statement": "If a p-block B of a finite group G has an abelian defect group D, are the bounded derived categories D^b(B) and D^b(b) of B and its Brauer correspondent b in N_G(D) triangle-equivalent?",
+  "field": "Modular Representation Theory & Derived Categories",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "Michel Broué"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-010",
+    "ALG-011",
+    "ALG-014",
+    "ALG-064"
+  ],
+  "related": [],
+  "notes": "formal_expression: D = defect(B) abelian  ==>  D^b(B-mod) ≃ D^b(b-mod)  (splendid Rickard equivalence)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Broué Conjecture (1988); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for symmetric groups (Chuang-Rouquier 2008), GL_n(q) in non-defining characteristic (Bonnafé-Dat-Rouquier 2017), cyclic and abelian 2-group principal blocks; wide open for general finite simple groups of Lie type and arbitrary abelian defect groups\ncompeting_approaches: Chuang-Rouquier sl_2-categorification (proved for symmetric groups!); Rickard splendid tilting complexes; Deligne-Lusztig varieties & perverse equivalences (Rouquier, Dudas)"
+}

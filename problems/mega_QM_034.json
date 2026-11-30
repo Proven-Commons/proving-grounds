@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_034",
+  "title": "QCD Critical End Point (CEP) & Ultra-Rapid Quark-Gluon Plasma Thermalization",
+  "statement": "Does the QCD phase diagram possess a first-order chiral phase transition terminating at a critical end point (T_c, μ_B^c), and how does the quark-gluon plasma hydrodynamize in < 1 fm/c with near-minimal viscosity η/s ≈ 1/4π?",
+  "field": "Heavy-Ion & High-Density QCD",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Misha Stephanov, Krishna Rajagopal & Edward Shuryak / RHIC & LHC Collaborations"
+  ],
+  "prize": {
+    "label": "BNL RHIC / GSI FAIR / CERN ALICE",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-022",
+    "QM-029",
+    "ASTRO-026",
+    "HUB:TURBULENCE",
+    "HUB:FUSION_PLASMA"
+  ],
+  "related": [],
+  "notes": "formal_expression: η/s ≥ ℏ / (4π k_B)  (KSS holographic bound);   κ_4/κ_2 net-proton kurtosis peak at (T_c, μ_B^c)?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI discovery; relies on RHIC BES-II, FAIR, and ALICE heavy-ion fluctuation measurements\nregistry_source: NSAC Long Range Plan for Nuclear Science / RHIC-LHC Heavy-Ion Program\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: RHIC BES-II precision net-proton kurtosis data narrowed the search window; functional QCD methods converge on a candidate CEP around μ_B ≈ 600–650 MeV, directly reachable at FAIR in the late 2020s–2030s\ncompeting_approaches: RHIC Beam Energy Scan II (BES-II); FAIR/CBM (Darmstadt) & NICA fixed-target runs; functional RG & Dyson–Schwinger CEP predictions; relativistic viscous hydrodynamics & holographic thermalization"
+}

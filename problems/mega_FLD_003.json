@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_003",
+  "title": "Multiscale Dynamic Fracture Mechanics & Crack-Branching Instability",
+  "statement": "How do atomistic bond-breaking kinetics at a nanometer crack tip couple across ten orders of magnitude to govern crack-tip oscillations, micro-branching instabilities, forbidden supershear tensile rupture, and catastrophic structural collapse?",
+  "field": "Continuum Mechanics & Non-Equilibrium Rupture",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1921,
+  "originators": [
+    "Alan Arnold Griffith, Jay Fineberg, Michael Marder & Eran Bouchbinder"
+  ],
+  "prize": {
+    "label": "Continuum & Earthquake Rupture Mechanics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-049",
+    "CM-052",
+    "CM-053",
+    "HUB:FATIGUE_STRUCT",
+    "HUB:EARTHQUAKES"
+  ],
+  "related": [],
+  "notes": "formal_expression: v_{crack} < c_R (classic LEFM)  vs.  observed tensile supershear v > c_s (Wang–Fineberg 2023) & branching threshold\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; phase-field + ML atomistic-continuum simulations probe tip instabilities\nregistry_source: Annual Review of Condensed Matter Physics (Bouchbinder–Goldman–Fineberg) / Fracture Mechanics\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Fineberg's lab discovered supersonic/supershear tensile cracks exceeding shear-wave speed c_s in neo-Hookean brittle hydrogels (Science 2023), overturning classical LEFM speed limits; unified 3D dynamic branching criteria across crystalline and amorphous solids remain open\ncompeting_approaches: Weakly nonlinear near-tip elasticity (Bouchbinder–Fineberg); variational phase-field fracture mechanics; peridynamics; concurrent atomistic-continuum ML interatomic potentials; high-speed elastomer/hydrogel fracture experiments"
+}

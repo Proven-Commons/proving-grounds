@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_027",
+  "title": "High-Speed Agile Micro-Aerial Vehicle Flight Through Cluttered Dynamic Forests Using Onboard Vision Alone",
+  "statement": "Can a <250 g GPS-denied drone running solely on onboard low-power vision/event cameras fly through completely unseen, wind-blown forests and dark smoke-filled buildings at >20 m/s—avoiding millimeter twigs and dynamic obstacles with the agility of a goshawk or dragonfly?",
+  "field": "Aerial Robotics & Neuromorphic Vision",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2014,
+  "originators": [
+    "Davide Scaramuzza, Vijay Kumar, Guido de Croon, Sertac Karaman"
+  ],
+  "prize": {
+    "label": "AlphaPilot / Autonomous Drone Racing & DARPA FLA Lineage",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-012",
+    "SYS-026",
+    "SYS-039",
+    "HW-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: Perceive-Plan-Act Latency < 2 ms on < 5 W Onboard Compute  at  v > 20 m/s in Unseen Clutter (Zero GPS)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active agile-autonomy frontier; AI drones beat champion human FPV pilots on known tracks (Nature 2023), yet unknown cluttered forests with thin branches & wind at >20 m/s remain unsolved\nregistry_source: Science Robotics / Nature Agile Vision-Based Flight Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Vision-only quadrotors outraced world-champion human FPV pilots on mapped tracks and flew ~10 m/s through sparse woods, yet detecting sub-centimeter sunlit twigs, power lines, and sudden wind gusts at 20+ m/s on sub-5-watt chips remains unsolved\ncompeting_approaches: Neuromorphic microsecond event-based cameras (zero motion blur!); end-to-end vision-to-motor RL policies trained in photorealistic cluttered forests; spiking/event-triggered optical-flow avoidance; onboard millimeter-wave radar micro-fusion"
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_019",
+  "title": "Optimal Non-Lattice Sphere Covering Density in ℝ^3 and Higher Dimensions",
+  "statement": "In ℝ^3 (and in every dimension d ≥ 3, including d = 8 and d = 24), what is the exact minimum covering density ϑ_d of Euclidean space by congruent overlapping unit balls — specifically, is the body-centered cubic (BCC) lattice (ϑ = 5√5 π / 24 ≈ 1.4635) globally optimal among ALL non-lattice coverings in ℝ^3?",
+  "field": "Discrete Geometry & Geometry of Numbers",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1954,
+  "originators": [
+    "R. P. Bambah (1954) & C. A. Rogers (1959)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:SPHERE_PACK",
+    "XGEOM-013",
+    "XGEOM-014"
+  ],
+  "related": [],
+  "notes": "formal_expression: ϑ_3 = inf_{⋃ B(x_i, 1) = ℝ^3} density(X)  =?  5√5 π / 24 ≈ 1.4635   (proved ONLY for lattices)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; unlike sphere PACKING (Kepler proved in ℝ^3, Viazovska in ℝ^8, ℝ^{24}), optimal general sphere COVERING density is NOT PROVED in ANY dimension d ≥ 3 (not even ℝ^3!)\nregistry_source: Conway–Sloane SPLAG / Bambah 1954 / Brass–Moser–Pach\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: While Viazovska solved packing in ℝ^8 and ℝ^{24} and Hales solved packing in ℝ^3, non-lattice sphere COVERING has resisted every linear-programming and Voronoi-cell method: even in ℝ^3, proving BCC beats every non-periodic covering (currently bounded below by 1.431 vs. 1.4635) remains completely open\ncompeting_approaches: Bambah (1954) proof for 3D lattices (BCC optimal); Delone–Ryskov lattice covering up to d = 5; Coxeter–Few–Rogers simplex lower bound (1.431 in 3D); Ordentlich–Regev–Weiss (2022) high-dimensional covering improvements"
+}

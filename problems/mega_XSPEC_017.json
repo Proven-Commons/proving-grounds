@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XSPEC_017",
+  "title": "Bio-Hybrid Living Electronics Interfaces (Organoid, Electrogenic-Microbe & OMIEC Transduction)",
+  "statement": "How can soft organic mixed ionic–electronic conductors (OMIECs) and engineered living cells (electrogenic bacteria, cardiomyocytes, organoids) be stably coupled to solid-state microelectronics for years-long, self-healing, high-bandwidth ionic-to-electronic transduction?",
+  "field": "Bioelectronics & Living-Synthetic Material Interfaces",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "John A. Rogers, George Malliaras, Zhenan Bao & Charles M. Lieber"
+  ],
+  "prize": {
+    "label": "DARPA Bioelectronics / NSF Bio-Hybrid Systems Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:WHOLE_CELL",
+    "XSPEC-003",
+    "HUB:POST_MOORE",
+    "XSPEC-009"
+  ],
+  "related": [],
+  "notes": "formal_expression: Coupled ionic-electronic impedance Z(t), viability V(t) stable for t > 10 yr across E_{bio} ≈ 1 kPa ↔ E_{CMOS} ≈ 100 GPa\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No decade-stable living-cell/CMOS hybrid transducer achieved; metabolic maintenance, hydrolytic delamination, and ionic-to-electronic impedance drift remain unsolved bottlenecks\nregistry_source: Nature Bioelectronics / DARPA Bio-Hybrid Interfaces Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Hydrogel OMIEC transistors and living organoid-on-chip computing/sensing prototypes demonstrated closed-loop responsiveness in 2024–2026, yet chronic hydrolytic delamination, biofouling, and continuous autonomous metabolic support of living electrodes over multi-year lifetimes remain open\ncompeting_approaches: Tissue-modulus-matched PEDOT:PSS & hydrogel mesh bioelectronics; living electrogenic bacterial/organoid microfluidic perfusion chips; optogenetic & magnetoelectric wireless non-contact transduction"
+}

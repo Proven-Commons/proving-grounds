@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_028",
+  "title": "Decidability Boundary of the ∃∀-Theory of Computably Enumerable Turing Degrees",
+  "statement": "Is the two-quantifier (∃∀ / Σ₂) first-order theory of the upper semilattice of computably enumerable Turing degrees (ℛ, ≤_T) algorithmically decidable?",
+  "field": "Computability Theory",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Manuel Lerman / Richard Shore / Steffen Lempp & André Nies"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 3,
+    "interdisciplinarity": 3,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-027",
+    "LOG-029",
+    "LOG-053",
+    "LOG-054"
+  ],
+  "related": [],
+  "notes": "formal_expression: Th_{∃∀}(ℛ, ≤_T)  ∈?  Decidable   (Known: Σ₁ decidable; Π₃ undecidable [Lempp–Nies–Slaman])\nstatus_2026: Completely Open\nai_verification_nov2026: None — open decidability problem in c.e. degree structures\nregistry_source: Shore / Lerman C.E. Degrees Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Lattice embeddings into ℛ remain unclassified even for finite non-distributive lattices like S_8, blocking a complete decision procedure for the ∃∀ fragment despite decades of infinite-injury analysis\ncompeting_approaches: Lerman's pinball-machine & lattice embedding framework; Slaman–Soare extension-of-embeddings decision procedure (solves partial fragment); infinite-injury priority tree obstructions"
+}

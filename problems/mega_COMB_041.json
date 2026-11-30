@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_041",
+  "title": "Prime Power Conjecture for Finite Projective Planes",
+  "statement": "Must the order n of EVERY finite projective plane (having n² + n + 1 points and lines, n + 1 points per line) necessarily be a prime power n = p^k (specifically, does a projective plane of order 12 exist)?",
+  "field": "Finite Geometry & Combinatorial Design Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1906,
+  "originators": [
+    "Oswald Veblen / Richard Bruck & Herbert Ryser"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-040",
+    "COMB-042",
+    "COMB-028",
+    "COMB-036"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ finite projective plane of order n  ==>  n = p^k for some prime p, k ≥ 1 ?  (smallest open: n = 12)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No proof; Lam's 1989 computer elimination of order 10 was later SAT-checked (Bright et al. 2021), while order n = 12 remains computationally intractable and analytically open.\nregistry_source: Bruck-Ryser (1949) / Colbourn-Dinitz Handbook of Combinatorial Designs\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Bruck-Ryser (1949) and Lam's computer proof for n = 10 remain the ONLY known non-existence results; n = 12 (divisible by 4, escaping Bruck-Ryser!) has resisted all algebraic and supercomputing attacks for 77+ years!\ncompeting_approaches: Bruck-Ryser Theorem (1949) excluding n ≡ 1, 2 (mod 4) not sum of two squares (rules out 6, 14, 21, 22,...); Lam-Thiel-Swiercz (1989) coding-theoretic computer elimination of n = 10; collineation-group restrictions for n = 12; difference-set non-existence"
+}

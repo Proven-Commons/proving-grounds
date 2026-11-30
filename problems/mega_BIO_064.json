@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_064",
+  "title": "Mechanisms of Coral Reef Holobiont Thermal Acclimation & Assisted Evolution Viability",
+  "statement": "What exact cellular oxidative-signaling cascade triggers breakdown of the coral–Symbiodiniaceae endosymbiosis during marine heatwaves, and can assisted evolution, symbiont shuffling, or microbiome probiotics save tropical reefs at ecosystem scale?",
+  "field": "Marine Ecology & Symbiosis Biology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Ove Hoegh-Guldberg / Madeleine van Oppen / Ruth Gates"
+  ],
+  "prize": {
+    "label": "Coral Research & Development Accelerator Platform (CORDAP)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-058",
+    "BIO-055",
+    "HUB:CLIMATE_ECS",
+    "HUB:TIPPING_POINTS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Marine Heatwave (+1–2 °C above MMM) --> ROS/Metabolic Dysbiosis --> Mass Coral Bleaching vs. Thermal Threshold Shift\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Empirical / Non-Formalizable — Genomic selection & thermal modeling identify heat-tolerant symbionts; scaling resilient reefs against +1.5–2 °C marine heatwaves remains unproven\nregistry_source: Global Coral Reef Monitoring Network / UN Ocean Decade\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Following the record 2023–2025 fourth global mass bleaching event impacting >75% of world reefs, heat-selected corals showed +1 °C tolerance gains in nursery trials, yet scaling assisted evolution across thousands of kilometers of wild reefs remains unsolved\ncompeting_approaches: Single-cell coral-algal symbiosis transcriptomics; selective breeding of heat-tolerant corals & lab-evolved Symbiodiniaceae; coral probiotics & cryopreserved larval seeding; local shading/cooling interventions"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_018",
+  "title": "Hardware Side-Channel, Microarchitectural Speculative Execution & Physical Fault-Injection Immunity",
+  "statement": "Can high-performance out-of-order speculative processors achieve formally verified zero information leakage across timing, cache, branch-predictor, Rowhammer, and physical EM/power side channels without forfeiting >30% single-thread performance?",
+  "field": "Hardware Security & Computer Architecture",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1996,
+  "originators": [
+    "Paul Kocher (Timing/DPA) / Jann Horn & Project Zero (Spectre/Meltdown 2018)"
+  ],
+  "prize": {
+    "label": "DARPA SSITH / CHERI / Hardware Security Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-032",
+    "HW-036",
+    "AI-038",
+    "HUB:CRYPTO_OWF"
+  ],
+  "related": [],
+  "notes": "formal_expression: Non-Interference Contract:  Microarchitectural Trace(Secret_1) ≡ Trace(Secret_2)  at < 5% IPC Overhead\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Endemic architectural vulnerability; new speculative-execution, Rowhammer & EM/power side-channel variants continue breaking commercial CPUs/GPUs through 2026\nregistry_source: IEEE S&P / CHES Hardware Security & Microarchitectural Leakage Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Nearly a decade after Spectre/Meltdown, novel speculative leaks (Downfall, Inception, GoFetch, GPU covert channels) and DDR5 Rowhammer bit-flips keep surfacing because performance-maximizing shared microarchitectural state fundamentally fights strict isolation\ncompeting_approaches: Hardware-software security contracts (Speculative Taint Tracking / STT); capability-based memory tagging (CHERI); formally verified masked cryptographic silicon; physics-shielded & randomized-clock side-channel countermeasures"
+}

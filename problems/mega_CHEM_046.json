@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_046",
+  "title": "Predictive Mechanochemistry: Force-Modified Potential Energy Surfaces & Solvent-Free Synthesis",
+  "statement": "How does anisotropic mechanical force in ball mills, twin-screw extruders, and stretched polymers distort transition-state potential energy surfaces to break Woodward–Hoffmann selection rules—and what quantitative kinetic theory replaces 'concentration' and 'temperature' in solvent-free solid-state mechanochemistry?",
+  "field": "Mechanochemistry & Green Chemical Physics",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "Tomislav Friščić, Stuart James, Stephen Craig, Jeffrey Moore & Roman Boulatov"
+  ],
+  "prize": {
+    "label": "NSF Center for Mechanical Control of Chemistry (CMCC)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-034",
+    "CHEM-042",
+    "CM-051",
+    "FLD-003"
+  ],
+  "related": [],
+  "notes": "formal_expression: V_{eff}(R, F) = V_0(R) - F · Δx(R)   ⇒   Force-catalyzed forbidden pathways & solvent-free solid kinetics?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; force-modified DFT (COGEF/EFEI) & operando synchrotron milling diffraction map pathways\nregistry_source: IUPAC Top Ten Emerging Technologies / Nature Reviews Chemistry Mechanochemistry\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Mechanochemistry unlocked solvent-free API synthesis, CaF2 fluorination, and anti-Woodward–Hoffmann ring openings, yet predicting bulk ball-mill conversion rates, local impact-hotspot vs. pure-force contributions, and scaling from grams to tons lacks a predictive kinetic theory\ncompeting_approaches: Operando synchrotron X-ray diffraction & Raman monitoring inside live ball mills (Friščić); single-molecule AFM force spectroscopy of mechanophores (Craig); continuous twin-screw extrusion scaling; coupled DEM impact mechanics + quantum COGEF kinetics"
+}

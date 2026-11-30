@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_014",
+  "title": "Zero-Fatality Multimodal Streetscape & Autonomous-Vehicle Pedestrian Negotiation Design",
+  "statement": "Road crashes kill ~1.2 million people annually while heavier SUVs/EVs and mixed human-autonomous vehicle traffic complicate informal pedestrian eye-contact cues; what universal physical streetscape geometries and external AV communication designs achieve zero traffic fatalities while maintaining urban throughput?",
+  "field": "Urban Mobility Design & Traffic Human Factors",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1997,
+  "originators": [
+    "Claes Tingvall (Vision Zero) / Hans Monderman / Multimodal Street Designers"
+  ],
+  "prize": {
+    "label": "UN Decade of Action for Road Safety / Vision Zero",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-002",
+    "ARC-024",
+    "ARC-027",
+    "ARC-041",
+    "HUB:SAFE_AUTONOMY"
+  ],
+  "related": [],
+  "notes": "formal_expression: Kinetic Impact Survival Threshold v <= 30 km/h + Unambiguous Implicit Pedestrian-AV Right-of-Way Negotiation\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Urban Socio-Technical & AV Interaction Frontier\nregistry_source: WHO Road Safety / Vision Zero Network / NACTO\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Helsinki and Oslo achieved near-zero pedestrian fatalities via geometric traffic calming, yet US and developing-world pedestrian deaths surged due to high-hood heavy vehicles and unstandardized AV-pedestrian interaction protocols\ncompeting_approaches: Self-explaining continuous-sidewalk Dutch street geometry; physically protected micro-mobility networks; standardized external vehicle-to-pedestrian HMI (eHMI); dynamic geofenced speed limiters"
+}

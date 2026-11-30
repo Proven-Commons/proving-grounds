@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_019",
+  "title": "Particle-Laden Turbulent Suspensions, Preferential Concentration & Two-Way Momentum Coupling",
+  "statement": "How do finite-size inertial particles, droplets, and anisotropic fibers cluster preferentially in turbulence, modulate turbulent kinetic energy (enhancing or attenuating it), and overcome the cloud-droplet 'size gap' (15–40 μm) to trigger rapid rain initiation?",
+  "field": "Multiphase Turbulence",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Maxey & Riley (1983), John Eaton, S. Balachandar & Eberhard Bodenschatz"
+  ],
+  "prize": {
+    "label": "Atmospheric & Multiphase Turbulence Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-001",
+    "FLD-015",
+    "FLD-020",
+    "HUB:CLIMATE_ECS"
+  ],
+  "related": [],
+  "notes": "formal_expression: St = τ_p / τ_η ~ 1  ⇒  Caustics & fractal clustering;  Two-way drag feedback f_p on Navier–Stokes\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; particle-resolved DNS & 3D Lagrangian tracking resolve finite-size turbulence modulation\nregistry_source: Annual Review of Fluid Mechanics (Brandt–Coletti 2022) / Cloud & Dust Physics\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Turbulence-induced sling caustics and preferential concentration are quantitatively confirmed in dilute regimes, yet predicting whether finite-size dense particles damp or amplify turbulence and closing the cloud-droplet collision-coalescence rate gap remain open\ncompeting_approaches: Lagrangian 3D particle-tracking velocimetry in cloud chambers (Pi Chamber); particle-resolved immersed-boundary DNS; caustic-collision kinetic models for cloud rain formation & protoplanetary planetesimal dust growth"
+}

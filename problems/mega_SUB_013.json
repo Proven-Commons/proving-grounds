@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_013",
+  "title": "Safe Reversible Synthetic Torpor & Metabolic Suspension in Non-Hibernating Primates",
+  "statement": "Can non-hibernating humans safely be placed into reversible, multi-day or multi-month hypometabolic synthetic torpor (cutting O₂ demand 70–90%) without cardiac arrhythmias, immune collapse, or neurocognitive injury?",
+  "field": "Metabolic Physiology & Suspended Animation",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2005,
+  "originators": [
+    "Mark Roth / Takeshi Sakurai / Matteo Cerri"
+  ],
+  "prize": {
+    "label": "NASA / ESA / DARPA",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SUB-011",
+    "HUB:AGING",
+    "HUB:SPACE_PROPULSION",
+    "HUB:NEURAL_CODE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Q_10 Metabolic Suppression: BMR_torpor ≤ 0.25 · BMR_basal  (Reversible Without Ischemic Injury)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; hypothalamic Q-neuron and ultrasound torpor induction advancing in rodents.\nregistry_source: ESA / NASA Deep-Space Stasis & Critical-Care Grand Challenges\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Yang et al. (2023) induced reversible torpor-like hypothermia in mice and rats via non-invasive hypothalamic ultrasound, yet primate thermoregulatory safety and multi-week organ resilience remain untested.\ncompeting_approaches: Focused hypothalamic ultrasound (POA/Q-neurons), adenosine A1 receptor agonism, H2S/metabolic modulators, hibernator-genome comparative epigenomics"
+}

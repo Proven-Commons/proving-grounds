@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_059",
+  "title": "KPZ Universality for Generic Non-Integrable Multi-Species Driven Diffusive Systems",
+  "statement": "Does EVERY 1D local asymmetric interacting particle system with non-zero flux curvature (breaking exact Yang–Baxter integrability) converge to the universal KPZ fixed point—and do generic multi-species systems obey Spohn's Nonlinear Fluctuating Hydrodynamics classification of KPZ and Lévy α-stable modes?",
+  "field": "Interacting Particle Systems & Integrable Probability",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Herbert Spohn / Jeremy Quastel / Ivan Corwin / Bálint Virág"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-004",
+    "STAT-011",
+    "STAT-005",
+    "STAT-056"
+  ],
+  "related": [],
+  "notes": "formal_expression: Generic non-integrable 1D driven gas ──[t^{1/3}, t^{2/3}]──▶ KPZ Fixed Point;  Multi-species ──▶ Lévy_{5/3} / KPZ modes ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active probability breakthrough frontier (Quastel–Sarkar / Virág / Aggarwal–Corwin–Hegde 2022–2025)\nregistry_source: KPZ Fixed Point & Nonlinear Fluctuating Hydrodynamics Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Quastel & Sarkar broke the integrability barrier for finite-range 1D exclusion models via colored-particle coupling (2022–2024), yet proving KPZ fixed-point convergence for general non-attractive particle systems and proving Spohn's 5/3-Lévy Fibonacci modes in multi-species anharmonic chains remain open\ncompeting_approaches: Quastel–Sarkar (2022) & Virág convergence of finite-range non-integrable exclusion processes using colored TASEP coupling; Spohn's mode-coupling Nonlinear Fluctuating Hydrodynamics (predicting 5/3-Lévy heat modes & Fibonacci universality!); energy-solution methods"
+}

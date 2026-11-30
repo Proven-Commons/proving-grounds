@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_045",
+  "title": "Natural Geologic ('White/Gold') Hydrogen Generation, Migration & Trapping in the Continental Crust",
+  "statement": "The discovery of a pure natural hydrogen reservoir in Bourakébougou, Mali, and global estimates of trillions of tons of subsurface H2 sparked an exploration boom—how rapidly does serpentinization and water radiolysis replenish crustal H2, how does tiny H2 escape microbial consumption, and what geologic traps hold commercial accumulations?",
+  "field": "Energy Geochemistry & Crustal Fluid Geology",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2018,
+  "originators": [
+    "Alain Prinzhofer / Viacheslav Zgonnik / Geoffrey Ellis (USGS)"
+  ],
+  "prize": {
+    "label": "ARPA-E Geologic Hydrogen / USGS Assessment",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-010",
+    "ENR-019",
+    "ENR-008",
+    "GEO-034",
+    "ENG-031"
+  ],
+  "related": [],
+  "notes": "formal_expression: Fe(II) Serpentinization + Radiolysis H2 Generation - Microbial Methanogenesis & Diffusive Leakage = Trapped Resource?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Subsurface Geochemical Exploration Frontier\nregistry_source: USGS Natural Hydrogen Assessment / ARPA-E Geologic Hydrogen\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: USGS global models suggest recovering even 2% of estimated deep geologic H2 could supply global hydrogen demand for centuries, yet outside Mali and small French/Albanian seeps, commercial-scale trapped reserves remain unproven by drilling\ncompeting_approaches: Natural hydrogen play-fairway mapping (ophiolites, banded iron formations, cratonic rifts); stimulated in-situ serpentinization (ARPA-E); noble-gas & clumped-isotope H2 origin tracing; salt/clay caprock diffusivity measurements"
+}

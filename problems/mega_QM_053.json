@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_053",
+  "title": "Higgs Potential Shape, Trilinear Self-Coupling & Electroweak Phase Transition",
+  "statement": "Does the Higgs Mexican-hat potential match the Standard Model trilinear self-coupling λ_3 = m_H^2/(2v^2), or do new couplings drive a strong first-order electroweak phase transition capable of baryogenesis and millihertz gravitational waves?",
+  "field": "Higgs Boson Physics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "ATLAS & CMS Collaborations / Electroweak Symmetry Breaking Theory"
+  ],
+  "prize": {
+    "label": "CERN HL-LHC / FCC / LISA",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-004",
+    "QM-005",
+    "QM-033",
+    "QM-057",
+    "ASTRO-019"
+  ],
+  "related": [],
+  "notes": "formal_expression: V(H) = -μ^2 |H|^2 + λ |H|^4 + (c_6 / Λ^2) |H|^6;   κ_λ = λ_3 / λ_3^{SM} ∈ [-1.2, 7.2] (2026)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; di-Higgs (HH) production at HL-LHC and future colliders directly measures λ_3\nregistry_source: CERN HL-LHC Yellow Report / Future Circular Collider Physics Case\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: LHC Run 2+3 combined di-Higgs bounds narrowed κ_λ to roughly [-1, 6], ruling out extreme modifications; HL-LHC aims for first >3–4σ observation of SM di-Higgs production in the 2030s\ncompeting_approaches: ATLAS/CMS di-Higgs (HH → bbγγ, bbττ, bbbb) searches at HL-LHC (~50% precision); FCC-hh / Muon Collider (~5% precision on κ_λ); LISA stochastic gravitational-wave background from EW bubble collisions"
+}

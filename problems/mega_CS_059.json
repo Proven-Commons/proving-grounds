@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_059",
+  "title": "Automated Specification-Driven Program Synthesis & Binary Equivalence Verification",
+  "statement": "Can we automatically synthesize provably correct, hardware-optimal systems programs directly from high-level declarative/temporal specifications—and reliably decide semantic equivalence between arbitrary source code and aggressively optimized machine binaries (translation validation)?",
+  "field": "Programming Languages, Compilers & Synthesis",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "Alonzo Church (Synthesis Problem) / Zohar Manna & Richard Waldinger / Armando Solar-Lezama"
+  ],
+  "prize": {
+    "label": "DARPA / SyGuS / PLDI Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-058",
+    "LOG-033",
+    "LOG-034",
+    "CS-033",
+    "HUB:POST_MOORE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Given Spec Φ(x, y):  Synthesize optimal program P with ∀x Φ(x, P(x));   Verify Sem(Src) ≡ Sem(Bin_{opt}) ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active neuro-symbolic frontier — LLMs + SMT/CEGIS & e-graph equality saturation advancing superoptimization, yet general verified synthesis & binary equivalence remain open\nregistry_source: SyGuS / POPL–PLDI Grand Challenges\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Alive2 uncovers dozens of real bugs in LLVM/GCC annually and LLM + verifier loops synthesize verified functions at small-to-medium scale, yet synthesizing large concurrent/numerical systems with formal end-to-end equivalence across aggressive compiler passes remains open\ncompeting_approaches: Counterexample-Guided Inductive Synthesis (CEGIS) + SMT (Sketch, Rosette); Alive2 LLVM translation validation & e-graph equality saturation (egg/egglog); neuro-symbolic LLM code generation filtered by formal verifiers; superoptimization"
+}

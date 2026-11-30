@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_021",
+  "title": "Exact Maximum of the Kobon Triangle Problem",
+  "statement": "What is the exact maximum number N(n) of non-overlapping triangular regions formed by an arrangement of n straight lines in the Euclidean plane for every n ≥ 3?",
+  "field": "Combinatorial & Projective Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1978,
+  "originators": [
+    "Kobon Fujimura"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 6,
+    "civilizational_impact": 3,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XGEOM-018",
+    "XCOMB-017",
+    "XGEOM-024"
+  ],
+  "related": [],
+  "notes": "formal_expression: N(n) ≤ ⌊n(n - 2)/3⌋  (and -1 when n ≡ 0, 2 mod 6, Clément–Bader 2007);  exact N(n) for all n = ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for general n; solved for infinite congruence families via Tamura and Bader–Clément, while n = 10, 11, 12, 14, 16, 18 remain unresolved\nregistry_source: Fujimura 1978 / Clément–Bader / OEIS A006066\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Exact values proved for n ≤ 9, n = 13, 15, 17, and infinite doubling sequences (Forge–Ramírez Alfonsín); gaps remain for n = 10 (known 25 or 26), n = 11, 12, and general residue classes\ncompeting_approaches: Clément–Bader (2007) upper bound tightening; Forge–Ramírez Alfonsín projective arrangement transformations; pseudoline stretchability & oriented matroids"
+}

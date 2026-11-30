@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_013",
+  "title": "Hydrogen-Bond Nuclear Quantum Effects, Proton Delocalization & Grotthuss Transport Mechanism",
+  "statement": "What exact interplay of zero-point nuclear quantum delocalization, concerted multi-bond presolvation, and Eigen (H9O4+) vs. Zundel (H5O2+) intermediates governs anomalously fast proton and hydroxide mobility in water, fuel-cell membranes, and biological proton channels?",
+  "field": "Chemical Physics & Quantum Solvation",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1806,
+  "originators": [
+    "Theodor von Grotthuss, Manfred Eigen, Georg Zundel & Michele Parrinello"
+  ],
+  "prize": {
+    "label": "Ultrafast Chemical Physics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-010",
+    "CHEM-016",
+    "CHEM-053",
+    "CM-041"
+  ],
+  "related": [],
+  "notes": "formal_expression: H_3O^+ + H_2O  ⇄  [H_2O···H^+···OH_2]  (Zundel)  ⇄  H_9O_4^+ (Eigen)   with D_{H+} ≈ 4.5 × D_{Na+}\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; path-integral ML-MD & 2D-IR / ultrafast electron diffraction track proton hopping\nregistry_source: Nature Reviews Chemistry / Chemical Physics of Proton Transfer\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Broadband 2D-IR spectroscopy resolved sub-100-fs fluctuating Eigen–Zundel continua and path-integral ML-MD revealed competing nuclear-quantum strengthening vs. weakening of H-bonds, yet exact concerted multi-proton hopping rates inside crowded Nafion membranes and membrane proteins remain open\ncompeting_approaches: Ring-polymer molecular dynamics (RPMD) with CCSD(T)-trained ML potentials; broadband 2D-IR & liquid-sheet ultrafast X-ray/electron diffraction (Tokmakoff, Wolf); hydroxide 'hypercoordination' vs. mirror-image Grotthuss tests"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_044",
+  "title": "Approximation Thresholds & Coupled Dynamics for Equilibria Beyond PPAD",
+  "statement": "What is the exact constant threshold ε* separating polynomial-time computation from PPAD-hardness for finding an ε-approximate Nash equilibrium in two-player bimatrix games (currently 0 < ε_Rubinstein < ε* ≤ 0.3393), and do natural uncoupled learning dynamics converge to coarse/Nash equilibria in general multi-agent games?",
+  "field": "Algorithmic Game Theory",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "Constantinos Daskalakis, Paul Goldberg & Christos Papadimitriou / Aviad Rubinstein"
+  ],
+  "prize": {
+    "label": "Gödel Prize Lineage (Daskalakis–Goldberg–Papadimitriou)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-022",
+    "CS-065",
+    "STAT-055",
+    "HUB:MACRO_ECON",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: ε-Nash in [0,1] bimatrix games:   PPAD-hard for tiny ε_0 (Rubinstein 2016)  vs.  Poly-time for ε = 0.3393 (TS 2008) — Exact ε* ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active algorithmic game theory frontier\nregistry_source: Algorithmic Game Theory Open Problems (Roughgarden / Rubinstein)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Breakthroughs pushed fast convergence for correlated and coarse-correlated equilibria to O(polylog T) (2022–2025) and sharpened constant-ε hardness for bimatrix Nash, yet closing the wide gap toward the true bimatrix approximation threshold (e.g., whether 1/4-Nash is in P) remains open\ncompeting_approaches: Deligkas–Fearnley–Hollender–Melissourgos (2022–2024) constant-ε PPAD-hardness improvements & quasipolynomial Lipton–Markakis–Mehta limits; Anagnostides–Daskalakis–Farina–Fishelson–Golowich–Sandholm fast swap-regret convergence to correlated equilibria; chaotic replicator dynamics"
+}

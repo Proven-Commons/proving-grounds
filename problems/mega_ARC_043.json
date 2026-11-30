@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_043",
+  "title": "Repairability-by-Design & Right-to-Repair Mechanical/Electronic Product Architecture Metrics",
+  "statement": "Modern sealed electronics, appliances, and EV battery packs trade away repairability for millimeter thinness, waterproofing, and software part-pairing—generating >60 Mt/yr of e-waste; how can industrial design achieve IP68 durability, thin aesthetics, and 5-minute tool-free component swaps simultaneously?",
+  "field": "Industrial Design & Product Lifecycle Engineering",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2014,
+  "originators": [
+    "iFixit / French Repairability Index / Sustainable Industrial Design Community"
+  ],
+  "prize": {
+    "label": "EU Ecodesign & Right-to-Repair Standards",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-007",
+    "ENR-039",
+    "ARC-008",
+    "HUB:POST_MOORE",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Simultaneous Waterproof Durability (IP68) + Compact Form Factor + Low Repair Time/Cost Index (No Parts Pairing)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Industrial Product Architecture Frontier\nregistry_source: EU Right to Repair / French Durability Index / ISO 45554\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: EU smartphone battery-replaceability laws (taking effect 2027) and electrically releasable glue tabs proved repairable slim IP68 devices are feasible, yet software serialization locks and proprietary chip scarcity continue obstructing independent repair\ncompeting_approaches: Electrically debondable battery adhesives & modular mechanical gaskets; standardized open diagnostic interfaces; verifiable software-unpaired spare-part registries; objective durability-plus-repairability scoring"
+}

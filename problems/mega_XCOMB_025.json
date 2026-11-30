@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_025",
+  "title": "Exact Asymptotic Exponents of the Erdős–Rogers Function f_{s, t}(n)",
+  "statement": "For integers 2 ≤ s < t, what is the exact asymptotic growth rate of the Erdős–Rogers function f_{s, t}(n) — the largest guaranteed K_s-free induced subgraph inside EVERY K_t-free graph on n vertices — especially for t = s + 1 and t = s + 2?",
+  "field": "Generalized Ramsey Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1962,
+  "originators": [
+    "Paul Erdős & C. Ambrose Rogers (post-Gowers–Janzer 2024 & Mubayi–Verstraëte)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RAMSEY",
+    "XCOMB-012",
+    "XCOMB-014",
+    "XCOMB-026"
+  ],
+  "related": [],
+  "notes": "formal_expression: f_{s, t}(n) = min_{|V(G)|=n, K_t ⊄ G} max{|U| : K_s ⊄ G[U]}:   exact exponent & polylog factors for all 2 ≤ s < t ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof of exact exponents; Gowers–Janzer (2024) and Janzer–Sudakov (2024) achieved dramatic breakthroughs proving f_{s, s+1}(n) ≤ n^{1/2 + o(1)}, yet sharp polynomial/polylog exponents for general (s, t) remain open\nregistry_source: Erdős–Rogers 1962 / Gowers–Janzer 2024 / Janzer–Sudakov 2024–2025\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: In 2024–2025, Gowers–Janzer and Janzer–Sudakov shattered decades-old barriers by showing f_{s, s+1}(n) = n^{1/2 + o(1)} for all s ≥ 4 (matching the √n lower bound up to subpolynomial factors!); pinning down the EXACT polylogarithmic/subpolynomial order for f_{s, s+1}(n) and the exact exponents for all t ≥ s + 2 remains an intensely active frontier\ncompeting_approaches: Dudek–Rödl & Wolfovitz algebraic/random constructions; Mubayi–Verstraëte (2024) off-diagonal Ramsey K_4-free breakthrough; Gowers–Janzer (2024) & Janzer–Sudakov (2024–2025) projective/random-shift upper bounds f_{s, s+1}(n) ≤ n^{1/2 + o(1)}"
+}

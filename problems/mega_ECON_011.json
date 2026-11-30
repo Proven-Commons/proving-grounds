@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_011",
+  "title": "The Middle-Income Trap & Causal Mechanisms of Sustained Catch-Up Industrialization",
+  "statement": "Why have fewer than 35 economies crossed from middle-income to high-income status since 1960 (South Korea, Taiwan, Poland) while dozens stall for generations—and how can developing nations industrialize in an era of premature deindustrialization and AI/robotics automation?",
+  "field": "Development Economics & Economic History",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2007,
+  "originators": [
+    "Indermit Gill & Homi Kharas / Dani Rodrik / Arthur Lewis / Philippe Aghion"
+  ],
+  "prize": {
+    "label": "World Bank / NBER Economic Growth Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-010",
+    "ECON-004",
+    "ECON-053",
+    "HUM-036"
+  ],
+  "related": [],
+  "notes": "formal_expression: Catch-Up Convergence (Factor Accumulation)  =/=>  Frontier Innovation Growth Under Automated Manufacturing\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Development & Political Economy)\nregistry_source: World Bank WDR 2024 / NBER Development Economics\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Automation and reshoring have narrowed the classic low-wage export-manufacturing ladder used by East Asia, leaving economists fiercely debating whether AI-enabled tradable services can substitute as an engine of mass middle-class convergence\ncompeting_approaches: World Bank 3i Framework (Investment -> Infusion -> Innovation); Rodrik Premature Deindustrialization & Services-Led Growth; Hausmann-Hidalgo Economic Complexity Index; Targeted Industrial Policy vs. Market-Liberalization Debates"
+}

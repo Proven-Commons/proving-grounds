@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_026",
+  "title": "Selberg's Eigenvalue Conjecture",
+  "statement": "Is the smallest nonzero eigenvalue λ_1 of the hyperbolic Laplacian on the modular surface Γ_0(N)\\H always at least 1/4?",
+  "field": "Automorphic Forms & Spectral Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "Atle Selberg"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-027",
+    "NT-025",
+    "NT-008",
+    "HUB:QM_MEASUREMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀N ≥ 1:  λ_1(Γ_0(N) \\ ℍ) ≥ 1/4\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Selberg 1/4 Conjecture; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Kim-Sarnak (2003) established λ_1 ≥ 975/4096 ≈ 0.23804 via Sym^4 functoriality; holds for small levels N ≤ 857; full 1/4 bound remains open (equivalent to archimedean Ramanujan for Maass forms on GL_2)\ncompeting_approaches: Langlands symmetric-power functoriality lifts (Kim-Sarnak); Arthur-Selberg trace formula; hyperbolic spectral geometry & Ramanujan-Petersson lifts"
+}

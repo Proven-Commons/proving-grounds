@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_061",
+  "title": "Palis's Finiteness of Attractors Conjecture (Global Dynamics)",
+  "statement": "In the space of C^r (r ≥ 1) smooth diffeomorphisms or flows on a compact manifold M, is there a dense (or generic/prevalent) set of systems admitting only finitely many physical (SRB) attractors whose basins cover almost every initial condition in M?",
+  "field": "Smooth Dynamical Systems",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "Jacob Palis"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-057",
+    "ANL-060",
+    "ANL-037",
+    "ANL-050",
+    "HUB:TIPPING_POINTS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Dense / prevalent f ∈ Diff^r(M) have finitely many SRB attractors A_1,...,A_k with m(⋃ B(A_i)) = m(M) ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; Berger's C^r Newhouse-sink counterexamples in dim ≥ 2 refined the conjecture's statistical-measure formulation.\nregistry_source: Palis (2000) A Global View of Dynamics and a Conjecture on the Denseness of Finitude of Attractors\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for 1D dynamics (Lyubich, Avila-Lyubich-de Melo) and major C¹ surface results; Pierre Berger's 2016 discovery of C^r-open sets with infinitely many sinks refined Palis's program to typical/prevalent finite physical-measure attractors, which stays wide open in dim ≥ 2.\ncompeting_approaches: Pujals-Sambarino & Crovisier-Pujals C¹ surface dynamics; Berger (2016) C^r open coexistence of infinitely many sinks (r ≥ 2, showing 'dense' needs measure-theoretic prevalence or C¹); Bonatti-Díaz-Viana blenders & homoclinic tangencies"
+}

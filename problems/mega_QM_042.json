@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_042",
+  "title": "Proton Charge Radius & Muonic Atom Precision Spectroscopy Discrepancies",
+  "statement": "Although new electron-hydrogen and PRad measurements converged toward the smaller muonic proton radius (~0.84 fm), what explains lingering discrepancies in high-Q^2 electron scattering, deuteron/3He polarizability, and lepton universality in μ-p vs. e-p scattering?",
+  "field": "Precision QED & Hadronic Structure",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2010,
+  "originators": [
+    "Randolf Pohl et al. (CREMA Muonic Hydrogen Collaboration)"
+  ],
+  "prize": {
+    "label": "PSI MUSE / JLab PRad-II / CREMA",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-039",
+    "QM-040",
+    "QM-046",
+    "QM-050"
+  ],
+  "related": [],
+  "notes": "formal_expression: r_p(μH) = 0.84087 fm  vs.  legacy e-p = 0.877 fm;   MUSE μ^± p vs. e^± p elastic test\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI closure; residual deuteron/helium nuclear-polarizability and e-p vs. μ-p scattering tests continue\nregistry_source: CODATA Fundamental Constants / CREMA & MUSE Collaborations\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: CODATA adopted the smaller ~0.841 fm proton radius after multiple atomic spectroscopy updates, yet the PSI MUSE experiment and deuteron/alpha-particle nuclear-structure discrepancy remain under active test\ncompeting_approaches: PSI MUSE simultaneous muon/electron-proton scattering; JLab PRad-II; Mainz A1/MAGIX low-Q^2 scattering; muonic deuterium & helium-3/4 Lamb-shift spectroscopy; ab initio chiral EFT nuclear polarizability"
+}

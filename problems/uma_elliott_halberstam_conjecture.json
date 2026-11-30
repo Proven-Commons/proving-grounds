@@ -1,0 +1,54 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_elliott_halberstam_conjecture",
+  "title": "The Elliott–Halberstam Conjecture",
+  "statement": "Primes are equidistributed in arithmetic progressions up to modulus x^(1−ε); a strengthening of the Bombieri–Vinogradov theorem that would sharpen bounded-gaps-between-primes results.",
+  "field": "Analytic Number Theory",
+  "subfields": [
+    "Sieve Theory",
+    "Distribution of Primes in Progressions"
+  ],
+  "tags": [
+    "primes",
+    "progressions",
+    "Bombieri-Vinogradov",
+    "bounded-gaps"
+  ],
+  "year_posed": 1968,
+  "originators": [
+    "Peter D. T. A. Elliott",
+    "Heini Halberstam"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 85,
+    "centrality": 64,
+    "tractability": 30,
+    "css": 64.067,
+    "rank": 52,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/elliott-halberstam-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [
+    "mega:NT-016",
+    "lts:ElliottHalberstamConjecture.elliott_halberstam"
+  ],
+  "notes": "Source atlas status: active-progress."
+}

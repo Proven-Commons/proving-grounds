@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_016",
+  "title": "Grünbaum–Hadwiger–Ramos Hyperplane Mass-Equipartition Conjecture",
+  "statement": "What is the exact minimum Euclidean dimension Δ(j, k) such that ANY j continuous mass distributions in ℝ^{Δ(j, k)} can ALWAYS be simultaneously equipartitioned into 2^k equal parts by k hyperplanes?",
+  "field": "Topological Combinatorics & Discrete Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1996,
+  "originators": [
+    "Branko Grünbaum (1960), Hugo Hadwiger (1966) & Edgar A. Ramos (1996)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XGEOM-017",
+    "XCOMB-017",
+    "XALG-021"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δ(j, k) = min{d : ∀j masses in ℝ^d, ∃k hyperplanes cutting each mass into 2^k equal pieces}  (conj. ⌈(2^k-1)j/k⌉?)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; Blagojević–Frick–Haase–Ziegler (2018) found parity obstructions refuting naive lower-dim bounds and established sharp cases, while general Δ(j, k) remains open\nregistry_source: Ramos 1996 / Blagojević–Frick–Haase–Ziegler 2018 / Matoušek Borsuk–Ulam\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Solved for k = 1 (Ham Sandwich Theorem, Δ(j,1) = j), k = 2 (various j, e.g., Δ(2,2) = 3, Δ(3,2) = 5), and Δ(1, 3) = 3 (Hadwiger); for k = 3, j = 2 (known Δ(2,3) = 5) and general k ≥ 4 (such as Δ(1, 4): four hyperplanes bisecting ONE mass — is ℝ^4 enough or is ℝ^5 needed?!), exact dimensions remain open\ncompeting_approaches: Equivariant cohomology & Fadell–Husseini index of configuration spaces of k hyperplanes; Blagojević–Frick–Haase–Ziegler (2018) join-scheme reductions; Mani-Levitska–Vrećica–Živaljević Borsuk–Ulam degree calculations"
+}

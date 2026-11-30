@@ -1,0 +1,54 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_riesel_problem",
+  "title": "The Riesel Problem",
+  "statement": "A Riesel number is an odd positive integer k such that k * 2^n - 1 is composite for every integer n >= 1. Hans Riesel proved in 1956 that k = 509,203 is a Riesel number; the Riesel problem asks whether 509,203 is the smallest Riesel number (equivalently, whether every remaining odd candidate k < 509,203 produces at least one prime k * 2^n - 1).",
+  "field": "Number Theory",
+  "subfields": [
+    "Elementary Number Theory",
+    "Covering Systems",
+    "Computational Number Theory"
+  ],
+  "tags": [
+    "Riesel-numbers",
+    "covering-systems",
+    "OEIS",
+    "primality",
+    "computational-number-theory"
+  ],
+  "year_posed": 1956,
+  "originators": [
+    "Hans Riesel"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 76,
+    "centrality": 48,
+    "tractability": 42,
+    "css": 55.267,
+    "rank": 103,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/riesel-problem",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [
+    "lts:OeisA108129.conjecture"
+  ],
+  "notes": "Source atlas status: active-progress."
+}

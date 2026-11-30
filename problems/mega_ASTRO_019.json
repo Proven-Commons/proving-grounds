@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_019",
+  "title": "Origin of the Nanohertz Stochastic Gravitational Wave Background (NANOGrav / PTA)",
+  "statement": "Does the nanohertz Hellings–Downs gravitational-wave background discovered by Pulsar Timing Arrays arise purely from inspiraling supermassive black hole binaries, or from cosmological physics (first-order phase transitions, cosmic strings, or scalar-induced GWs)?",
+  "field": "Gravitational Wave Astronomy & Cosmology",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2023,
+  "originators": [
+    "NANOGrav, EPTA, PPTA, CPTA & InPTA Pulsar Timing Array Collaborations"
+  ],
+  "prize": {
+    "label": "IPTA / NANOGrav / SKA / LISA",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-023",
+    "QM-053",
+    "ASTRO-015",
+    "GR-028",
+    "ASTRO-018"
+  ],
+  "related": [],
+  "notes": "formal_expression: h_c(f) = A_{yr} (f / yr^{-1})^α  (A_{yr} ≈ 2.4×10^{-15},  α ≈ -2/3 for circular SMBHBs vs. steeper spectral hints)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; IPTA DR3 combined millisecond-pulsar data and anisotropy searches will identify the source\nregistry_source: IPTA / NANOGrav 15-Year Discovery & Cosmological Interpretation\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: PTA collaborations achieved >4σ Hellings–Downs quadrupolar evidence, with an amplitude slightly higher and spectrum slightly bluer than naive SMBH merger models predicted—making IPTA DR3 anisotropy and individual-binary detection decisive\ncompeting_approaches: International Pulsar Timing Array (IPTA) Data Release 3 combining >100 millisecond pulsars; detection of continuous-wave single SMBH binaries and sky anisotropy; SKA pulsar timing; cross-check against LISA millihertz band"
+}

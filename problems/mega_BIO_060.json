@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_060",
+  "title": "Global Insect Biomass Decline: Disentangling Synergistic Drivers & Pollination Network Thresholds",
+  "statement": "What is the true geographic magnitude of terrestrial vs. freshwater insect decline across under-sampled tropics, how do agricultural pesticides, habitat fragmentation, climate extremes, and light pollution interact synergistically, and where lie pollination collapse thresholds?",
+  "field": "Conservation Ecology & Entomology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2017,
+  "originators": [
+    "Caspar Hallmann / David Wagner / Roel van Klink"
+  ],
+  "prize": {
+    "label": "IPBES / Global Biodiversity Monitoring Networks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-058",
+    "BIO-044",
+    "BIO-066",
+    "HUB:CLIMATE_ECS"
+  ],
+  "related": [],
+  "notes": "formal_expression: dB_{insect}/dt = f(Land Use, Agrochemicals, ΔT, Light Pollution, Pathogens) ==> Food-Web Collapse Threshold?\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Empirical / Non-Formalizable — Automated camera-trap/acoustic/eDNA AI monitors insect abundance; global tropical baseline data remain severely missing\nregistry_source: IPBES Pollination Assessment / Global Insect Decline Debate\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Meta-analyses confirmed severe terrestrial insect declines in intensively farmed temperate regions (~1–2%/yr) alongside partial freshwater recoveries, yet massive tropical data deserts prevent accurate global extinction-rate estimates\ncompeting_approaches: Standardized global malaise-trap + metabarcoding eDNA observatories; radar aeroecology & AI visual/acoustic insect monitoring; bipartite plant-pollinator mutualistic network fragility models"
+}

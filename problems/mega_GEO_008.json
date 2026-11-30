@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_008",
+  "title": "Paleoclimate Paradoxes (Faint Young Sun, Snowball Earth Exit & Equable Eocene Poles)",
+  "statement": "How did early Earth remain unfrozen under a 25-30% dimmer young Sun, how did global ice-albedo Snowball Earths escape permanent deep freeze without sterilizing eukaryotes, and how did Eocene crocodiles thrive at ice-free Arctic poles without boiling the tropics?",
+  "field": "Paleoclimatology & Deep-Time Earth History",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1972,
+  "originators": [
+    "Carl Sagan & George Mullen / Joseph Kirschvink / Paul Hoffman"
+  ],
+  "prize": {
+    "label": "DeepMIP Paleoclimate Model Intercomparison",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-002",
+    "GEO-003",
+    "GEO-021",
+    "GEO-048",
+    "HUB:ABIOGENESIS"
+  ],
+  "related": [],
+  "notes": "formal_expression: S_0(4.0 Ga) ~ 0.75 S_today yet Liquid Oceans at 4.3 Ga; Eocene Pole-Equator ΔT ~ 15 C vs. Modern 45 C\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — Deep-Time Paleoclimate Modeling Frontier\nregistry_source: DeepMIP Paleoclimate Intercomparison / PAGES\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Modern IPCC climate models still struggle to reproduce the flat Eocene pole-to-equator temperature gradient without heavy cloud microphysics tuning, exposing fundamental uncertainties in warm-climate feedback physics\ncompeting_approaches: CO2+CH4+H2-N2 collision-induced greenhouse + reduced Archean cloud/land albedo; volcanic CO2 buildup >10% for Snowball deglaciation; convective cloud-albedo and polar stratospheric clouds for equable Eocene warmth"
+}

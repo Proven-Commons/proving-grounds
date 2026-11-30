@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_093",
+  "title": "Marcus–de Oliveira Determinantal Conjecture for Sums of Normal Matrices",
+  "statement": "For any two n x n complex normal matrices A and B with eigenvalues lambda_i and mu_i, must det(A + B) always lie in the convex hull of the n! permutation products prod_{i=1}^n (lambda_i + mu_{sigma(i)})?",
+  "field": "Matrix Analysis & Spectral Geometry",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "Marvin Marcus & Graciano Neves de Oliveira"
+  ],
+  "prize": {
+    "label": "Wikipedia / Left to Solve (DeterminantalConjecture)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:MATRIX_MULT",
+    "HUB:QM_MEASUREMENT",
+    "HUB:HODGE"
+  ],
+  "related": [],
+  "notes": "formal_expression: A, B in M_n(C) normal  ==>  det(A + B) in conv { prod_{i=1}^n (lambda_i(A) + lambda_{sigma(i)}(B)) }\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Wikipedia (DeterminantalConjecture.determinantal_conjecture)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for Hermitian matrices, unitary matrices (in part), and n <= 3, yet general complex normal matrices for n >= 4 remain unresolved after 50+ years.\ncompeting_approaches: Fiedler's proof for Hermitian matrices, unitary-orbit symplectic geometry (Knutson-Tao / Horn), Bebiano-Providência low-dimension proofs (n <= 3)"
+}

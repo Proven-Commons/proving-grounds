@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_011",
+  "title": "Berge–Fulkerson Conjecture on Cubic Graphs",
+  "statement": "Does EVERY bridgeless cubic (3-regular) graph G admit a list of six perfect matchings (possibly with repetition) such that every edge of G is contained in exactly two of them?",
+  "field": "Edge Coloring & Matching Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "Claude Berge & D. Ray Fulkerson"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-009",
+    "COMB-010",
+    "COMB-012",
+    "COMB-014"
+  ],
+  "related": [],
+  "notes": "formal_expression: G bridgeless 3-regular  ==>  ∃ perfect matchings M_1,...,M_6 with ∑_{i=1}^6 1_{M_i} = 2 · 1_{E(G)} ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; polyhedral matching-polytope fractional proofs remain unable to guarantee integer 6-matching decompositions.\nregistry_source: Fulkerson (1971) / Seymour (1979) On Multi-Colourings of Cubic Graphs\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Holds trivially for 3-edge-colorable cubic graphs (taking each color class twice), and proved for cyclically 4-edge-connected snarks of low oddness (≤ 2); completely open for arbitrary snarks (bridges Cycle Double Cover and Petersen Coloring).\ncompeting_approaches: Edmonds matching polytope (implies fractional 3-edge-coloring); Fan-Raspaud weaker 3-matching conjecture; Mazzuoccolo equivalence to covering edges with 5 matchings; Kaiser-Král'-Norin 2-matching coverage bounds"
+}

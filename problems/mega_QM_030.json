@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_030",
+  "title": "Non-Perturbative Formulation of Chiral Gauge Theories on the Lattice",
+  "statement": "How can the chiral SU(2)_L × U(1)_Y gauge sector of the Standard Model be regularized non-perturbatively on a 4D lattice without fermion doubling or breaking exact gauge invariance?",
+  "field": "Lattice Field Theory & Standard Model Foundations",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Holger Bech Nielsen & Masao Ninomiya / Martin Lüscher / David Kaplan"
+  ],
+  "prize": {
+    "label": "Lattice Field Theory Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-002",
+    "QM-021",
+    "QM-028",
+    "QM-061"
+  ],
+  "related": [],
+  "notes": "formal_expression: Nielsen–Ninomiya No-Go: local, Hermitian, chirally symmetric lattice D(p) forces equal L/R species\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI construction; full non-abelian 4D chiral gauge lattice formulation of the Standard Model stays open\nregistry_source: Nielsen–Ninomiya Theorem / Lattice Gauge Theory Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Lüscher constructed abelian chiral gauge theories on the lattice and Wang–Wen/Kaplan advanced symmetric-mass-generation proposals, yet a fully verified non-perturbative lattice formulation of the non-abelian chiral Standard Model remains open\ncompeting_approaches: Ginsparg–Wilson / overlap fermions (Lüscher proved U(1) abelian case); symmetric mass generation (SMG / mirror-fermion gapping, Wang–Wen); 5D domain-wall fermions with boundary anomaly cancellation"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_027",
+  "title": "Dirichlet Divisor Problem Exact Error Exponent (Δ(x) = O(x^{1/4 + ε}))",
+  "statement": "Does the error term Δ(x) = ∑_{n ≤ x} d(n) - x(log x + 2γ - 1) in summing the divisor function satisfy Δ(x) = O_ε(x^{1/4 + ε}) for every ε > 0?",
+  "field": "Analytic Number Theory & Multiplicative Functions",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1849,
+  "originators": [
+    "Peter Gustav Lejeune Dirichlet (sharp 1/4 conjecture: Voronoï / Hardy)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-026",
+    "XNT-028",
+    "HUB:RIEMANN",
+    "XNT-045"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δ(x) = ∑_{n ≤ x} τ(n) - x(log x + 2γ - 1)  ==>  inf{θ : Δ(x) = O(x^θ)} = 1/4 ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; shares the exact 517/1648 exponential-sum barrier (Bourgain–Watt 2017) with the Gauss Circle Problem\nregistry_source: Dirichlet 1849 / Titchmarsh–Huxley Canon / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved on average in L^2 (mean square ~ C x^{1/2}), and Hardy proved θ ≥ 1/4 (sharpened by Soundararajan 2003); pointwise upper bound sits at θ ≤ 517/1648 ≈ 0.31371 (Bourgain–Watt 2017), stalled 0.0637 above 1/4\ncompeting_approaches: Voronoï summation formula & Bessel-function exponential sums; Bombieri–Iwaniec–Huxley method; Bourgain–Watt (2017) 517/1648 bound; Soundararajan Ω-lower bounds"
+}

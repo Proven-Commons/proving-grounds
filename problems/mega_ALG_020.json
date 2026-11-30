@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_020",
+  "title": "Modular Isomorphism Problem for Odd Primes (p > 2)",
+  "statement": "For an odd prime p > 2 and two finite p-groups G and H, does an isomorphism of modular group algebras F_p G ≅ F_p H necessarily imply that G ≅ H?",
+  "field": "Finite Group Theory & Group Rings",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "Richard Brauer & Graham Higman (Scoped to Odd p Post-2022)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-018",
+    "ALG-019",
+    "ALG-035",
+    "ALG-011"
+  ],
+  "related": [],
+  "notes": "formal_expression: p odd prime, G, H finite p-groups:  𝔽_p G ≅ 𝔽_p H  ==>  G ≅ H ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Brauer Modular Isomorphism Problem (p > 2); Kourovka Notebook; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Landmark 2022 disproof for p = 2 by Diego García-Lucas, Leo Margolis & Ángel del Río (constructing non-isomorphic 2-groups of order 2^9 with isomorphic F_2-group algebras) shattered the universal conjecture; for ALL odd primes p > 2, the Modular Isomorphism Problem remains wide open (verified up to order p^5 and many p^6 classes)\ncompeting_approaches: Jennings-Quillen augmentation ideal filtrations; small group invariants (Margolis-Moede); Lie algebra / Lazard correspondence for odd p; computer-algebra isomorphism testing"
+}

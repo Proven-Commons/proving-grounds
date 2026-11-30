@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_057",
+  "title": "Molecular & Circuit Mechanisms of Addiction, Compulsive Craving & Lifelong Relapse Vulnerability",
+  "statement": "Why do drugs of abuse (opioids, stimulants, alcohol) etch persistent chromatin and synaptic scars across nucleus accumbens, insula, and prefrontal control circuits that trigger overpowering relapse cravings years after full detoxification—and how do GLP-1 agonists suppress craving?",
+  "field": "Addiction Neuroscience & Neuropharmacology",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "George Koob / Nora Volkow / Eric Nestler / Terry Robinson & Kent Berridge"
+  ],
+  "prize": {
+    "label": "NIH NIDA / HEAL Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-030",
+    "NEURO-014",
+    "NEURO-055",
+    "MED-050",
+    "MED-051"
+  ],
+  "related": [],
+  "notes": "formal_expression: Chronic Drug Exposure --> Epigenetic ΔFosB / Corticostriatal Remodeling ==> Permanent Cue-Induced Relapse Risk\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Epigenetic transcriptional scars (ΔFosB) and striatal-insular craving circuits are mapped; durably erasing relapse vulnerability years into abstinence remains unsolved\nregistry_source: NIH NIDA Grand Challenges / Addiction Neuroscience\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Real-world cohorts and early 2024–2026 clinical trials showed GLP-1 receptor agonists sharply lower alcohol and opioid craving via brainstem-reward modulation, while epigenetic chromatin-remodeling therapies remain preclinical—leaving permanent cure of addiction relapse open\ncompeting_approaches: Incentive-sensitization (wanting vs. liking, Robinson/Berridge) & hedonic allostasis (Koob); GLP-1/GIP receptor agonists repurposing for alcohol/opioid/nicotine craving (clinical RCTs 2024–2026!); closed-loop nucleus accumbens DBS & focused ultrasound"
+}

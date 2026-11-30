@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_061",
+  "title": "Fungal Mycorrhizal Networks ('Wood Wide Web'): Quantitative Carbon–Nutrient Economics vs. Anthropomorphism",
+  "statement": "To what quantitative extent do common mycorrhizal networks (CMNs) functionally transfer ecologically meaningful carbon, nutrients, and defense signals between forest trees—versus fungi trading strictly selfishly as biological markets?",
+  "field": "Forest Ecology & Mycology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1997,
+  "originators": [
+    "Suzanne Simard / Justine Karst / Toby Kiers / Merlin Sheldrake"
+  ],
+  "prize": {
+    "label": "Society for the Protection of Underground Networks (SPUN)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-048",
+    "BIO-068",
+    "BIO-055",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Tree_A --(C, Signal)--> Mycorrhizal Fungus (Market Arbitrage?) --(P, N, C)--> Tree_B : Net Fitness Effect ΔW?\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Empirical / Non-Formalizable — Isotope tracing & microfluidic imaging measure hyphal fluxes; ecological significance of tree-to-tree 'altruism' vs. fungal self-interest remains sharply disputed\nregistry_source: Nature Ecology & Evolution Debate (2023–2026) / Forest Ecology\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: A landmark 2023 critique (Karst et al., Nature Ecology & Evolution) exposed weak field evidence for altruistic 'mother tree' carbon subsidy, while fungal-market imaging showed fungi hoarding and trading phosphorus strategically—spurring rigorous new field trials\ncompeting_approaches: Quantum-dot & stable-isotope (13C/15N) hyphal flux tracking (Kiers biological-market microscopy); replicated field trenching experiments separating CMN transfer from soil-solution diffusion; global SPUN underground fungal mapping"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_017",
+  "title": "Fault-Tolerant Quantum Computing with Continuous-Variable Bosonic Codes (GKP / Cat Qubits)",
+  "statement": "Can continuous-variable bosonic qubits (GKP grid states, dissipative Kerr/cat qubits) achieve high-fidelity fault-tolerant two-qubit bias-preserving gates concatenated with thin outer repetition/LDPC codes—slashing physical hardware overhead by 10×?",
+  "field": "Bosonic Quantum Error Correction",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2001,
+  "originators": [
+    "Daniel Gottesman, Alexei Kitaev, John Preskill (GKP) / Michel Devoret / Mazyar Mirrahimi"
+  ],
+  "prize": {
+    "label": "Hardware-Efficient QEC Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-001",
+    "QC-004",
+    "QC-016",
+    "QC-034"
+  ],
+  "related": [],
+  "notes": "formal_expression: Bosonic Inner Code (Bit-Flip τ_Z > 100 s)  ⊕  Outer Phase-Flip Code  +  Bias-Preserving CX/CCX Gates\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active hardware-efficient QEC frontier; break-even single GKP & biased cat qubits achieved, yet multi-qubit fault-tolerant entangled gates remain hard\nregistry_source: Hardware-Efficient Bosonic QEC Frontier (Yale / AWS / Alice & Bob / Xanadu)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Single GKP cavities exceeded hardware break-even and cat qubits demonstrated multi-second bit-flip times with exponential suppression, yet achieving <0.1% phase-flip error during fast bias-preserving two-qubit entangling gates remains the decisive challenge\ncompeting_approaches: Autonomous stabilized dissipative cat qubits (Alice & Bob / AWS Ocelot); superconducting cavity & trapped-ion GKP grid states; optical GKP synthesis via photon-number-resolving detectors; bias-preserving topological gates"
+}

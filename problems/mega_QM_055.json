@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_055",
+  "title": "Dark Photons, Hidden Sectors & Feebly Interacting Portal Particles",
+  "statement": "Does dark matter reside inside a rich hidden sector with its own dark U(1)' gauge bosons ('dark photons'), dark Higgs, and dark forces communicating weakly with the Standard Model via renormalizable portals?",
+  "field": "Dark Sector & Intensity Frontier",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Bob Holdom / Maxim Pospelov, Adam Ritz & Mikhail Voloshin"
+  ],
+  "prize": {
+    "label": "CERN SHiP / SLAC LDMX / FASER",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-001",
+    "QM-003",
+    "QM-052",
+    "QM-056",
+    "ASTRO-017"
+  ],
+  "related": [],
+  "notes": "formal_expression: ℒ_{portal} = -(ε/2) F_{μν} F'^{μν} - λ_{HS} |H|^2 |S|^2 - y_N L H N  (ε ~ 10^{-12}–10^{-3})\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI discovery; beam-dump, collider, and haloscope experiments actively scan MeV–GeV dark sectors\nregistry_source: CERN Physics Beyond Colliders / US Cosmic Visions Dark Sectors\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: CERN approved the Search for Hidden Particles (SHiP) facility at the SPS and FASER began forward LHC neutrino/dark-sector runs, targeting the exact thermal-relic sub-GeV dark-sector benchmark window\ncompeting_approaches: CERN NA64, FASER, SHiP (approved for SPS); SLAC LDMX missing-momentum beam experiment; Belle II & LHCb displaced dark-photon searches; ultralight dark-photon haloscopes"
+}

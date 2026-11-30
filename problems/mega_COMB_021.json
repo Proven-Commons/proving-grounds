@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_021",
+  "title": "Conway's Thrackle Conjecture",
+  "statement": "If a graph G with n vertices and m edges is drawn in the plane so that every pair of edges meets exactly once (either at a shared endpoint or at a single proper transverse crossing), must m ≤ n?",
+  "field": "Topological Graph Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1969,
+  "originators": [
+    "John Horton Conway"
+  ],
+  "prize": {
+    "label": "Conway Prize ($1,000)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 3,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-022",
+    "COMB-008",
+    "GEOM-068",
+    "GEOM-069"
+  ],
+  "related": [],
+  "notes": "formal_expression: G drawn as a thrackle in ℝ²  ==>  |E(G)| ≤ |V(G)| ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No proof; Xu (2017) and Fulek-Pach tightened linear edge bounds to ~1.3984 n without reaching n.\nregistry_source: Conway's $1,000 Prize Problems / Pach-Agarwal Combinatorial Geometry\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for straight-line drawings (Perles), x-monotone drawings (Pach-Sterling), and bipartite/outerplanar cases; best general curved-edge bound stands at m ≤ 1.3984 n (Xu 2017), far from Conway's conjectured m ≤ n!\ncompeting_approaches: Erdős / Perles proof for straight-line thrackles (m ≤ n); Lovász-Pach-Szegedy (1997) first linear bound 2n - 3; Cairns-Nikolayevsky (2000) 3/2 n & generalized thrackles; Fulek-Pach (2011) 1.428 n & Xu (2017) 1.3984 n; Woodall parity characterization"
+}

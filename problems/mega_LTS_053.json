@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_053",
+  "title": "OEIS A110475 Conjecture: Finite Exceptional Set for Sums of Two Prime-Factorization-Length-1 Indices",
+  "statement": "Let S = {n : canonical prime factorization of n uses exactly 1 operator symbol '*' or '^'} (semiprimes p*q and prime powers p^k). Are {1,2,3,4,5,6,7,9,11} the only positive integers not in S + S?",
+  "field": "Additive Number Theory & Factorization Complexity",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "OEIS A110475 Contributors"
+  ],
+  "prize": {
+    "label": "OEIS A110475 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:GOLDBACH",
+    "HUB:TWIN_PRIME",
+    "HUB:RIEMANN"
+  ],
+  "related": [],
+  "notes": "formal_expression: N \\ (S + S) = {1, 2, 3, 4, 5, 6, 7, 9, 11}  where S = {p*q} union {p^k, k>=2}\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: OEIS (OeisA110475.conjecture)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Much denser than Goldbach (S has density ~ (log log x)/log x), making effective threshold closure a realistic Lean + analytic target.\ncompeting_approaches: Circle method & Chen-type semiprime representations, Linnik/Gallagher prime-power + semiprime additive density, finite verification below analytic threshold"
+}

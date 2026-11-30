@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_047",
+  "title": "Torpor & Mammalian Hibernation Induction Without Muscle Atrophy or Ischemia–Reperfusion Injury",
+  "statement": "How do hibernating mammals drop core temperature near 0 °C and heart rate by 95% for months while waking up without stroke, blood clots, bone/muscle wasting, or tauopathy—and can this latent mammalian genetic program be triggered safely in humans?",
+  "field": "Comparative Physiology & Neurobiology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1960,
+  "originators": [
+    "C. P. Lyman / Takeshi Sakurai / Sinisa Hrvatin / Kelly Drew"
+  ],
+  "prize": {
+    "label": "ESA SciSpacE / DARPA Biostasis Program",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-046",
+    "MED-005",
+    "MED-036",
+    "MED-063"
+  ],
+  "related": [],
+  "notes": "formal_expression: Hypothalamic Q-Neuron / Ultrasound Activation --> T_{core} ↓ 20–30 °C + Reversible Synaptic & Metabolic Protection\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Single-cell hypothalamic atlases pinpoint torpor circuits; safely inducing deep synthetic torpor in non-hibernating humans remains unsolved\nregistry_source: NASA/ESA Synthetic Torpor & Critical Care Physiology Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Non-invasive ultrasound stimulation of the preoptic hypothalamus induced reversible torpor-like hypometabolism in mice and rats (2023–2025), yet preventing lethal cardiac arrhythmias and organ injury during prolonged hypothermia in large non-hibernators remains open\ncompeting_approaches: Hypothalamic Qrfp/Adcyap1 torpor-inducing neural circuits (Sakurai/Hrvatin); transcranial focused ultrasound torpor induction (Chen 2023); hibernator comparative cis-regulatory genomics (ground squirrel/bear FTO locus); platelet/tau cold-protection pathways"
+}

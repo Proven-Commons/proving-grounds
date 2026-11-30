@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_047",
+  "title": "Exact Theory of Diffusion, Flow-Matching & Energy-Based Generative Dynamics in High Dimensions",
+  "statement": "Why do score-based diffusion and rectified flow models escape the curse of dimensionality to synthesize novel, high-fidelity structured samples instead of collapsing onto empirical training points—and what determines exact single-step distillation optimality?",
+  "field": "Generative Modeling Theory",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2020,
+  "originators": [
+    "Jascha Sohl-Dickstein, Jonathan Ho, Yang Song, Yaron Lipman"
+  ],
+  "prize": {
+    "label": "Generative Modeling Theory & Optimal Transport Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-016",
+    "AI-033",
+    "AI-039",
+    "HUB:GLASS_TRANSITION"
+  ],
+  "related": [],
+  "notes": "formal_expression: dx = [f(x,t) - ½ g(t)^2 ∇_x log p_t(x)] dt  ==>  Creativity vs. Memorization Phase Transition Boundary?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active mathematical ML frontier; exact memorization-to-creativity phase transitions in score-based diffusion remain partially open\nregistry_source: ICML / NeurIPS Generative Modeling Theory Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Statistical physics analyses revealed sharp time-dependent phase transitions between speciation, generalization, and memorization in diffusion trajectories, yet tight non-asymptotic sample-complexity bounds for real neural score networks remain open\ncompeting_approaches: Optimal transport & rectified flow straightening; statistical physics spin-glass phase transition analysis of diffusion collapse; low-dimensional data-manifold score approximation bounds; consistency models"
+}

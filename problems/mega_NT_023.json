@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_023",
+  "title": "Chowla's Conjecture on Möbius Autocorrelations",
+  "statement": "Do all finite-shift k-point autocorrelations of the Möbius function μ(n) (or Liouville function λ(n)) vanish asymptotically as N → ∞?",
+  "field": "Analytic Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "Sarvadaman Chowla"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-024",
+    "NT-004",
+    "NT-001",
+    "NT-017"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ distinct h_1,...,h_k:  (1/N) ∑_{n ≤ N} μ(n+h_1)···μ(n+h_k)  →  0\nstatus_2026: AI Proof Claim (Fall/Nov 2026) — Under Verification\nai_verification_nov2026: Sept/Oct 2026: OpenAI preprint claims proof of ordinary 2-point Chowla & binary corrected Elliott theorem via divisor-graph methods; under community peer verification; general k >= 3 remains open\nregistry_source: Chowla Conjecture; Matomäki-Radziwiłł-Tao Program; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Matomäki-Radziwiłł-Tao proved logarithmically averaged Chowla for odd k and 2-point log-averaged Chowla; Sept/Oct 2026: an OpenAI math preprint claimed a proof of the ordinary (non-logarithmic) 2-point Chowla conjecture via divisor-graph methods (under active peer verification); general k >= 3 ordinary Chowla remains open\ncompeting_approaches: Matomäki-Radziwiłł multiplicative functions in short intervals; Tao entropy decrement method; divisor-graph parity methods & ergodic joinings"
+}

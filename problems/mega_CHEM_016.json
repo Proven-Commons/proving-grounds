@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_016",
+  "title": "Air–Water Interface pH Controversy: Surface Hydronium vs. Hydroxide Enrichment & Microdroplet Catalysis",
+  "statement": "Is the pristine air–water interface strongly basic (OH- enriched, explaining negative zeta potential of oil droplets/bubbles) or mildly acidic (H3O+ enriched, predicted by ab initio MD)—and what generates the 10^6× reaction acceleration and spontaneous H2O2/radical formation reported in water microdroplets?",
+  "field": "Interfacial Physical Chemistry",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2004,
+  "originators": [
+    "James K. Beattie, Richard Saykally, Richard Zare & Mischa Bonn"
+  ],
+  "prize": {
+    "label": "Interfacial Physical Chemistry Grand Debate",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-010",
+    "CHEM-012",
+    "CHEM-013",
+    "FLD-013",
+    "FLD-039"
+  ],
+  "related": [],
+  "notes": "formal_expression: Surface pH(air–H_2O):  Basic (ζ < 0, OH^-?)  vs.  Acidic (H_3O^+ MD?);   k_{microdroplet} / k_{bulk} ~ 10^3–10^6 ?\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI resolution; heterodyne SFG spectroscopy, XPS microjets & ML-MD yield sharply divergent surface pH\nregistry_source: Chemical Reviews / PNAS & Nature Chemistry (Microdroplet Chemistry & Surface pH Debate)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: 2024–2025 studies showed part of microdroplet H2O2 formation stemmed from ambient ozone/ultrasonic artifacts while other reactions genuinely accelerate via partial desolvation, gas-phase mass transfer, and extreme ~10^7 V/cm interfacial electric fields; the core OH- vs. H3O+ pristine-surface paradox remains unresolved\ncompeting_approaches: Phase-sensitive heterodyne vibrational SFG (Litman–Bonn, Nature Chemistry 2024); liquid-jet X-ray photoelectron spectroscopy; ultra-clean trace-contamination & ozone-free microdroplet controls; intrinsic 10^7 V/cm interfacial electric-field models (Head-Gordon)"
+}

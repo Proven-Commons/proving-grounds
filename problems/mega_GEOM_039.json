@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_039",
+  "title": "Jones Polynomial Unknot Detection Conjecture",
+  "statement": "Does the Jones polynomial uniquely detect the unknot—i.e., is the trivial knot the only knot K ⊂ S³ with Jones polynomial V_K(t) = 1?",
+  "field": "Quantum Topology & Knot Theory",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Vaughan Jones"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-040",
+    "GEOM-038",
+    "GEOM-041",
+    "HUB:FAULT_TOL_QC"
+  ],
+  "related": [],
+  "notes": "formal_expression: V_K(t) = 1  <==>  K is the unknot ?\nstatus_2026: Completely Open\nai_verification_nov2026: No credible AI proof claim; brute-force & RL searches verified no nontrivial knot up to 24 crossings has V_K(t) = 1 without settling the general theorem.\nregistry_source: Kirby Problem List / Jones (1985) Quantum Knot Invariants\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Khovanov homology (categorified Jones) detects the unknot (Kronheimer-Mrowka 2011), and nontrivial links with trivial Jones exist (Eliahou-Kauffman-Thistlethwaite); for knots, verified to 24 crossings (Tuzun-Sikora 2021) yet open in general.\ncompeting_approaches: Kronheimer-Mrowka proof that Khovanov homology detects the unknot (2011); Chern-Simons TQFT & quantum sl_2 representations; Burau faithfulness obstructions (Bigelow); exhaustive knot tabulation"
+}

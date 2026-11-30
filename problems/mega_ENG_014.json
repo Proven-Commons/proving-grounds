@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_014",
+  "title": "Zero-Defect In-Situ Qualification & Certification of Safety-Critical Metal Additive Manufacturing",
+  "statement": "Can closed-loop sensor-monitored metal 3D printing mathematically certify every printed aerospace turbine blade or medical implant as completely free of killer lack-of-fusion pores, residual stresses, and anisotropic fatigue weak spots—without destructive testing?",
+  "field": "Manufacturing & Metallurgical Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2005,
+  "originators": [
+    "Additive Manufacturing Metallurgy & Aerospace Certification Community"
+  ],
+  "prize": {
+    "label": "NASA/FAA Additive Certification Roadmap / NIST AM",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-001",
+    "ENG-044",
+    "ENG-039",
+    "ENG-032",
+    "HUB:FRACTURE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Melt-Pool Thermal History T(x,t) -> Local Microstructure + Defect Distribution -> Certified Fatigue Bound\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Manufacturing Process Control Frontier (AI melt-pool vision active)\nregistry_source: NIST Measurement Science for AM / FAA / NASA MSFC\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: 3D-printed rocket injectors and engine nozzles fly routinely, yet stochastic keyhole pores and surface roughness still prevent 'print-and-fly' zero-post-processing certification for primary rotating aircraft/nuclear structures\ncompeting_approaches: High-speed coaxial thermal/photodiode & acoustic melt-pool closed-loop laser control; X-ray operando melt-pool physics; digital-thread part-specific qualification; hot isostatic pressing (HIP) optimization"
+}

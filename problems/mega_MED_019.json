@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_019",
+  "title": "Programmable Small-Molecule Targeting of Structured Human RNA & Non-Coding Transcripts",
+  "statement": "Inspired by risdiplam (FDA-approved oral splicing modifier for SMA), can we establish general medicinal-chemistry rules to design selective, orally bioavailable small molecules and RIBOTAC degraders that target structured mRNAs and disease-causing non-coding RNAs before undruggable proteins are ever translated?",
+  "field": "Chemical Biology & RNA Pharmacology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2014,
+  "originators": [
+    "Matthew Disney / Anna Pyle / John Schneekloth / Kevin Weeks"
+  ],
+  "prize": {
+    "label": "NIH Chemical Biology / RNA Medicine Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-028",
+    "BIO-032",
+    "MED-017",
+    "MED-021"
+  ],
+  "related": [],
+  "notes": "formal_expression: Small Molecule L + Dynamic Structured RNA Motif (vs. 95% rRNA/tRNA Background) ==> Selective Splicing / RIBOTAC Degradation\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Sequence-to-ligand ML (Inforna) & dynamic RNA structural ensembles identify binders; achieving high selectivity over abundant ribosomal/tRNA background with drug-like oral PK remains unsolved\nregistry_source: RNA-Targeted Small Molecule Pharmacology Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Following risdiplam's clinical triumph, dozens of RNA-splicing glues entered Huntingtin/MYB/oncology trials, yet clinical toxicities (e.g., branaplam peripheral neuropathy) highlighted that general selectivity rules for targeting dynamic negatively charged RNA helices remain far behind protein medicinal chemistry\ncompeting_approaches: Ribonuclease-targeting chimeras (RIBOTACs, Disney); spliceosome-RNA interface molecular glues (risdiplam/branaplam mechanism); high-throughput covalent/affinity-selection RNA fragment screening; NMR/cryo-EM dynamic RNA pocket mapping"
+}

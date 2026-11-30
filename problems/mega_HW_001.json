@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_001",
+  "title": "Post-Moore Computing Paradigm Beyond Atomic-Scale Silicon CMOS Scaling Limits",
+  "statement": "As transistor gate lengths shrink toward ~1 nm (~5 silicon atoms) where quantum tunneling, discrete dopant variability, and interconnect RC delay dominate, what scalable device physics replaces planar/GAA silicon CMOS for the next 1,000× compute-per-joule gain?",
+  "field": "Semiconductors & Nanoelectronics",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2005,
+  "originators": [
+    "Gordon Moore / Robert Dennard / IEEE IRDS Roadmap"
+  ],
+  "prize": {
+    "label": "IEEE IRDS / CHIPS Act National Semiconductor Technology Center",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-002",
+    "HW-005",
+    "HW-012",
+    "HW-014",
+    "HW-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: Sub-2nm Gate Tunneling + Interconnect Wall + Lithography Economics  ==>  Post-Si Device & Architecture Paradigm\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Open semiconductor physics & manufacturing frontier; 2 nm / A16 GAA + backside power extend silicon slightly, yet atomic tunneling & $400M EUV economics loom\nregistry_source: IEEE International Roadmap for Devices and Systems (IRDS)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Gate-All-Around (GAA) nanosheets and backside power delivery sustain 2 nm / 1.4 nm production nodes, yet High-NA EUV tool costs (~$400M), stochastic defect yields, and atomic channel ceilings make geometric transistor shrinkage rapidly diminishing\ncompeting_approaches: Complementary FET (CFET) vertical stacking; monolayer 2D TMD (MoS2/WS2) channels; carbon nanotube FETs; spintronic/magnetoelectric (MESO) logic; superconducting cryo-logic; wafer-scale photonic & 3D heterogeneous chiplets"
+}

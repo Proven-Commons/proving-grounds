@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_026",
+  "title": "Three-Dimensional Topological Spin Textures (Hopfions, Skyrmion Tubes) & Current-Driven Dynamics",
+  "statement": "How can 3D magnetic hopfions and skyrmion strings be deterministically nucleated, stabilized at room temperature, and driven at high speed without skyrmion-Hall deflection or pinning by atomic disorder?",
+  "field": "Topological Magnetism",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2009,
+  "originators": [
+    "Christian Pfleiderer, Yoshinori Tokura, Stuart Parkin & Paul Sutcliffe"
+  ],
+  "prize": {
+    "label": "Topological Spintronics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-023",
+    "CM-028",
+    "CM-056",
+    "HUB:POST_MOORE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Q_H = -(1/4π)^2 ∫ F · A d^3r ∈ Z  (Hopf invariant of S^3 → S^2 spin texture)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; X-ray ptychographic tomography + micromagnetic ML reconstruct 3D magnetization knots\nregistry_source: Nature / Science 3D Topological Magnetism Roadmap (2023–2026)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Direct real-space imaging of magnetic hopfion rings inside chiral B20 FeGe plates was achieved (Zheng et al., Nature 2023), yet controllable room-T electrical writing, 3D racetrack propulsion, and overcoming pinning thresholds remain open\ncompeting_approaches: Frustrated & chiral magnets (FeGe, CoZnMn); antiferromagnetic/ferrimagnetic skyrmions eliminating Magnus deflection; 4D X-ray magnetic laminography & Lorentz TEM holography; neuromorphic stochastic skyrmion fabrics"
+}

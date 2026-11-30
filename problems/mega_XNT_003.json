@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_003",
+  "title": "Erdős Problem #11 (Odd Integers as Squarefree Plus a Power of Two)",
+  "statement": "Can every odd integer n > 1 (or at least every sufficiently large odd integer) be written as the sum of a squarefree integer and a power of two?",
+  "field": "Additive & Multiplicative Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "Paul Erdős"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Erdős DB #11)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 4,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 3,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-001",
+    "XNT-002",
+    "XNT-014",
+    "HUB:ABC"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ odd n > 1, ∃k squarefree, l ≥ 0:  n = k + 2^l\nstatus_2026: Completely Open\nai_verification_nov2026: Targeted by automated provers in 2026 without valid Lean 4 resolution; remains officially open on erdosproblems.com (#11)\nregistry_source: Erdős Problems Database (#11) / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Granville & Soundararajan (1998) linked the conjecture to non-Wieferich primes and the abc conjecture; computational searches verified all odd n past 2^50, while an unconditional proof remains out of reach\ncompeting_approaches: Large sieve & squarefree sieving in shifted powers of two; Granville–Soundararajan abc-conditional reductions; Wieferich prime obstructions"
+}

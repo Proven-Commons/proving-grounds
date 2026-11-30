@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_007",
+  "title": "Wegner's Conjecture on Coloring Squares of Planar Graphs",
+  "statement": "Does the square G^2 of EVERY planar graph G with maximum degree Δ (vertices at distance ≤ 2 receive distinct colors) satisfy χ(G^2) ≤ 7 (Δ=3), Δ + 5 (4 ≤ Δ ≤ 7), and ⌊3Δ/2⌋ + 1 (Δ ≥ 8)?",
+  "field": "Planar Graph Coloring & Distance-2 Coloring",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1977,
+  "originators": [
+    "Gerd Wegner"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XCOMB-002",
+    "XCOMB-006",
+    "XCOMB-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: G planar, Δ(G) ≥ 8  ==>  χ(G^2) ≤ ⌊3Δ(G) / 2⌋ + 1   (proven: (3/2 + o(1))Δ asymptotically; exact Δ=3 solved)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for general Δ ≥ 4; Thomassen (2018) and Hartke–Jahanbekam–Thomas proved Δ = 3 (7 colors), and Havet–van den Heuvel–McDiarmid–Reed proved asymptotic (3/2 + o(1))Δ\nregistry_source: Wegner 1977 / Jensen–Toft Graph Coloring / Thomassen 2018\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Thomassen (2018) resolved the iconic cubic planar case Δ = 3 (χ(G^2) ≤ 7), and Havet et al. proved the exact leading constant 3/2 asymptotically for huge Δ; exact finite-degree bounds for Δ = 4 (conjectured 9), Δ = 5, 6, 7, and exact ⌊3Δ/2⌋ + 1 for all Δ ≥ 8 remain open\ncompeting_approaches: Thomassen (2018) & Hartke–Jahanbekam–Thomas (2016) discharging proof for Δ = 3 (7 colors); Havet–van den Heuvel–McDiarmid–Reed (2017) asymptotic (3/2 + o(1))Δ proof; Molloy–Salavatipour ⌈5Δ/3⌉ + 78 universal bound; Bousquet–de Meyer–Deschamps–Pierron (2023) Δ = 4–7 progress"
+}

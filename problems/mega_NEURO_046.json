@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_046",
+  "title": "Miniaturized Insect Brains: How <1 Million Neurons Execute Navigation, Numerosity & Play-Like Behavior",
+  "statement": "How do honeybees and bumblebees—with <1 million neurons in a 1-mm^3, microwatt-budget brain—perform sun-compass vector path integration, symbolic waggle-dance communication, numerosity/zero concepts, social tool-use learning, and apparent object play?",
+  "field": "Comparative & Computational Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "Karl von Frisch / Randolf Menzel / Lars Chittka / Vivek Jayaraman / Barbara Webb"
+  ],
+  "prize": {
+    "label": "ERC / HHMI Janelia Insect Connectome & NeuroAI",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-019",
+    "NEURO-020",
+    "NEURO-003",
+    "BIO-044",
+    "HUB:LANDAUER"
+  ],
+  "related": [],
+  "notes": "formal_expression: <10^6 Neurons, ~10^{-5} W Power ==> Vector Navigation + Abstract Concepts + Social Learning + Play\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Central-complex vector math decoded in Drosophila (2021–2025); how bumblebees execute zero-shot concepts, social cultural learning & play on <1M neurons remains open\nregistry_source: Insect Cognition & Ultra-Low-Power NeuroAI Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: 2024 studies proved bumblebees socially acquire multi-step puzzle solutions too complex to invent individually (cumulative social learning) while fly connectomics revealed explicit trigonometric sine/cosine population vectors—yet scaling general cognitive compression laws to micro-AI remains open\ncompeting_approaches: Drosophila central-complex ring-attractor & 2D vector phasor arithmetic (Jayaraman/Maimon); bumblebee social-learning & ball-rolling play behavioral assays (Chittka); neuromorphic drone navigation modeled on insect optic flow & mushroom bodies"
+}

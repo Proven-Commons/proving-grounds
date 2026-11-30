@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_054",
+  "title": "Neurodevelopmental Maturation, Vascularization & Functional Circuit Fidelity of Human Brain Organoids & Assembloids",
+  "statement": "How can human stem-cell-derived brain organoids and multi-region assembloids overcome oxygen-diffusion necrosis and late-fetal developmental arrest to faithfully model adult human circuitry and disease—without inadvertently crossing into morally sentient suffering?",
+  "field": "Stem-Cell Neurobiology & Bioengineering",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Madeline Lancaster & Jürgen Knoblich / Sergiu Paşca / Alysson Muotri / Paola Arlotta"
+  ],
+  "prize": {
+    "label": "NIH BRAIN / CZI / Stanford Brain Organogenesis",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-003",
+    "NEURO-013",
+    "MED-004",
+    "MED-002",
+    "NEURO-056"
+  ],
+  "related": [],
+  "notes": "formal_expression: iPSC Cortical-Thalamic Assembloids + Vascular Perfusion --> Adult Circuit Fidelity  subject to  Ethical Sentience Guardrails\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Cortical-thalamic-spinal assembloids exhibit complex oscillatory waves; overcoming necrotic cores, fetal arrest, and bioethical sentience red lines remains unsolved\nregistry_source: ISSCR Neural Organoid Guidelines / National Academies Brain Organoid Ethics\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Multi-region human assembloids faithfully modeled Timothy syndrome rescue (Nature 2024) and pain/motor circuits, yet in vitro organoids stall at ~2nd/3rd-trimester maturity without vascular perfusion and spark urgent governance debate over potential future sentience\ncompeting_approaches: Microfluidic vascularized organoids & neonatal-rat xenograft maturation (Paşca Nature 2022–2025 showing human neurons integrating into sensory cortex); multi-electrode closed-loop 'biocomputing' assays; proactive neuroethics sentience monitoring frameworks"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_043",
+  "title": "Decoding & Halting Sepsis Hyperinflammation, Immunoparalysis & Multi-Organ Failure Cascade",
+  "statement": "Causing ~1 in 5 deaths worldwide (~11 million/year), why have >100 immunomodulatory sepsis drug trials failed completely—and how can rapid molecular endotyping separate hyperinflammatory cytokine storm from lethal immunoparalysis in real time to save failing organs?",
+  "field": "Critical Care Medicine & Innate Immunology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1991,
+  "originators": [
+    "Roger Bone / Kevin Tracey / Derek Angus / Christopher Seymour / Mervyn Singer"
+  ],
+  "prize": {
+    "label": "BARDA DRIVe Solving Sepsis / NIH NIGMS / Sepsis Alliance",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-039",
+    "MED-042",
+    "MED-038",
+    "MED-060"
+  ],
+  "related": [],
+  "notes": "formal_expression: Heterogeneous Infection + Host Immune Endotype (Hyperinflammation vs. Immunoparalysis) --> Endothelial Leak & Organ Failure\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Hybrid Computational-Empirical — Real-time EHR/transcriptomic AI stratifies sepsis endotypes at ICU admission; >100 targeted immunomodulatory sepsis trials have failed to cut ~20% global mortality (~11M deaths/yr)\nregistry_source: WHO Global Sepsis Resolution / Surviving Sepsis Campaign\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Precision host-response assays proved grouping diametrically opposite sepsis endotypes (hyperinflamed vs. exhausted immunoparalyzed) doomed historical one-size-fits-all trials, sparking the first biomarker-stratified adaptive ICU immunotherapy trials—yet rapid mortality-slashing host-directed drugs remain unproven\ncompeting_approaches: Rapid 30-minute point-of-care host-RNA transcriptomic endotype classifiers (ImmunoSep precision RCTs!); endothelial glycocalyx & Tie2 vascular-leak stabilization; bioelectronic vagus-nerve inflammatory-reflex modulation (Tracey); adaptive platform ICU trials (REMAP-CAP)"
+}

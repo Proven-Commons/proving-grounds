@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_043",
+  "title": "Unconditional Rubinstein–Sarnak Prime Number Races & Chebyshev Bias Density",
+  "statement": "Unconditionally (without assuming GRH or Linear Independence of L-function zeros), does every prime-number race π(x; q, a_1) > π(x; q, a_2) > ... > π(x; q, a_r) possess a well-defined positive logarithmic density δ(q; a_1, ..., a_r) > 0 matching the Rubinstein–Sarnak distribution?",
+  "field": "Analytic Number Theory & L-Function Zeros",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1853,
+  "originators": [
+    "Pafnuty Chebyshev (1853) / Michael Rubinstein & Peter Sarnak (1994)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:GRH",
+    "HUB:RIEMANN",
+    "XNT-029",
+    "XNT-045"
+  ],
+  "related": [],
+  "notes": "formal_expression: δ(q; a_1,...,a_r) = lim_{X→∞} (1/log X) ∫_{x ≤ X, π(x;q,a_1)>...>π(x;q,a_r)} dx/x  exists & > 0 unconditionally?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No unconditional proof; Rubinstein–Sarnak established logarithmic bias densities conditional on BOTH GRH and Linear Independence (LI) of L-function zero ordinates\nregistry_source: Rubinstein–Sarnak 1994 / Granville–Martin Survey\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Rubinstein & Sarnak (1994) computed exact densities (e.g., δ(4; 3, 1) ≈ 0.9959) ASSUMING GRH and LI, and Ford–Konyagin showed how hypothetical linear relations among zeta zeros could destroy race equidistribution; proving even the EXISTENCE of the logarithmic density for π(x; 4, 3) > π(x; 4, 1) unconditionally remains completely open\ncompeting_approaches: Littlewood's 1914 unconditional sign-change proof for π(x) - li(x); Fiorilli–Martin & Ford–Konyagin counterexamples to naive bias symmetry when LI fails; Kaczorowski–Perelli explicit-formula distributions"
+}

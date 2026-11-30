@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_061",
+  "title": "True Curative Cartilage Regeneration & Disease-Modifying Therapy for Osteoarthritis",
+  "statement": "Affecting >500 million people globally with zero FDA-approved disease-modifying drugs, why does avascular hyaline joint cartilage completely fail to self-repair—and how can we regenerate true load-bearing, zonal lubricated hyaline cartilage (not weak fibrocartilage) to eliminate joint-replacement surgery?",
+  "field": "Orthopedics, Rheumatology & Regenerative Biomaterials",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "Helen Blau / Farshid Guilak / Samuel Stupp / David Felson"
+  ],
+  "prize": {
+    "label": "ARPA-H NITRO Program ($100M+) / Arthritis Foundation",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-004",
+    "MED-003",
+    "BIO-031",
+    "MED-050"
+  ],
+  "related": [],
+  "notes": "formal_expression: Avascular Hyaline Cartilage Loss --> Fibrocartilage Failure vs. Regenerated Zonal Type-II Collagen + Lubricin Architecture\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — 15-PGDH gerozyme inhibition (Blau) and supramolecular peptide-hyaluronic scaffolds (Stupp PNAS 2024) regenerated hyaline cartilage in large animals; zero FDA-approved disease-modifying osteoarthritis drugs (DMOADs) exist for >500M patients\nregistry_source: ARPA-H NITRO Joint Regeneration ($100M+) / OARSI Global Osteoarthritis Burden\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Supramolecular hydrogels achieved remarkable load-bearing hyaline cartilage regrowth in sheep knees (PNAS 2024) and ARPA-H NITRO funded multiple human-scale joint-regeneration teams—yet translating durable decades-long mechanical wear resistance into human weight-bearing knees remains unproven\ncompeting_approaches: ARPA-H NITRO injectable living osteochondral regenerative scaffolds; supramolecular bioactive peptide-network gels regenerating thick hyaline cartilage in sheep (Stupp PNAS 2024!); senolytic & 15-PGDH gerozyme chondrocyte rejuvenation; GLP-1 inflammatory/mechanical load reduction"
+}

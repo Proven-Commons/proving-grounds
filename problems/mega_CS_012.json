@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_012",
+  "title": "Valiant's Algebraic Complexity Conjecture: VP vs. VNP (Permanent vs. Determinant)",
+  "statement": "Is the permanent polynomial Perm_n(X) impossible to express as a polynomial-size algebraic circuit (VP ≠ VNP), or as the determinant of a polynomially larger linear matrix (determinantal complexity dc(Perm_n) = n^{ω(1)})?",
+  "field": "Algebraic Complexity Theory",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1979,
+  "originators": [
+    "Leslie Valiant / Ketan Mulmuley & Milind Sohoni"
+  ],
+  "prize": {
+    "label": "Turing Award Lineage (Leslie Valiant)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-001",
+    "CS-004",
+    "CS-013",
+    "CS-010"
+  ],
+  "related": [],
+  "notes": "formal_expression: VP ≠? VNP;   dc(Perm_n) = n^{ω(1)} ?   (Best general lower bound: dc(Perm_n) ≥ n²/2 [Mignon–Ressayre])\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — algebraic flagship analogue of P vs. NP (Limaye–Srinivasan–Tavenas 2021 broke constant-depth algebraic wall!)\nregistry_source: Valiant's Program / Geometric Complexity Theory Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Limaye, Srinivasan & Tavenas (2021) achieved a historic breakthrough proving superpolynomial lower bounds for arbitrary constant-depth algebraic circuits (and Andrews–Wigderson 2024 tightened depth-reduction consequences), yet general VP ≠ VNP and super-quadratic determinantal complexity remain open\ncompeting_approaches: Limaye–Srinivasan–Tavenas (2021) first superpolynomial lower bounds for ALL constant-depth algebraic circuits over char 0!; Geometric Complexity Theory (Mulmuley–Sohoni representation multiplicities—occurrence obstructions disproved by Bürgisser–Ikenmeyer–Panova); shifted partial derivatives"
+}

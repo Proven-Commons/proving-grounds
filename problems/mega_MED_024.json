@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_024",
+  "title": "Oral Bioavailability & Intracellular Cytosolic Delivery of Large Macrocycles, Peptides & Monoclonal Antibodies",
+  "statement": "How can we break Lipinski's 500-Da Rule of 5 to make large cyclic peptides, RNA therapeutics, and full 150-kDa monoclonal antibodies survive stomach proteolysis, cross intestinal epithelium orally with >30% bioavailability, and enter the human cell cytosol intact?",
+  "field": "Pharmaceutical Sciences & Molecular Engineering",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1997,
+  "originators": [
+    "Christopher Lipinski (Rule of 5) / Hiroaki Suga / Bradley Pentelute / Robert Langer"
+  ],
+  "prize": {
+    "label": "Bill & Melinda Gates Foundation Oral Biologics / Pharma Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-017",
+    "MED-018",
+    "MED-021",
+    "MED-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: MW ∈ [1 kDa, 150 kDa] (Beyond-Rule-of-5) ==> Oral Bioavailability F > 30% + Cytosolic Cell Entry (Zero Injection)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Chameleonic macrocycle conformational physics improves permeability; achieving >30% oral bioavailability and cytosolic cell-penetration for >1-kDa biologics remains an unmet chemical frontier\nregistry_source: Beyond-Rule-of-5 Medicinal Chemistry Grand Challenge\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Oral cyclic peptide MK-0616 achieved antibody-like ~60% LDL cholesterol reduction in clinical trials and oral semaglutide proved SNAC permeation enhancers work at ~1% bioavailability—yet generalizable design rules for >30% oral absorption and intracellular antibody delivery remain unsolved\ncompeting_approaches: Chameleonic N-methylated cyclic peptides flipping internal H-bonds across membranes (oral PCSK9 macrocycle MK-0616 clinical Phase III!); swallowable robotic micro-injector capsules (RaniPill/Langer SOMA); cell-penetrating miniproteins & cyclic-peptide cytosolic shuttles"
+}

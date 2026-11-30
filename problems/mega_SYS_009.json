@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_009",
+  "title": "Formal Cybernetic Theory of Multi-Scale Agency, Autopoiesis & Self-Maintaining Systems",
+  "statement": "What rigorous, falsifiable mathematical law characterizes how bounded self-maintaining agents (cells, organisms, ecosystems, AI institutions) carve a persistent boundary (Markov blanket) from physics, resist thermodynamic decay, and exercise multi-scale goal-directed agency?",
+  "field": "Cybernetics & Systems Theory",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1948,
+  "originators": [
+    "Norbert Wiener, W. Ross Ashby, Humberto Maturana, Francisco Varela, Karl Friston"
+  ],
+  "prize": {
+    "label": "Santa Fe Institute / Active Inference Institute",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-001",
+    "AI-045",
+    "HUB:ABIOGENESIS",
+    "HUB:ARROW_OF_TIME",
+    "HUB:CONSCIOUSNESS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ashby Law of Requisite Variety + Free Energy Principle F[q] = E_q[ln q(s) - ln p(o,s)]  (Falsifiable Boundaries?)\nstatus_2026: Completely Open\nai_verification_nov2026: Open mathematical-systems unification; mathematical critiques (Aguilera/Biehl) exposed subtle gaps in how Markov blankets emerge spontaneously from physics\nregistry_source: Santa Fe Institute / Active Inference & Cybernetics Foundations\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Active Inference models cleanly unify perception and action in designed agents, yet mathematical analyses revealed that deriving sparse Markov blankets from generic non-equilibrium stochastic dynamics requires far stronger assumptions than originally claimed\ncompeting_approaches: Friston's Active Inference & Free Energy Principle (FEP); Maturana-Varela autopoiesis; Kolchinsky-Wolpert semantic information theory; causal emergence & effective information (Hoel/Rosas/Biehl)"
+}

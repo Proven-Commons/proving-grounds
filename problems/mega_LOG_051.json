@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_051",
+  "title": "Optimal Large-Cardinal Equiconsistency for Projective Regularity & Borel Determinacy",
+  "statement": "What are the exact equiconsistency large-cardinal thresholds for projective regularity properties (Lebesgue measurability, Baire property, Ramsey property, Uniformization) at levels Δ¹_n and Σ¹_n (n ≥ 3) without full Projective Determinacy?",
+  "field": "Descriptive Set Theory & Large Cardinals",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1970,
+  "originators": [
+    "Robert Solovay / Donald A. Martin / Saharon Shelah / W. Hugh Woodin"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-003",
+    "LOG-008",
+    "LOG-011",
+    "LOG-012"
+  ],
+  "related": [],
+  "notes": "formal_expression: Con(ZFC + All Σ¹_3 sets are Lebesgue measurable + Baire)  <==>  Con(ZFC + ? large cardinal)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — classic descriptive set theory frontier\nregistry_source: Descriptive Set Theory Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: While Shelah proved Σ¹_3 Lebesgue measurability requires an inaccessible cardinal (whereas Baire property does not), exact equiconsistencies at Σ¹_4 and above for combined regularity properties remain open\ncompeting_approaches: Shelah's inaccessible-cardinal theorem for Σ¹_3 measurability vs. Baire property (no inaccessible needed!); Bagaria–Friedman–Woodin projective regularity hierarchy; Friedman–Schrittesser forcing"
+}

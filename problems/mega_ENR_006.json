@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_006",
+  "title": "Planetary-Scale Destruction & Bioremediation of Persistent Microplastics & PFAS ('Forever Chemicals')",
+  "statement": "How can we accurately quantify human and ecosystem toxicity of sub-micron nanoplastics while energetically cleaving ultra-strong C-F bonds (485 kJ/mol) in dilute parts-per-trillion PFAS across global watersheds, soils, biosolids, and bloodstreams?",
+  "field": "Environmental Chemistry & Toxicology Remediation",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2004,
+  "originators": [
+    "Richard Thompson / Environmental Toxicology Community"
+  ],
+  "prize": {
+    "label": "EPA PFAS Roadmap / UN Global Plastics Treaty",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-029",
+    "ARC-007",
+    "ENR-007",
+    "ENR-025",
+    "HUB:QUANTUM_CHEM"
+  ],
+  "related": [],
+  "notes": "formal_expression: C-F Bond Dissociation Energy ~ 485 kJ/mol at Dilute ppt-ppb Environmental Concentrations Globally\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Catalytic Defluorination & Bioremediation Frontier\nregistry_source: EPA PFAS Strategic Roadmap / UN Global Plastics Treaty\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Nanoplastics are now documented in human arterial plaques, placentas, and brain tissue (2024-2025) with causal clinical morbidity under urgent study; PFAS mineralization succeeds in concentrated brines, NOT across billions of acres of soils and aquifers\ncompeting_approaches: Supercritical water oxidation & non-thermal plasma mineralization; mild DMSO/NaOH decarboxylation (Trang-Dichtel); engineered plastic-depolymerizing enzymes (FAST-PETase) & defluorinating bacteria; PFAS-free industrial fluoropolymer substitutes"
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_015",
+  "title": "Casas-Alvero Polynomial Root-Sharing Conjecture",
+  "statement": "Over a field of characteristic zero, if a monic univariate polynomial f(x) of degree d shares at least one root with each of its derivatives f', f'', ..., f^(d-1), must f(x) = (x - a)^d?",
+  "field": "Arithmetic Geometry & Polynomial Algebra",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2001,
+  "originators": [
+    "Eduardo Casas-Alvero"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XALG-022",
+    "XALG-023",
+    "XANL-003"
+  ],
+  "related": [],
+  "notes": "formal_expression: char(K) = 0, ∀1 ≤ i < d: Res(f, f^(i)) = 0  ==>  f(x) = (x - a)^d\nstatus_2026: Disputed Human Claim / Under Peer Review\nai_verification_nov2026: Human preprint by Soham Ghosh (arXiv:2501.09272, revised March 2026) claims full characteristic-0 proof via Koszul homology; undergoing formal peer review as of Nov 2026\nregistry_source: ProofAtlas / arXiv:2501.09272\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Previously proved for prime-power degrees d = p^k, 2p^k, and small degrees; Ghosh's 2025–2026 Koszul homology preprint claims all d ≥ 3 in char 0 and is undergoing intensive peer review\ncompeting_approaches: Graf von Bothmer–Labs–Schicho–van de Woestijne p-adic valuation proofs for prime-power degrees; Koszul homology & Brouwer degree obstruction (Ghosh 2025/2026)"
+}

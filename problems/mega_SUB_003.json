@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_003",
+  "title": "Systemic Vascular Electrophysiology & Information Integration in Plant Signaling",
+  "statement": "Do long-distance glutamate-triggered calcium and electrical variation potentials in plant phloem/xylem implement integrated associative learning and anticipatory decision-making, or strictly modular reactive physiology?",
+  "field": "Plant Electrophysiology & Basal Signaling",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1873,
+  "originators": [
+    "John Burdon-Sanderson / Jagadish Chandra Bose"
+  ],
+  "prize": {
+    "label": "NSF Plant Genome / ERC",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:SENTIENCE",
+    "HUB:GENOTYPE_PHENO",
+    "HUB:CLIMATE_ECS",
+    "SUB-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: Action/Variation Potential: ΔV_phloem(x,t) coupled to Ca²⁺ / ROS / Hydraulic Waves\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; disputed boundary between adaptive physiological signaling and basal cognition.\nregistry_source: Plant Neurobiology & Electrophysiology Open Problems\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Toyota et al. visualized rapid glutamate-receptor Ca²⁺ defense waves across leaves, while replication debates around Pavlovian pea conditioning keep the cognitive-vs-reflex boundary sharply contested.\ncompeting_approaches: Whole-plant GCaMP calcium imaging, microelectrode vascular recordings, associative conditioning replication trials, ecological signaling models"
+}

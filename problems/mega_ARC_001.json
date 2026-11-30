@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_001",
+  "title": "Universal Inclusive Anthropometric & Biomechanical Ergonomics Prediction Model",
+  "statement": "Because the 'average human' does not exist (0% of people match the 50th percentile across 10 body dimensions), how can we model whole-body musculoskeletal, neurological, and chronic-pain biomechanics across diverse ages, sexes, disabilities, and 30-year cumulative wear?",
+  "field": "Physical Ergonomics & Human Factors",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "Gilbert Daniels / Alphonse Chapanis / Ergonomics & Human Factors Community"
+  ],
+  "prize": {
+    "label": "IEA Ergonomics & Human Factors Grand Challenges",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-005",
+    "ARC-021",
+    "ARC-026",
+    "ARC-045",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: Multi-Body Musculoskeletal Stress Tensor sigma(t, age, morph, disability) -> Zero Chronic MSD Risk Design\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — Biomechanical Empirical Frontier (AI markerless motion capture active)\nregistry_source: IEA Ergonomics & Human Factors Grand Challenges / ISO TC 159\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Work-related musculoskeletal disorders (back, neck, carpal tunnel) remain the #1 global cause of occupational disability despite decades of ergonomic charts, because static percentile tables ignore dynamic neuromuscular compensation\ncompeting_approaches: Digital Human Modeling (OpenSim, AnyBody) coupled with wearable IMU/EMG inverse dynamics; generative personalized exoskeleton and seating optimization; universal design-for-extremes anthropometric databases"
+}

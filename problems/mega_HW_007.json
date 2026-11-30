@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_007",
+  "title": "High-Bandwidth Non-Invasive Bidirectional Brain–Computer Interfaces (BCIs)",
+  "statement": "How can we record and stimulate millions of individual human cortical neurons bidirectionally at millisecond precision over decades—either completely non-invasively (beating skull electrical/optical smearing) or via zero-scarring permanent implants?",
+  "field": "Neuroelectronics & Bio-Instrumentation",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "Jacques Vidal / DARPA N3 / Neuralink, Synchron, Paradromics & Academic BCI Pioneers"
+  ],
+  "prize": {
+    "label": "NIH BRAIN / DARPA N3 / Commercial BCI Trials",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-004",
+    "HW-033",
+    "SYS-028",
+    "HUB:NEURAL_CODE",
+    "HUB:ERGONOMICS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Non-Invasive Skull Blur (~1 cm EEG)  vs.  Invasive Glial Scarring & >20-Year Hermetic Single-Neuron Stability\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active clinical-neurotech frontier; invasive implants decode speech >70 wpm yet suffer chronic drift/fibrosis, while non-invasive skull attenuation drops bandwidth ~1,000×\nregistry_source: NIH BRAIN Initiative / DARPA N3 Next-Generation Nonsurgical Neurotechnology\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Human clinical trials of invasive BCIs achieved >70–90 words/minute speech decoding and robotic arm control (2024-2026), yet mechanical thread retraction and tissue encapsulation challenge multi-decade longevity while non-invasive imaging remains 1,000× lower spatial bandwidth\ncompeting_approaches: Ultra-flexible polymer neural threads (Neuralink/Precision); endovascular stent-electrodes (Synchron); functional ultrasound (fUS) & room-temp optically pumped MEG (OPM-MEG); injectable magnetoelectric / ultrasonic neural dust"
+}

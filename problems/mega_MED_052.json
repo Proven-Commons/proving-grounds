@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_052",
+  "title": "Non-Invasive Reversal of Advanced Atherosclerotic Plaque & Calcific Vascular Aging",
+  "statement": "Even when blood LDL is driven to infantile levels (<30 mg/dL) via statins, PCSK9 siRNAs, or CRISPR editing, why do established calcified necrotic plaques persist and cause ~50% residual heart-attack and stroke events—and how can we safely dissolve mature arterial plaque without triggering rupture?",
+  "field": "Cardiology & Vascular Biology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "Michael Brown & Joseph Goldstein / Peter Libby / Sekar Kathiresan / Nicholas Leeper"
+  ],
+  "prize": {
+    "label": "AHA / NIH NHLBI / British Heart Foundation",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-016",
+    "MED-023",
+    "MED-009",
+    "MED-051",
+    "BIO-036"
+  ],
+  "related": [],
+  "notes": "formal_expression: Mature Calcified Necrotic Core + Residual Lp(a)/Inflammation (IL-1β/IL-6) ==> Active Safe Plaque Regression?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Ultra-low LDL/Lp(a) lowering & in vivo PCSK9 base editing halt new plaque; actively regressing mature calcified, necrotic, fibrous-cap plaques to restore youthful arterial elasticity remains unsolved\nregistry_source: WHO #1 Global Cause of Death (~18M/yr) / American Heart Association\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Lipoprotein(a)-lowering Phase III trials and PCSK9 gene-editing trials advanced lifetime primary prevention dramatically, yet pharmacologically reversing mature calcified coronary plaques and stiffened aged aortas back to elastic youthful vessels remains an unmet clinical goal\ncompeting_approaches: Once-in-a-lifetime in vivo PCSK9/ANGPTL3 CRISPR base editing (VERVE trials!); anti-Lp(a) siRNAs/ASOs (pelacarsen/olpasiran Phase III 2025–2026); macrophage 'don't-eat-me' CD47-blocking pro-efferocytosis nanotherapies dissolving necrotic cores (Leeper); arterial elastin regeneration & NLRP3 anti-inflammatories"
+}

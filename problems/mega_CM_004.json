@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_004",
+  "title": "Strange Metals & Universal Planckian Dissipation",
+  "statement": "Why do strange metals across cuprates, heavy fermions, pnictides, and twisted bilayer graphene display linear-in-T resistivity with scattering rate pinned to the universal Planckian bound 1/τ ≈ k_B T / ℏ?",
+  "field": "Strongly Correlated Quantum Matter",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Chandra M. Varma / Subir Sachdev / Jan Zaanen"
+  ],
+  "prize": {
+    "label": "Simons Ultra-Quantum Matter Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-001",
+    "CM-005",
+    "CM-010",
+    "CM-014",
+    "HUB:HOLOGRAPHY"
+  ],
+  "related": [],
+  "notes": "formal_expression: ρ(T) = ρ_0 + A T,   τ_{tr}^{-1} = α (k_B T / ℏ)   with α ~ O(1)  and absent Landau quasiparticles\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; analytical Yukawa-SYK and numerical quantum Monte Carlo drive theoretical progress\nregistry_source: Simons Collaboration on Ultra-Quantum Matter / APS March Meeting Frontiers\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Shot-noise measurements in YbRh2Si2 confirmed suppression below discrete-electron expectations, evidencing non-quasiparticle transport; Yukawa-SYK disorder theory derived T-linear resistivity across broad regimes, yet a universal proof of the Planckian dissipation bound remains open\ncompeting_approaches: Spatially disordered Yukawa–Sachdev–Ye–Kitaev (SYK) models (Patel–Guo–Esterlis–Sachdev); holographic AdS/CMT black-hole duality; quantum critical fluctuations; shot-noise probes of fractionalized charge carriers"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_004",
+  "title": "Exact Universal Exchange–Correlation Functional in Density Functional Theory (DFT)",
+  "statement": "Although Hohenberg–Kohn proves an exact universal functional E_xc[ρ(r)] exists, can a tractable closed-form or neural approximation universally eliminate delocalization/self-interaction, strong static correlation, dispersion, and band-gap errors simultaneously?",
+  "field": "Theoretical Chemistry & Electronic Structure",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "Pierre Hohenberg, Walter Kohn, Lu Jeu Sham & John P. Perdew"
+  ],
+  "prize": {
+    "label": "Theoretical Chemistry & Materials Simulation Core Problem",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-001",
+    "CHEM-006",
+    "CHEM-009",
+    "CM-008",
+    "HUB:QUANTUM_PCP"
+  ],
+  "related": [],
+  "notes": "formal_expression: E[ρ] = T_s[ρ] + ∫ V_{ext}(r) ρ(r) dr + E_H[ρ] + E_{xc}[ρ]   (Exact evaluation proven QMA-hard: Schuch–Verstraete)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claim; DeepMind DM21 & neural functionals learn fractional-charge conditions but lack universal transferability\nregistry_source: Nobel Lineage (Kohn 1998) / Perdew Jacob's Ladder Grand Challenge\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Schuch & Verstraete (2009) proved evaluating the exact universal functional is QMA-hard; neural functionals like DM21 dramatically reduced fractional-charge/spin errors on main-group chemistry, yet universal transferable accuracy on strongly correlated 3d/4f oxides and catalysis remains open\ncompeting_approaches: Non-empirical constraint-satisfying meta-GGAs (r2SCAN); DeepMind DM21 & exact-constraint neural functionals (Skoltech/Microsoft); random-phase approximation (RPA) & range-separated double hybrids; Perdew–Zunger self-interaction corrections"
+}

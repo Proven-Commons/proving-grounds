@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_060",
+  "title": "Space Ethics & Astrobiology Ethics: Planetary Protection, Terraforming & Cosmocentric Value",
+  "statement": "If indigenous microbial life exists on Mars, Europa, or Enceladus, does it carry intrinsic moral value forbidding human settlement or terraforming—and how should property, resource extraction, and existential governance operate beyond Earth's sovereignty?",
+  "field": "Applied Ethics & Philosophy of Astrobiology",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Carl Sagan / Christopher McKay / Tony Milligan / Kelly Smith / COSPAR"
+  ],
+  "prize": {
+    "label": "COSPAR & UN COPUOS Space Governance Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:FERMI_PARADOX",
+    "HUB:ABIOGENESIS",
+    "HUB:SPACE_PROPULSION",
+    "ECON-003",
+    "HUM-044"
+  ],
+  "related": [],
+  "notes": "formal_expression: Biocentric Preservation of Alien Microbes  vs.  Anthropocentric / Multi-Planetary Human Flourishing\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Not Applicable (Space Policy & Astrobiology Ethics)\nregistry_source: COSPAR Planetary Protection Policy / International Space Ethics Literature\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Accelerating lunar base missions, Mars sample-return architectures, and commercial orbital megaconstellations have exposed major legal and ethical gaps in the 1967 Outer Space Treaty regarding non-terrestrial stewardship and orbital commons\ncompeting_approaches: COSPAR Planetary Protection Protocols; Cosmocentric Intrinsic-Value Ethics (Milligan, Schwartz); Biocentric Martian Preservationism (McKay); Outer Space Treaty Commons Reform vs. Artemis Accords Commercial Extraction"
+}

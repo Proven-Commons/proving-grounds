@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_026",
+  "title": "Pre-Agricultural Monumentality: Social Organization of Göbekli Tepe & the Taş Tepeler Complex",
+  "statement": "How did Pre-Pottery Neolithic hunter-gatherers (~9600–8000 BCE) quarry, carve, and erect 10-to-20-ton T-shaped limestone megaliths across a dozen sites (Göbekli Tepe, Karahan Tepe) *before* domesticated farming—reversing Childe's classic 'farming first, temples second' paradigm?",
+  "field": "Prehistoric Archaeology & Social Evolution",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Klaus Schmidt / Lee Clare / Necmi Karul (Karahan Tepe) / Ian Hodder"
+  ],
+  "prize": {
+    "label": "DAI & Taş Tepeler Pre-Pottery Neolithic Research Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-027",
+    "HUM-029",
+    "HUM-031",
+    "ECON-010"
+  ],
+  "related": [],
+  "notes": "formal_expression: Monumental Architecture (~9600 BCE) Precedes Full Cereal Domestication  ==>  Did Ritual Feasting Drive Agriculture?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Not Applicable (Pre-Pottery Neolithic Field Archaeology)\nregistry_source: German Archaeological Institute (DAI) / Antiquity / Taş Tepeler Project\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Ongoing Taş Tepeler excavations (2023–2026) uncovered rich domestic houses, cisterns, and narrative reliefs alongside special ritual enclosures—refuting purely 'empty sanctuary' claims while leaving the exact political hierarchy and social trigger behind hunter-gatherer megalithism open\ncompeting_approaches: DAI Göbekli Tepe Domestic-Settlement Re-Interpretation (Clare: permanently inhabited village, not empty pilgrimage temple!); Taş Tepeler 12-Site Regional Excavations (Karahan Tepe, Sayburç); Paleobotanical Wild-Grain Feasting & Stone-Vat Fermentation Analysis"
+}

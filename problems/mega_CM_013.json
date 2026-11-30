@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_013",
+  "title": "Room-Temperature Quantum Anomalous Hall & Dissipationless Topological Electronics",
+  "statement": "Can intrinsic magnetic Chern insulators or quantum spin Hall materials sustain exact quantized, dissipationless chiral edge transport at T ≥ 300 K without bulk thermal shunting or magnetic-domain backscattering?",
+  "field": "Topological Materials & Spintronics",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2005,
+  "originators": [
+    "F. Duncan M. Haldane (1988), Charles Kane, Eugene Mele & Shoucheng Zhang"
+  ],
+  "prize": {
+    "label": "Post-CMOS Topological Electronics Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-015",
+    "CM-017",
+    "CM-023",
+    "HUB:POST_MOORE",
+    "HUB:LANDAUER"
+  ],
+  "related": [],
+  "notes": "formal_expression: σ_{xy} = C (e^2 / h),  σ_{xx} → 0  at T ≥ 300 K,  B = 0  (requires E_{gap} ≫ k_B T ≈ 26 meV)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; high-throughput topological quantum chemistry & AI screening search wide-gap magnetic Chern insulators\nregistry_source: SRC Post-CMOS Roadmap / DOE Topological Quantum Materials Program\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Quantized anomalous Hall conductance currently survives up to ~2–10 K in magnetic TI heterostructures and moiré systems; lifting full quantization above liquid-nitrogen and room temperature remains unsolved\ncompeting_approaches: Intrinsic antiferromagnetic TIs (MnBi2Te4); 2D honeycomb bismuthene/jacutingaite; kagome magnetic Chern metals; moiré twisted TMD Chern insulators; altermagnet-TI heterostructures"
+}

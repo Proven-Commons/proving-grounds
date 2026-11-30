@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_038",
+  "title": "Dark-Sky Urban Lighting Design: Balancing Nighttime Pedestrian Safety, Ecology & Circadian Health",
+  "statement": "Cheap blue-rich white LED streetlamps grew global skyglow ~10%/year—collapsing nocturnal insect pollinators, disrupting migratory birds, and suppressing human melatonin—yet citizens fear unlit streets; what adaptive spectral, shielded, motion-responsive urban lighting optimizes perceived safety while restoring nocturnal ecosystems?",
+  "field": "Urban Lighting Design & Ecological Urbanism",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "David Crawford & Tim Hunter (DarkSky) / Christopher Kyba / Urban Lighting Community"
+  ],
+  "prize": {
+    "label": "DarkSky International / Responsible Outdoor Lighting",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-016",
+    "ARC-029",
+    "ARC-014",
+    "ENR-014",
+    "ARC-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: Minimize Skyglow & Ecological Disruption (lambda < 500 nm) While Maximizing Facial Recognition & Perceived Safety\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Urban Photometry & Ecological Design Frontier\nregistry_source: DarkSky International / CIE / IPBES Light Pollution\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Satellite and citizen-science surveys show global artificial skyglow brightening far faster than expected despite LED transitions, while municipal liability fears still drive excessive glare-heavy over-lighting\ncompeting_approaches: Full-cutoff shielded warm-amber (<2,200 K) streetlights; radar-triggered adaptive dimming paths; ecological dark-corridor urban zoning; empirical studies separating glare-blinding brightness from true visual acuity"
+}

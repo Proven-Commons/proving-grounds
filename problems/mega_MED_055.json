@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_055",
+  "title": "Non-Invasive Etiology, Diagnostic Biomarkers & Disease-Modifying Cure for Endometriosis",
+  "statement": "Affecting ~190 million women globally (~10% of reproductive age), why do endometrial-like stromal/epithelial cells survive, vascularize, and innervate outside the uterus—despite retrograde menstruation occurring in ~90% of women—and how can we diagnose non-invasively and eradicate lesions without suppressing fertility or hormones?",
+  "field": "Gynecology, Reproductive Immunology & Pain Medicine",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1927,
+  "originators": [
+    "John Sampson / Linda Giudice / Krina Zondervan / Linda Griffith"
+  ],
+  "prize": {
+    "label": "ARPA-H Sprint for Women's Health ($100M+) / NIH NICHD",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-050",
+    "MED-038",
+    "BIO-036",
+    "MED-054"
+  ],
+  "related": [],
+  "notes": "formal_expression: Retrograde Menstruation (90%) + Somatic KRAS/ARID1A Clones + Immune Evasion ==> Invasive Lesions (10%)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Menstrual-fluid single-cell genomics & salivary miRNA panels seek non-surgical diagnosis; explaining why ~10% of women develop invasive ectopic lesions (with average 7–10 yr diagnostic delay) and curing without hormonal suppression remains unsolved\nregistry_source: ARPA-H Sprint for Women's Health (2024–2026) / World Endometriosis Research Foundation\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: ARPA-H's Sprint for Women's Health catalyzed major investments and anti-IL-8 antibodies shrank lesions in primates without blocking ovulation, yet definitive diagnosis still routinely relies on invasive laparoscopy and no non-hormonal curative therapy is FDA-approved\ncompeting_approaches: Single-cell spatial atlases of endometriotic lesions revealing cancer-like somatic driver mutations (KRAS/PIK3CA) in benign lesions; non-hormonal anti-IL-8 / macrophage-reprogramming & anti-neuroangiogenic antibodies (Phase II clinical trials 2024–2026!); non-invasive menstrual-effluent & cfDNA diagnostics"
+}

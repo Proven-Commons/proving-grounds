@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_047",
+  "title": "High-Resolution Global Bathymetry Mapping of the Unexplored 75% Deep Seafloor",
+  "statement": "We have better topographic maps of Mars and Venus than of Earth's own ocean floor (~74% remains unmapped at 100-m resolution), hiding tens of thousands of seamounts that govern tsunami deflection, abyssal mixing, submarine cable safety, and biodiversity; how can autonomous fleets finish mapping 360 million km² affordably?",
+  "field": "Marine Geophysics & Seafloor Cartography",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2017,
+  "originators": [
+    "Nippon Foundation–GEBCO Seabed 2030 / Larry Mayer / David Sandwell"
+  ],
+  "prize": {
+    "label": "Nippon Foundation-GEBCO Seabed 2030 / XPRIZE Ocean Discovery Legacy",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-012",
+    "GEO-014",
+    "ENG-025",
+    "ENR-022",
+    "GEO-044"
+  ],
+  "related": [],
+  "notes": "formal_expression: 360M km^2 Deep Ocean Floor: Satellite Gravity (~2 km) -> 100-m Multibeam Acoustic Coverage by 2030+\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Autonomous Marine Sensing Frontier\nregistry_source: Nippon Foundation-GEBCO Seabed 2030 / IHO / UN Ocean Decade\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Seabed 2030 climbed from 6% (2017) to ~26-28% mapped coverage by 2025-2026, yet completing the remaining ~260 million km² of remote Southern and Pacific abyssal plains requires an order-of-magnitude leap in autonomous vessel scaling\ncompeting_approaches: Swarms of uncrewed solar/wind surface vessels (USVs) and deep AUVs carrying multibeam sonar; crowdsourced commercial shipping echo-sounders; SWOT satellite marine-gravity seamount detection + AI super-resolution"
+}

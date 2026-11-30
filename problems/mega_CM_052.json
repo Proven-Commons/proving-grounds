@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_052",
+  "title": "Dislocation Avalanche Plasticity, Work Hardening & Strain-Gradient Size Effects in Crystals",
+  "statement": "What exact statistical continuum field theory derives crystal work hardening (Stage II/III/IV), intermittent scale-free dislocation avalanches, and 'smaller is stronger' micron-scale plasticity directly from 3D dislocation entanglement?",
+  "field": "Mechanical Metallurgy & Defect Physics",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1934,
+  "originators": [
+    "G. I. Taylor, Egon Orowan, Michael Polanyi & Alan Cottrell"
+  ],
+  "prize": {
+    "label": "Classical Mechanics & Metallurgy Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-049",
+    "CM-053",
+    "FLD-003",
+    "FLD-059",
+    "HUB:FATIGUE_STRUCT"
+  ],
+  "related": [],
+  "notes": "formal_expression: σ(ε) = σ_0 + α μ b √ρ_d  (Taylor relation)  with P(S) ~ S^{-τ} intermittent avalanche bursts\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claim; 3D discrete dislocation dynamics (DDD) & ML surrogate constitutive laws advance mesoscale modeling\nregistry_source: Cottrell 'Last Great Unsolved Problem of Classical Physics' (Work Hardening)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: In-situ 3D X-ray microscopy and exascale atomistic simulations resolved multi-junction dislocation networks, yet a closed predictive continuum PDE deriving Stage III/IV work hardening without empirical fitting parameters remains unsolved\ncompeting_approaches: Continuum Dislocation Dynamics (CDD) with curvature density tensors; Bragg coherent X-ray diffraction imaging (BCDI) of single dislocations; strain-gradient crystal plasticity; depinning & yielding criticality"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_026",
+  "title": "High-Efficiency Supersonic Quiet Commercial Airframe Design & Sonic Boom Carpet Elimination",
+  "statement": "Can shaped supersonic airframes reduce overland sonic booms to an imperceptible 'soft thump' (<75 PLdB) across varying atmospheric winds while matching subsonic fuel-burn efficiency and airport takeoff noise limits?",
+  "field": "Aerospace & Aeronautical Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "Richard Seebass & Albert George / NASA Low-Boom Flight Demonstrator"
+  ],
+  "prize": {
+    "label": "NASA Quesst Mission / ICAO Supersonic Rulemaking",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-006",
+    "ENG-004",
+    "ENG-011",
+    "HUB:TURBULENCE",
+    "ENR-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: Nonlinear Whitham F-Function Wave Propagation Through Turbulent Stratified Atmosphere -> Δp_ground < 20 Pa\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Aeroacoustic Optimization Frontier\nregistry_source: NASA Quesst / ICAO Supersonic Noise Standards\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: NASA's X-59 Quesst demonstrator began community acoustic validation, yet achieving simultaneous low-boom shaping, viable passenger cabin volume, airport landing/takeoff noise compliance, and sustainable fuel economics remains unsolved\ncompeting_approaches: Slender needle-nose low-boom shaping (NASA X-59); Mach-cutoff flight utilizing atmospheric refraction; variable-cycle bypass supersonic engines; adjoint CFD aeroacoustic shape optimization"
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XSPEC_018",
+  "title": "Decentralized Non-Thermal Plasma Agricultural Fertigation & Residue-Free Pest Control",
+  "statement": "Can solar-powered on-farm non-thermal plasma reactors selectively convert air and water into nitrate/ammonium fertigation at ≤ 0.5 MJ/mol while delivering precision reactive oxygen/nitrogen species (RONS) for chemical-free seed disinfection and agricultural pest control?",
+  "field": "Plasma Agriculture & Decentralized Sustainable Food Systems",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "Annemie Bogaerts, Volker Hessel & Plasma-Agriculture Consortia"
+  ],
+  "prize": {
+    "label": "DOE ARPA-E / EU Sustainable Plasma-Agriculture Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:CATALYSIS_N2",
+    "XSPEC-011",
+    "HUB:GRID_STORAGE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Energy cost EC_{plasma}(air + H_2O → NO_3^-/NH_4^+) ≤ 0.5 MJ/mol  ∧  zero synthetic pesticide residue\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No farm-scale plasma nitrogen unit yet matches Haber–Bosch's ~0.48 MJ/mol energy cost; vibrationally excited N_2 dissociation selectivity and field-scale plasma-activated water dosing remain open\nregistry_source: Bogaerts–Neyts Plasma Agriculture Roadmap / DOE Electrified Ammonia Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Containerized solar plasma-activated water units entered pilot farms for localized nitrate fertigation and fungal pathogen suppression, yet fundamental energy efficiency remains 3–6× worse than centralized Haber–Bosch due to rapid thermal relaxation and reverse NO_x back-reactions\ncompeting_approaches: Pulsed gliding-arc & microwave plasma-catalytic reactors with tailored transition-metal surfaces; rapid vibrational-translational quenching; automated plasma-activated water (PAW) field fertigation loops"
+}

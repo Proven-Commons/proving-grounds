@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_017",
+  "title": "Decidability of the First-Order Theory of Laurent Series 𝔽_p((t))",
+  "statement": "Is the first-order theory of the field of formal Laurent series 𝔽_p((t)) over a finite field of positive characteristic p decidable—analogous to the Ax–Kochen–Ershov decidability of the p-adic fields ℚ_p?",
+  "field": "Model Theory of Valued Fields",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "James Ax, Simon Kochen & Yuri Ershov"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-018",
+    "LOG-014",
+    "LOG-050",
+    "HUB:LANGLANDS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Th(𝔽_p((t)), +, ·, 0, 1)  ∈?  Decidable   (Open for every prime p)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — major open problem in model theory & arithmetic geometry\nregistry_source: Model Theory of Fields Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Anscombe–Fehm proved the existential theory of 𝔽_p((t)) is decidable and Jahnke–Kartas used Scholze's perfectoid tilting to establish deep transfer principles, yet full first-order decidability remains open without positive-characteristic resolution of singularities\ncompeting_approaches: Local uniformization & resolution of singularities in positive characteristic (Denef–Schoutens, Kuhlmann); Anscombe–Fehm existential decidability (2016) & tame/perfectoid tilting (Jahnke–Kartas 2023–2025)"
+}

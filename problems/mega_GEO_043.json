@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_043",
+  "title": "South Asian & West African Monsoon Sensitivity to Aerosols, Land-Use Change & Greenhouse Forcing",
+  "statement": "Over 3 billion people depend directly on South Asian, East Asian, and West African monsoons; how do competing forces—regional aerosol clean-up, greenhouse moisture increase, deforestation, irrigation cooling, and AMOC weakening—shift monsoon onset, extreme deluge clusters, and catastrophic multi-year failures?",
+  "field": "Monsoon Meteorology & Regional Climate",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Jagadish Shukla / Sulochana Gadgil / Monsoon Research Community"
+  ],
+  "prize": {
+    "label": "WCRP Monsoons / Monsoon Mission India",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-002",
+    "GEO-013",
+    "GEO-028",
+    "GEO-037",
+    "ENR-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: Competing Forcings: ΔP_monsoon = f(CO2 Warming [+], Sulfate/BC Aerosols [-], Irrigation [-], AMOC [-])\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Regional Hydro-Climate Frontier\nregistry_source: WCRP Monsoon Panel / CORDEX / Indian Institute of Tropical Meteorology\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Rapid air-pollution reductions across Asia could unmask abrupt monsoon strengthening and extreme flash-flooding, while models still diverge sharply on Sahel rainfall sign and active-break intra-seasonal monsoon timing\ncompeting_approaches: Convection-permitting (<4 km) regional monsoon modeling; aerosol-radiation-convection field campaigns; paleoclimate speleothem mega-drought records; coupled land-irrigation-atmosphere physics"
+}

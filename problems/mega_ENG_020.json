@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_020",
+  "title": "Multi-Kilometer Ultra-Long-Span Bridge Aerodynamics Beyond 3,500-Meter Main Spans",
+  "statement": "Steel cables hit a self-weight economic limit near ~3-4 km spans while torsional wind flutter drops critically; how can multi-span suspension, CFRP-cable, or submerged floating tunnels safely cross 5-15 km deep marine straits?",
+  "field": "Structural & Bridge Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "Fritz Leonhardt / Niels Gimsing / Messina & Gibraltar Strait Engineers"
+  ],
+  "prize": {
+    "label": "IABSE Long-Span Bridges / Norway E39 Ferry-Free Coastal Highway",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-016",
+    "ENG-009",
+    "ENG-005",
+    "ENG-033",
+    "ARC-009"
+  ],
+  "related": [],
+  "notes": "formal_expression: Critical Flutter Wind Speed U_cr(L) ~ 1/L  &  Cable Self-Weight Sag Ratio -> Economic Breakdown > 3.5 km\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Structural & Wind Engineering Frontier\nregistry_source: IABSE / Strait Crossing Engineering Consortia\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: The 1915 Çanakkale Bridge reached a 2,023 m main span using twin-box decks, yet crossing the 3.3 km Messina Strait or 14 km Gibraltar Strait in seismic/typhoon waters still pushes cable metallurgy, anchors, and aeroelastic stability to their limits\ncompeting_approaches: Multi-box slotted aerodynamic bridge decks (Messina 3,300 m design); ultra-lightweight CFRP/CNT main suspension cables; active deck-wing flutter dampers; submerged floating anchored tunnels (Norway E39)"
+}

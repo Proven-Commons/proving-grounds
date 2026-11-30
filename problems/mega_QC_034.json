@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_034",
+  "title": "Quantum Error Correction Beyond Pauli Noise: Coherent, Leakage & Crosstalk Fault Tolerance",
+  "statement": "Because real quantum hardware suffers coherent systematic calibration drifts, non-computational state leakage (|2⟩, |3⟩), and spectator crosstalk rather than idealized independent Pauli flips, how do we prove sharp thresholds and build low-overhead fault-tolerant protocols against fully realistic non-Pauli noise?",
+  "field": "Fault-Tolerant Quantum Theory",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "Daniel Gottesman, Joel Wallman, Joseph Emerson, Barbara Terhal"
+  ],
+  "prize": {
+    "label": "Fault-Tolerant Quantum Systems Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-001",
+    "QC-004",
+    "QC-009",
+    "QC-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: Coherent Angle δ adds as O(L δ^2) vs. Stochastic O(δ^2)  +  Leakage |2⟩ Spreads Across Syndrome Cycles\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active QEC theory-hardware gap; coherent over-rotation angles add quadratically (worst-case) and leakage outside |0⟩,|1⟩ breaks standard Pauli decoders\nregistry_source: Fault-Tolerant QEC Realism & Leakage-Reduction Literature\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Randomized compiling mitigates coherent errors effectively in shallow gates and leakage-removal pulses helped Google Willow stay below threshold, yet rigorous fault-tolerant thresholds for general correlated non-Markovian leakage and crosstalk remain incomplete\ncompeting_approaches: Randomized compiling / Pauli twirling converting coherent errors to stochastic; active leakage-reduction units (LRUs) & erasure-qubit conversion; coherent-error threshold analyses via tensor networks; real-time drift-tracking calibration"
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_032",
+  "title": "Origin of Ultra-Diffuse Galaxies (UDGs) & Seemingly Dark-Matter-Free Galaxies",
+  "statement": "How do Milky-Way-sized but 1,000× fainter Ultra-Diffuse Galaxies form—and what produced bizarre outliers like NGC 1052-DF2 and DF4 that appear almost completely devoid of dark matter while sister UDGs like Dragonfly 44 are >99% dark matter?",
+  "field": "Extragalactic Astrophysics",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "Pieter van Dokkum, Shany Danieli & Dragonfly Telephoto Array Team"
+  ],
+  "prize": {
+    "label": "Rubin LSST / Keck / JWST / Euclid",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-001",
+    "ASTRO-017",
+    "ASTRO-031"
+  ],
+  "related": [],
+  "notes": "formal_expression: M_{dyn} / M_* (NGC 1052-DF2) ~ 1–2  (near zero DM!)   vs.   M_{dyn} / M_* (DF44) ~ 100\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; high-resolution spectroscopy of globular clusters and HI gas is mapping dark-to-baryon ratios in extreme UDGs\nregistry_source: Dragonfly / JWST / Keck Ultra-Diffuse Galaxy Surveys\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: TRGB distances from HST confirmed NGC 1052-DF2 (~22 Mpc) and DF4 truly have ultra-low velocity dispersions and aligned 'trail of galaxies' morphology supporting a bullet-dwarf collision origin, though universal UDG formation remains multi-channel and unresolved\ncompeting_approaches: High-velocity 'bullet-dwarf' galaxy-collision stripping separating gas from dark halos (van Dokkum et al.); extreme tidal stripping by host galaxies; violent starburst outflow expansion; high-spin halos; Rubin LSST low-surface-brightness census"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_001",
+  "title": "Deterministic Short-Term Earthquake Prediction",
+  "statement": "Are major earthquakes fundamentally unpredictable self-organized critical cascades, or do subtle reproducible precursory fault-slip, foreshock, electromagnetic, or slow-slip signals reliably precede rupture hours to days in advance?",
+  "field": "Seismology & Earthquake Physics",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1906,
+  "originators": [
+    "Harry Fielding Reid / Charles Richter / Robert Geller"
+  ],
+  "prize": {
+    "label": "USGS / SCEC / Global Seismology Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:FRACTURE",
+    "ENG-005",
+    "GEO-017",
+    "GEO-040",
+    "GEO-049"
+  ],
+  "related": [],
+  "notes": "formal_expression: Gutenberg-Richter Law N(>=M) = 10^(a - bM)  ==>  Deterministic Nucleation Precursor vs. Chaotic SOC?\nstatus_2026: Completely Open\nai_verification_nov2026: None — Empirical Geophysical Mystery (AI foreshock/acoustic precursor mining active)\nregistry_source: USGS / SCEC / IRIS Seismology Grand Challenges\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Early warning systems deliver seconds of alert only AFTER rupture initiates; a high-profile stacked-GPS 2-hour pre-slip claim sparked intense replication debate, and zero reliable deterministic single-earthquake prediction exists\ncompeting_approaches: Deep-learning acoustic/microseismicity precursor mining (works in lab stick-slip!); high-rate GNSS pre-slip detection (Bletery-Nocquet 2023 debate); borehole fiber-optic DAS arrays; operational probabilistic forecasting (UCERF)"
+}

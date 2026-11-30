@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_045",
+  "title": "Cross-Cultural Spatial Proxemics, Thermal Comfort Models & Decolonizing Universal Design Standards",
+  "statement": "Global building HVAC standards (Fanger's PMV model) were calibrated on young Western men wearing wool business suits—causing massive worldwide over-cooling, female office thermal discomfort, and wasted gigawatts; how do we formulate adaptive, culturally and physiologically inclusive global comfort and spatial design models?",
+  "field": "Cultural Ergonomics, Human Factors & Global Architecture",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1966,
+  "originators": [
+    "Edward T. Hall (Proxemics) / Povl Ole Fanger / Richard de Dear"
+  ],
+  "prize": {
+    "label": "ASHRAE Adaptive Thermal Comfort / IEA Global Ergonomics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-001",
+    "ARC-011",
+    "ARC-023",
+    "ARC-013",
+    "ARC-008"
+  ],
+  "related": [],
+  "notes": "formal_expression: Replace Static Western-Male PMV/PPD with Adaptive Physiological, Behavioral & Cultural Comfort Distributions\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Empirical Cultural & Physiological Ergonomics Frontier\nregistry_source: ASHRAE 55 Adaptive Thermal Comfort / IEA Cultural Ergonomics\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Studies showed female office workers experience ~2-3 °C higher preferred temperatures than standard Fanger setpoints and naturally ventilated tropical occupants thrive comfortably at 28-30 °C with airflow, yet global commercial leases still enforce rigid 21 °C setpoints\ncompeting_approaches: Global multi-climate adaptive thermal comfort databases (ASHRAE Global Database II); personalized micro-climate desk fans/heated chairs (PCS); cross-cultural spatial proxemics & privacy architectural research"
+}

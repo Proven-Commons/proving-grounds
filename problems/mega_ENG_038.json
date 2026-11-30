@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_038",
+  "title": "Dynamic Soil–Structure–Foundation Interaction in Soft Coastal Clays & Permafrost Thaw Zones",
+  "statement": "Roughly 70% of Arctic infrastructure sits on thawing ice-rich permafrost while coastal megacities sink into compressible delta clays; how can we design economical adaptive foundations that resist differential thaw settlement, land subsidence, and seismic soil amplification simultaneously?",
+  "field": "Geotechnical & Arctic Civil Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1955,
+  "originators": [
+    "Ralph Peck / Arctic & Coastal Geotechnical Community"
+  ],
+  "prize": {
+    "label": "NSF Navigating the New Arctic / Coastal Resilience Engineering",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-042",
+    "GEO-037",
+    "ENG-015",
+    "ENG-005",
+    "ENG-050"
+  ],
+  "related": [],
+  "notes": "formal_expression: Coupled Thaw-Consolidation + Nonlinear Soil-Pile Kinematic Interaction under ΔT > +3 C Arctic Warming\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Coupled Geomechanical-Thermal Frontier\nregistry_source: ASCE Cold Regions Engineering / IPCC Arctic Infrastructure\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Passive thermosyphons lose efficiency as Arctic winters warm above freezing, and retrofitting thousands of kilometers of pipelines, runways, and apartment blocks across Siberia, Alaska, and sinking Asian deltas lacks scalable low-cost engineering solutions\ncompeting_approaches: Passive thermosyphon ground-cooling piles; adjustable jacking smart-foundation frames; bio-cementation (MICP) soil stabilization; satellite InSAR subsidence early warning"
+}

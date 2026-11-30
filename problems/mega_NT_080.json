@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_080",
+  "title": "Existence of Odd Perfect Numbers & Infinitude of Mersenne Primes",
+  "statement": "Does there exist any odd integer equal to the sum of its proper divisors (σ(n) = 2n), and are there infinitely many Mersenne primes 2^p - 1 (equivalently, even perfect numbers)?",
+  "field": "Elementary Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": -300,
+  "originators": [
+    "Euclid (~300 BCE) & Marin Mersenne (1644)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 2,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 3,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-081",
+    "NT-082",
+    "NT-020",
+    "NT-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ odd n: σ(n) = 2n ?   and   |{p ∈ ℙ : 2^p - 1 ∈ ℙ}| = ∞ ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Euclid's Elements; GIMPS; Guy B1; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Any odd perfect number must exceed 10^1500 (Ochem-Rao 2012), have >= 101 total prime factors and >= 10 distinct prime factors (Nielsen); the 52nd Mersenne prime 2^(136,279,841) - 1 was discovered by GIMPS in Oct 2024; both questions remain wide open after >2,300 years\ncompeting_approaches: Euler-Touchard-Nielsen prime-factor and spoof constraints on odd perfect numbers; Lucas-Lehmer primality searches (GIMPS); Lenstra-Pomerance-Wagstaff heuristic for Mersenne prime growth"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_052",
+  "title": "Minimax Regret in General Function-Approximation Reinforcement Learning (DEC Frontier)",
+  "statement": "Does the Decision-Estimation Coefficient (DEC) or a refined interactive complexity measure yield matching upper and lower minimax regret bounds—AND computationally efficient algorithms—for interactive reinforcement learning with general nonlinear function approximation and partial observability?",
+  "field": "Sequential Decision Theory & Statistical Learning",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2021,
+  "originators": [
+    "Dylan Foster, Sham Kakade, Jian Qian & Alexander Rakhlin / Nan Jiang / Chi Jin"
+  ],
+  "prize": {
+    "label": "Academic / Frontier RL Theory",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-037",
+    "STAT-038",
+    "STAT-053",
+    "HUB:OPTIMAL_CONTROL",
+    "HUB:OOD_AGI"
+  ],
+  "related": [],
+  "notes": "formal_expression: Regret(T) ≍ √(T · dec_γ(ℳ))   for general POMDPs / nonlinear MDPs with polynomial-time oracle efficiency ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — central theoretical open frontier of RL & interactive statistics\nregistry_source: COLT / Statistical Reinforcement Learning Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: The constrained DEC tightly characterized statistical sample complexity for broad interactive decision problems (2022–2025), yet closing remaining log/horizon gaps, handling unobservable non-Markovian states, and achieving computationally tractable algorithms remain open\ncompeting_approaches: Foster–Kakade–Qian–Rakhlin DEC & Estimation-to-Decisions (E2D) meta-algorithm; Bellman Eluder dimension (Jin–Liu–Miryoosefi); bilinear classes; computational-statistical hardness separations in rich-observation POMDPs"
+}

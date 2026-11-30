@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_007",
+  "title": "Relativistic Quantum Electrodynamics (QED) Effects & Chemical Bonding in Superheavy Elements",
+  "statement": "How severely do strong-field relativistic spin-orbit splitting, Breit interactions, and Lamb-shift QED corrections break periodic-table group trends—turning Oganesson (Z=118) into a semiconducting solid rather than a noble gas and scrambling Period 8 g-block chemistry?",
+  "field": "Relativistic Quantum Chemistry",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "Pekka Pyykkö, Peter Schwerdtfeger, Valeria Pershina & Christoph Düllmann"
+  ],
+  "prize": {
+    "label": "GSI / RIKEN / Dubna / LBNL Superheavy Chemistry Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-054",
+    "CHEM-001",
+    "CHEM-055",
+    "CHEM-063"
+  ],
+  "related": [],
+  "notes": "formal_expression: H_{DCB+QED} = ∑ [c α·p + β m c^2 + V_{nuc}] + ∑ (e^2/r_{ij} + B_{ij}) + V_{VP+SE}   (v_{1s}/c ≈ Z α → 1)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; four-component Dirac–Coulomb–Breit + QED coupled-cluster predicts Period 7/8 anomalies\nregistry_source: Nature Reviews Chemistry (Schwerdtfeger–Smits–Pyykkö) / IUPAC Superheavy Chemistry\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: Single-atom chemistry of Flerovium (Z=114) and Copernicium (Z=112) confirmed dramatic relativistic volatility anomalies, and precision laser spectroscopy reached Nobelium (Z=102), yet experimental chemical verification of Z=115–118 (especially Og) and predictive QED bonding for Z ≥ 119 remain open\ncompeting_approaches: Atom-at-a-time gas-phase thermochromatography on gold/quartz surfaces (Flerovium, Nihonium, Moscovium); four-component Dirac–Fock–CCSD(T) with vacuum-polarization & self-energy QED operators; laser-resonance ionization spectroscopy of nobelium/lawrencium"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_014",
+  "title": "Brown–Erdős–Sós Conjecture on Sparse 3-Uniform Hypergraphs (f^{(3)}(n; k+3, k) = o(n^2))",
+  "statement": "For EVERY integer k ≥ 4 (starting with the iconic (7, 4)-problem: no 7 vertices spanning 4 triples), must EVERY 3-uniform hypergraph on n vertices avoiding k edges on k + 3 vertices have strictly o(n^2) edges?",
+  "field": "Extremal Hypergraph Theory & Additive Combinatorics",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "William G. Brown, Paul Erdős & Vera T. Sós"
+  ],
+  "prize": {
+    "label": "Erdős Cash Prize ($500 historical)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XCOMB-012",
+    "XCOMB-025",
+    "XNT-004",
+    "HUB:RAMSEY"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀k ≥ 4:  f^{(3)}(n; k + 3, k) = o(n^2)   (e.g., no 4 triples on ≤ 7 vertices ⇒ |E(H)| = o(n^2) ?)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof for k ≥ 4; Ruzsa–Szemerédi famously proved k = 3 (the (6,3)-theorem) in 1978, and Conlon–Gishboliner–Levanzov–Shapira / Delcourt–Postle advanced linear-hypergraph variants in 2022–2024, leaving (7, 4) completely open\nregistry_source: Brown–Erdős–Sós 1973 / Erdős Problems / Delcourt–Postle 2024\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Even after nearly 50 years since Ruzsa–Szemerédi solved (6, 3) (which implies Roth's 3-AP theorem!), the VERY NEXT case (7, 4) remains wide open — the best upper bound for f^{(3)}(n; 7, 4) is still O(n^2 / (log n)^c) ONLY for linear hypergraphs, while general (7, 4) lacks even an o(n^2) proof!\ncompeting_approaches: Ruzsa–Szemerédi (1978) Szemerédi-regularity triangle-removal proof (solved k = 3); Sárközy–Selkow & Solymosi–Solymosi (2017) (10, 5) / (k+3, k) fractional-exponent bounds; Conlon–Gishboliner–Levanzov–Shapira (2023) & Shangguan–Tamo linear-hypergraph girth bounds; Gowers hypergraph regularity"
+}

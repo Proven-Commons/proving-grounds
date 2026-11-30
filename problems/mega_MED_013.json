@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_013",
+  "title": "True Scarless Adult Human Wound Healing & Full Skin Appendage Regeneration",
+  "statement": "Human fetuses heal deep skin wounds completely scarlessly during the first two trimesters—how can we switch adult human dermal fibroblasts off their Engrailed-1/YAP mechanical scarring program to regenerate normal elastic skin complete with hair follicles, sweat glands, and innervation?",
+  "field": "Dermatology, Surgery & Regenerative Biology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1979,
+  "originators": [
+    "Michael Longaker / George Cotsarelis / Valerie Horsley / Geoffrey Gurtner"
+  ],
+  "prize": {
+    "label": "DoD Armed Forces Institute of Regenerative Medicine (AFIRM) / NIH NIGMS",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-031",
+    "BIO-022",
+    "MED-008",
+    "MED-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: Wound Mechanical Tension --> Engrailed-1+ YAP/TAZ Fibroblasts (Scar) vs. YAP Inhibition ==> Scarless Appendage Regrowth\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Mechanotransduction YAP-inhibitor verteporfin regenerated hair follicles and glands in mice (Science 2021–2025); translating scarless full-thickness burn healing to humans remains in early clinical translation\nregistry_source: Regenerative Surgery & Wound Healing Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: YAP inhibition successfully shifted mouse and pig surgical wounds from fibrotic scars to regenerated skin with sweat glands and hair follicles, yet preventing wound dehiscence (mechanical weakness) while achieving uniform human third-degree burn regeneration remains open\ncompeting_approaches: Local mechanotransduction blockade via YAP inhibitor verteporfin (Longaker Science 2021–2025); porcine large-wound scarless regeneration trials; pro-regenerative bio-scaffolds & immune macrophage polarization; dermal papilla hair-follicle neogenesis"
+}

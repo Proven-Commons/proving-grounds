@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_033",
+  "title": "Scour & Hydrodynamic Foundation Failure Prediction for Bridges and Offshore Wind Monopiles",
+  "statement": "Hydraulic scour around submerged piers causes >50% of all bridge collapses worldwide and threatens massive offshore wind farms; why do existing empirical scour equations still over- or under-predict real-flood erosion holes by factors of 2-3x?",
+  "field": "Hydraulic & Geotechnical Civil Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1956,
+  "originators": [
+    "Emmett Laursen / Bruce Melville / Hydraulic Engineering Community"
+  ],
+  "prize": {
+    "label": "FHWA Bridge Scour Programs / Offshore Wind Foundation Research",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-010",
+    "ENG-027",
+    "ENG-043",
+    "ENG-050",
+    "HUB:TURBULENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Horseshoe Vortex Turbulence + Cohesive/Coarse Sediment Transport -> Equilibrium Scour Depth d_s(t)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — Fluid-Sediment Mechanics Frontier\nregistry_source: FHWA Hydraulic Engineering / ASCE / Offshore Wind Consortia\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Climate-intensified extreme river floods outpace historical 100-year hydraulic design curves, while opaque sediment-laden floodwaters obscure real-time scour progression beneath piers until abrupt collapse occurs\ncompeting_approaches: Coupled LES-sediment transport modeling; sonar and fiber-optic real-time scour depth telemetry; biomimetic hydrodynamic pier collars; self-healing rock-bag/living-reef scour protection"
+}

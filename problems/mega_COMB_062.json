@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_062",
+  "title": "Singmaster's Conjecture on Multiplicities in Pascal's Triangle",
+  "statement": "Is there a finite absolute upper bound N_0 (conjectured N_0 = 8 or 10) on the number of times N(t) that any integer t > 1 can appear as a binomial coefficient C(n, k) in Pascal's triangle?",
+  "field": "Combinatorial Number Theory & Binomial Coefficients",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "David Singmaster"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 3,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-038",
+    "COMB-047",
+    "HUB:ABC",
+    "HUB:TWIN_PRIME"
+  ],
+  "related": [],
+  "notes": "formal_expression: N(t) = |{ (n, k) : 0 < k < n, C(n, k) = t }|  ==>  sup_{t > 1} N(t) < ∞ ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No proof of finite upper bound; computational scans up to 10^{60} found NO integer appearing more than 8 times (3003 is the unique known 8-fold champion).\nregistry_source: Singmaster (1971) / Guy Unsolved Problems in Number Theory (B31)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Infinitely many integers appear 6 times (from Fibonacci products like C(F_{2i+2}F_{2i+3}-1, F_{2i}F_{2i+3})), and 3003 appears 8 times; even proving sup N(t) < ∞ (against Kane's slowly growing ~log t / (log log t)³ bound) remains wide open after 55 years!\ncompeting_approaches: Abbott-Erdős-Hanson (1974) upper bound O(log t / log log t); Kane (2007) sharpening to O((log t)(log log log t) / (log log t)³); Matomäki-Radziwiłł-Tao-Teräväinen-Ziegler (2022) almost-all-t boundedness; Lind / Singmaster infinite family of 6-fold multiplicities via Fibonacci numbers"
+}

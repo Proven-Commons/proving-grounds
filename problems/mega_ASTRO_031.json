@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_031",
+  "title": "Tightness of the Radial Acceleration Relation (RAR) & Baryonic Tully–Fisher Law",
+  "statement": "Why does the observed centripetal acceleration g_obs across spiral, dwarf, and elliptical galaxies follow a single ultra-tight algebraic function of purely the visible baryonic acceleration g_bar alone (with characteristic scale a_0 ≈ 1.2×10^-10 m/s^2 ≈ c H_0 / 6)?",
+  "field": "Galactic Dynamics & Gravity Tests",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1983,
+  "originators": [
+    "Mordehai Milgrom / Stacy McGaugh, Federico Lelli & James Schombert (SPARC)"
+  ],
+  "prize": {
+    "label": "ESA Gaia / Euclid / Rubin LSST",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-001",
+    "ASTRO-017",
+    "GR-051",
+    "GR-059"
+  ],
+  "related": [],
+  "notes": "formal_expression: g_{obs} = g_{bar} / [1 - exp(-√(g_{bar}/a_0))],   a_0 ≈ 1.2 × 10^{-10} m s^{-2}  (scatter ≈ 0.11 dex)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI closure; explaining the remarkably small <0.11 dex scatter across 5 orders of magnitude in galaxy mass stays debated\nregistry_source: SPARC Galaxy Rotation Database / Dark Matter vs. MOND Literature\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Weak-lensing extensions traced the RAR out to ~1 Mpc around isolated galaxies, while Gaia DR3 wide-binary tests at <a_0 yielded conflicting claims (Chae vs. Banik/Pittordis) mostly converging toward Newtonian gravity at ~10 kAU, deepening the dark-matter vs. MOND riddle\ncompeting_approaches: Cosmological hydrodynamical ΛCDM galaxy simulations with tight stellar-to-halo mass feedback; MOND / Relativistic AeST modified gravity; superfluid dark matter (Khoury); Gaia wide-binary tests at a < a_0 (hotly contested in 2023–2026)"
+}

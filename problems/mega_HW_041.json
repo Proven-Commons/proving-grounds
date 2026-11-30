@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_041",
+  "title": "Sub-Diffraction Nanoscale Optical Microscopy & Non-Destructive 3D Semiconductor Metrology at Angstrom Pitch",
+  "statement": "As buried 3D GAA nanosheets, backside power vias, and hybrid-bonded chiplets hide sub-nanometer defects beneath opaque metal layers, how can inline fab metrology image 3D internal chip structures non-destructively at angstrom precision and >100 wafers/hour?",
+  "field": "Nanometrology & Optical Imaging Hardware",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2016,
+  "originators": [
+    "Semiconductor Metrology (KLA / ASML / IMEC) & Coherent X-Ray Imaging Communities"
+  ],
+  "prize": {
+    "label": "IEEE IRDS Metrology Grand Challenges",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-015",
+    "HW-036",
+    "HW-035",
+    "HW-042"
+  ],
+  "related": [],
+  "notes": "formal_expression: Non-Destructive Buried 3D Resolution < 0.5 nm  at  Inline Fab Throughput > 100 Wafers/hr (Zero Damage)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Critical sub-2nm fab yield bottleneck; measuring buried 3D GAA nanosheets & sub-nm overlay defects inline at 100 wafers/hour breaks classical optical diffraction limits\nregistry_source: IEEE IRDS Metrology Roadmap\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Destructive TEM cross-sectioning remains the gold standard for angstrom buried metrology—too slow and destroys $20,000 wafers—while inline optical/e-beam tools struggle to penetrate dense buried copper/ruthenium stacks with sub-nanometer 3D precision\ncompeting_approaches: Compact tabletop EUV/soft-X-ray scatterometry & ptychography; multi-beam massive-parallel e-beam inspection; AI-inverted Mueller-matrix optical critical-dimension (OCD) tomography; scanning nitrogen-vacancy (NV) diamond magnetometry"
+}

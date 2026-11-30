@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_018",
+  "title": "Hilbert's Tenth Problem over the Rational Numbers ℚ",
+  "statement": "Does there exist an algorithm that decides whether an arbitrary multivariate polynomial equation with integer coefficients has a solution in the field of rational numbers ℚ?",
+  "field": "Computability & Diophantine Geometry",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1900,
+  "originators": [
+    "David Hilbert / Julia Robinson / Yuri Matiyasevich / Bjorn Poonen"
+  ],
+  "prize": {
+    "label": "Hilbert's 10th Problem Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-017",
+    "LOG-044",
+    "HUB:BSD",
+    "HUB:ABC"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ algorithm deciding  ∃x_1,…,x_n ∈ ℚ: P(x_1,…,x_n) = 0 ?   (Negative for ℤ [1970] and all 𝒪_K [2024–2025]!)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active arithmetic-geometry frontier (Koymans–Pagano & Alpöge–Bhargava–Ho–Shnidman 2024–2025 proved H10 over all rings of integers of number fields!)\nregistry_source: Hilbert's 23 Problems (#10 Extension)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: In a landmark 2024–2025 breakthrough, Koymans–Pagano and Alpöge–Bhargava–Ho–Shnidman unconditionally proved Hilbert's Tenth Problem is undecidable over the ring of integers 𝒪_K of EVERY number field K—leaving the field ℚ itself as the supreme remaining prize!\ncompeting_approaches: Mazur's conjecture on topology of rational points (implies ℤ is NOT Diophantine in ℚ!); Poonen's ∀∃-definability of ℤ in ℚ; elliptic curve rank-stability & Sha finiteness (BSD)"
+}

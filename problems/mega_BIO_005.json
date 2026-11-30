@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_005",
+  "title": "Complete Predictive Whole-Cell Simulation & Rational Minimal-Cell Design",
+  "statement": "Can we construct a mechanistically faithful, multi-scale digital twin of a complete living eukaryotic human cell that quantitatively predicts arbitrary genetic, metabolic, spatial, and drug perturbations?",
+  "field": "Systems & Synthetic Biology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "Markus Covert / Craig Venter (JCVI-syn3A) / AI Virtual Cell Initiatives"
+  ],
+  "prize": {
+    "label": "Chan Zuckerberg Virtual Cell Initiative / Arc Institute",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-003",
+    "BIO-004",
+    "BIO-037",
+    "MED-002",
+    "HUB:WHOLE_BRAIN_EMU"
+  ],
+  "related": [],
+  "notes": "formal_expression: Genome + Proteome + Metabolome + 3D Organelles --> Exact Stochastic Cell Trajectory X(t)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — AI Virtual Cell benchmarks launched 2024–2026; out-of-distribution multi-perturbation human cell prediction still fails mechanistic tests\nregistry_source: Chan Zuckerberg Virtual Cell / Arc Institute Virtual Cell Challenge\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Even the 493-gene minimal bacterium JCVI-syn3A retains ~90 essential genes of unknown function; AI virtual cells improved single-gene perturbation forecasts in 2025–2026 but struggle on combinatorial drug-gene generalization\ncompeting_approaches: Spatial stochastic physics simulators (Luthey-Schulten JCVI-syn3A); Foundation AI Virtual Cells trained on billion-cell Perturb-seq & cryo-ET atlases; hybrid mechanistic-neural differential models"
+}

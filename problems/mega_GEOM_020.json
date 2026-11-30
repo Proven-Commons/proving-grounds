@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_020",
+  "title": "Yau–Tian–Donaldson Conjecture for General Polarized Kähler Manifolds (cscK Metrics)",
+  "statement": "Does an arbitrary smooth polarized complex projective manifold (X, L) admit a constant scalar curvature Kähler (cscK) metric in c_1(L) if and only if (X, L) is uniformly K-polystable?",
+  "field": "Kähler & Complex Differential Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1993,
+  "originators": [
+    "Shing-Tung Yau, Gang Tian & Simon Donaldson"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Breakthrough Prize Lineage)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-013",
+    "GEOM-015",
+    "GEOM-007",
+    "ANL-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ ω ∈ c_1(L) with S(ω) = const  <==>  (X, L) is uniformly K-polystable?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; variational pluripotential methods remain active analytical frontier.\nregistry_source: Yau (1993) / Donaldson (2002) K-Stability Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Fano Kähler-Einstein case solved (Chen-Donaldson-Sun 2015); Chen-Cheng (2021) proved cscK exists iff Mabuchi functional is proper; bridging analytic properness to algebraic K-stability for general (X, L) remains open.\ncompeting_approaches: Chen-Cheng (2021) a priori estimates for cscK PDE; Chi Li & Boucksom-Jonsson non-Archimedean pluripotential theory; Mabuchi K-energy coercivity; geodesic rays in space of Kähler potentials"
+}

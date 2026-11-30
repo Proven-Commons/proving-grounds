@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_015",
+  "title": "Fractional Chern Insulators & Zero-Field Non-Abelian Fractional Quantum Anomalous Hall States",
+  "statement": "Can zero-magnetic-field fractional quantum anomalous Hall states in twisted MoTe2 and pentalayer graphene host robust non-Abelian Moore–Read / Read–Rezayi anyons at elevated temperatures and reveal how electron crystals melt into fractional topological liquids?",
+  "field": "Topological Condensed Matter",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2011,
+  "originators": [
+    "Titus Neupert, N. Regnault, B. A. Bernevig, Xiaodong Xu & Long Ju (2023–2024)"
+  ],
+  "prize": {
+    "label": "Topological Matter Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-011",
+    "CM-013",
+    "CM-014",
+    "CM-021",
+    "CM-048"
+  ],
+  "related": [],
+  "notes": "formal_expression: R_{xy} = (h / e^2) (1 / ν)  at B = 0  (ν = 2/3, 3/5, 1/2?);  ideal band: Tr g(k) = |Ω(k)|\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; exact diagonalization & DMRG screen moiré ideal-Chern-band quantum geometry\nregistry_source: Nature / Physics Today Breakthroughs (2023–2026 Fractional Chern Insulators)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Abelian zero-field FQAH plateaus (ν = 2/3, 3/5, 4/7) were verified in twisted MoTe2 and rhombohedral pentalayer graphene (2023–2025), and signatures of fractional quantum spin Hall states emerged, while definitive zero-field non-Abelian states remain open\ncompeting_approaches: Twisted MoTe2 homobilayers; rhombohedral pentalayer graphene/hBN moiré superlattices; vortexability & ideal-Kähler band geometry engineering; shot-noise fractional-charge & thermal Hall measurements"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_016",
+  "title": "Generic Mean Curvature Flow Regularity and Multiplicity-One Conjecture (n ≥ 3)",
+  "statement": "For mean curvature flow of closed hypersurfaces M^n ⊂ ℝ^{n+1} in dimensions n ≥ 3, do all tangent flows at the first singular time have multiplicity one, and does a generic initial hypersurface encounter only spherical and cylindrical singularities?",
+  "field": "Geometric Analysis & Parabolic PDEs",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Tom Ilmanen / Tobias Colding & William Minicozzi"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-015",
+    "GEOM-021",
+    "GEOM-025",
+    "ANL-011"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂_t X = H ν  for M^n ⊂ ℝ^{n+1} (n ≥ 3)  ==>  generic singularities are S^k × ℝ^{n-k} (mult 1)?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; Bamler-Kleiner (2023) solved 2D surfaces in ℝ³ while higher-dimensional hypersurfaces stay open.\nregistry_source: Ilmanen Singularity Conjectures / Colding-Minicozzi Generic MCF Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Historic 2023-2024 breakthroughs (Bamler-Kleiner; Chodosh-Choi-Mantoulidis-Schulze) proved Multiplicity-One and generic cylindrical/spherical singularities for surfaces in ℝ³ (n=2)! General hypersurfaces in ℝ⁴ (n=3) and higher dimensions remain open.\ncompeting_approaches: Bamler-Kleiner (2023) proof of Ilmanen's Multiplicity-One Conjecture for surfaces in ℝ³; Chodosh-Choi-Mantoulidis-Schulze (2024) generic MCF in ℝ³ & low-entropy in ℝ⁴; Colding-Minicozzi entropy-stability"
+}

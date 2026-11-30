@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_057",
+  "title": "The Problem of Evil, Divine Hiddenness & Skeptical Theism in Philosophy of Religion",
+  "statement": "How can the existence of an omnipotent, omniscient, wholly benevolent deity be reconciled with vast seemingly gratuitous natural suffering (predation, pediatric disease, disasters) and non-resistant non-belief across human history?",
+  "field": "Philosophy of Religion & Metaphysics",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": -300,
+  "originators": [
+    "Epicurus / Gottfried Leibniz / J. L. Mackie / Alvin Plantinga / William Rowe / J. L. Schellenberg"
+  ],
+  "prize": {
+    "label": "Two-Millennia Core Philosophy of Religion Problem",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 1,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-003",
+    "PHIL-006",
+    "PHIL-058",
+    "HUM-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: Omnipotent ∧ Omniscient ∧ Omnibenevolent  vs.  Gratuitous Natural Evil & Non-Resistant Non-Belief\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Philosophy of Religion)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Most philosophers consider Mackie's purely deductive logical problem answered by Plantinga's free-will defense, shifting the core battleground to Rowe's probabilistic evidential problem of horrific evolutionary/animal suffering and skeptical theism's threat of moral paralysis\ncompeting_approaches: Free-Will Defense (Plantinga); Soul-Making Theodicy (John Hick); Skeptical Theism (Bergmann, Wykstra: human cognitive limits block 'no-see-um' inferences); Evidential Argument from Evil (Rowe, Draper); Process & Open Theism"
+}

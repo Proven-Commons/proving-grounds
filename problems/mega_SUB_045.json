@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_045",
+  "title": "Topological Phononic Insulators & Non-Reciprocal Room-Temperature Thermal Diodes",
+  "statement": "Can we engineer scalable, solid-state topological phononic metamaterials and non-reciprocal thermal diodes achieving >100:1 heat-flux rectification at room temperature to route waste heat as controllably as silicon transistors route electrons?",
+  "field": "Phononics, Acoustics & Thermal Metamaterials",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2002,
+  "originators": [
+    "Baowen Li / Chiara Daraio / Andrea Alù"
+  ],
+  "prize": {
+    "label": "DARPA / DOE Materials",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:POST_MOORE",
+    "HUB:LANDAUER",
+    "HUB:SUPERCONDUCTIVITY",
+    "HUB:GLASS_TRANSITION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Thermal Rectification Ratio R = |J_+ / J_-| > 100  (Breaking Onsager Reciprocity via Nonlinearity/Time-Modulation)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; active metamaterial engineering frontier bridging acoustics, heat & chip cooling.\nregistry_source: Phononics & Thermal Management Grand Challenges\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Acoustic non-reciprocity exceeded 40 dB in macroscopic metamaterials, yet room-temperature solid-state thermal diodes rarely surpass 2–5× rectification due to broadband incoherent phonon scattering.\ncompeting_approaches: Anharmonic lattice interfaces, phase-change VO₂ thermal switches, spatiotemporal-modulated phononic crystals, Moiré twist-angle thermal engineering"
+}

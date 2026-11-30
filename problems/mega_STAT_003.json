@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_003",
+  "title": "Self-Avoiding Walk (SAW) Scaling Limit in 2D and Exact Exponent in 3D",
+  "statement": "Does the 2D self-avoiding walk on regular planar lattices rigorously converge in the scaling limit to Schramm–Loewner Evolution SLE_{8/3}, and what is the exact Flory scaling exponent ν ≈ 0.587597 in 3D?",
+  "field": "Random Walks & Conformal Probability",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1949,
+  "originators": [
+    "Paul Flory / Gordon Slade / Gregory Lawler, Oded Schramm & Wendelin Werner"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-001",
+    "STAT-007",
+    "STAT-008",
+    "STAT-010",
+    "HUB:PROTEIN_DYNAMICS"
+  ],
+  "related": [],
+  "notes": "formal_expression: 𝔼[|ω(n)|²] ~ n^{2ν};   2D: ω_n ──▶ SLE_{8/3} ?   3D: ν =? 0.58759700(40)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — classic open scaling-limit problem in probability\nregistry_source: Madras–Slade / Conformal Probability Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Completely solved for d ≥ 5 (Brownian motion) and logarithmic corrections proved for weakly SAW in d = 4; the 2D honeycomb connective constant is proved, yet full 2D conformal invariance to SLE_{8/3} and 3D rigorous scaling remain open\ncompeting_approaches: Parafermionic observables (Duminil-Copin & Smirnov proved honeycomb connective constant √(2+√2)); lace expansion (Hara–Slade solved d ≥ 5, Bauerschmidt–Brydges–Slade solved 4D weakly SAW); conformal bootstrap in 3D"
+}

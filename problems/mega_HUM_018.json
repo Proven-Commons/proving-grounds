@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_018",
+  "title": "Decipherment of Easter Island's Rongorongo Glyphs & Pre-Contact Polynesian Script Origins",
+  "statement": "Was Rapa Nui's reverse-boustrophedon Rongorongo script (just 27 surviving wooden tablets, ~14,000 glyphs) an independent pre-contact invention of writing in Polynesia, and do its elaborate bird/anthropomorphic ligatures encode full Rapa Nui phonetics or mnemonic chant prompts?",
+  "field": "Pacific Epigraphy & Ethnohistory",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1864,
+  "originators": [
+    "Eugène Eyraud / Thomas Barthel / Konstantin Pozdniakov / Silvia Ferrara (2024)"
+  ],
+  "prize": {
+    "label": "ERC INSCRIBE / Pacific Epigraphy Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-016",
+    "HUM-022",
+    "HUM-028",
+    "HUM-031"
+  ],
+  "related": [],
+  "notes": "formal_expression: 27 Surviving Tablets + 1493–1509 CE Radiocarbon Wood Date  ==>  Independent Invention Proof? & Phonetic vs. Mnemonic Decoding\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Radiocarbon Pre-Contact Proof (2024) + ML Glyph Clustering Active — Unread\nregistry_source: Scientific Reports (Ferrara et al. 2024) / Wikipedia Undeciphered Scripts\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Ferrara et al.'s 2024 radiocarbon proof of a pre-contact 15th-century wooden tablet (made of non-local Podocarpus driftwood!) dramatically bolstered independent invention—yet aside from Mamari's lunar calendar, continuous linguistic reading remains undeciphered\ncompeting_approaches: 2024 AMS Radiocarbon Dating of Tablet Wood (Ferrara et al.: one tablet dates to ~1493–1509 CE, 200+ years pre-European!); Pozdniakov Statistical Syllable-Frequency Matching to Old Rapa Nui; Lunar Calendar Parallel Analysis (Mamari Tablet)"
+}

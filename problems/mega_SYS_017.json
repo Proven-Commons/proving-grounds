@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_017",
+  "title": "Active Aeroelastic Flutter Suppression & Real-Time Nonlinear Turbulent Flow Feedback Control",
+  "statement": "Can distributed micro-actuators (plasma jets, morphing trailing edges, synthetic jets) driven by real-time closed-loop reduced-order controllers actively suppress turbulent drag, stall, and explosive aeroelastic flutter on ultra-high-aspect-ratio flexible aircraft wings at Re > 10^7?",
+  "field": "Aerospace & Fluid Feedback Control",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1935,
+  "originators": [
+    "Theodorsen / John Lumley / Steven Brunton / Bernd Noack"
+  ],
+  "prize": {
+    "label": "NASA Sustainable Flight Demonstrator / DARPA CRANE",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-001",
+    "SYS-032",
+    "AI-034",
+    "HUB:TURBULENCE",
+    "HUB:FATIGUE_STRUCT"
+  ],
+  "related": [],
+  "notes": "formal_expression: Closed-Loop Fluid-Structure PDE Control at Re > 10^7:  Drag Reduction > 15% ∧ Certified Flutter Margin Extension\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active fluid-control frontier; suppressing skin-friction drag and aeroelastic wing flutter at high Reynolds numbers (Re > 10^7) could cut global aviation fuel burn 15–25%\nregistry_source: NASA / AIAA Active Flow Control & Aeroelasticity Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Active flow control cuts drag >20% in low-Reynolds wind tunnels and simulations, yet at full commercial aircraft Reynolds numbers (Re ~ 10^7–10^8) tiny boundary-layer Kolmogorov scales demand actuator bandwidth, icing durability, and FAA certification guarantees still out of reach\ncompeting_approaches: Deep RL & sparse Koopman/SINDy reduced-order flow controllers; dielectric barrier discharge (DBD) plasma & synthetic-jet micro-actuators; real-time fiber-Bragg wing-strain observers; compliant morphing wing structures"
+}

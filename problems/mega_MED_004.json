@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_004",
+  "title": "Full Vascularized 3D Organ Bioprinting & On-Demand Human Organ Manufacturing",
+  "statement": "How can we manufacture full-scale, autologous immune-compatible solid human organs (heart, kidney, liver, lung) incorporating hierarchical millimeter-artery to 5-micron capillary networks, ~10^10 mature specialized cells, and lifelong biomechanical durability?",
+  "field": "Tissue Engineering & Biofabrication",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1993,
+  "originators": [
+    "Robert Langer & Joseph Vacanti / Anthony Atala / Jennifer Lewis / Jordan Miller"
+  ],
+  "prize": {
+    "label": "ARPA-H PRINT ($100M+) / NASA Vascular Tissue Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-022",
+    "MED-006",
+    "MED-005",
+    "MED-009",
+    "MED-057"
+  ],
+  "related": [],
+  "notes": "formal_expression: O_2 Diffusion Ceiling ≈ 200 μm ==> Hierarchical Artery-to-Capillary Perfusion + 10^{10} Mature Parenchymal Cells\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — AI fluidics designs hierarchical microvascular trees; bioprinting mature adult-scale solid organs (heart, kidney, liver) with full capillary perfusion & neural innervation remains unsolved\nregistry_source: ARPA-H PRINT Program / Tissue Engineering Grand Challenges\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: ARPA-H PRINT funded on-demand bioprinted human kidney/liver manufacturing pipelines and embedded bioprinting produced centimeter-scale beating cardiac tissues, yet scaling to adult transplantable organs with functional nephrons/bile ducts and micro-capillary patency remains unsolved\ncompeting_approaches: SWIFT / embedded sacrificial-ink vascular bioprinting (Lewis); volumetric tomographic light-sheet bioprinting; decellularized native-ECM organ recellularization; self-organizing vascularized organoid assembly"
+}

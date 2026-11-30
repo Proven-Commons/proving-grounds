@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_045",
+  "title": "Auslander-Reiten Conjecture",
+  "statement": "Over a commutative Noetherian local ring (or Artin algebra) R, if a finitely generated module M satisfies Ext_R^i(M, M ⊕ R) = 0 for all i >= 1, must M be projective?",
+  "field": "Commutative & Homological Algebra",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "Maurice Auslander & Idun Reiten"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-044",
+    "ALG-046",
+    "ALG-049",
+    "ALG-052"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ext_R^i(M, M ⊕ R) = 0 (∀i ≥ 1)  ==>  M is projective (free over local R)\nstatus_2026: AI Proof Claim (Fall/Nov 2026) — Under Verification\nai_verification_nov2026: Sept/Oct 2026: OpenAI released a Lean 4 counterexample for noncommutative finite-dimensional algebras (under community audit); commutative Noetherian local ring case remains completely open\nregistry_source: Auslander-Reiten Conjecture (1975); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Sept/Oct 2026: An OpenAI internal model released a preprint and Lean 4 formalization claiming an explicit finite-dimensional noncommutative Artin algebra counterexample (simultaneously targeting Tachikawa's 2nd conjecture), currently under human peer verification; meanwhile, the COMMUTATIVE Noetherian local ring Auslander-Reiten conjecture remains open\ncompeting_approaches: Gorenstein-projective & totally reflexive module constructions; Koszul homology & Huneke-Leuschke commutative local reductions; Sept/Oct 2026 OpenAI Lean 4 counterexample for finite-dimensional algebras"
+}

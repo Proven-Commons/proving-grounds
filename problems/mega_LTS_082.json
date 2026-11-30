@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_082",
+  "title": "Bugeaud Problem 10.1: Transcendental Bases Whose Powers Converge Modulo 1 (Pisot–Vijayaraghavan)",
+  "statement": "Do there exist a transcendental real number alpha > 1 and a positive real xi > 0 such that the distance ||xi * alpha^n|| to the nearest integer converges to 0 as n -> infinity?",
+  "field": "Distribution Modulo 1 & Pisot Numbers",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1941,
+  "originators": [
+    "Charles Pisot / Yann Bugeaud (Problem 10.1)"
+  ],
+  "prize": {
+    "label": "Bugeaud (2012) Problem 10.1 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RIEMANN",
+    "HUB:ABC",
+    "HUB:KAKEYA"
+  ],
+  "related": [],
+  "notes": "formal_expression: Exists transcendental alpha > 1, xi > 0 :  lim_{n->inf} ||xi * alpha^n|| = 0 ?\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Books (Bugeaud01.problem_10_1)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Pisot proved L^2 convergence forces alpha to be a Pisot algebraic integer; whether mere pointwise convergence ||xi alpha^n|| -> 0 can ever occur for transcendental alpha is completely open.\ncompeting_approaches: Pisot's theorem (sum ||xi alpha^n||^2 < inf forces alpha algebraic Pisot!), Cantor-Salem closed sets, Diophantine transcendence measures"
+}

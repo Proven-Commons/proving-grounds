@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_032",
+  "title": "Non-Archimedean / p-adic AdS/CFT Holography Continuum Limit & Adelic Unification",
+  "statement": "Can Archimedean (real) spacetime and Lorentzian AdS/CFT emerge rigorously from an adelic product over all prime p-adic Bruhat–Tits tree geometries (Π_p |x|_p · |x|_∞ = 1), unifying number theory, ultrametric geometry, and quantum gravity?",
+  "field": "p-adic Quantum Gravity & Non-Archimedean Holography",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Igor Volovich / Steven Gubser / Matilde Marcolli"
+  ],
+  "prize": {
+    "label": "Academic Prestige / Simons Math-Phys",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:HOLOGRAPHY",
+    "HUB:QUANTUM_GRAVITY",
+    "HUB:LANGLANDS",
+    "HUB:RIEMANN"
+  ],
+  "related": [],
+  "notes": "formal_expression: Adelic Product Law: |x|_∞ · ∏_{p prime} |x|_p = 1   |  p-adic Bruhat–Tits Bulk <-> Q_p Boundary CFT\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; active mathematical-physics frontier linking Bruhat–Tits trees, Tate curves & real holography.\nregistry_source: Mathematical Physics / Non-Archimedean Holography Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Discrete p-adic AdS/CFT reproduces holographic correlators, RT-like cut bounds, and finite-p curvature identities, yet a rigorous dynamical reconstruction of continuous Lorentzian Einstein gravity from the adelic product remains open.\ncompeting_approaches: Bruhat–Tits tree discrete Laplacians, p-adic BTZ / Tate-curve black holes, Ollivier–Ricci graph curvature, adelic string amplitudes, tensor-network MERA analogies"
+}

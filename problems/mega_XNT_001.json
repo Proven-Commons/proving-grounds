@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_001",
+  "title": "Erdős Problem #10 (All Integers as a Prime Plus a Bounded Number of Powers of Two)",
+  "statement": "Does there exist a fixed finite constant k such that EVERY sufficiently large integer (or every integer > 1) can be written as a prime plus at most k powers of two?",
+  "field": "Additive Number Theory & Primes",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "Paul Erdős"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Erdős DB #10)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-002",
+    "XNT-003",
+    "XNT-006",
+    "HUB:GOLDBACH"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃k ∈ ℤ+ ∀n ≥ N_0:  n = p + 2^{a_1} + ... + 2^{a_r}  (p ∈ ℙ, r ≤ k)\nstatus_2026: Completely Open\nai_verification_nov2026: Formally tracked on erdosproblems.com (#10) and Lean 4 Formal Conjectures; no AI proof or counterexample as of Nov 2026\nregistry_source: Erdős Problems Database (#10) / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Gallagher (1975) proved the density of integers representable with k powers of two approaches 1 as k → ∞, while Crocker proved k = 2 fails infinitely often; whether ANY finite k eliminates all exceptions remains completely open\ncompeting_approaches: Romanoff positive-density sieve; Gallagher (1975) density approaching 1 as k → ∞; Bogdanov–Granville–Soundararajan covering-system obstructions; circle method"
+}

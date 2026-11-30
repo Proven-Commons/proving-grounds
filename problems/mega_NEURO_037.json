@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_037",
+  "title": "Neural Implementation of Executive Control, Task Switching & Cognitive Effort Cost",
+  "statement": "Why does sustained deep cognitive focus feel aversive and produce measurable mental fatigue—despite total brain glucose/ATP consumption changing by <1–5%—and how does dorsal anterior cingulate cortex dynamically allocate control?",
+  "field": "Cognitive Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1990,
+  "originators": [
+    "Jonathan Cohen / Earl Miller / Amitai Shenhav / Matthew Botvinick"
+  ],
+  "prize": {
+    "label": "NIH Cognitive Control / Human Factors Research",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-007",
+    "NEURO-027",
+    "NEURO-031",
+    "NEURO-038",
+    "HUB:ERGONOMICS"
+  ],
+  "related": [],
+  "notes": "formal_expression: EVC(u) = Expected Reward(u) − Cognitive Effort Cost(u)  :  Metabolic Glutamate Accumulation vs. Opportunity Cost?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Expected Value of Control models predict dorsal ACC activity; the physical metabolic or opportunity-cost origin of subjective mental fatigue remains unsolved\nregistry_source: Cognitive Control & Mental Fatigue Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: MR spectroscopy linked hours of intense cognitive work to glutamate buildup in lateral prefrontal cortex driving impulsive choice shifts, yet distinguishing metabolic waste toxicity from rational neural opportunity-cost allocation remains open\ncompeting_approaches: Expected Value of Control (Shenhav/Botvinick/Cohen); lateral PFC extracellular glutamate accumulation & clearance fatigue hypothesis (Wiehler/Pessiglione 2022–2025); multitasking shared-representation interference cost (Musslick/Cohen)"
+}

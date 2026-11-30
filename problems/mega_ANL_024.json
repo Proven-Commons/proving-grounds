@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_024",
+  "title": "Fourier Restriction Conjecture (n ≥ 3)",
+  "statement": "For the unit sphere S^{n-1} ⊂ ℝ^n (or paraboloid, n ≥ 3), does the Fourier extension operator Ef(x) = ∫_{S^{n-1}} f(ω) e^{ix·ω} dσ(ω) map L^p(S^{n-1}) boundedly into L^q(ℝ^n) for the full sharp range q > 2n/(n-1) and q ≥ (n+1)p'/(n-1)?",
+  "field": "Harmonic Analysis",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "Elias M. Stein"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-003",
+    "ANL-025",
+    "ANL-026",
+    "ANL-009"
+  ],
+  "related": [],
+  "notes": "formal_expression: ‖Ef‖_{L^q(ℝ^n)} ≤ C ‖f‖_{L^p(S^{n-1})}  ∀ q > 2n/(n-1), q ≥ ((n+1)/(n-1))p'  (n ≥ 3)?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; Hong Wang & Shukun Wu (2024-2025) coupled polynomial partitioning and 3D Kakeya advances to set dramatic new 3D restriction records.\nregistry_source: Stein Harmonic Analysis Program / Tao Restriction Conjecture Survey\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Solved in n=2 (Fefferman-Stein/Zygmund 1974); in n=3, Wang & Wu pushed the L^p → L^p threshold well past Guth's 3.25 toward the conjectured 3 (reaching ~3.05+ in 2024-2025); full sharp range for all n ≥ 3 remains open.\ncompeting_approaches: Bourgain-Guth multilinear reduction; Guth polynomial partitioning; Bourgain-Demeter l² decoupling; Wang-Wu (2024-2025) refined wave-packet induction & Wang-Zahl 3D Kakeya integration"
+}

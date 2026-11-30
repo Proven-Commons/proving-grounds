@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_010",
+  "title": "Yau's Conjecture on Minimal Submanifolds in Dimensions n ≥ 8 and Higher Codimension",
+  "statement": "Does every closed Riemannian manifold of dimension n ≥ 8 contain infinitely many distinct minimal hypersurfaces with controlled singularities, and does every closed manifold contain infinitely many minimal submanifolds of arbitrary codimension k ≥ 2?",
+  "field": "Geometric Measure Theory & Minimal Surfaces",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Shing-Tung Yau (post-Song 2018 & Marques–Neves)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Yau Problem #88)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XGEOM-008",
+    "XGEOM-009",
+    "XANL-027"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ closed (M^n, g), n ≥ 8 (or codim k ≥ 2):  |{minimal submanifolds Σ^{n-k} ⊂ M}| = ∞ ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; codimension-1 smooth case 3 ≤ n ≤ 7 solved by Marques–Neves & Song (2018), leaving singular n ≥ 8 and higher codimension open\nregistry_source: Yau Problem List (#88) / Marques–Neves–Song Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Marques–Neves, Irie–Marques–Neves, and Antoine Song (2018–2023) completely solved codimension 1 for 3 ≤ n ≤ 7; in dim n ≥ 8 (where Simons-cone singularities appear) and codimension k ≥ 2 (branch-point regularity), smooth infinitude remains open\ncompeting_approaches: Almgren–Pitts min-max theory & Weyl law for volume spectrum (Liokumovich–Marques–Neves); Chodosh–Mantoulidis Allen–Cahn phase-transition PDEs; Wang–Zhou generic regularity in dim 8"
+}

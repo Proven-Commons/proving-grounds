@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_002",
+  "title": "Optimal Collective Social Choice & Post-Arrow Democratic Mechanism Design",
+  "statement": "Given Arrow's and Gibbard-Satterthwaite's impossibility theorems (no ordinal voting rule is simultaneously non-dictatorial, strategy-proof, and Condorcet-consistent), what institutional mechanism best aggregates polarized citizen preferences and public-goods funding at national scale?",
+  "field": "Social Choice Theory & Political Economy",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1951,
+  "originators": [
+    "Kenneth Arrow / Allan Gibbard & Mark Satterthwaite / Marquis de Condorcet (1785)"
+  ],
+  "prize": {
+    "label": "Plurality / Computational Social Choice Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-041",
+    "PHIL-043",
+    "PHIL-053",
+    "ECON-038",
+    "ECON-045"
+  ],
+  "related": [],
+  "notes": "formal_expression: Arrow & Gibbard-Satterthwaite Impossibility  ==>  Optimal Cardinal / Quadratic / Deliberative Mechanism?\nstatus_2026: Completely Open\nai_verification_nov2026: AI-Mediated Deliberation Pilots (Habermas Machine) — Impossibility Unbroken\nregistry_source: Handbook of Computational Social Choice / Econometrica / Plurality\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: AI-mediated deliberation ('Habermas Machine', Science 2024) and quadratic-funding pilots demonstrated strong cross-partisan consensus gains, yet Sybil collusion, wealth distortion, and strategic polarization remain unsolved at sovereign election scale\ncompeting_approaches: Quadratic Voting & Quadratic Funding (Weyl, Posner, Buterin); Sortition Citizens' Assemblies + AI bridging consensus (Polis, Habermas Machine); Approval / STAR cardinal voting; Liquid Democracy; Participatory Budgeting"
+}

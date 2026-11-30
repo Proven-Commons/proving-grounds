@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_030",
+  "title": "Missing Baryon Distribution, Circumgalactic Medium (CGM) Feedback & Galaxy Quenching",
+  "statement": "How exactly do multiphase galactic winds, cosmic-ray pressure, and supermassive black-hole feedback circulate diffuse warm-hot baryons (~10^5–10^7 K) through the circumgalactic medium and permanently shut down ('quench') star formation in massive galaxies?",
+  "field": "Galaxy Evolution & Intergalactic Medium",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Masataka Fukugita, Craig Hogan & P. J. E. Peebles / CHIME-FRB & eROSITA Teams"
+  ],
+  "prize": {
+    "label": "DSA-2000 / XRISM / NewAthena / Simons Observatory",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-006",
+    "ASTRO-035",
+    "ASTRO-037",
+    "ASTRO-048"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ω_b = 0.049:  ~10% in stars/cold gas,  ~80–90% in diffuse WHIM & CGM (mapped via FRB DM = ∫ n_e dl)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; FRB dispersion measures confirmed baryons live in WHIM/CGM, yet multiphase galactic feedback physics remains unsolved\nregistry_source: Astro2020 Galaxy Ecosystems / CHIME & DSA-2000 FRB Baryon Census\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Localized FRBs (Macquart relation) accounted for the global missing baryon census in diffuse cosmic gas, yet sub-grid feedback recipes still diverge widely on how hot/cold gas exchanges momentum and quenches massive galaxies across z = 0–5\ncompeting_approaches: Localized Fast Radio Burst Macquart-relation tomography (ASKAP, CHIME, DSA-2000); kinematic & thermal Sunyaev–Zel'dovich stacking (ACT, Simons Observatory); XRISM/NewAthena high-resolution X-ray absorption spectroscopy; sub-grid cosmological simulations (FIRE, IllustrisTNG, CAMELS)"
+}

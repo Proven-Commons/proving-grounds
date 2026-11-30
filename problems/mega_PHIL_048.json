@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_048",
+  "title": "The Demandingness Objection in Ethics: Impartiality vs. Special Associative Obligations",
+  "statement": "If saving a distant stranger's life is morally as urgent as saving a drowning child right in front of you, does impartial morality demand sacrificing nearly all personal projects, art, and family privilege until reaching marginal parity with the poorest—or are agent-centered prerogatives genuinely justified?",
+  "field": "Normative Ethics",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1972,
+  "originators": [
+    "Peter Singer ('Famine, Affluence, and Morality') / Bernard Williams / Samuel Scheffler"
+  ],
+  "prize": {
+    "label": "Core Normative Ethics Debate",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 3,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-004",
+    "PHIL-041",
+    "PHIL-054",
+    "ECON-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: Impartial Maximization (Equal Moral Weight ∀i)  vs.  Agent-Relative Prerogatives & Integrity (Williams/Scheffler)\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Normative Ethics)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Global poverty philanthropy, climate sacrifice, and AI safety resource allocation continue to expose the unresolved fault line between radical impartiality and sustainable human moral psychology\ncompeting_approaches: Demanding Effective Altruism / Maximizing Utilitarianism (Singer, Unger); Agent-Centered Prerogatives (Scheffler); Satisficing & Rule Consequentialism (Hooker); Partiality & Relational Virtue Ethics (Williams, Wolf)"
+}

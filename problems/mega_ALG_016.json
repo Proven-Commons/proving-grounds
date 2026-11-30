@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_016",
+  "title": "Brauer's k(B)-Conjecture",
+  "statement": "Is the total number k(B) of ordinary irreducible characters in any p-block B of a finite group G bounded above by the order |D| of its defect group D?",
+  "field": "Modular Representation Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1956,
+  "originators": [
+    "Richard Brauer"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-011",
+    "ALG-012",
+    "ALG-014",
+    "ALG-017"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ finite group G, ∀p-block B with defect group D:  k(B) ≤ |D|\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Brauer's Problem 21 (1956); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Solved for all p-solvable groups (via the k(GV)-theorem) and for defect groups of small order / cyclic / metacyclic / specific abelian groups; distinct from Brauer's Height Zero Conjecture (proved 2024), Brauer's k(B) <= |D| bound remains open for general non-solvable groups\ncompeting_approaches: k(GV)-problem (completely solved by Gluck-Magaard-Riese-Schmid 2004, proving p-solvable case!); Sambale fusion-system & lower defect group bounds; Eaton-Moretó minimal height refinements"
+}

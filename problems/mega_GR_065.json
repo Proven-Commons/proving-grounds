@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_065",
+  "title": "Multiverse Realities: Empirical Testability of Bubble Collisions, Brane Worlds & Parallel Branches",
+  "statement": "Do physically distinct parallel realities exist—via eternal-inflation bubble universes, higher-dimensional brane worlds, or Everettian quantum branches—and can any observable signature (CMB circular bruises, anomalous curvature, or quantum interference) ever test them?",
+  "field": "Cosmology, Reality Structure & Epistemology",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1983,
+  "originators": [
+    "Hugh Everett, Andrei Linde, Max Tegmark, Matthew Kleban & Anthony Aguirre"
+  ],
+  "prize": {
+    "label": "FQXi / Simons Observatory / Cosmological Foundations",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-006",
+    "GR-040",
+    "QM-001",
+    "ASTRO-008",
+    "HUB:SIMULATION_HYP"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ω_k < 0 (open bubble nucleation)  &  CMB circular temperature/polarization disk ΔT(θ < θ_c) ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI resolution; zero confirmed bubble-collision scars in CMB and profound Popperian testability debate\nregistry_source: Cosmological Multiverse & Foundations of Physics Literature\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Planck full-sky searches found no statistically significant bubble-collision disks, tightening collision-rate bounds; whether Level I–IV multiverse hypotheses qualify as falsifiable empirical physics remains fiercely debated\ncompeting_approaches: Planck / Simons Observatory / CMB-S4 full-sky searches for bubble-collision polarization circles; precision spatial curvature Ω_k bounds; Everettian macro-interference thought experiments; Bayesian anthropic model testing"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_001",
+  "title": "3D Percolation Critical Behavior & Continuous Phase Transition",
+  "statement": "For bond percolation on the 3D cubic lattice ℤ³ at the critical probability p_c, does there almost surely exist NO infinite connected cluster (θ(p_c) = 0), confirming continuity of the 3D phase transition and universal critical exponents?",
+  "field": "Percolation & Statistical Mechanics",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "Simon Broadbent & John Hammersley"
+  ],
+  "prize": {
+    "label": "Fields Medal Lineage (Smirnov 2010, Duminil-Copin 2022)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-003",
+    "STAT-007",
+    "STAT-008",
+    "STAT-010",
+    "HUB:GLASS_TRANSITION"
+  ],
+  "related": [],
+  "notes": "formal_expression: θ_{ℤ³}(p_c) = ℙ_{p_c}(0 ↔ ∞) =? 0   (Proved for d=2 and d ≥ 11; OPEN for 3 ≤ d ≤ 10)\nstatus_2026: Completely Open\nai_verification_nov2026: None — 69-year-old flagship open problem of mathematical probability\nregistry_source: Probability & Statistical Mechanics Canon (Grimmett / Duminil-Copin)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for d = 2 (Kesten 1980) and d ≥ 11 (Hara–Slade, Fitzner–van der Hofstad), while Barsky–Grimmett–Newman proved no infinite cluster in half-spaces; continuity in full 3D space ℤ³ remains completely open\ncompeting_approaches: Duminil-Copin sharp phase transition & OSSS randomized-algorithm inequalities; lace expansion (works for d ≥ 11); conformal bootstrap numerical bounds for 3D critical exponents; slab percolation reductions"
+}

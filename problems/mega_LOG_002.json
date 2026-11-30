@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_002",
+  "title": "Busy Beaver Function BB(6) & ZFC Independence Threshold",
+  "statement": "What is the exact value of BB(6), and what is the smallest Turing machine state count n for which the halting of an n-state machine—and thus BB(n)—is mathematically independent of ZFC?",
+  "field": "Computability Theory & Formal Proof",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1962,
+  "originators": [
+    "Tibor Radó"
+  ],
+  "prize": {
+    "label": "bbchallenge Community Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-030",
+    "LOG-033",
+    "LOG-041",
+    "HUB:COLLATZ",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: BB(6) = ?  (known > 10↑↑15);   min { n : ZFC ⊬ BB(n) = k } ≤ 745  (BB(5) = 47,176,870 proved July 2024)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active formal verification — BB(5)=47,176,870 Coq-proved (July 2024); automated/AI deciders actively attacking BB(6) Collatz-like holdouts\nregistry_source: bbchallenge Open Collaborative Registry\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: BB(5) = 47,176,870 was formally proved in Coq by the bbchallenge team in July 2024; BB(6) remains blocked by 'Antihydra' and Collatz-type cryptids whose halting mirrors open number-theoretic conjectures\ncompeting_approaches: bbchallenge mechanized Coq/Lean deciders; Collatz-like Antihydra arithmetic analysis; ultra-compact ZFC-inconsistency Turing machine encodings (Riebel 2023: 745 states, further 2024–2026 reductions)"
+}

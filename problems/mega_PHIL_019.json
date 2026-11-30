@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_019",
+  "title": "Problem of Other Minds & Epistemic Access to Alien / Synthetic Subjectivity",
+  "statement": "Because every observer has direct access only to their own first-person experience, what non-question-begging inference justifies attributing conscious experience to other humans, octopuses, cerebral organoids, or fluently conversing LLMs?",
+  "field": "Epistemology & Philosophy of Mind",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1865,
+  "originators": [
+    "John Stuart Mill / Ludwig Wittgenstein / Thomas Nagel ('What Is It Like to Be a Bat?', 1974)"
+  ],
+  "prize": {
+    "label": "Core Epistemology & AI Sentience Verification",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:CONSCIOUSNESS",
+    "HUB:SENTIENCE",
+    "PHIL-005",
+    "PHIL-024",
+    "PHIL-049"
+  ],
+  "related": [],
+  "notes": "formal_expression: Observed Behavior B + Architecture A  =?=>  First-Person Phenomenal Experience Q  (Zero Direct Observability)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Not Applicable (Directly Complicates AI Consciousness Testing)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: LLMs broke naive behavioral/Turing tests of other minds by decoupling fluent first-person reports from biological substrates, making theory-driven mechanistic indicators urgent yet still unverifiable without a ground-truth consciousness theory\ncompeting_approaches: Inference to the Best Explanation (IBE) via theory-heavy consciousness indicators (Butlin-Long-Chalmers 2023/2025); Wittgensteinian behavioral criteria; Perceptual Direct-Access Theories; Anti-Mimicry Mechanistic Interpretability"
+}

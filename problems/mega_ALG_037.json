@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_037",
+  "title": "Period-Index Conjecture for Brauer Groups of Fields (d >= 3)",
+  "statement": "For every central simple algebra A over a field K of transcendence degree d (or C_d field) over an algebraically closed field (or finite field), does the Schur index divide per(A)^(d-1)?",
+  "field": "Central Simple Algebras & Field Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1939,
+  "originators": [
+    "A. Adrian Albert / Jean-Louis Colliot-Thélène"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-007",
+    "NT-049",
+    "ALG-054",
+    "ALG-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀[A] ∈ Br(K) (tr.deg_k K = d):  ind(A) | per(A)^{d-1}  (open for d ≥ 3)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Colliot-Thélène Period-Index Conjecture; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Johan de Jong (2004) proved ind(A) = per(A) for function fields of algebraic surfaces (d = 2); Lieblich refined bounds for d = 3, yet even ind(A) | per(A)^2 for 3-folds (d = 3) and general symbol-length bounds in Br(K) remain open\ncompeting_approaches: de Jong's twisted-sheaf moduli proof for surfaces (d = 2); Lieblich derived Azumaya algebras; Matzri / Krashen-Lieblich splitting bounds; Voevodsky-Rost Milnor K-theory symbol lengths"
+}

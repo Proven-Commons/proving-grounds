@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_040",
+  "title": "Robust Multi-Agent Game-Theoretic Motion Planning in Dense Interactive Mixed-Human Traffic",
+  "statement": "How can autonomous vehicles and sidewalk robots negotiate dense, aggressive, culturally diverse mixed-human traffic (unprotected merges, chaotic intersections, pedestrians) in real time—solving coupled interactive dynamic games without either freezing timidly or provoking collisions?",
+  "field": "Interactive Autonomy & Dynamic Game Theory",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2016,
+  "originators": [
+    "Dorsa Sadigh, Claire Tomlin, David Fridovich-Keil, Marco Pavone"
+  ],
+  "prize": {
+    "label": "Waymo / Interactive Autonomy & Game-Theoretic Planning Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-002",
+    "SYS-006",
+    "SYS-026",
+    "AI-011"
+  ],
+  "related": [],
+  "notes": "formal_expression: Real-Time N-Player Stochastic Feedback Nash/Stackelberg Game with Bounded-Rational & Adversarial Human Agents\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active autonomous-driving bottleneck; predicting then planning causes the 'frozen robot problem', whereas solving real-time multi-player dynamic Nash games with irrational humans is intractable\nregistry_source: ICRA / RSS Interactive Game-Theoretic Autonomy Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Robotaxis handle standard US grid intersections well, yet high-density chaotic merging, erratic unprotected pedestrians, emergency-vehicle hand signals, and dense global cities (Mumbai, Cairo, Rome) still defeat predict-then-plan pipelines and cause deadlocks\ncompeting_approaches: Iterative linear-quadratic dynamic game solvers (iLQGames); diffusion/transformer joint multi-agent rollout predictors coupled to game-theoretic MPC; bounded-rationality & social-norm Bayesian intent models; contingency planning over multiple human futures"
+}

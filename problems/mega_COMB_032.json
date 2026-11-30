@@ -1,0 +1,58 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_032",
+  "title": "Frankl's Union-Closed Sets Conjecture",
+  "statement": "In EVERY finite union-closed family ℱ of finite sets (not consisting solely of the empty set), must there exist an element belonging to at least 1/2 of the sets in ℱ?",
+  "field": "Extremal Set Theory & Lattice Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1979,
+  "originators": [
+    "Péter Frankl"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Major 2022-2025 Breakthrough Momentum)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-031",
+    "COMB-033",
+    "COMB-045",
+    "COMB-024"
+  ],
+  "related": [
+    "lts:opg-frankls-union-closed-sets-conjecture"
+  ],
+  "notes": "formal_expression: ℱ ≠ {∅} finite, A,B ∈ ℱ => A ∪ B ∈ ℱ  ==>  ∃ x with |{ A ∈ ℱ : x ∈ A }| ≥ ½ |ℱ| ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No 1/2 proof; Justin Gilmer's Nov 2022 information-theoretic entropy breakthrough (0.01) sparked rapid refinements by Chase-Lovett, Alweiss-Huang-Sellke, Sawin, and Yu up to ~0.38234, leaving the final gap to 1/2 wide open.\nregistry_source: Frankl (1979) / Bruhn-Schaudt Survey / Gilmer Entropy Breakthrough\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: After 43 years with only O(1/log |ℱ|) bounds, Gilmer's 2022 entropy proof shattered the constant barrier and rapid follow-ups reached ~0.38234 (just past (3-√5)/2); Chase-Lovett proved approximate entropy methods hit a wall at 0.382..., so reaching 0.5 requires a genuinely new idea!\ncompeting_approaches: Gilmer (Nov 2022) Shannon-entropy coupling proof of constant 0.01; Chase-Lovett / Alweiss-Huang-Sellke / Pebody / Sawin / Yu (2022-2023) pushing constant to (3 - √5)/2 ≈ 0.38197 and ~0.38234; Liu (2024) approximate union-closed limits; lattice-theoretic reformulations"
+}

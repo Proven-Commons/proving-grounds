@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_039",
+  "title": "Free Group Factor Isomorphism Problem (L(F₂) ≅ L(F₃)?)",
+  "statement": "Are the group von Neumann algebras L(F₂) and L(F₃) of the free groups on 2 and 3 generators isomorphic as II₁ factors?",
+  "field": "Von Neumann Algebras & Operator Algebras",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "Richard Kadison / Francis Murray & John von Neumann"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Premier Open Problem in Von Neumann Algebras)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-040",
+    "ANL-048",
+    "ANL-038",
+    "HUB:QUANTUM_PCP"
+  ],
+  "related": [],
+  "notes": "formal_expression: L(F₂) ≅ L(F₃)  as II₁ von Neumann factors ?\nstatus_2026: Completely Open\nai_verification_nov2026: No credible AI proof claim; free probability and Popa deformation-rigidity dichotomy remain deeply open.\nregistry_source: Kadison (1967) Baton Rouge Conference List / Voiculescu Free Probability\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Dykema and Rădulescu (1992-1994) proved the dramatic all-or-nothing dichotomy: either L(F_2) ≅ L(F_3) ≅ ... ≅ L(F_∞) or they are pairwise non-isomorphic! Note: Connes Embedding was disproved in 2020 (MIP*=RE), leaving Free Group Factors as THE central open problem of II₁ factors.\ncompeting_approaches: Dykema & Rădulescu dichotomy (either ALL L(F_n) for 2 ≤ n ≤ ∞ are isomorphic, or NONE are!); Voiculescu free entropy dimension δ_0; Popa deformation-rigidity theory; Hayes 1-bounded entropy"
+}

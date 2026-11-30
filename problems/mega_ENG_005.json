@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_005",
+  "title": "Seismic Metamaterials & Ultra-Resilient Zero-Collapse Earthquake Structural Engineering",
+  "statement": "How can affordable megacity infrastructure and historic masonry buildings survive extreme near-fault M8-M9 earthquakes with zero structural collapse and immediate post-quake functional occupancy?",
+  "field": "Civil & Structural Earthquake Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1933,
+  "originators": [
+    "Kiyoshi Muto / George Housner / Modern Seismic Metamaterial Engineers"
+  ],
+  "prize": {
+    "label": "PEER / Global Earthquake Resilience Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-001",
+    "GEO-040",
+    "ENG-003",
+    "ENG-038",
+    "ARC-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: M u'' + C u' + K(u) u = -M 1 u_g''(t)  ==>  Low-Cost Base Isolation + Sub-Hz Seismic Wave Cloaking\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Structural Design/Experimental Frontier\nregistry_source: PEER / EERI / Global Earthquake Resilience Initiatives\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Base isolation protects flagship hospitals and skyscrapers in Japan and California, yet >90% of global seismic-zone housing lacks affordable retrofits and meter-wavelength seismic cloaking remains impractical at city scale\ncompeting_approaches: Soil-embedded seismic metamaterial bandgap barriers; self-centering shape-memory-alloy rocking frames; active tuned mass dampers; low-cost recycled-rubber elastomeric base isolation for developing-world housing"
+}

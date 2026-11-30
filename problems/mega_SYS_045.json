@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_045",
+  "title": "Formal Resilience & Graceful Degradation of Autonomous Systems Under Correlated Multi-Sensor Spoofing",
+  "statement": "When an adversary or extreme physical event simultaneously corrupts a majority of an autonomous vehicle's sensors (GPS spoofing + optical blinding + LiDAR phantom injection), how can cross-modal physical-invariant fusion formally detect contradiction and execute guaranteed safe graceful degradation?",
+  "field": "Resilient Autonomy & Sensor Fusion",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "Autonomous Systems Security & Fault-Tolerant Sensor Fusion Community"
+  ],
+  "prize": {
+    "label": "DARPA Resilient PNT & Assured Sensor Fusion Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-002",
+    "SYS-024",
+    "AI-010",
+    "HW-024",
+    "HW-026"
+  ],
+  "related": [],
+  "notes": "formal_expression: Correlated Multi-Modal Spoofing of ≥ ⌊m/2⌋ Sensors  ==>  Detect Physical Inconsistency & Maintain Safe Minimal-Risk Maneuver\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Critical defense & civil autonomy challenge; simultaneous GPS jamming, LiDAR laser-blinding, radar spoofing & camera adversarial blinding break naive Kalman fusion\nregistry_source: IEEE / DARPA Resilient PNT & Sensor Fusion Security Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Widespread GNSS jamming/spoofing in global aviation and maritime zones (2024-2026) exposed severe over-reliance on GPS; cross-modal physical consistency checks detect single-sensor spoofing well, yet coordinated multi-sensor adversarial synthesis remains hard to defeat formally\ncompeting_approaches: Physics-consistency cross-modal checking (comparing IMU kinematics, magnetic/celestial maps, optical flow & RF Doppler); cryptographic randomized radar/LiDAR chirps; robust M-estimator / Byzantine fault-tolerant sensor fusion; chip-scale quantum inertial backups"
+}

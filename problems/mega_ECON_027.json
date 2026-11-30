@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_027",
+  "title": "Pricing Extreme Catastrophic & Correlated Tail Risks in Global Insurance and Reinsurance Markets",
+  "statement": "As wildfire, flood, hurricane, cyber-warfare, and AI-liability losses become globally correlated and non-stationary, traditional law-of-large-numbers risk pooling breaks down—causing insurer withdrawals and uninsurability crises; what capital-market and public-private risk-sharing architecture prevents collapse?",
+  "field": "Actuarial Economics & Risk Transfer",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1992,
+  "originators": [
+    "Kenneth Froot (Catastrophe Risk) / Howard Kunreuther / Dwight Jaffee"
+  ],
+  "prize": {
+    "label": "Geneva Association & Global Resilience Risk Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-025",
+    "ECON-017",
+    "HUB:CLIMATE_ECS",
+    "HUB:EARTHQUAKES",
+    "HUM-042"
+  ],
+  "related": [],
+  "notes": "formal_expression: Correlated Non-Stationary Losses (ρ_ij ≫ 0, Shifting Mean/Tail)  ==>  Failure of Classical Diversified Actuarial Pooling\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: AI Catastrophe-Physics Models Improving — Market Uninsurability Crisis Unsolved\nregistry_source: NBER Insurance / Geneva Association / Swiss Re Institute\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Major private insurers pulled back sharply from California, Florida, and global flood/wildfire zones in 2023–2026 while systemic cyber and autonomous-AI liability policies remain severely under-capitalized relative to potential correlated losses\ncompeting_approaches: Parametric Insurance & Catastrophe Bonds / Insurance-Linked Securities; AI High-Resolution Physical Climate-Risk Models; Public-Private Reinsurance Backstops Paired With Mandatory Resilience Building Codes; Cyber-Catastrophe Pooling"
+}

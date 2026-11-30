@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XSPEC_014",
+  "title": "Lethal Autonomous Weapons Systems (LAWS), Sub-Second Escalation Stability & Treaty Verification",
+  "statement": "How can international humanitarian law establish a verifiable, enforceable operational definition of 'meaningful human control' over lethal autonomous drone swarms and prevent flash-war sub-second adversarial escalation spirals when adversaries face strong tactical incentives to remove human latency?",
+  "field": "Military AI Ethics, Arms Control & International Humanitarian Law",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 2004,
+  "originators": [
+    "UN CCW Group of Governmental Experts on LAWS / Stuart Russell / Arms Control Consortia"
+  ],
+  "prize": {
+    "label": "UN CCW / International Humanitarian Law Governance Mandate",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:ETHICS_IS_OUGHT",
+    "HUB:AI_ALIGNMENT",
+    "HUB:SAFE_AUTONOMY",
+    "XSPEC-023"
+  ],
+  "related": [],
+  "notes": "formal_expression: Autonomy latency τ_{engage} ≪ τ_{human}  ∧  IHL(Distinction, Proportionality)  ∧  Escalation Stability  ==>  verifiable treaty?\nstatus_2026: Completely Open\nai_verification_nov2026: No binding international treaty or verifiable compliance architecture achieved as autonomous terminal-guidance drone swarms proliferate in 2024–2026 conflicts\nregistry_source: UN CCW Group of Governmental Experts on LAWS / Geneva Conventions AI Frontier\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Despite UN General Assembly resolutions (2023–2025) calling for urgent LAWS governance, rapid battlefield deployment of terminal-guidance autonomous drones outpaced stalled UN CCW consensus talks, leaving verification, escalation stability, and legal attribution wide open\ncompeting_approaches: Binding UN treaty prohibitions on fully autonomous anti-personnel systems; formal cryptographic command-authorization & audit logs; strict operational envelopes bounding spatial/temporal autonomy"
+}

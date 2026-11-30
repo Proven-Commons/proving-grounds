@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_052",
+  "title": "Hilbert–Smith Conjecture for Topological Manifolds (dim ≥ 4)",
+  "statement": "Must every locally compact topological group acting continuously and faithfully on a connected topological manifold of dimension n ≥ 4 be a Lie group (equivalently, can the p-adic integers ℤ_p ever act faithfully on a manifold)?",
+  "field": "Transformation Groups & Geometric Topology",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1900,
+  "originators": [
+    "David Hilbert (5th Problem Extended) & Paul A. Smith"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Generalized Hilbert 5th Problem)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-002",
+    "GEOM-048",
+    "GEOM-053"
+  ],
+  "related": [],
+  "notes": "formal_expression: ℤ_p acts continuously & effectively on topological n-manifold M^n (n ≥ 4)  ==>  impossible?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; excluding effective p-adic group actions on manifolds of dim ≥ 4 requires new topological dimension tools.\nregistry_source: Hilbert's 5th Problem (General Topological Extension) / Kirby Problem List\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for dim ≤ 2 (classical), Lipschitz/smooth actions (Newman/Bochner-Montgomery/Repovš-Ščepin), and dim 3 (John Pardon 2013 in Annals of Math); completely open for topological manifolds of dim ≥ 4.\ncompeting_approaches: Gleason-Montgomery-Zippin solution of Hilbert 5th for transitive actions; Pardon (2013) Heegaard-Floer/cohomology proof for dim 3; Repovš-Ščepin Lipschitz proof; Yang's cohomological dimension theorem"
+}

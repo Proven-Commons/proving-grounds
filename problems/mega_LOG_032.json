@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_032",
+  "title": "Effective Hausdorff Dimension & Point-to-Set Principles in Geometric Measure Theory",
+  "statement": "To what extent can algorithmic Kolmogorov complexity and Lutz's point-to-set principles resolve classical geometric measure theory problems—including Furstenberg set dimensions, Falconer's distance conjecture, and higher-dimensional Kakeya bounds?",
+  "field": "Algorithmic Information Theory & Analysis",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2017,
+  "originators": [
+    "Jack Lutz & Neil Lutz / Donald Stull"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-031",
+    "CS-021",
+    "HUB:KAKEYA",
+    "STAT-032"
+  ],
+  "related": [],
+  "notes": "formal_expression: dim_H(E) = min_{A ⊆ ℕ} sup_{x ∈ E} dim^A(x)   ==>   Exact algorithmic proofs for Falconer / Kakeya ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active research bridge between computability and harmonic analysis\nregistry_source: Lutz–Lutz Point-to-Set Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Point-to-set Kolmogorov methods yielded new classical theorems on pinned distances and orthogonal projections (2020–2025), while scaling algorithmic dimension techniques to 3D+ Kakeya and optimal Falconer exponents remains an active frontier\ncompeting_approaches: Lutz–Stull algorithmic Marstrand projection proofs; Orponen–Shmerkin & Ren–Wang (2023) radial projection / Furstenberg breakthroughs; algorithmic Fourier dimension & effective Bourgain discretized sum-product"
+}

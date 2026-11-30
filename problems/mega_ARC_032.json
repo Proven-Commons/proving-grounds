@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_032",
+  "title": "Fire-Resilient Wildland–Urban Interface (WUI) Architecture & Ember-Ignition Envelope Engineering",
+  "statement": "Most homes lost in catastrophic WUI conflagrations (Lahaina, Paradise, Los Angeles) ignite not from flame fronts but from wind-driven embers entering vents, eaves, and house-to-house spacing; how do we cost-effectively retrofit existing WUI neighborhoods to prevent unstoppable urban conflagration?",
+  "field": "Fire-Resilient Architecture & Community Planning",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1991,
+  "originators": [
+    "Jack Cohen / IBHS Wildfire Research / WUI Fire Engineering Community"
+  ],
+  "prize": {
+    "label": "IBHS Wildfire Prepared / NIST WUI Fire Resilience",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-050",
+    "ARC-012",
+    "ARC-002",
+    "ENG-003",
+    "HUB:CASCADING_NETS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Windborne Ember Flux + Radiative House-to-House Heat Transfer (>20 kW/m^2) -> Zero-Ignition Community Envelope\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Combustion-Envelope Architecture Frontier\nregistry_source: IBHS Wildfire Prepared Home / NIST WUI / NFPA\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Insurance markets are collapsing across high-risk WUI regions worldwide because hardening a single home still fails if neighboring homes ignite 3 meters away—making neighborhood-wide retrofit coordination an urgent architectural and policy bottleneck\ncompeting_approaches: Non-combustible 5-foot defensible perimeter zones; intumescent ember-blocking baffle vents & tempered double-pane glazing; parcel-level community hardening ordinances; fire-resistant earth/mineral facade retrofits"
+}

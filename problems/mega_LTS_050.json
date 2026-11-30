@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_050",
+  "title": "OEIS A001157 Conjecture: Pairwise Distinct Fractional Parts of sigma_k(n) / n^k",
+  "statement": "For every integer k >= 2, are the fractional parts { sigma_k(n) / n^k } = { sum_{d|n} 1/d^k } for n = 1, 2, 3, ... pairwise distinct?",
+  "field": "Arithmetic Functions & Fractional-Part Injectivity",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "Zhi-Wei Sun (OEIS A001157)"
+  ],
+  "prize": {
+    "label": "OEIS A001157 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RIEMANN",
+    "HUB:ABC",
+    "HUB:COLLATZ"
+  ],
+  "related": [],
+  "notes": "formal_expression: For all k >= 2 and m != n >= 1:  frac(sigma_k(m)/m^k) != frac(sigma_k(n)/n^k)\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: OEIS (OeisA1157.conjecture)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Note that for k=1, multiperfect numbers produce identical fractional parts (0), whereas for k >= 2 the rapid decay of d^{-k} appears to forbid all collisions.\ncompeting_approaches: p-adic valuations of denominator lcm, Egyptian-fraction uniqueness, multiplicative arithmetic function collisions"
+}

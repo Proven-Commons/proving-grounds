@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XALG_009",
+  "title": "Feit's Conjecture on Character Conductors of Finite Groups",
+  "statement": "For every irreducible complex character χ of a finite group G whose character field ℚ(χ) has conductor c(χ) (smallest m with ℚ(χ) ⊆ ℚ(ζ_m)), must G contain an element of order EXACTLY c(χ)?",
+  "field": "Representation Theory & Cyclotomic Fields",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "Walter Feit"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XALG-008",
+    "XALG-010",
+    "XALG-006"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀χ ∈ Irr(G):  ∃g ∈ G  with  ord(g) = cond(ℚ(χ))\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof in full generality; Boltje (2020) formulated the inductive reduction to finite simple groups, with active 2024–2026 verification across classical and sporadic families\nregistry_source: Feit 1980 / Boltje Inductive Feit Reduction / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for solvable groups, symmetric/alternating groups, sporadic groups, and many rank-bounded groups of Lie type (Boltje, Rossi, Schaeffer Fry, 2022–2025); completing all finite simple groups of Lie type for Boltje's inductive criterion remains open\ncompeting_approaches: Boltje (2020) inductive Feit condition for finite simple groups; Navarro–Tiep Galois-action character bounds; Deligne–Lusztig character field conductors for groups of Lie type"
+}

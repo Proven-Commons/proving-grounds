@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_051",
+  "title": "Fate of Weak-Scale Supersymmetry (SUSY) & Missing Superpartners After LHC Run 3",
+  "statement": "Does supersymmetry exist anywhere below the Planck scale—perhaps in compressed spectra, R-parity-violating channels, split/high-scale SUSY, or Higgsinos—or is weak-scale SUSY absent from nature?",
+  "field": "Beyond the Standard Model Physics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "Yuri Golfand, Evgeny Likhtman, Julius Wess, Bruno Zumino & Savas Dimopoulos"
+  ],
+  "prize": {
+    "label": "CERN HL-LHC / FCC-hh / Muon Collider",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-004",
+    "QM-037",
+    "QM-049",
+    "ASTRO-001",
+    "GR-006"
+  ],
+  "related": [],
+  "notes": "formal_expression: Q |Boson⟩ = |Fermion⟩,  {Q_α, Q̄_β̇} = 2 σ^μ_{αβ̇} P_μ;   m_{g̃} > 2.3 TeV,  m_{t̃} > 1.3 TeV (LHC)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI solution; collider searches at HL-LHC and future 100 TeV colliders must decide\nregistry_source: CERN ATLAS/CMS SUSY Summary / European Strategy Update\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: LHC Run 3 pushed gluino bounds past ~2.3 TeV and top-squark bounds above ~1.3 TeV, eliminating minimal natural CMSSM while leaving pure Higgsino (~1.1 TeV) and split-SUSY dark matter alive\ncompeting_approaches: HL-LHC compressed electroweakino & disappearing-track searches; FCC-hh (100 TeV) and Muon Collider (10 TeV); indirect flavor/EDM constraints; string-scale broken SUSY"
+}

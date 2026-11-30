@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_055",
+  "title": "Smale's 6th Problem: Finiteness of Central Configurations in the N-Body Problem (N ≥ 6)",
+  "statement": "For any choice of N ≥ 6 positive masses m_1,...,m_N moving under Newtonian gravity in the plane, is the number of similarity classes of planar central configurations (relative equilibria) always finite?",
+  "field": "Celestial Mechanics & Real Algebraic Dynamics",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1900,
+  "originators": [
+    "Aurel Wintner (1941) / Chazy / Stephen Smale (1998)"
+  ],
+  "prize": {
+    "label": "Smale's 6th Problem",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-050",
+    "ANL-056",
+    "GEOM-006",
+    "HUB:SPACE_PROPULSION"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ (m_1,...,m_N) ∈ ℝ_+^N (N ≥ 6):  #{ planar central configurations / SO(2)×ℝ_+ } < ∞ ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; real-algebraic BKK elimination and Albouy-Kaloshin blowup methods remain human research.\nregistry_source: Smale's 18 Mathematical Problems for the Next Century (#6, 1998)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Completely proved for N=3 (classical), N=4 (Hampton-Moeckel 2006), and generically for N=5 (Albouy-Kaloshin 2012); completely open for ALL N ≥ 6 (and for exceptional codim-2 masses at N=5, plus Roberts-type continuum warnings if negative masses allowed).\ncompeting_approaches: Euler & Lagrange (N=3: exactly 5); Hampton-Moeckel (2006, Inventiones) BKK-bound proof for N=4; Albouy-Kaloshin (2012, Annals of Math) proof for N=5 (outside a codim-2 exceptional mass variety); tropical & real-algebraic geometry"
+}

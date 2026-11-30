@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_005",
+  "title": "Safe Governance, Risk Modeling & Termination-Shock Physics of Solar Radiation Geoengineering",
+  "statement": "If stratospheric aerosol injection (SAI) or marine cloud brightening could rapidly arrest catastrophic tipping points for ~$10B/yr, can its regional monsoon shifts, stratospheric ozone losses, termination-shock catastrophe, and unilateral 'free-driver' geopolitical risks ever be safely modeled and governed?",
+  "field": "Climate Engineering & Planetary Governance",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1974,
+  "originators": [
+    "Mikhail Budyko / Paul Crutzen / David Keith"
+  ],
+  "prize": {
+    "label": "National Academies Solar Geoengineering / Climate Overshoot Commission",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-002",
+    "GEO-003",
+    "GEO-043",
+    "ENR-003",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: ΔT_SRM < 0 vs. Regional Monsoon Disruption + Ozone Loss + Termination Shock + Unilateral Free-Driver\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Atmospheric-Risk & Global Governance Frontier\nregistry_source: NASEM Solar Geoengineering / Climate Overshoot Commission\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Small outdoor MCB tests sparked rapid municipal cancellations (2024), while Earth System Models still disagree starkly on stratospheric aerosol coagulation microphysics and South Asian/West African monsoon precipitation shifts\ncompeting_approaches: Stratospheric aerosol injection (sulfate vs. calcite/alumina); Marine Cloud Brightening (MCB); Cirrus Cloud Thinning; International Solar Geoengineering Non-Use Agreement vs. UN-governed transparent research"
+}

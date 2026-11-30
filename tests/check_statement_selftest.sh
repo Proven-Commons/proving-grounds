@@ -1,0 +1,59 @@
+#!/usr/bin/env bash
+# CheckStatement self-test. A proof whose type is defeq to the pinned statement
+# is accepted (and its type hash equals kernel-hash --type), a different type
+# is rejected with exit 3, reduction mode peels exactly the named hypotheses
+# and rejects swapped ones, and the trust policy still applies.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+lake build check-statement PGStmtFixtures >/dev/null
+
+fail() { echo "FAIL: $*" >&2; exit 1; }
+
+# Plain mode: matching type accepted; the printed type form is the pinned
+# statement's canonical serialization, identical to kernel-hash on the
+# statement definition's value.
+out=$(lake exe check-statement PGStmtFixtures.S1 S1_target PGStmtFixtures.P1 S1 --what type)
+want=$(lake exe kernel-hash PGStmtFixtures.S1 S1_target)
+[ "$out" = "$want" ] || fail "check-statement --what type differs from kernel-hash on the statement value"
+a=$(printf '%s' "$out" | sha256sum | cut -d' ' -f1)
+b=$(lake exe kernel-hash PGStmtFixtures.S1 S1_target | sha256sum | cut -d' ' -f1)
+[ "$a" = "$b" ] || fail "type hash mismatch"
+echo "ok matching proof accepted, type hash ${a:0:16} == kernel-hash of the statement"
+
+k=$(lake exe check-statement PGStmtFixtures.S1 S1_target PGStmtFixtures.P1 S1 | sha256sum | cut -d' ' -f1)
+kw=$(lake exe kernel-hash PGStmtFixtures.P1 S1 | sha256sum | cut -d' ' -f1)
+[ "$k" = "$kw" ] || fail "kernel hash mismatch vs kernel-hash"
+echo "ok kernel hash ${k:0:16} == kernel-hash"
+
+# Plain mode: different type rejected with exit 3.
+set +e
+err=$(lake exe check-statement PGStmtFixtures.S1 S1_target PGStmtFixtures.P2 wrong 2>&1 >/dev/null)
+rc=$?
+set -e
+[ "$rc" -eq 3 ] || fail "mismatched type not rejected (exit $rc, want 3)"
+echo "ok mismatched type rejected (exit 3): ${err#check-statement: }"
+
+# Reduction mode: H1,H2 peeled, remaining target matches.
+lake exe check-statement --mode reduction --hypotheses H1,H2 \
+  PGStmtFixtures.S1 S1_target PGStmtFixtures.R1 main >/dev/null \
+  || fail "valid reduction rejected"
+echo "ok reduction H1→H2→target accepted"
+
+# Reduction mode: swapped hypotheses rejected with exit 3.
+set +e
+err=$(lake exe check-statement --mode reduction --hypotheses H1,H2 \
+  PGStmtFixtures.S1 S1_target PGStmtFixtures.R2 main 2>&1 >/dev/null)
+rc=$?
+set -e
+[ "$rc" -eq 3 ] || fail "swapped hypotheses not rejected (exit $rc, want 3)"
+echo "ok swapped-hypothesis reduction rejected (exit 3): ${err#check-statement: }"
+
+# Trust policy: a sorry-backed proof of the right type is rejected with exit 3.
+set +e
+err=$(lake exe check-statement PGStmtFixtures.S1 S1_target PGStmtFixtures.PSorry S1 2>&1 >/dev/null)
+rc=$?
+set -e
+[ "$rc" -eq 3 ] || fail "sorry proof not rejected (exit $rc, want 3)"
+case "$err" in *"non-standard axiom"*) ;; *) fail "sorry rejection was not the trust policy: $err";; esac
+echo "ok sorry-backed proof rejected by the trust policy (exit 3): ${err#check-statement: }"

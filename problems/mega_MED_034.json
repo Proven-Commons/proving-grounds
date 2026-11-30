@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_034",
+  "title": "Overcoming Immune Checkpoint Inhibitor Primary & Acquired Resistance Across 'Cold' Solid Tumors",
+  "statement": "Although PD-1/CTLA-4/LAG-3 checkpoint inhibitors transformed oncology, ~70–80% of solid-tumor patients either fail to respond or acquire resistance (MHC-I loss, interferon-γ silencing, T-cell exclusion)—how can we reliably convert 'cold' tumors into curatively 'hot' targets?",
+  "field": "Immuno-Oncology & Tumor Immunology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2014,
+  "originators": [
+    "James Allison & Tasuku Honjo / Padmanee Sharma / Ira Mellman / Antoni Ribas"
+  ],
+  "prize": {
+    "label": "SITC / Cancer Research Institute / Cancer Grand Challenges",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-024",
+    "BIO-025",
+    "MED-029",
+    "MED-033",
+    "MED-047"
+  ],
+  "related": [],
+  "notes": "formal_expression: Cold/Excluded Tumor (Low T-Cell Infiltration, MHC-I Loss, Myeloid Suppression) ==> Durable >80% Immune Eradication?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Spatial immune-niche multi-omics predicts responder subsets; converting the ~70–80% immunologically 'cold' or refractory patients into durable complete responders remains unsolved\nregistry_source: Nobel 2018 Checkpoint Immunotherapy Follow-on / SITC Grand Challenges\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: PD-1×VEGF bispecifics and targeted antibody-drug conjugates (ADCs) combined with checkpoints improved progression-free survival substantially in 2024–2026, yet reliable conversion of immune-desert tumors (microsatellite-stable colorectal, prostate, ovarian) remains unsolved\ncompeting_approaches: PD-1×VEGF bispecific antibodies (ivonescimab beating pembrolizumab in 2024 HARMONi-2 NSCLC trial!); STING/cGAS innate immune agonists; microbiome FMT modulation of responder flora; myeloid-reprogramming & NK-cell bypass of MHC-I-deficient escape clones"
+}

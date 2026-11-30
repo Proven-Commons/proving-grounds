@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_023",
+  "title": "Beurling Generalized Primes Exact Prime Number Theorem Threshold",
+  "statement": "What are the sharpest necessary and sufficient regularity conditions on a generalized Beurling integer-counting function N(x) = Ax + O(x / (log x)^γ) (or O(x^θ)) to guarantee the Prime Number Theorem with classical de la Vallée Poussin or Riemann-Hypothesis error terms?",
+  "field": "Analytic Number Theory & Generalized Primes",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1937,
+  "originators": [
+    "Arne Beurling (modern sharp frontier: Diamond, Montgomery, Vorhauer, Broucke, Vindas)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RIEMANN",
+    "XNT-026",
+    "XNT-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: N_P(x) = Ax + O(x (log x)^{-γ})  ==>  π_P(x) = li(x) + O(...)  (sharp critical γ = 3/2 threshold & RH analogue)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; exact optimal L^p / oscillation threshold separating Beurling systems obeying RH-type prime remainders from pathological counterexamples remains open\nregistry_source: Beurling 1937 / Diamond–Zhang Beurling Generalized Numbers\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Beurling proved γ > 3/2 implies PNT and Diamond proved γ = 3/2 fails; Broucke & Vindas (2022–2024) sharpened the oscillation threshold for N(x) = Ax + O(x^θ) vs. zero-free regions of ζ_P(s), while the exact inverse spectral characterization of integer-like Beurling systems remains open\ncompeting_approaches: Diamond–Montgomery–Vorhauer (2006) probabilistic Beurling counterexamples; Broucke–Vindas (2022–2024) Tauberian & random-prime constructions; Hilberdink well-behaved systems & explicit-formula zero repulsion"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_020",
+  "title": "Connectome-to-Function Mapping: Structural Wiring (FlyWire) vs. Neuromodulatory State Sufficiency",
+  "statement": "Even given a complete nanometer-scale synaptic wiring diagram (connectome), what exact minimal biophysical overlay—neuromodulators, electrical gap junctions, glial states, ion-channel conductances—is required to faithfully simulate brain behavior?",
+  "field": "Connectomics & Systems Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Sydney Brenner (C. elegans) / Sebastian Seung / Eve Marder / Mala Murthy"
+  ],
+  "prize": {
+    "label": "NIH BRAIN CONNECTS ($150M+) / FlyWire / MICrONS",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-002",
+    "NEURO-021",
+    "NEURO-038",
+    "HUB:WHOLE_BRAIN_EMU"
+  ],
+  "related": [],
+  "notes": "formal_expression: Connectome Graph W_{ij} + Neuromodulatory Overlay M(t) + Biophysics B ==> Predictive Circuit Behavior?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — AI segmentation completed whole-fly FlyWire (Oct 2024, 139,255 neurons); adding neuromodulators, gap junctions & ion channels to predict mammalian dynamics remains open\nregistry_source: NIH BRAIN CONNECTS / FlyWire (Nature Oct 2024) / MICrONS (Nature 2025)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: FlyWire enabled impressive leaky-integrate-and-fire predictions of fly feeding and grooming strictly from connectivity, and MICrONS linked 3D EM wiring to in vivo tuning in mouse visual cortex (2025)—yet crustacean and C. elegans wireless neuropeptide networks prove static wiring alone misses context-dependent state switches\ncompeting_approaches: Whole-brain Drosophila FlyWire (139k neurons, 50M synapses, Nature Oct 2024) functional sensorimotor emulations; MICrONS 1-mm^3 mouse cortex structure+function mapping (Nature 2025); Eve Marder neuromodulatory degeneracy paradigm; expansion-microscopy molecular connectomics"
+}

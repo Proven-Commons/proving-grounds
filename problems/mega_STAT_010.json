@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_010",
+  "title": "Intermediate-Dimension Percolation (4 ≤ d ≤ 10) & Upper Critical Dimension d_c = 6",
+  "statement": "Does nearest-neighbor bond percolation on ℤ^d obey the Aizenman–Newman triangle condition and mean-field critical exponents strictly for ALL dimensions d > 6 (closing the gap between d = 7 and d = 10) while exhibiting non-mean-field exponents for d ≤ 6?",
+  "field": "High-Dimensional Probability & Critical Phenomena",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Gérard Toulouse / Takashi Hara & Gordon Slade / Tom Hutchcroft"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-001",
+    "STAT-003",
+    "STAT-008",
+    "STAT-011"
+  ],
+  "related": [],
+  "notes": "formal_expression: Triangle Condition ∇(p_c) < ∞   <==>   d > 6   (Nearest-neighbor proved only for d ≥ 11!)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active high-dimensional percolation frontier (Hutchcroft 2024–2026)\nregistry_source: Percolation Theory Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Tom Hutchcroft achieved major breakthroughs on long-range percolation across all dimensions including critical d = 6 and below (2024–2026), yet nearest-neighbor bond percolation on ℤ^7, ℤ^8, ℤ^9, ℤ^10 still lacks a proof of the triangle condition\ncompeting_approaches: Hara–Slade & Fitzner–van der Hofstad non-backtracking lace expansion (d ≥ 11); Hutchcroft's hierarchical & long-range percolation breakthrough methods (2022–2026); renormalization group in d = 6 − ε"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_001",
+  "title": "P versus NP Problem",
+  "statement": "Can every computational problem whose solution can be verified in deterministic polynomial time also be solved from scratch in deterministic polynomial time?",
+  "field": "Computational Complexity Theory",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "Stephen Cook, Leonid Levin & Richard Karp (Kurt Gödel 1956 letter)"
+  ],
+  "prize": {
+    "label": "Clay Millennium Prize ($1,000,000)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 2,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-002",
+    "CS-005",
+    "CS-010",
+    "CS-021",
+    "LOG-039"
+  ],
+  "related": [],
+  "notes": "formal_expression: P =? NP   (3-SAT ∈ P ?   vs.   superpolynomial worst-case lower bound for NP)\nstatus_2026: Completely Open\nai_verification_nov2026: None — no credible AI proof claim; formalization of Cook–Levin & meta-barriers underway in Lean\nregistry_source: Clay Millennium Prize Problems (2000)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Three formal meta-barriers (Baker–Gill–Solovay, Razborov–Rudich, Aaronson–Wigderson) rule out all standard proof paradigms; in February 2025 Ryan Williams broke a 50-year time-space simulation wall proving TIME[t] ⊆ SPACE[√(t log t)] via Cook–Mertz tree evaluation, reigniting non-relativizing separation hopes, yet P ≠ NP remains completely open\ncompeting_approaches: Geometric Complexity Theory (Mulmuley–Sohoni); Ryan Williams algorithmic-to-circuit lower bounds & 2025 time-space simulation breakthrough (TIME[t] ⊆ SPACE[√(t log t)]); meta-complexity reductions; overcoming Relativization, Natural Proofs & Algebrization barriers"
+}

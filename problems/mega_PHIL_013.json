@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_013",
+  "title": "Modality & Possible Worlds: Modal Realism vs. Ersatzism & Metaphysical Necessity",
+  "statement": "What makes modal claims about what could have happened or must be true (□p, ◇p) objectively true—concrete parallel possible worlds (Lewis), abstract linguistic/combinatorial surrogates (Ersatzism), or object essences (Fine)—and how do we acquire modal knowledge?",
+  "field": "Metaphysics & Philosophical Logic",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Saul Kripke / David Lewis ('On the Plurality of Worlds') / Kit Fine"
+  ],
+  "prize": {
+    "label": "Core Analytic Metaphysics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 2,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-006",
+    "PHIL-008",
+    "PHIL-014",
+    "PHIL-040",
+    "HUB:DIMENSIONS"
+  ],
+  "related": [],
+  "notes": "formal_expression: ◇p ≡ ∃w ∈ W (w ⊨ p)   ==>   Ontological Status of W & Epistemic Reliability of Conceivability\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Metaphysics of Modality)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Essentialism and grounding-based accounts increasingly replace bare possible-worlds reductionism, yet the epistemology of modal intuition (why human conceivability tracks metaphysical possibility) remains deeply contested\ncompeting_approaches: Concrete Modal Realism (Lewis); Abstractionist / Actualist Ersatzism (Plantinga, Stalnaker); Essentialism (Kit Fine: essence grounds modality); Modal Fictionalism; Counterfactual Epistemology (Williamson)"
+}

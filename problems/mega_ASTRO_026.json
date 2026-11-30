@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_026",
+  "title": "QCD Equation of State & Dense Matter Inside Neutron Star Cores",
+  "statement": "What is the exact pressure-energy equation of state P(ε) at 3–10× nuclear saturation density inside neutron star cores—do they harbor hyperons (the 'hyperon puzzle'), pion/kaon condensates, or deconfined color-superconducting quark matter?",
+  "field": "Nuclear Astrophysics & Dense Matter",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1934,
+  "originators": [
+    "Walter Baade & Fritz Zwicky / J. Robert Oppenheimer & George Volkoff (1939)"
+  ],
+  "prize": {
+    "label": "NASA NICER / Cosmic Explorer / Einstein Telescope / GSI FAIR",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-029",
+    "QM-034",
+    "QM-046",
+    "ASTRO-027",
+    "ASTRO-040"
+  ],
+  "related": [],
+  "notes": "formal_expression: P(ε) at n_B ~ 3–10 n_0;   M_{TOV} ≈ 2.1–2.4 M_☉;   c_s^2 = dP/dε > 1/3 (conformal bound violated?)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; NICER X-ray pulse modeling and next-gen post-merger kilohertz GWs will probe quark-matter cores\nregistry_source: NICER / LVK / NSAC Nuclear Astrophysics Grand Challenge\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: GW170817 plus NICER measurements of ~2.08 M_☉ PSR J0740+6620 narrowed typical 1.4 M_☉ radii to ~11.5–12.5 km and hinted at sound speeds c_s^2 > 1/3, while Bayesian pQCD analyses give ~80% odds of quark cores in the heaviest stars—awaiting kHz post-merger GWs\ncompeting_approaches: NICER X-ray hotspot pulse-profile mass-radius inversions (PSR J0740+6620, J0030, J0437); binary neutron star tidal deformability Λ̃ & post-merger kHz GW peaks (Cosmic Explorer / Einstein Telescope); Chiral EFT + pQCD interpolation; FAIR heavy-ion collisions"
+}

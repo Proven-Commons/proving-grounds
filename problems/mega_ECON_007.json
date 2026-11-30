@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_007",
+  "title": "Sovereign Debt Sustainability Limits, Fiscal Dominance & Safe-Asset Scarcity (r vs. g)",
+  "statement": "Where is the exact nonlinear tipping threshold beyond which sovereign debt-to-GDP ratios (120–260% in advanced economies) trigger self-fulfilling bond-vigilante runs, fiscal dominance over central banks, or inflationary default—especially when r fluctuates relative to growth g?",
+  "field": "Public Finance & International Macroeconomics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Thomas Sargent & Neil Wallace / Olivier Blanchard / Carmen Reinhart & Kenneth Rogoff"
+  ],
+  "prize": {
+    "label": "IMF / BIS Sovereign Risk Research Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-001",
+    "ECON-008",
+    "ECON-009",
+    "ECON-018",
+    "ECON-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δb_t = ((r_t - g_t)/(1+g_t))·b_{t-1} - s_t   ==>   Multiple Equilibria & Nonlinear Fiscal Limit b*\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Not Applicable (Macro-Fiscal Equilibrium & Political Economy)\nregistry_source: IMF Fiscal Monitor / NBER Macroeconomics / AEA Presidential Address (Blanchard)\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Japan sustained >250% debt/GDP for decades while UK's 2022 gilt crisis erupted abruptly at ~100%; post-2022 higher interest rates combined with aging entitlement costs sharply narrowed fiscal space across G7 economies without an exact predictive debt ceiling\ncompeting_approaches: Fiscal Theory of the Price Level (Cochrane); Convenience-Yield Safe-Asset Models (Blanchard, Jiang-Lustig-Van Nieuwerburgh); Self-Fulfilling Debt Crisis Multiple Equilibria (Cole-Kehoe, Calvo); Financial Repression & Demographic-Fiscal Projections"
+}

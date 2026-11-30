@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_045",
+  "title": "Banach–Mazur Rotation Problem for Separable Banach Spaces",
+  "statement": "Must every separable Banach space X whose group of linear surjective isometries acts transitively on the unit sphere S_X be isometrically isomorphic to a Hilbert space?",
+  "field": "Banach Space Geometry & Functional Analysis",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1932,
+  "originators": [
+    "Stefan Banach & Stanisław Mazur"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Banach 1932 Classic)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-046",
+    "ANL-038",
+    "ANL-049",
+    "GEOM-052"
+  ],
+  "related": [],
+  "notes": "formal_expression: X separable Banach, Iso(X) acts transitively on S_X  ==>  X ≅_iso l² ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; non-separable counterexamples exist (Cabello Sánchez, Ferenczi-Rosendal) while the original separable question resists after 94 years.\nregistry_source: Banach (1932) Théorie des opérations linéaires / Scottish Book Lineage\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: True in all finite dimensions and FALSE for non-separable spaces (ultrapowers of L^p); even though L^p[0, 1] has dense isometry orbits (almost transitive), NO separable non-Hilbert Banach space with exact transitivity is known—and no proof rules one out!\ncompeting_approaches: Mazur / Auerbach finite-dimensional proof (via Haar-averaged ellipsoid); Becerra Guerrero-Rodríguez Palacios almost-transitivity (L^p[0,1] is almost transitive!); Ferenczi-Rosendal Fraïssé/descriptive-set-theoretic obstacles; Gurarij space comparisons"
+}

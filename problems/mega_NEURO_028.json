@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_028",
+  "title": "Hippocampal–Entorhinal Cognitive Maps: How Grid & Place Cells Generalize to Abstract Non-Spatial Knowledge",
+  "statement": "How did the mammalian hippocampal-entorhinal spatial navigation system (place, grid, border, head-direction cells) get exapted to organize non-spatial social hierarchies, concept spaces, time, and episodic narratives—and how does it factorize structure from content?",
+  "field": "Systems & Cognitive Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "John O'Keefe / May-Britt & Edvard Moser / Timothy Behrens / György Buzsáki"
+  ],
+  "prize": {
+    "label": "Nobel 2014 Lineage / Wellcome / Kavli Institute for Systems Neuroscience",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-002",
+    "NEURO-009",
+    "NEURO-018",
+    "NEURO-035",
+    "HUB:OOD_AGI"
+  ],
+  "related": [],
+  "notes": "formal_expression: Spatial 2D Toroidal Grid Manifold (T^2) ==> General N-Dimensional Abstract Relational Cognitive Map?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Tolman-Eichenbaum Machine & successor-representation models unify spatial/relational maps; how 2D hexagonal grid codes scale to high-dimensional human concepts remains open\nregistry_source: Nobel 2014 Spatial Navigation Follow-on / Cognitive Maps Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Direct intracranial recordings in humans confirmed grid-like hexadirectional coding for conceptual and social-distance navigation and toroidal topology in entorhinal grid modules, yet how 2D periodic grids represent non-Euclidean tree/graph human knowledge remains unsolved\ncompeting_approaches: Tolman-Eichenbaum Machine (Whittington-Behrens) structural factorization; predictive Successor Representation (Stachenfeld/Gershman); human single-unit intracranial concept-cell & abstract-grid recordings; toroidal topology manifold analysis (Gardner/Moser)"
+}

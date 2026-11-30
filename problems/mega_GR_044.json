@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_044",
+  "title": "Emergent Spacetime from Quantum Entanglement (It from Qubit & Bulk Reconstruction)",
+  "statement": "Does classical spacetime geometry—and Einstein's field equations themselves—emerge entirely from the quantum entanglement structure of non-gravitational microscopic degrees of freedom, even outside asymptotically AdS boundaries?",
+  "field": "Holography & Quantum Information Geometry",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "Shinsei Ryu & Tadashi Takayanagi / Mark Van Raamsdonk / Hirosi Ooguri"
+  ],
+  "prize": {
+    "label": "Simons Collaboration on Quantum Fields, Gravity & Information",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 6,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-001",
+    "GR-003",
+    "GR-045",
+    "GR-052",
+    "GR-053"
+  ],
+  "related": [],
+  "notes": "formal_expression: S_{EE}(A) = Area(γ_A)/(4 G_N) + S_{bulk}   ==>   δS = δ⟨K⟩  ⇔  Linearized/Nonlinear Einstein Eqns?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof; exact dynamical reconstruction of non-AdS cosmological spacetime geometry from entanglement remains open\nregistry_source: Simons Collaboration 'It from Qubit' / Holographic Entanglement Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Linearized and second-order Einstein equations in AdS were derived from boundary entanglement thermodynamics, yet reconstructing sub-AdS local bulk physics, black hole interiors, and expanding FRW cosmology remains open\ncompeting_approaches: Ryu–Takayanagi & Hubeny–Rangamani–Takayanagi extremal surfaces; Faulkner–Guica–Hartman–Myers–Van Raamsdonk derivation of linearized Einstein equations from entanglement first law; bit threads; holographic error correction"
+}

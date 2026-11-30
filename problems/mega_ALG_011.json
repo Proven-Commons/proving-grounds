@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_011",
+  "title": "Donovan's Conjecture on Morita Equivalence of Blocks",
+  "statement": "For a fixed prime p and fixed finite p-group D, are there only finitely many Morita equivalence classes of p-blocks of finite group algebras kG with defect group isomorphic to D?",
+  "field": "Modular Representation Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "Peter Donovan"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-012",
+    "ALG-010",
+    "ALG-013",
+    "ALG-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ finite p-group D:  |{ Morita classes of p-blocks B with defect(B) ≅ D }| < ∞\nstatus_2026: AI Proof Claim (Fall/Nov 2026) — Under Verification\nai_verification_nov2026: Sept/Oct 2026: OpenAI released two manuscripts claiming resolution of Donovan's conjecture over fields and complete DVRs via CFSG; undergoing rigorous human auditing\nregistry_source: Donovan Conjecture; Block Theory Canon; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Historically proved for abelian 2-groups (Eaton-Kessar-Külshammer-Sambale 2014) and specific defect classes; Sept/Oct 2026: OpenAI released two lengthy manuscripts claiming full resolution of Donovan's conjecture over algebraically closed fields and complete mixed-characteristic DVRs via CFSG, currently under intense human peer auditing\ncompeting_approaches: Külshammer reduction & Eaton-Kessar-Külshammer-Sambale CFSG reduction to quasisimple groups; Cartan matrix boundedness (Weak Donovan); Sept/Oct 2026 OpenAI manuscripts over fields and complete DVRs"
+}

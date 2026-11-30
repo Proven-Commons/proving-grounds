@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_032",
+  "title": "Commercial Extraction of Critical Metals (Uranium, Cobalt, Rare Earths) from Seawater and Mine Tailings",
+  "statement": "Oceans contain ~4.5 billion tons of dissolved uranium (1,000x terrestrial ore) and global legacy mine tailings/coal ash hold millions of tons of rare earths and cobalt—yet extracting parts-per-billion ions against massive Na+/Ca2+/V5+ interference and biofouling remains 3-5x too expensive; can electro-adsorption or engineered biomining make unconventional sources viable?",
+  "field": "Hydrometallurgy, Biomining & Unconventional Resources",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "R. V. Davies / DOE Seawater Uranium & Critical Materials Hub"
+  ],
+  "prize": {
+    "label": "DOE Critical Materials Innovation Hub / DARPA EMBER",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-007",
+    "GEO-034",
+    "ENR-022",
+    "ENR-039",
+    "ENR-010"
+  ],
+  "related": [],
+  "notes": "formal_expression: Seawater [U] = 3.3 ppb vs. [Na+] = 10,800 ppm (3x10^6 Interferent Ratio) -> Extraction < $150/kg U\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Molecular Separation & Bioleaching Frontier\nregistry_source: DOE Critical Materials Innovation Hub (CMI) / IAEA\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Electrochemical braided fibers boosted seawater uranium uptake 20x in 2023-2025 lab tanks and lanmodulin proteins separated adjacent lanthanides cleanly, yet open-ocean biofouling and multi-cycle fiber degradation still keep costs above terrestrial mining\ncompeting_approaches: Amidoxime-functionalized pulsed electro-adsorption fibers; engineered lanmodulin rare-earth-binding protein columns; extremophile bioleaching of mine tailings & acid mine drainage; zero-waste phytomining hyperaccumulator crops"
+}

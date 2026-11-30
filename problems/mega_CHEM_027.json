@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_027",
+  "title": "Earth-Abundant Acidic Oxygen Evolution & Reduction Catalysts (Replacing Iridium & Platinum)",
+  "statement": "Can platinum-group-metal-free (PGM-free) catalysts withstand pH 0 and >1.6 V oxidizing potentials in Proton Exchange Membrane (PEM) water electrolyzers and fuel cells for >50,000 hours without leaching—eliminating the global iridium supply bottleneck to terawatt green hydrogen?",
+  "field": "Hydrogen Electrochemistry & Critical Materials",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2010,
+  "originators": [
+    "Hubert Gasteiger, Nenad Markovic, Peter Strasser & DOE Hydrogen Shot"
+  ],
+  "prize": {
+    "label": "DOE Hydrogen Earthshot ($1/kg H2 by 2031)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-023",
+    "CHEM-025",
+    "CHEM-030",
+    "CHEM-064",
+    "HUB:GRID_STORAGE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Acidic OER (pH 0, E > 1.5 V, j > 2 A/cm^2):  Ir loading → 0 mg/cm^2  with dissolution rate < 1 ng/(cm^2·h)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; active-learning Pourbaix-stability DFT screens acid-insoluble Mn/Co/Fe oxides & Fe-N-C\nregistry_source: DOE Hydrogen Shot ($1/kg H2) / Nature Energy PEM Electrolyzer Iridium Bottleneck\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Lattice-stabilized Co-Mn-O and ultra-low-Ir (<0.05 mg/cm²) architectures cut precious-metal loading ~10× in labs, yet zero-iridium acidic OER catalysts still dissolve within hundreds of hours at >1 A/cm² and Fe-N-C fuel-cell cathodes suffer rapid peroxide/demetalation decay\ncompeting_approaches: Acid-stabilized Mn/Co/Sb/Ta mixed oxides (CoSb2O6, γ-MnO2 lattice-oxygen suppression); atomically dispersed Fe-N-C ORR catalysts defeating Fenton-radical carbon corrosion; anion-exchange-membrane (AEM) electrolyzers bypassing extreme acidity"
+}

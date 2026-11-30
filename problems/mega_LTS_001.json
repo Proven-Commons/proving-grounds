@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_001",
+  "title": "Maximal Number of Mutually Unbiased Bases in Composite Dimensions (OQP #13)",
+  "statement": "What is the maximum number M(d) of mutually unbiased orthonormal bases in C^d for non-prime-power dimensions d >= 6 (starting with d = 6, where 3 <= M(6) <= 7)?",
+  "field": "Mutually Unbiased Bases & Quantum Tomography",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Ivanović / Wootters & Fields (IQOQI OQP #13)"
+  ],
+  "prize": {
+    "label": "IQOQI Open Quantum Problems #13 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:FAULT_TOL_QC",
+    "HUB:QM_MEASUREMENT",
+    "HUB:HADWIGER"
+  ],
+  "related": [],
+  "notes": "formal_expression: |<u_i|v_j>|^2 = 1/d  for all i,j;  M(6) = ? (conjectured 3, prime-power upper bound d+1)\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Open Quantum Problems (OpenQuantumProblem13.mutuallyUnbiasedBases_dim6)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Prime-power dimensions achieve M(q)=q+1; for d=6, overwhelming numerical evidence points to M(6)=3, yet even M(6) < 7 remains unproved rigorously.\ncompeting_approaches: Complex Hadamard matrix classification, finite projective planes, algebraic geometry & Gröbner bases, numerical sinkhorn/SDP relaxations, Lean 4 formal-conjectures targets"
+}

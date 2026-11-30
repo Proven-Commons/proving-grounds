@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_054",
+  "title": "Superheavy Elements 'Island of Stability' (N = 184) & End of the Periodic Table (Z ≥ 119–172)",
+  "statement": "Does a closed spherical nuclear shell near Z = 114/120/126 and N = 184 create a true 'Island of Stability' with isotopes lasting years to millennia—can Period 8 (Z = 119, 120) be synthesized—and where does Dirac 1s relativistic collapse end the periodic table (Z ≈ 137–172)?",
+  "field": "Nuclear Chemistry & Periodic Table Foundations",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1966,
+  "originators": [
+    "Glenn T. Seaborg, Sven Gösta Nilsson, Yuri Oganessian & Jacklyn Gates"
+  ],
+  "prize": {
+    "label": "LBNL / RIKEN / Dubna Period-8 Discovery Race",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-007",
+    "CHEM-055",
+    "CHEM-063",
+    "HUB:YANG_MILLS"
+  ],
+  "related": [],
+  "notes": "formal_expression: ^{50}Ti + ^{249}Cf → ^{299}120* (σ < 10 fb!);   N = 184 magic shell?;   Dirac vacuum diving at Z_c ≈ 172\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; heavy-ion fusion cross-section experiments at LBNL/RIKEN/Dubna lead the Period 8 race\nregistry_source: IUPAC / Nature & PRL (LBNL 2024 50Ti Beam Proof-of-Concept for Element 120)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: LBNL (Gates et al., PRL 2024) produced Livermorium (Z=116) with a 50Ti beam for the first time, clearing the direct technical path to hunt Element 120 (Unbinilium) starting 2025–2026; reaching the neutron-rich N=184 island core remains blocked by extreme neutron deficits in stable beams\ncompeting_approaches: 50Ti + 249Cf / 244Pu fusion-evaporation campaigns at Berkeley (LBNL), RIKEN (51V + 248Cm for Z=119), and Dubna Superheavy Element Factory; multi-nucleon transfer (MNT) reactions bridging the neutron-deficit gap toward N = 184; neutron-star r-process superheavy searches"
+}

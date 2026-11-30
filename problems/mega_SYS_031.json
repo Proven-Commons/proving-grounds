@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_031",
+  "title": "Full-Lifecycle Model-Based Systems Engineering (MBSE) & Emergent-Bug Elimination in Ultra-Complex Socio-Technical Systems",
+  "statement": "Because catastrophic accidents in mega-systems (airliners, rockets, nuclear plants, global cloud platforms) increasingly arise from unexpected interactions among individually bug-free components (Leveson), how can formal digital-thread MBSE predict and eliminate emergent failure modes across 50-year lifecycles?",
+  "field": "Systems Engineering & Architecture",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1993,
+  "originators": [
+    "INCOSE / Nancy Leveson (STAMP/STPA) / Aerospace Systems Engineering Community"
+  ],
+  "prize": {
+    "label": "INCOSE Vision 2035 / NASA & DoD Digital Engineering Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-003",
+    "AI-046",
+    "HW-032",
+    "SYS-006"
+  ],
+  "related": [],
+  "notes": "formal_expression: Compositional Formal Verification of 10^5 Coupled Mechanical + Software + Human Requirements (Zero Emergent Hazard)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Persistent engineering-complexity crisis; software-intensive aerospace, healthcare & grid systems experience multi-billion-dollar schedule overruns and emergent interaction accidents\nregistry_source: INCOSE Systems Engineering Vision 2035\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: SysML v2 modernized systems modeling syntax, yet real aerospace, defense, and infrastructure megaprojects still fracture across siloed CAD/software/human-factors tools, allowing deadly emergent requirements interactions to slip into operation\ncompeting_approaches: SysML v2 executable formal specifications; System-Theoretic Process Analysis (STPA, Leveson); AI-assisted cross-discipline inconsistency checking & contract-based assume-guarantee design; continuous live-telemetry digital threads"
+}

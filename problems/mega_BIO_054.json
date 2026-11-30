@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_054",
+  "title": "Evolutionary Puzzle of Menopause & Extended Post-Reproductive Lifespan in Humans & Toothed Whales",
+  "statement": "Why do females of humans and only five toothed whale species (orcas, narwhals, belugas, short-finned pilot, false killer whales) abruptly cease reproduction decades before death—and why did wild Ngogo chimpanzees also exhibit menopause?",
+  "field": "Evolutionary Anthropology & Life-History Theory",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "George C. Williams / Kristen Hawkes (Grandmother Hypothesis) / Darren Croft"
+  ],
+  "prize": {
+    "label": "Evolutionary Medicine & Ovarian Longevity Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-002",
+    "BIO-018",
+    "BIO-021",
+    "MED-003"
+  ],
+  "related": [],
+  "notes": "formal_expression: Reproductive Cessation (Age ~45–50) << Lifespan (~80–90) : Inclusive Fitness Gain vs. Intergenerational Conflict\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Comparative demographic models across whales & primates test kin-selection fitness; direct evolutionary causation remains empirical\nregistry_source: Evolutionary Demography & Reproductive Aging Frontier\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Wild Ngogo chimpanzees (Science 2023) and a 2024 comparative whale study (Nature) demonstrated post-reproductive lifespans evolved via extended somatic longevity under specific social-dispersal structures, yet why ovarian follicle depletion hits a hard ~50-year ceiling remains open\ncompeting_approaches: Grandmother Hypothesis (Hawkes); Reproductive Conflict Hypothesis (Cant/Johnstone); comparative whale demography (Nature 2024 showing menopause evolved via lifespan extension rather than shortened fertility); primate ovarian-reserve genomics"
+}

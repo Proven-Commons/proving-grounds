@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_029",
+  "title": "Nearby Lagrangian Conjecture (Arnold)",
+  "statement": "Is every closed exact Lagrangian submanifold L inside the cotangent bundle T*M of a closed manifold M Hamiltonian isotopic to the zero section M?",
+  "field": "Symplectic Topology",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Vladimir I. Arnold"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-014",
+    "GEOM-030",
+    "GEOM-031",
+    "ANL-052"
+  ],
+  "related": [],
+  "notes": "formal_expression: L ⊂ (T*M, dλ) closed exact Lagrangian  ==>  L Hamiltonian isotopic to 0_M ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; Floer-homotopy and microlocal sheaf arguments remain human frontier.\nregistry_source: Arnold Symplectic Problems / Abouzaid-Kragh-Nadler Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Known that L → M is always a simple homotopy equivalence (Abouzaid-Kragh); full Hamiltonian isotopy proved ONLY for S¹, S², ℝℙ², and T² (Hind, Dimitroglou Rizell-Goodman-Ivrii); open even for S³!\ncompeting_approaches: Fukaya-Seidel-Smith & Nadler wrapped Fukaya categories; Abouzaid-Kragh homotopy equivalence L ≃ M; Guillermou microlocal sheaf quantization; Gromov-Eliashberg h-principle obstructions"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_048",
+  "title": "Plant Electrophysiology, Systemic Signaling & Distributed Non-Neural Adaptive Plasticity",
+  "statement": "How do vascular plants integrate long-distance glutamate-driven calcium/electrical action potentials, hydraulic pressure waves, and epigenetic stress memory across roots and shoots without a nervous system—and what are the true limits of plant associative plasticity?",
+  "field": "Plant Biology & Systems Physiology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1880,
+  "originators": [
+    "Charles Darwin ('The Power of Movement in Plants') / Edward Farmer / Simon Gilroy"
+  ],
+  "prize": {
+    "label": "NSF Plant Genome Research Program",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-022",
+    "BIO-061",
+    "NEURO-003",
+    "BIO-051"
+  ],
+  "related": [],
+  "notes": "formal_expression: Wound/Herbivory --> GLR3.3/3.6 Glutamate + Ca^{2+} Electrical Wave + Jasmonate ==> Systemic Adaptive Response\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Fluorescent Ca2+/glutamate imaging tracks whole-plant waves; whether plants exhibit genuine associative learning vs. strictly biochemical priming remains contested\nregistry_source: Plant Physiology & Non-Neural Cognition Debate\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Mechanistic pathways linking glutamate-receptor-like channels to rapid systemic electrical defense waves are now well mapped, while claims of Pavlovian associative learning in plants failed independent replication—leaving the boundary of non-neural information integration open\ncompeting_approaches: Whole-plant GCaMP calcium and voltage fluorescence imaging; rigorous replication tests of Pavlovian conditioning in pea seedlings (Gagliano vs. Markel skeptics); root-meristem auxin/electric decision models"
+}

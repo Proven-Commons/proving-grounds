@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_033",
+  "title": "Foundation Models for Physics-Consistent Long-Horizon Video Generation & Intuitive Mechanics",
+  "statement": "Can generative video and 4D spatiotemporal world models learn exact 3D object permanence, rigid/fluid Newtonian conservation, and causal counterfactual interaction solely from visual streams—rather than surface-level visual texture mimicry?",
+  "field": "World Models & Multimodal Generative AI",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2024,
+  "originators": [
+    "Generative World-Model & Computer Vision Community"
+  ],
+  "prize": {
+    "label": "World-Model & Intuitive Physics Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-012",
+    "AI-047",
+    "AI-048",
+    "SYS-010"
+  ],
+  "related": [],
+  "notes": "formal_expression: Video World Model p(x_{t+1:T} | x_{1:t}, a_{1:T}) obeying Exact 3D Conservation & Causal Contact Dynamics\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active multimodal frontier; 2025-2026 video models look photorealistic yet violate rigid-body permanence and Newtonian causality\nregistry_source: World-Model & Intuitive Physics Benchmarks (PhysBench / IntPhys)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Interactive video world models generate minute-long photorealistic 3D environments in real time, yet diagnostic physics tests expose persistent hallucinations—objects merging through solids, vanishing behind occluders, and violating momentum conservation\ncompeting_approaches: 4D Gaussian splatting + latent diffusion world models; hybrid differentiable physics engines + neural renderers; action-conditioned JEPA & interactive game-engine world simulators; causal physics-loss regularization"
+}

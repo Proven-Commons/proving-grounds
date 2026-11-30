@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_044",
+  "title": "Origin of Hadron Mass: Trace Anomaly vs. Higgs Decomposition in Nucleons",
+  "statement": "Since Higgs-generated current quark masses account for only ~9% of the proton's mass, how precisely do the QCD quantum scale (trace) anomaly, gluon field energy, and quark kinetic energy distribute spatially inside hadrons?",
+  "field": "Quantum Chromodynamics & Mass Generation",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "Xiangdong Ji / Craig Roberts / QCD Mass-Budget Program"
+  ],
+  "prize": {
+    "label": "Electron-Ion Collider (EIC) / Jefferson Lab",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-002",
+    "QM-022",
+    "QM-040",
+    "QM-043"
+  ],
+  "related": [],
+  "notes": "formal_expression: M_N = ⟨N| T^μ_μ |N⟩ / (2M_N) = M_q + M_g + M_a   (T^μ_μ = (β(g)/2g) G^2 + (1+γ_m) m q̄q)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; requires EIC J/ψ photoproduction and lattice gravitational form factors\nregistry_source: Electron-Ion Collider (EIC) Science Case / JLab 12 GeV Program\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: JLab near-threshold J/ψ measurements extracted the first experimental constraints on the proton's gluonic mass radius and mechanical pressure distribution (D-term); EIC will map the trace-anomaly fraction directly\ncompeting_approaches: Near-threshold J/ψ and Υ photoproduction (JLab Hall C/GlueX, EIC) probing gravitational form factors A(t), D(t); Dyson–Schwinger continuum QCD; lattice QCD energy-momentum tensor matrix elements"
+}

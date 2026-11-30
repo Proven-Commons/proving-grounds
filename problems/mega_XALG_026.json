@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XALG_026",
+  "title": "General Non-Rigid Existence Criteria for the Multiplicative Deligne–Simpson Problem",
+  "statement": "For arbitrary prescribed conjugacy classes C_1, ..., C_k ⊂ GL_n(ℂ) (including non-generic and unipotent/Jordan-block cases), what is the exact necessary and sufficient criterion for an irreducible tuple A_1 ... A_k = I with A_i ∈ C_i to exist?",
+  "field": "Representation Theory & Fuchsian Differential Equations",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1990,
+  "originators": [
+    "Pierre Deligne & Carlos Simpson (developed by Vladimir Kostov & William Crawley-Boevey)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XALG-012",
+    "HUB:LANGLANDS",
+    "XGEOM-027"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ irreducible (A_1,...,A_k) ∈ C_1 × ... × C_k with A_1 A_2 ... A_k = I_n  <==>  ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; additive problem solved via Crawley-Boevey quiver varieties, while general non-generic multiplicative conjugacy classes remain open\nregistry_source: Kostov–Simpson Canon / Crawley-Boevey Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Crawley-Boevey (2003) solved the additive version completely via quiver varieties, and Crawley-Boevey–Shaw / Kostov settled generic multiplicative classes; non-generic eigenvalues and arbitrary reductive groups G beyond GL_n remain open\ncompeting_approaches: Katz middle convolution algorithm; Crawley-Boevey–Shaw multiplicative preprojective algebras & Kac root systems; Hausel–Letellier–Rodriguez-Villegas character-variety cohomology"
+}

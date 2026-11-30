@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_029",
+  "title": "Atkin-Serre Conjecture on Hecke Eigenvalues",
+  "statement": "For a non-CM cuspidal Hecke eigenform f of even weight k >= 4, do its prime Fourier coefficients satisfy |a_p(f)| >>_ε p^((k-3)/2 - ε) for all sufficiently large primes p?",
+  "field": "Modular Forms",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "A. O. L. Atkin & Jean-Pierre Serre"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 3,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-028",
+    "NT-040",
+    "NT-034",
+    "NT-027"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ε > 0:  |a_p(f)| ≫_{f,ε} p^{(k-3)/2 - ε}  for non-CM eigenforms of weight k ≥ 4\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Atkin-Serre Conjecture; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Generalized Lang-Trotter heuristic predicts exact exponent (k-3)/2; even showing |a_p(f)| → ∞ as p → ∞ (which implies Lehmer's tau conjecture for large p) remains unproven\ncompeting_approaches: Sato-Tate equidistribution bounds; effective Chebotarev density for GL_2(Z_ℓ) images; Lang-Trotter-type probabilistic heuristics"
+}

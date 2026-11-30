@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_043",
+  "title": "Discrete vs. Continuous Spacetime & Generalized Uncertainty Principle (Minimum Length/Time)",
+  "statement": "Is spacetime fundamentally continuous down to zero distance or bounded by a physical minimum length/time (ℓ_P ≈ 1.6×10^-35 m, t_P ≈ 5.4×10^-44 s) modifying Heisenberg's uncertainty relation via a Generalized Uncertainty Principle?",
+  "field": "Planck-Scale Spacetime Structure",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1947,
+  "originators": [
+    "Hartland Snyder, Matvei Bronstein, Gabriele Veneziano & Sabine Hossenfelder"
+  ],
+  "prize": {
+    "label": "QUEST Interferometer / Quantum Optomechanics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-001",
+    "GR-010",
+    "GR-016",
+    "GR-041",
+    "QM-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δx Δp ≥ (ℏ/2) [1 + β_0 (ℓ_P^2 / ℏ^2) Δp^2]   ==>   Δx_{min} = √β_0 ℓ_P\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI solution; experimental bounds on minimal length β_0 ℓ_P^2 still span ~20 orders of magnitude\nregistry_source: Generalized Uncertainty Principle & Planck-Scale Phenomenology Literature\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: Optomechanical resonators and Fermilab's Holometer ruled out naive O(1) holographic Planck-jitter models and pushed GUP parameter bounds down to β_0 < 10^6–10^10, still far above the natural β_0 ~ 1 Planck floor\ncompeting_approaches: Optomechanical harmonic-oscillator commutator tests (Pikovski–Vanner–Aspelmeyer–Brukner); Fermilab Holometer & QUEST spacetime-foam interferometers; high-energy collider & gravitational-wave dispersion limits"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_048",
+  "title": "Connes's Rigidity Conjecture for ICC Kazhdan Property (T) Groups",
+  "statement": "If Γ₁ and Γ₂ are any two infinite conjugacy class (ICC) discrete groups with Kazhdan's property (T) whose group von Neumann algebras are isomorphic (L(Γ₁) ≅ L(Γ₂)), must the groups Γ₁ and Γ₂ themselves be isomorphic?",
+  "field": "Von Neumann Algebras & Geometric Group Theory",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "Alain Connes"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-039",
+    "ANL-042",
+    "ANL-041",
+    "GEOM-054"
+  ],
+  "related": [],
+  "notes": "formal_expression: Γ₁, Γ₂ ICC with Kazhdan (T) and L(Γ₁) ≅ L(Γ₂)  ==>  Γ₁ ≅ Γ₂ ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; Chifan-Ioana-Osin-Sun's 2023 construction of the first W*-superrigid property (T) groups marked a watershed human milestone.\nregistry_source: Connes (1980) / Popa ICM 2006 Deformation-Rigidity Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Chifan, Ioana, Osin & Sun (2023) constructed the first examples of W*-superrigid property (T) groups (confirming Connes's conjecture for an explicit family); the general conjecture—including even whether L(SL(3, ℤ)) ≅ L(SL(4, ℤ))—remains wide open!\ncompeting_approaches: Popa deformation/rigidity theory (intertwining-by-bimodules); Ioana-Popa-Vaes W*-superrigidity for generalized wreath products; Chifan-Ioana-Osin-Sun (2023, Annals of Math) first W*-superrigid property (T) groups via acylindrical hyperbolicity; SL(n, ℤ) test cases"
+}

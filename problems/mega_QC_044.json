@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_044",
+  "title": "Silicon Spin-Qubit Uniformity, Valley-Splitting Control & Cryo-CMOS Co-Integration at Million-Qubit Scale",
+  "statement": "How can industrial 300 mm CMOS foundries eliminate random Si/SiGe atomic-step valley-splitting disorder, fan out control wiring for 10^6 nanometer-pitch spin dots, and operate fault-tolerantly above 1 K alongside co-integrated cryo-CMOS?",
+  "field": "Semiconductor Spin Quantum Computing",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Daniel Loss & David DiVincenzo / Bruce Kane / Lieven Vandersypen / Michelle Simmons"
+  ],
+  "prize": {
+    "label": "Silicon Quantum Computing Industrial Roadmaps",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-001",
+    "QC-015",
+    "HW-001",
+    "HW-011"
+  ],
+  "related": [],
+  "notes": "formal_expression: Uniform Valley Splitting E_v > 200 μeV (Zero Atomic-Step Outliers)  ∧  >99.9% 2Q Fidelity at T ≥ 1 K across 10^6 Dots\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active foundry-compatible QPU frontier; 300 mm CMOS spin-qubit wafers hit >99.5% fidelities yet random atomic alloy disorder creates erratic valley splittings\nregistry_source: Silicon Spin Qubit & CMOS Foundry QPU Roadmaps (Intel / QuTech / Diraq / CEA-Leti)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Intel, Diraq, and QuTech achieved >99.5% two-qubit gates on 300 mm foundry wafers and operated silicon qubits above 1 K, yet random interface alloy fluctuations still cause unacceptable yield dropouts in arrays beyond ~12–16 coupled spins\ncompeting_approaches: Wiggle-well oscillating-Ge heterostructures boosting deterministic valley splitting; crossbar multiplexed control arrays; electron spin shuttling conveyors connecting sparse cores; germanium hole-spin qubits avoiding valley degeneracy"
+}

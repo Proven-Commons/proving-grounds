@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_030",
+  "title": "True Curative Eradication of Glioblastoma Multiforme (GBM) & Diffuse Intrinsic Pontine Glioma (DIPG)",
+  "statement": "Why has glioblastoma median survival barely moved past ~15 months for 20 years (and pediatric DIPG remains nearly universally fatal)—driven by diffuse single-cell brain infiltration, BBB shielding, ecDNA plasticity, and electrically active neuron-to-glioma synapses?",
+  "field": "Neuro-Oncology & Cancer Neuroscience",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1926,
+  "originators": [
+    "Percival Bailey & Harvey Cushing / Michelle Monje / Frank Winkler / Marcela Maus"
+  ],
+  "prize": {
+    "label": "Cancer Grand Challenges / NCI Glioblastoma Therapeutics Network",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-024",
+    "MED-015",
+    "MED-029",
+    "NEURO-021"
+  ],
+  "related": [],
+  "notes": "formal_expression: Neuron-to-Glioma Glutamatergic Synapses + Diffuse Infiltration + BBB Shielding ==> Universal Lethal Relapse\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Dual-target CAR-T (EGFR/IL13Rα2) and GD2 CAR-T achieved striking 2024–2025 tumor regressions in GBM/DIPG; preventing inevitable invasive relapse and synaptic tumor-neuron hijacking remains unsolved\nregistry_source: NCI Recalcitrant Cancer Research Act / Cancer Neuroscience Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: 2024–2025 brought historic clinical moments: GD2 CAR-T achieved complete radiologic tumor disappearance in a subset of terminal pediatric DIPG patients and dual-target CAR-T rapidly shrank recurrent adult GBM—yet most adult GBM patients still relapse within months, leaving a true cure unsolved\ncompeting_approaches: Cancer-neuroscience disruption of neuron-to-glioma electrical synapses (Monje/Winkler); intraventricular bivalent CAR-T & CARv3-TEAM-E T-cell engagers (NEJM/Nature Medicine 2024!); GD2 CAR-T yielding durable pediatric DIPG complete responders (Monje Nature 2024!); focused ultrasound BBB chemotherapy opening"
+}

@@ -104,7 +104,7 @@ jobs:
           ref: ${{ github.event.pull_request.base.sha }}
           fetch-depth: 0
           persist-credentials: false
-      - name: Re-derive scope, source and nonce from git and the event
+      - name: Re-derive scope, source, headers and nonce from git and the event
         id: scope
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
@@ -123,9 +123,12 @@ jobs:
           if git cat-file -e "$HEAD_SHA:credits/$pid.json" 2>/dev/null; then
             git show "$HEAD_SHA:credits/$pid.json" > "$RUNNER_TEMP/credits/$pid.json"
           fi
-          nonce=$(printf '%s' "$PR_BODY" | python3 -I -B scripts/verify_attribution.py extract-nonce)
+          # nonce/agent/model come from the PR body; the registry entry is read
+          # from the base ref by the verifier itself.
+          printf '%s' "$PR_BODY" | python3 -I -B scripts/verify_attribution.py extract-headers \
+            > "$RUNNER_TEMP/headers"
           issue=$(python3 -I -B scripts/verify_attribution.py commitments-issue)
-          { echo "pid=$pid"; echo "nonce=$nonce"; echo "issue=$issue"; } >> "$GITHUB_OUTPUT"
+          { echo "pid=$pid"; echo "issue=$issue"; cat "$RUNNER_TEMP/headers"; } >> "$GITHUB_OUTPUT"
       - uses: actions/download-artifact@v4
         with:
           name: proof-olean
@@ -177,6 +180,39 @@ jobs:
           kh=$(cat "$RUNNER_TEMP/kernel_hash")
           [[ $kh =~ ^[0-9a-f]{64}$ ]] || { echo "::error::bad kernel hash"; exit 1; }
           echo "kernel_hash=$kh" | tee -a "$GITHUB_OUTPUT"
+      - name: Check the pinned statement (if the base registry pins one)
+        id: stmt
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PID: ${{ steps.scope.outputs.pid }}
+        run: |
+          set -euo pipefail
+          mode=$(git show "$BASE_SHA:problems/$PID.json" 2>/dev/null \
+            | python3 -I -c 'import json,sys; print(json.load(sys.stdin)["verification"]["mode"])' \
+            || echo missing)
+          if [ "$mode" != "pinned-statement" ]; then
+            echo "pinned=0" >> "$GITHUB_OUTPUT"
+            echo "problem is not pinned-statement (mode=$mode); skipping the type check"
+            exit 0
+          fi
+          git cat-file -e "$BASE_SHA:statements/PGStatements/$PID.lean" \
+            || { echo "::error::pinned problem has no base statement file"; exit 1; }
+          lake build check-statement "PGStatements.$PID"
+          stop=$(od -An -N16 -tx1 /dev/urandom | tr -d ' \n')
+          echo "::stop-commands::$stop"
+          # check-statement reads the untrusted olean: no workflow command files.
+          # shellcheck disable=SC2016
+          env -u GITHUB_OUTPUT -u GITHUB_ENV -u GITHUB_PATH -u GITHUB_STEP_SUMMARY -u GITHUB_STATE \
+            bash -euo pipefail -c '
+              lake exe check-statement --path "$1" --path "$2" "$3" "$4_target" "$5" "$5" --what type \
+                | sha256sum | cut -d" " -f1 > "$6"
+            ' bash .lake/build/lib/lean "$RUNNER_TEMP/olean" "PGStatements.$PID" "$PID" "$PID" "$RUNNER_TEMP/type_hash"
+          echo "::$stop::"
+          th=$(cat "$RUNNER_TEMP/type_hash")
+          [[ $th =~ ^[0-9a-f]{64}$ ]] || { echo "::error::bad type hash"; exit 1; }
+          echo "type_hash=$th" >> "$GITHUB_OUTPUT"
+          echo "pinned=1" >> "$GITHUB_OUTPUT"
+          echo "pinned type hash $th"
       - name: Verify commitment and credit record
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -184,12 +220,21 @@ jobs:
           PR_AUTHOR: ${{ github.event.pull_request.user.login }}
           PID: ${{ steps.scope.outputs.pid }}
           NONCE: ${{ steps.scope.outputs.nonce }}
+          AGENT: ${{ steps.scope.outputs.agent }}
+          MODEL: ${{ steps.scope.outputs.model }}
           ISSUE: ${{ steps.scope.outputs.issue }}
           KH: ${{ steps.khash.outputs.kernel_hash }}
+          PINNED: ${{ steps.stmt.outputs.pinned }}
+          TH: ${{ steps.stmt.outputs.type_hash }}
         run: |
           set -euo pipefail
+          extra=()
+          if [ "$PINNED" = "1" ]; then
+            extra+=(--computed-type-sha256 "$TH")
+          fi
           python3 -I -B scripts/verify_attribution.py verify-reveal \
             --repo "$GITHUB_REPOSITORY" --issue "$ISSUE" \
             --pr-author "$PR_AUTHOR" --problem-id "$PID" --nonce "$NONCE" \
             --file "$RUNNER_TEMP/src/$PID.lean" --kernel-expr-sha256 "$KH" \
+            --agent "${AGENT:-}" --model "${MODEL:-}" "${extra[@]}" \
             --credits-dir "$RUNNER_TEMP/credits" --base-ref "$BASE_SHA" --check

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_062",
+  "title": "Biocompatible Chronic High-Bandwidth Bidirectional Brain–Computer Interfaces (Zero Gliosis Over Decades)",
+  "statement": "How can implanted neural interfaces safely record and bidirectionally stimulate >100,000 individual human neurons across 30+ years with zero glial scarring, thread retraction, immune encapsulation, or thermal tissue injury?",
+  "field": "Neural Engineering & Neurotechnology",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "John Donoghue / Miguel Nicolelis / Charles Lieber / Krishna Shenoy / Edward Chang"
+  ],
+  "prize": {
+    "label": "NIH BRAIN / ARPA-H Neurotech Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-002",
+    "NEURO-061",
+    "NEURO-063",
+    "NEURO-010",
+    "MED-007"
+  ],
+  "related": [],
+  "notes": "formal_expression: Tissue-Matched Soft Electronics (E ~ 1 kPa) + Hermetic Wireless Power ==> >10^5 Channels × >30 yr Stability\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — AI decoders adapt to signal drift in clinical human trials (2024–2026 Neuralink/Synchron/Precision/BrainGate); preventing decades-long micro-motion gliosis & achieving >10^5-channel safe write-in remains unsolved\nregistry_source: NIH BRAIN Neurotech / FDA Breakthrough BCI Trials\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: 2024–2026 human clinical trials enabled paralyzed patients to control cursors, robotic limbs, and rapid synthesized speech at ~70–80 wpm—yet thread micro-retraction, chronic gliosis, encapsulation degradation, and high-resolution sensory write-in remain major engineering barriers\ncompeting_approaches: Ultra-flexible sub-cellular polymer threads & tissue-like mesh electronics (Lieber/Neuralink); endovascular stent-electrodes avoiding open craniotomy (Synchron); ultra-thin high-density subdural micro-ECoG (Precision Neuroscience); graphene/hydrogel living biohybrid interfaces"
+}

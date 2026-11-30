@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_038",
+  "title": "Privacy-Preserving Frontier Model Training & Inference (Closing the Differential Privacy Utility Gap)",
+  "statement": "How can we train and serve trillion-parameter foundation models with formal mathematical privacy guarantees (strong (ε, δ)-differential privacy and encrypted zero-trust inference) without crippling accuracy on rare medical/legal tail events or incurring 1,000× compute latency?",
+  "field": "Private & Cryptographic Machine Learning",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2016,
+  "originators": [
+    "Martín Abadi, Cynthia Dwork, Nicolas Papernot, Vitaly Shmatikov"
+  ],
+  "prize": {
+    "label": "DARPA DPRIVE / Privacy-Preserving ML Challenges",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-009",
+    "AI-039",
+    "AI-049",
+    "HW-018",
+    "HUB:CRYPTO_OWF"
+  ],
+  "related": [],
+  "notes": "formal_expression: Pr[M(D) ∈ S] ≤ e^ε Pr[M(D') ∈ S] + δ  ∧  FHE/MPC Latency ≈ Plaintext  ∧  Zero Tail Accuracy Loss\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active privacy-ML frontier; FHE inference overhead remains ~1,000× and DP-SGD degrades rare-tail utility sharply\nregistry_source: IEEE S&P / Privacy-Preserving ML & Confidential AI Community\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Hardware TEEs provide near-native speed but rely on silicon trust assumptions (vulnerable to physical/microarchitectural flaws), while cryptographic FHE inference remains orders of magnitude too slow for interactive frontier LLMs and strict DP suppresses rare-group accuracy\ncompeting_approaches: DP-SGD with massive batch scaling & public-pretrain/private-finetune; hardware-accelerated Fully Homomorphic Encryption (FHE) ASICs; confidential GPU TEEs (NVIDIA H100/Blackwell Confidential Computing); synthetic DP data generation"
+}

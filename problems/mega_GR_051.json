@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_051",
+  "title": "Entropic / Thermodynamic Gravity (Jacobson Equation of State & Verlinde Emergent Gravity)",
+  "statement": "Are Einstein's field equations purely a macroscopic thermodynamic equation of state (δQ = T dS on local Rindler causal horizons) rather than a fundamental field to be quantized—and can entropic elasticity explain galaxy dark-matter phenomenology?",
+  "field": "Emergent & Thermodynamic Gravity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Ted Jacobson (1995) & Erik Verlinde (2010/2016)"
+  ],
+  "prize": {
+    "label": "Emergent Gravity Research Network",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-001",
+    "GR-044",
+    "ASTRO-001",
+    "ASTRO-031",
+    "QM-006"
+  ],
+  "related": [],
+  "notes": "formal_expression: δQ = T_{Unruh} dS_{Bekenstein}  ⟹  R_{μν} - (1/2) R g_{μν} + Λ g_{μν} = (8πG/c^4) T_{μν}\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; deriving full covariant dynamics and testing Verlinde's dark-matter-mimicking lensing claims remain contested\nregistry_source: Thermodynamic Gravity Literature / Weak-Lensing Observational Tests\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Jacobson's entanglement-equilibrium framework placed thermodynamic gravity on firm semiclassical footing, while Euclid/KiDS lensing and galaxy-cluster observations strongly challenge Verlinde's original apparent-dark-matter formula without a covariant cosmological completion\ncompeting_approaches: Jacobson entanglement-equilibrium derivation of Einstein equations; Verlinde volume-law de Sitter entropy displacement; weak-lensing tests (KiDS/DES/Euclid) comparing Verlinde apparent-DM profiles vs. ΛCDM halos"
+}

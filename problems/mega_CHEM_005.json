@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_005",
+  "title": "Non-Adiabatic Quantum Dynamics & Conical Intersections in Large Photochemical Systems",
+  "statement": "How can we accurately simulate fully coupled nuclear–electronic quantum wavepacket dynamics, geometric Berry phase, and decoherence through conical intersections (where Born–Oppenheimer fails) in >100-atom biological chromophores and solar absorbers?",
+  "field": "Chemical Physics & Photochemistry",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1927,
+  "originators": [
+    "Max Born, J. Robert Oppenheimer, Edward Teller & Todd Martínez"
+  ],
+  "prize": {
+    "label": "Attosecond & Ultrafast Photochemistry Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-001",
+    "CHEM-045",
+    "CHEM-059",
+    "CM-046",
+    "HUB:FAULT_TOL_QC"
+  ],
+  "related": [],
+  "notes": "formal_expression: Breakdown of Ψ(r,R) ≈ ψ_e(r;R) χ_n(R)  at E_i(R_CI) = E_j(R_CI)  conical degeneracy funnel\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; ML excited-state potential energy surfaces accelerate surface-hopping but miss exact coherence\nregistry_source: Attosecond & Ultrafast Photochemistry Frontier (2023 Nobel Lineage)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Trapped-ion quantum simulators (Nature Chemistry 2023) and ultrafast X-ray pulses directly resolved geometric Berry phase around engineered conical intersections, yet exact full-quantum non-adiabatic dynamics of retinal vision, DNA UV photostability, and photosynthetic complexes remain intractable\ncompeting_approaches: Ab initio multiple spawning (AIMS, Martínez); multilayer MCTDH tensor-train wavepackets; exact factorization of electron-nuclear wavefunction (Gross); attosecond X-ray spectroscopy & trapped-ion analog quantum simulators"
+}

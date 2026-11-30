@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_007",
+  "title": "Personal Identity Over Time (Ship of Theseus, Teletransportation & Fission Paradoxes)",
+  "statement": "What makes a person at time t_2 the same numerical person as at t_1—psychological continuity, biological animalism, or does survival turn solely on branching Relation R when confronted with mind uploading, split-brain fission, and teletransportation?",
+  "field": "Metaphysics",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1689,
+  "originators": [
+    "Plutarch / John Locke / Derek Parfit ('Reasons and Persons', 1984)"
+  ],
+  "prize": {
+    "label": "Core Analytic Metaphysics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 3,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:WHOLE_BRAIN_EMU",
+    "HUB:CONSCIOUSNESS",
+    "PHIL-005",
+    "PHIL-015",
+    "PHIL-050"
+  ],
+  "related": [],
+  "notes": "formal_expression: If Person A splits into identical copies B and C:  A = B ∧ A = C  ==>  B = C (Transitivity Contradiction)\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Metaphysics of Identity)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Advances in brain-computer interfaces, cognitive prostheses, and persistent AI digital twins are turning Parfit's thought experiments into concrete legal and bioethical conflicts over continuity, consent, and estate rights\ncompeting_approaches: Parfitian Reductionism (Relation R psychological continuity matters, not identity); Animalism (Eric Olson); Four-Dimensionalism / Perdurantism; Narrative Selfhood (Schechtman); Non-Reductionist Simple View"
+}

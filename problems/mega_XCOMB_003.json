@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_003",
+  "title": "Chetwynd–Hilton Overfull Conjecture on Class-2 Edge Coloring",
+  "statement": "If a simple n-vertex graph G has maximum degree Δ(G) > n/3, is G of Vizing Class 2 (chromatic index χ'(G) = Δ + 1) IF AND ONLY IF G contains an 'overfull' subgraph H with |E(H)| > Δ · ⌊|V(H)|/2⌋?",
+  "field": "Edge Coloring & Graph Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Amanda G. Chetwynd & Anthony J. W. Hilton"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XCOMB-001",
+    "XCOMB-002",
+    "XCOMB-007"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δ(G) > |V(G)| / 3:   χ'(G) = Δ(G) + 1  <==>  ∃H ⊆ G with |E(H)| > Δ(G) · ⌊|V(H)| / 2⌋\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof for all Δ > n/3; Chen–Hao–Plantholt–Shan (2023–2025) pushed high-degree proofs well below n/2 toward (1/2 - ε)n, while reaching the exact n/3 threshold remains open\nregistry_source: Chetwynd–Hilton 1986 / Jensen–Toft Graph Coloring / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Implies the 1-Factorization Conjecture (proved asymptotically for large regular graphs by Csaba et al. 2016); recent 2022–2025 breakthroughs by Chen, Shan, and collaborators resolved Δ ≥ (1/2 + ε)n and non-regular ranges down near 0.45n, while reaching the sharp n/3 barrier (tight by Petersen minus a vertex!) remains open\ncompeting_approaches: Plantholt–Tipnis & Niessen high-degree proofs (Δ ≥ n - 3); Kühn–Osthus & Csaba–Kühn–Lo–Osthus–Treglown (2016) 1-factorization proof (solved regular graphs with Δ ≥ n/2 for large n); Chen–Jing–Shan Tashkinov-tree Kempe-chain extensions"
+}

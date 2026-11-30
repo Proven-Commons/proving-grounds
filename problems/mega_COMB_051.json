@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_051",
+  "title": "Existence of a Moore Graph of Degree 57 (Girth 5, Order 3250)",
+  "statement": "Does there exist a 57-regular graph on 3,250 vertices of diameter 2 and girth 5—the sole remaining unresolved case in the Hoffman–Singleton classification of diameter-2 Moore graphs?",
+  "field": "Algebraic Graph Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1960,
+  "originators": [
+    "Alan J. Hoffman & Robert R. Singleton"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-050",
+    "COMB-052",
+    "COMB-015",
+    "COMB-026"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ srg(3250, 57, 0, 1)  (57-regular graph of diameter 2 and girth 5)?\nstatus_2026: Completely Open\nai_verification_nov2026: No proof or construction; Mačaj-Širáň and Higman-Aschbacher symmetry eliminations proved any 57-Moore graph cannot be vertex-transitive (and has |Aut| ≤ 375), making brute-force search hopeless.\nregistry_source: Hoffman-Singleton (1960) On Moore Graphs with Diameters 2 and 3\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: The degrees 2 (C_5), 3 (Petersen), and 7 (Hoffman-Singleton) uniquely exist; for degree 57 (3,250 vertices, 92,625 edges), every symmetry assumption has failed (|Aut| ≤ 375), leaving existence vs. non-existence one of algebraic graph theory's ultimate mysteries.\ncompeting_approaches: Hoffman-Singleton (1960) eigenvalue proof restricting degrees to {2, 3, 7, 57}; Higman / Aschbacher (1971) proof that a 57-Moore graph CANNOT be rank-3 or vertex-transitive; Mačaj-Širáň (2010) |Aut(G)| ≤ 375; Haemers-et-al. Hoffman-Singleton-subgraph decomposition constraints"
+}

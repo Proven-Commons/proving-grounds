@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_018",
+  "title": "Earth-Abundant Artificial-Leaf Photocatalysts Matching Solar-to-Fuel Cost Parity",
+  "statement": "Can monolithic earth-abundant artificial leaves directly split water and reduce atmospheric CO₂ into liquid fuels at >15% solar-to-fuel efficiency with >10-year operational stability at <$2/kg H₂ equivalent without precious metals (Ir/Pt)?",
+  "field": "Solar Fuels & Artificial Photosynthesis",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1972,
+  "originators": [
+    "Akira Fujishima & Kenichi Honda / Daniel Nocera"
+  ],
+  "prize": {
+    "label": "DOE Liquid Sunlight Alliance / Hydrogen Earthshot",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:CATALYSIS_N2",
+    "HUB:CARBON_CAPTURE",
+    "HUB:GRID_STORAGE",
+    "HUB:QUANTUM_CHEM"
+  ],
+  "related": [],
+  "notes": "formal_expression: STF Efficiency η > 15%  |  Overpotential η_OER < 200 mV  |  Lifetime > 50,000 hrs (Zero Ir/Pt)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; active electrocatalysis and photoelectrochemical materials frontier.\nregistry_source: DOE Solar Fuels / Clean Hydrogen Earthshot\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Lab tandem cells exceeded 19% solar-to-hydrogen transiently, yet photo-corrosion under acidic/neutral water splitting and poor multi-carbon CO₂ selectivity block commercial rollout.\ncompeting_approaches: Tandem perovskite–silicon photoelectrodes, molecular cobalt/nickel OER catalysts, copper single-atom CO₂-to-C2+ electroreduction, self-healing membranes"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_038",
+  "title": "Independent Cross-Kernel Verification Scaling (`lean4lean` / `nanoda`) for Massive Proof Corpora",
+  "statement": "Can small, independently implemented, formally verified proof-checking kernels (`lean4lean`, `nanoda`, `con-leche`) verify multi-million-line dependent-type-theory archives with acceptable memory/time overhead to eliminate single-compiler trust bugs?",
+  "field": "Trusted Computing Base & Proof Checkers",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2024,
+  "originators": [
+    "Mario Carneiro / Lean Community"
+  ],
+  "prize": {
+    "label": "Lean FRO / NSF / DARPA",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SUB-037",
+    "HUB:P_VS_NP",
+    "HUB:CRYPTO_OWF",
+    "HUB:AI_ALIGNMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: TCB Soundness: Check_Lean4(π) ∧ Check_IndepKernel(π) ∧ VerifiedMetaTheory(CIC)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Urgent 2026 priority highlighted by community verification efforts on massive AI-generated Lean 4 proof repositories.\nregistry_source: Lean FRO / Formal Verification Infrastructure Open Problems\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Prototype external checkers validate large fractions of Mathlib, yet memory blowup, definitional-equality unfolding differences, and multi-million-line AI proof throughput remain active bottlenecks.\ncompeting_approaches: Self-hosted Lean-in-Lean kernel (`lean4lean`), Rust-based parallel type-checkers (`nanoda`), proof-term compression & streaming export formats, universe-level caching"
+}

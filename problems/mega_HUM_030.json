@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_030",
+  "title": "Underwater & Submerged Paleolandscape Archaeology (Beringia, Sundaland, Doggerland, Sahul)",
+  "statement": "When melting Ice Age glaciers raised sea levels by ~120 meters (20,000–6,000 BP), ~20 million km² of prime fertile human coastal plains (Doggerland, Sundaland, Beringia, Sahul, Persian Gulf) vanished underwater—what critical migrations, maritime technologies, and early settlements lie hidden beneath continental shelves?",
+  "field": "Maritime & Submerged Prehistoric Archaeology",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Geoff Bailey / Vincent Gaffney (Europe's Lost Frontiers) / Jonathan Benjamin / Nic Flemming"
+  ],
+  "prize": {
+    "label": "ERC Europe's Lost Frontiers & Ocean Exploration Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-023",
+    "HUM-024",
+    "HUM-031",
+    "HUB:CLIMATE_ECS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Global LGM Sea-Level Rise (+120 m) Submerged ~20M km² of Prime Coastal Habitat  ==>  Massive Terrestrial Sampling Bias\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: AI Autonomous Sonar & Bathymetric Anomaly Detection Active — Vast Shelves Unexplored\nregistry_source: ERC Europe's Lost Frontiers / SPLASHCOS / Quaternary Science Reviews\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: High-resolution seismic maps reconstructed Doggerland's drowned rivers and confirmed submerged Aboriginal artifacts off Western Australia, yet >99% of submerged Ice Age coastlines—critical to Out-of-Africa, Sahul, and Americas routes—remain unexplored\ncompeting_approaches: 3D Seismic Sub-Bottom Profiling & Multibeam Sonar Mapping; Autonomous Underwater Vehicle (AUV) AI Archaeological Surveys; Submerged Core Sedimentary DNA (sedaDNA); Underwater Excavation (Murujuga Australia, Baltic Mesolithic sites)"
+}

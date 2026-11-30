@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_006",
+  "title": "Scalable Fault-Tolerant Quantum Random Access Memory (QRAM) Feasibility & Noise Resilience",
+  "statement": "Can a physical Quantum Random Access Memory query a superposition of N classical data items in O(log N) circuit depth without O(N) fault-tolerant qubit overhead or catastrophic decoherence—making HHL, quantum linear algebra, and big-data QML viable?",
+  "field": "Quantum Architecture & Algorithms",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "Vittorio Giovannetti, Seth Lloyd, Lorenzo Maccone / Connor Hann / Liang Jiang"
+  ],
+  "prize": {
+    "label": "Quantum Architecture & QML Foundations Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-005",
+    "QC-020",
+    "QC-001",
+    "HW-006"
+  ],
+  "related": [],
+  "notes": "formal_expression: QRAM: Σ_i α_i |i⟩|0⟩ ↦ Σ_i α_i |i⟩|D_i⟩  in  O(log N) Depth with Fault-Tolerant Cost ≪ O(N) Active Qubits?\nstatus_2026: Completely Open\nai_verification_nov2026: Open architectural bottleneck; bucket-brigade QRAM requires O(N) active hardware qubits and faces severe fault-tolerant overhead\nregistry_source: Quantum Algorithms & QRAM Architecture Literature\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Theoretical analyses proved bucket-brigade QRAM resists uncorrelated physical errors up to polylog depth, yet Jaques & Rattew highlighted that once full fault-tolerant error correction is added, the hardware footprint and energy still rival massively parallel classical RAM\ncompeting_approaches: Noise-resilient bucket-brigade acoustic/photonic routers (Hann et al. polylog error scaling); dual-rail erasure-checked QRAM nodes; classical-data-free oracle compression; hybrid QROM T-gate tradeoffs"
+}

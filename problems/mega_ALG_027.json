@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_027",
+  "title": "Gromov's Residual Finiteness Problem for Hyperbolic Groups",
+  "statement": "Is every Gromov word-hyperbolic group residually finite (equivalently, does there exist a non-residually-finite word-hyperbolic group)?",
+  "field": "Geometric Group Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Mikhael Gromov"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-028",
+    "ALG-029",
+    "ALG-034",
+    "ALG-022"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ word-hyperbolic group Γ:  ⋂_{[Γ : H] < ∞} H = {1} ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Gromov Hyperbolic Groups (1987); Kourovka Notebook; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Agol (2013) proved all cubulated hyperbolic groups are virtually special (hence residually finite); non-cubulated hyperbolic groups (such as lattices in Sp(n, 1) and random groups at high density) remain open; note August 2026 non-sofic group constructions intensified scrutiny of hyperbolic residual finiteness\ncompeting_approaches: Kapovich-Wise equivalence with existence of non-Hopfian/infinite simple quotients; Agol-Wise virtual specialness for cubulated hyperbolic groups; Rips constructions & higher-rank arithmetic lattices (Deligne central extensions)"
+}

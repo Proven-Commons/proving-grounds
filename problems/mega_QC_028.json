@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_028",
+  "title": "Exact Fault-Tolerant Error Mitigation vs. Full QEC Crossover Threshold (Utility-Scale Pre-FTQC Limits)",
+  "statement": "Given information-theoretic theorems proving Quantum Error Mitigation (QEM) requires exponential sampling overhead in deep noisy circuits, does a genuine 'quantum utility' window exist between classically simulable shallow circuits and full fault-tolerant QEC?",
+  "field": "Quantum Error Mitigation & Noise Theory",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2022,
+  "originators": [
+    "Ryuji Takagi, Suguru Endo, Kristan Temme, Abhinav Kandala, Sergey Bravyi"
+  ],
+  "prize": {
+    "label": "Quantum Utility & Early Fault-Tolerance Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-001",
+    "QC-005",
+    "QC-034",
+    "QC-035"
+  ],
+  "related": [],
+  "notes": "formal_expression: QEM Sampling Cost ~ exp(O(γ · n · d))  vs.  Classical Tensor/Pauli-Path Simulators in Intermediate Depth d\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Information-theoretic lower bounds prove error mitigation requires exponential sampling O(e^{c n d}) at high depth; exact practical crossover remains open\nregistry_source: Nature Physics / PRX Quantum Error Mitigation Fundamental Limits\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Classical Pauli-propagation and belief-propagation tensor simulators matched major 127-qubit QEM demonstrations on laptops, tightening the squeeze on pure QEM and shifting the field toward early fault-tolerant partial-QEC architectures\ncompeting_approaches: Probabilistic Error Cancellation (PEC) & Zero-Noise Extrapolation (ZNE); hybrid error-detection + partial QEC ('early fault tolerance'); Pauli-propagation classical simulators setting sharper advantage boundaries"
+}

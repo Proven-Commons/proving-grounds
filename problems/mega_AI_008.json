@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_008",
+  "title": "Model Collapse, Recursive Synthetic Data Training & Post-Human-Corpus Information Limits",
+  "statement": "As public human-authored web text saturates and synthetic AI outputs flood the internet, under what exact conditions (accumulation vs. replacement, verifiable vs. unverifiable tasks) does recursive self-training avoid tail-distribution erasure and model collapse?",
+  "field": "Data Scaling & Generative Information Theory",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2023,
+  "originators": [
+    "Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson, Yarin Gal"
+  ],
+  "prize": {
+    "label": "Frontier Data-Efficiency & Synthetic Scaling Research",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-007",
+    "AI-013",
+    "AI-017",
+    "AI-050"
+  ],
+  "related": [],
+  "notes": "formal_expression: P_{t+1} = Fit(Samples(P_t))  ==>  Var(Tail_t) → 0  (unless anchored by external verifier V or fresh real data)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active empirical-mathematical research; no general non-collapsing self-training theorem for unverifiable open domains\nregistry_source: Nature 2024 Model Collapse & Frontier Data-Wall Literature\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Self-play synthetic data works brilliantly where cheap exact verifiers exist (code, Lean proofs, games), yet open-ended creative, cultural, and scientific text still suffers diversity shrinkage and rare-tail degradation under recursive synthetic training\ncompeting_approaches: Verifier-filtered RL synthetic data (math/code/formal proofs); data accumulation vs. replacement schedules (Gerstgrasser et al.); cryptographic human-data provenance filtering; active physical-world multimodal data collection"
+}

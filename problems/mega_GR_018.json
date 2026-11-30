@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_018",
+  "title": "Resolution of Spacetime Singularities (Black Hole Cores & Big Bang t = 0)",
+  "statement": "What physical geometry or non-geometric quantum phase replaces the classical infinite-curvature breakdown of General Relativity at black hole centers and the cosmological Big Bang initial singularity?",
+  "field": "General Relativity & Quantum Gravity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "Roger Penrose & Stephen Hawking"
+  ],
+  "prize": {
+    "label": "Event Horizon Telescope / Fundamental Physics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-001",
+    "GR-002",
+    "GR-019",
+    "ASTRO-005",
+    "QM-006"
+  ],
+  "related": [],
+  "notes": "formal_expression: R_{μνρσ} R^{μνρσ} → ∞  (incomplete geodesics)  ==>  Quantum bounce / fuzzball / Planck star?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI resolution; Planck-curvature core microphysics remains outside direct observation\nregistry_source: Penrose–Hawking Singularity Theorems / Quantum Cosmology Canon\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: Singularity theorems remain mathematically airtight under classical energy conditions; Event Horizon Telescope resolves photon-ring scales while cosmological B-mode and GW surveys seek indirect pre-bounce signatures\ncompeting_approaches: Loop Quantum Cosmology big bounce; Hartle–Hawking no-boundary wave function; String fuzzballs & T-fold non-geometric phases; Rovelli–Vidotto Planck-star black-to-white hole tunneling; emergent entanglement breakdown"
+}

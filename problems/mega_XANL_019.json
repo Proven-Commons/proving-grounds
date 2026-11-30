@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XANL_019",
+  "title": "Landis Conjecture on Unique Continuation for Real Elliptic PDEs in Dimensions d ≥ 3",
+  "statement": "In dimension d ≥ 3, if u is a REAL-valued solution to -Δu + V(x) u = 0 on ℝ^d with bounded real potential ‖V‖_{L^∞} ≤ 1 that decays faster than exp(-C |x|) for a large constant C, must u vanish identically?",
+  "field": "Elliptic PDEs & Quantitative Unique Continuation",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1968,
+  "originators": [
+    "Evgenii M. Landis (refined after Meshkov 1991 & Logunov–Malinnikova–Nadirashvili–Nazarov 2020)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XANL-027",
+    "XANL-012",
+    "XANL-018"
+  ],
+  "related": [],
+  "notes": "formal_expression: -Δu + Vu = 0 on ℝ^d (d ≥ 3, real u, V, ‖V‖_∞ ≤ 1), |u(x)| ≤ e^{-C|x|}  ==>  u ≡ 0 ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof in d ≥ 3; Logunov–Malinnikova–Nadirashvili–Nazarov (2020) solved 2D real Landis up to a logarithmic factor (removing the 4/3 barrier in 2D), while real Landis in d ≥ 3 remains completely open\nregistry_source: Kondrat'ev–Landis 1988 / LMNN 2020 Breakthrough / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Meshkov (1991) proved complex potentials allow exp(-c|x|^{4/3}) decay, and Logunov–Malinnikova–Nadirashvili–Nazarov (2020) shattered the 4/3 barrier for REAL solutions in 2D (reaching exp(-C|x| log^{1/2}|x|)); in dimension d ≥ 3 (where Anderson localization & unique continuation need it most), beating Bourgain–Kenig's 4/3 exponent for real solutions remains completely open\ncompeting_approaches: Meshkov (1991) counterexample for COMPLEX V decaying as exp(-c|x|^{4/3}); Bourgain–Kenig (2005) Anderson-localization exp(-c|x|^{4/3}) lower bound in all d; LMNN (2020) quasiconformal-slit proof in 2D (fails in d ≥ 3!)"
+}

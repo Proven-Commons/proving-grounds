@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_024",
+  "title": "Elastic & Elasto-Inertial Turbulence in Dilute Polymer Solutions (Low-Reynolds Chaos)",
+  "statement": "What exact subcritical instability and nonlinear self-sustaining mechanism drives chaotic 'elastic turbulence' at vanishing inertia (Re → 0, Wi ≫ 1) in straight channels, and how does it connect dynamically to high-Re Elasto-Inertial Turbulence (EIT)?",
+  "field": "Viscoelastic & Complex Fluids",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "Alexander Groisman, Victor Steinberg, Michael Graham & Alexander Morozov"
+  ],
+  "prize": {
+    "label": "Non-Newtonian Fluid Mechanics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-001",
+    "FLD-004",
+    "FLD-025",
+    "CM-055"
+  ],
+  "related": [],
+  "notes": "formal_expression: Re → 0,  Wi = λ γ̇ ≫ 1  ⇒  E(k) ~ k^{-α} (α > 3)  driven by polymer-stretch elastic stress ∇·τ_p\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; Oldroyd-B/FENE-P DNS and microfluidic laser Doppler velocimetry map transition paths\nregistry_source: Annual Review of Fluid Mechanics (Steinberg 2021 / Datta et al. 2022)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Discovery of a linear center-mode instability in pipe/channel viscoelastic flow and arrowhead traveling waves (2021–2024) linked Re → 0 elastic chaos to EIT, yet the universal scaling exponent α, straight-channel subcritical threshold, and constitutive breakdown at high Wi remain open\ncompeting_approaches: Center-mode linear/subcritical elastic instability (Khalid–Shankar–Subramanian); arrowhead traveling-wave exact coherent structures; high-Weissenberg numerical stabilization overcoming Hadamard blow-up in Oldroyd-B/FENE-P"
+}

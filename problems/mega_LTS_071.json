@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_071",
+  "title": "Lennon–Pittel Conjecture on Fluctuations of the Number of Stable Matchings",
+  "statement": "In a uniformly random n x n stable-matching instance, does the number S_n of stable matchings concentrate in the sense that P(|S_n / (e^{-1} n ln n) - 1| > eps_n) -> 0 for every slowly decaying sequence (or exact scaling distribution of S_n)?",
+  "field": "Random Combinatorial Structures & Matching Markets",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2009,
+  "originators": [
+    "Clive Lennon & Boris Pittel"
+  ],
+  "prize": {
+    "label": "Left to Solve / Papers (LennonPittel)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:PERCOLATION",
+    "HUB:SOCIAL_CHOICE",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: Distribution & concentration of S_n (number of stable matchings, E[S_n] ~ e^{-1} n ln n)\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Papers (LennonPittel.lennon_pittel_conjecture)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: While E[S_n] ~ e^{-1} n ln n and E[S_n^2] are known, the exact limit law and lower-tail concentration of S_n remain open.\ncompeting_approaches: Second-moment / saddle-point asymptotics of Pittel's n-dimensional integral, Stein's method, random permanent approximations"
+}

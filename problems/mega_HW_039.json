@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_039",
+  "title": "High-Efficiency RF-to-DC Wireless Power Transfer & Long-Range Safe Optical/Microwave Power Beaming",
+  "statement": "Can long-range microwave or laser power beaming achieve >50% end-to-end DC-to-DC efficiency across kilometers (or Earth orbit) through turbulent atmosphere and clouds while guaranteeing fail-safe instant human/wildlife eye safety?",
+  "field": "RF Electronics, Microwaves & Power Beaming",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "William C. Brown / Nikola Tesla (1901) / DARPA POWER Program"
+  ],
+  "prize": {
+    "label": "DARPA POWER Program / Space-Based Solar Power Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-009",
+    "HW-025",
+    "HW-031",
+    "HUB:SPACE_PROPULSION"
+  ],
+  "related": [],
+  "notes": "formal_expression: η_{end-to-end} = η_{source} · η_{beam,atm} · η_{rectenna/PV} > 50%  over  d > 10 km  with  Zero Eye-Safety Hazard\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active 2025-2026 DARPA POWER frontier; kilometer-scale optical power beaming demonstrated yet end-to-end wall-to-load efficiency stays below ~20–30%\nregistry_source: DARPA Persistent Optical Wireless Energy Relay (POWER) / Space Solar Power Programs\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Caltech's orbital MAPLE experiment beamed milliwatts in space and DARPA POWER demonstrated multi-kilometer terrestrial laser relays in 2025, yet diffraction-limited huge apertures (for microwaves), cloud blocking (for lasers), and <25% conversion efficiency stall grid-scale adoption\ncompeting_approaches: DARPA POWER multi-hop airborne optical energy relays; adaptive-optics phased-array 1550 nm eye-safe laser beaming onto narrow-bandgap matched photovoltaics; GaN high-efficiency millimeter-wave rectennas; Caltech SSPP orbital microwave arrays"
+}

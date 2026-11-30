@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_002",
+  "title": "Ultra-Cheap 100+ Hour Multi-Day & Seasonal Grid-Scale Energy Storage (<$20/kWh)",
+  "statement": "Lithium-ion dominates 4-hour daily cycling yet remains 5-10x too costly for multi-week winter renewable lulls ('Dunkelflaute'); what abundant-element storage system achieves <$20/kWh installed capex, >60% round-trip efficiency, and universal siting?",
+  "field": "Energy Storage & Grid Systems",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2010,
+  "originators": [
+    "Clean Grid Transition Community / DOE Long Duration Storage Shot"
+  ],
+  "prize": {
+    "label": "DOE Long Duration Storage Shot (90% Cost Cut by 2030)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-015",
+    "ENR-020",
+    "ENR-019",
+    "ARC-044",
+    "ENR-031"
+  ],
+  "related": [],
+  "notes": "formal_expression: Installed Capex < $20/kWh AND Duration >= 100 hr AND Earth-Abundant Materials (Fe, Na, Si, Thermal)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Electrochemical & Thermal Storage Frontier\nregistry_source: DOE Long Duration Storage Shot / IEA Net Zero Roadmap\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: First commercial iron-air and 1,500 °C thermal-brick factories entered initial deployments (2025-2026), yet no single storage platform simultaneously delivers >70% round-trip efficiency, <$20/kWh capex, and geographic universality\ncompeting_approaches: Iron-air reversible rusting batteries (Form Energy, ~40% RTE); ultra-high-T carbon/brick thermal batteries (Antora/Rondo); green H2/ammonia salt-cavern storage; iron/vanadium redox flow; closed-loop pumped hydro"
+}

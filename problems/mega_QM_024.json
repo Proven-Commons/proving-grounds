@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_024",
+  "title": "Rigorous Mathematical Formulation of the Lorentzian Feynman Path Integral",
+  "statement": "How can the oscillatory infinite-dimensional Lorentzian Feynman path integral ∫ 𝒟φ exp(i S[φ]/ℏ) be defined rigorously without relying on Wick rotation to Euclidean signature (which fails in generic curved spacetimes)?",
+  "field": "Mathematical Quantum Field Theory",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1948,
+  "originators": [
+    "Richard Feynman, Mark Kac, Edward Witten"
+  ],
+  "prize": {
+    "label": "Mathematical Physics Foundations",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-002",
+    "QM-021",
+    "QM-025",
+    "GR-011",
+    "GR-032"
+  ],
+  "related": [],
+  "notes": "formal_expression: Z = ∫ 𝒟φ exp((i/ℏ) ∫ d^4x ℒ(φ, ∂φ))  (no countably additive Lebesgue measure on field space)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; oscillatory infinite-dimensional Lorentzian measures still lack general measure-theoretic construction\nregistry_source: Mathematical Physics Canon / Constructive QFT\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Picard–Lefschetz Lefschetz-thimble methods clarify real-time quantum cosmology and finite-dimensional saddle-point contours, but a general rigorous continuum measure for Lorentzian interacting QFT remains absent\ncompeting_approaches: Picard–Lefschetz thimble complexification (Witten, Feldbrugge–Lehners–Turok); white-noise & Fresnel distribution integrals (Albeverio); microlocal algebraic QFT; stochastic quantization in real time"
+}

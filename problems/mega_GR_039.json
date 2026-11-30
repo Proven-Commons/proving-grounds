@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_039",
+  "title": "Gravitational Decoherence & Time-Dilation-Induced Dephasing of Quantum Systems",
+  "statement": "How does coupling between internal atomic/thermal degrees of freedom and relativistic gravitational time dilation (Δτ/τ = g Δh/c^2) decohere vertical spatial superpositions—and is there an additional intrinsic gravitational decoherence rate?",
+  "field": "Gravity–Quantum Interface",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "Igor Pikovski, Magdalena Zych, Fabio Costa & Časlav Brukner / Roger Penrose"
+  ],
+  "prize": {
+    "label": "MAGIS-100 / AION / Space Quantum Interferometry",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-013",
+    "GR-036",
+    "QM-010",
+    "GR-058"
+  ],
+  "related": [],
+  "notes": "formal_expression: V(t) = |⟨ψ_{int}(τ_1) | ψ_{int}(τ_2)⟩| ≈ exp[-(t / τ_{dec})^2],   τ_{dec} ~ ℏ c^2 / (√N k_B T g Δx)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; laboratory atom/molecule interferometry across vertical gravitational gradients is actively testing it\nregistry_source: Nature Physics Gravitational Time-Dilation Decoherence / Cold-Atom Interferometry\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: 10-meter Rb fountains achieved half-meter spatial superpositions and measured Aharonov–Bohm gravitational phase shifts (Overstreet–Kasevich 2022); combining internal clock states with meter-scale height superpositions is next\ncompeting_approaches: 10-meter to 100-meter atomic fountain interferometers (Stanford, MAGIS-100, AION, MIGA); space-based BEC interferometers (BECCAL/ISS); optical clock-interferometry superposition experiments"
+}

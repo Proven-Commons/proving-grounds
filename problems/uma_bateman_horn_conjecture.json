@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_bateman_horn_conjecture",
+  "title": "The Bateman–Horn Conjecture",
+  "statement": "Given distinct irreducible integer polynomials f_1, ..., f_k with positive leading coefficients whose product has no fixed prime divisor (Bunyakovsky/Schinzel admissibility), the number of integers n <= x for which f_1(n), ..., f_k(n) are all simultaneously prime is asymptotic to (C(f_1,...,f_k) / prod deg(f_i)) * integral_2^x dt / (log t)^k, where C is the explicit local Euler product.",
+  "field": "Analytic Number Theory",
+  "subfields": [
+    "Prime Values of Polynomials",
+    "Sieve Theory",
+    "Euler Products"
+  ],
+  "tags": [
+    "polynomial-primes",
+    "Euler-product",
+    "Schinzel",
+    "Hardy-Littlewood",
+    "analytic-number-theory"
+  ],
+  "year_posed": 1962,
+  "originators": [
+    "Paul T. Bateman",
+    "Roger A. Horn"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 93,
+    "centrality": 80,
+    "tractability": 10,
+    "css": 74.467,
+    "rank": 17,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/bateman-horn-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [
+    "lts:BatemanHornConjecture.bateman_horn_conjecture"
+  ],
+  "notes": null
+}

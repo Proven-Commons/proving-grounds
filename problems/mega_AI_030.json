@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_030",
+  "title": "Preventing Catastrophic Misuse, Open-Weight Safeguard Irreversibility & Tamper-Resistant Weights",
+  "statement": "Once a powerful foundation model's weights are released publicly, is it mathematically possible to make safety refusals and dual-use capability boundaries tamper-resistant against adversarial fine-tuning, LoRA adaptation, and activation steering?",
+  "field": "AI Governance & Weight Security",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2023,
+  "originators": [
+    "Open-Weight AI Security & Bio/Cyber Safety Community"
+  ],
+  "prize": {
+    "label": "AI Safety & Tamper-Resistance Red-Teaming Challenges",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-009",
+    "AI-019",
+    "AI-041",
+    "HUB:ETHICS_IS_OUGHT"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ FineTune Attack A (Budget B):  HazardousCapability(A(θ_{open})) ≤ ε  ∧  BenignUtility Preserved\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Open security barrier; white-box fine-tuning currently strips alignment from open-weight models in minutes\nregistry_source: NTIA Open-Weight Safety Report / Tamper-Resistance Literature\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Tamper-resistant training (TAR) raises adversarial fine-tuning compute cost by 10–100×, yet sustained white-box optimization still breaks every published open-weight safeguard—driving intense policy debate over open-science vs. catastrophic risk\ncompeting_approaches: Self-destructing / meta-learned tamper-resistant weights (TAR); circuit-breaking representation engineering; pretraining data filtering (never learning hazardous capabilities); cryptographic hardware-enclave inference licensing"
+}

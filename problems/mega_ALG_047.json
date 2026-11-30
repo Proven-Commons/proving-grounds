@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_047",
+  "title": "Bass-Quillen Conjecture on Projective Modules over Regular Rings (Mixed Characteristic)",
+  "statement": "For every regular Noetherian ring R (specifically in mixed characteristic of dimension >= 3), is every finitely generated projective module over R[t_1, ..., t_n] extended from R?",
+  "field": "Commutative Algebra & K-Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "Hyman Bass & Daniel Quillen (1976)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-003",
+    "ALG-051",
+    "ALG-052",
+    "ALG-063"
+  ],
+  "related": [],
+  "notes": "formal_expression: R regular Noetherian  ==>  ∀P ∈ Proj(R[t_1,...,t_n]),  P ≅ P_0 ⊗_R R[t_1,...,t_n]\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Bass-Quillen Conjecture (1973/1976); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved completely for regular rings containing a field (Lindel 1981, Popescu 1989) and for dim R <= 2 in mixed characteristic (plus Dec 2025 Anastasia Stavrova extension to split reductive principal bundles in dim 2); unramified/ramified mixed characteristic in dim >= 3 remains open\ncompeting_approaches: Lindel-Popescu étale-neighborhood reduction (solved equicharacteristic case); Morel-Voevodsky A^1-homotopy theory (Asok-Hoyois-Wendt); Stavrova isotropic reductive group extensions"
+}

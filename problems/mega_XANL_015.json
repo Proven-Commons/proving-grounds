@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XANL_015",
+  "title": "Global L^2 Boundedness & Well-Posedness of the 2D Kuramoto–Sivashinsky PDE",
+  "statement": "Do smooth periodic initial data for the 2D Kuramoto–Sivashinsky flame-front/thin-film equation ∂_t u + Δ^2 u + Δ u + (1/2) |∇u|^2 = 0 ALWAYS yield globally smooth solutions bounded in L^2 for all time, or can finite-time blowup occur?",
+  "field": "Nonlinear Parabolic PDEs & Pattern Formation",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Yoshiki Kuramoto (1976) & Gregory Sivashinsky (1977)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:NAVIER_STOKES",
+    "XANL-020",
+    "XANL-021"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂_t u + Δ^2 u + Δ u + (1/2) |∇u|^2 = 0  on 𝕋^2:  sup_{t ≥ 0} ‖u(t)‖_{L^2(𝕋^2)} < ∞ ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; while 1D Kuramoto–Sivashinsky has a finite-dimensional global attractor (Nicolaenko–Scheurer–Temam), in 2D even global existence of smooth solutions from arbitrary smooth initial data remains open\nregistry_source: Sell–Taboada / Ambrose–Mazzucato / Nonlinear PDE Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: In 1D, odd/general periodic solutions are globally bounded (Collet–Eckmann–Epstein–Stubbe, Giacomelli–Otto); in 2D, the nonlinear term (1/2)|∇u|^2 lacks ANY sign-definite L^2 cancellation, so global existence for arbitrary-size 2D square domains remains completely open after 50 years\ncompeting_approaches: Sell–Taboada & Kukavica–Massatt thin-domain 2D global existence (narrow aspect ratios); Ambrose–Mazzucato (2019) small-data & growing-mode suppression; Feng–Mazzucato advective mixing stabilization; lack of a coercive Lyapunov/energy functional"
+}

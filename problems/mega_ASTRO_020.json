@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_020",
+  "title": "Cosmic Neutrino Background (CνB) Detection & Cosmological Neutrino Mass Tension",
+  "statement": "Can the 1.95 K Cosmic Neutrino Background relic from t = 1 second ever be directly detected (PTOLEMY tritium capture), and why do DESI + CMB bounds (∑m_ν < 0.072 eV) nearly crowd out the inverted mass ordering and even press toward zero?",
+  "field": "Neutrino Cosmology",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1962,
+  "originators": [
+    "Steven Weinberg / PTOLEMY Collaboration / DESI + Planck (2024–2026)"
+  ],
+  "prize": {
+    "label": "PTOLEMY / DESI / Euclid / Simons Observatory",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-035",
+    "QM-052",
+    "ASTRO-002",
+    "ASTRO-006"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∑ m_ν < 0.072 eV (DESI+Planck ΛCDM)  vs.  ∑ m_ν ≥ 0.059 eV (NO) / 0.10 eV (IO) from oscillations!\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI closure; DESI's ∑m_ν < 0.072 eV bound is squeezing right up against the 0.059 eV oscillation minimum!\nregistry_source: DESI BAO Neutrino Mass Bounds / PTOLEMY Direct CνB Program\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: DESI BAO combined with CMB lensing pushed ∑m_ν uncomfortably close to—and in some analyses preferring negative effective mass below—the 0.059 eV oscillation floor, linking neutrino mass tightly to the dark-energy anomaly while direct CνB detection faces Heisenberg graphene zero-point broadening hurdles\ncompeting_approaches: PTOLEMY graphene-tritium neutrino capture (ν_e + 3H → 3He + e^-); Euclid + DESI + Simons Observatory lensing ∑m_ν to ±0.015 eV; non-standard decaying neutrinos or evolving dark energy relaxing the cosmological mass bound"
+}

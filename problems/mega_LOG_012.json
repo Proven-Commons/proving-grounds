@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_012",
+  "title": "Martin's Conjecture on Turing-Invariant Functions",
+  "statement": "Assuming ZF + AD (or for all Borel/projective functions), is every Turing-invariant function f: 2^ω → 2^ω on a cone of Turing degrees either constant, the identity, or equivalent to a transfinite iterate of the Turing jump?",
+  "field": "Computability & Descriptive Set Theory",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "Donald A. Martin"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-008",
+    "LOG-011",
+    "LOG-027",
+    "LOG-051"
+  ],
+  "related": [],
+  "notes": "formal_expression: ZF + AD ⊢ ∀ Turing-invariant f:  f ≡_m const  ∨  f ≡_m id  ∨  f ≡_m (x ↦ x^{(α)})  on a cone ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — recent human breakthroughs (Lutz–Siskind 2023–2025) on order-preserving case\nregistry_source: Kechris / Computability & Determinacy Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Slaman–Steel solved Part I for uniformly invariant functions, and Lutz & Siskind (2023–2025) resolved Martin's Conjecture for all order-preserving functions; the general non-order-preserving case remains open\ncompeting_approaches: Slaman–Steel uniformly invariant reductions; Lutz–Siskind (2023–2025) proof for order-preserving Borel functions; Wadge-degree and measure-theoretic cone arguments"
+}

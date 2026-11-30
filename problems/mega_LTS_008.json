@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_008",
+  "title": "Single-Letter Capacity of the General Three-Node Relay Channel",
+  "statement": "What is the exact single-letter Shannon capacity of the general discrete memoryless (or Gaussian) three-node relay channel p(y, y_r | x, x_r) where the relay causally forwards noisy observations?",
+  "field": "Cooperative Communication & Relaying",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "Edward C. van der Meulen / Cover & El Gamal"
+  ],
+  "prize": {
+    "label": "IEEE Information Theory Society / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:P_VS_NP",
+    "HUB:CASCADING_NETS",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: C_relay = ?  (Decode-and-Forward / Compress-and-Forward vs. Cut-Set outer bound)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Open problems in information theory (itp-relay-channel)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Strict suboptimality of the cut-set bound was proved for symmetric binary/Gaussian relays, yet the exact capacity of even the simplest non-degraded Gaussian relay remains unknown.\ncompeting_approaches: Decode-and-forward, compress-and-forward, noisy network coding, Wu-Barnes-Özgür blowup-lemma outer bounds tightening the Cover-El Gamal cut-set bound"
+}

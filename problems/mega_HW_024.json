@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_024",
+  "title": "Compact Ultra-Low-Phase-Noise Chip-Scale Optical Atomic Clocks & Integrated Frequency Combs",
+  "statement": "Can room-sized 10^-18-stability optical atomic clocks and self-referenced octave-spanning Kerr microcombs be fully integrated onto a low-power (<1 W), vibration-immune silicon-nitride photonic chip—eliminating global GPS timing vulnerability?",
+  "field": "Integrated Photonics & Quantum Metrology Hardware",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "NIST (John Kitching, Scott Papp) / Kerry Vahala / Tobias Kippenberg"
+  ],
+  "prize": {
+    "label": "DARPA A-PhI / NIST on a Chip",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-030",
+    "HW-016",
+    "HW-029",
+    "SYS-003"
+  ],
+  "related": [],
+  "notes": "formal_expression: Fractional Instability σ_y(τ) < 10^{-15} at 1 s  in  Volume < 10 cm^3, Power < 1 W (Chip-Scale Optical Clock)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active chip-photonics frontier; optical atomic clocks beat microwave clocks by 10,000× in labs yet shrinking room-sized tables onto a <1 W chip stays unsolved\nregistry_source: DARPA A-PhI / NIST Chip-Scale Optical Clock Program\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Chip-scale microcombs and vapor-cell two-photon rubidium optical clocks achieved 10^-13–10^-14 stability in compact shoebox prototypes (2024-2026), yet full octave self-referencing, ultra-narrow laser locking, and cold-atom vacuum miniaturization below 1 W remain open\ncompeting_approaches: Ultra-low-loss Si3N4 soliton Kerr microcombs (Q > 10^8); micro-fabricated rubidium/strontium vapor cells & planar grating magneto-optical traps; integrated ultra-narrow (<1 Hz) self-injection-locked lasers; optical frequency division (OFD)"
+}

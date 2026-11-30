@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_083",
+  "title": "Bugeaud Problem 10.7: Confined Fractional Parts of Non-Pisot Powers {alpha^n}",
+  "statement": "For every eps > 0, do there exist arbitrarily large non-Pisot real numbers alpha > 1 whose fractional parts {alpha^n} stay inside [0, eps] union [1-eps, 1) for all n >= 1?",
+  "field": "Fractional Parts of Powers & Pisot Rigidity",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "Yann Bugeaud (Problem 10.7)"
+  ],
+  "prize": {
+    "label": "Bugeaud (2012) Problem 10.7 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RIEMANN",
+    "HUB:ABC",
+    "HUB:COLLATZ"
+  ],
+  "related": [],
+  "notes": "formal_expression: For all eps > 0, arbitrarily large non-Pisot alpha with ||alpha^n|| <= eps for all n >= 1?\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Books (Bugeaud07.problem_10_7)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Tests the sharp threshold between Salem/Pisot algebraic integers and generic uniform distribution of exponential powers modulo 1.\ncompeting_approaches: Salem numbers (whose powers are dense in [0,1] yet cluster near 0), Mahler-measure lower bounds, Dubickas-Bugeaud symbolic dynamics"
+}

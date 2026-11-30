@@ -1,0 +1,48 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_mersenne_primes_infinitude",
+  "title": "Infinitude of Mersenne Primes",
+  "statement": "Are there infinitely many primes of the form 2^p - 1?",
+  "field": "Number Theory",
+  "subfields": [
+    "Computational Number Theory"
+  ],
+  "tags": [
+    "primes",
+    "mersenne",
+    "GIMPS"
+  ],
+  "year_posed": 1644,
+  "originators": [
+    "Marin Mersenne"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 84,
+    "centrality": 50,
+    "tractability": 20,
+    "css": 76.6,
+    "rank": 11,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/mersenne-primes-infinitude",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": null
+}

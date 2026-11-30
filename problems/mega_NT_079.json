@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_079",
+  "title": "Waring's Problem Exact Thresholds G(k), Ideal g(k) & Mahler's 3/2 Problem",
+  "statement": "Determine the exact asymptotic Waring number G(k) for all k >= 3 (k ≠ 4), prove the ideal formula g(k) = 2^k + ⌊(3/2)^k⌋ - 2 for all k, and resolve Mahler's 3/2 fractional-part problem.",
+  "field": "Additive Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1770,
+  "originators": [
+    "Edward Waring (1770) & Kurt Mahler (1968)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-064",
+    "NT-003",
+    "NT-077",
+    "NT-085"
+  ],
+  "related": [],
+  "notes": "formal_expression: Find exact G(k) (e.g. 4 ≤ G(3) ≤ 7),  prove {(3/2)^k} ≤ 1 - 2^{-k}⌊(3/2)^k⌋ ∀k\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Waring's Problem; Mahler's 3/2 Problem; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Only G(2) = 4 and G(4) = 16 (Davenport 1939) are known exactly; Linnik proved G(3) <= 7 (conjectured 4); Wooley achieved G(k) <= k(log k + log log k + O(1)); ideal g(k) verified for k <= 471,600,000 yet remains open for all k due to Mahler's 3/2 fractional-part barrier\ncompeting_approaches: Hardy-Littlewood circle method & Vaughan-Wooley smooth-number diminishing ranges; Mahler's Z-numbers & irrationality measure of powers of 3/2; Baker-Kubina-Wunderlich bounds"
+}

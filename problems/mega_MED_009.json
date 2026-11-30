@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_009",
+  "title": "Adult Mammalian Cardiomyocyte Regeneration & True Structural Repair After Myocardial Infarction",
+  "statement": "Unlike zebrafish and neonatal mice, adult human hearts lose ~1 billion cardiomyocytes permanently after a heart attack and replace them with stiff scar—how can we safely stimulate endogenous cardiomyocyte proliferation or graft mature heart muscle without causing lethal arrhythmias?",
+  "field": "Cardiology & Regenerative Medicine",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1974,
+  "originators": [
+    "Hesham Sadek / Mauro Giacca / Charles Murry / Kenneth Poss"
+  ],
+  "prize": {
+    "label": "AHA / NIH Progenitor Cell Translational Consortium",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-031",
+    "MED-004",
+    "MED-008",
+    "MED-056",
+    "MED-052"
+  ],
+  "related": [],
+  "notes": "formal_expression: Post-MI Loss (~10^9 Cardiomyocytes) --> Hippo/YAP Cell-Cycle Re-Entry or Engineered Heart Patch with Zero Arrhythmia\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Hippo-YAP gene therapy and iPSC-cardiomyocyte patches regenerate myocardium in pigs/macaques; preventing fatal post-graft ventricular arrhythmias in humans remains a critical hurdle\nregistry_source: American Heart Association / NIH NHLBI Regenerative Cardiology\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: A landmark Nature 2025 clinical study showed engineered human heart muscle patches engrafted safely and thickened failing heart walls in macaques and a human patient without arrhythmias, yet restoring full physiological contractile architecture across large ischemic scars remains open\ncompeting_approaches: Transient Hippo-pathway knockdown / microRNA-199a cardiomyocyte proliferation (Giacca/Martin); engineered human iPSC-derived epicardial muscle patches (BioVAT-HF human clinical trial Nature 2025!); direct fibroblast-to-cardiomyocyte in vivo reprogramming"
+}

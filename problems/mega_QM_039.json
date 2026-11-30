@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_039",
+  "title": "Precision Standard Model Anomalies: Muon g-2 Hadronic Vacuum Polarization Tension",
+  "statement": "Why do data-driven dispersive e+e- → hadrons determinations of the muon anomalous magnetic moment disagree with exascale lattice QCD (BMW, Mainz, RBC/UKQCD) and CMD-3 data, and does any genuine BSM discrepancy survive?",
+  "field": "Precision Particle Physics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2001,
+  "originators": [
+    "Brookhaven E821 / Fermilab Muon g-2 / Muon g-2 Theory Initiative"
+  ],
+  "prize": {
+    "label": "Fermilab / CERN MUonE / J-PARC",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-004",
+    "QM-022",
+    "QM-047",
+    "QM-048"
+  ],
+  "related": [],
+  "notes": "formal_expression: a_μ = (g_μ - 2)/2:  Exp (Fermilab 0.127 ppm) vs. Lattice QCD HVP vs. Dispersive R-ratio\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI closure; discrepancy hinges on lattice QCD vs. dispersive e+e- cross-section measurements\nregistry_source: Muon g-2 Theory Initiative White Paper (2020/2025) / Fermilab Final Result\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Fermilab's final 2025 result reached 0.127 ppm experimental precision; lattice QCD consensus and CMD-3 pulled the SM prediction close to experiment, shifting the puzzle to resolving the sharp e+e- vs. lattice HVP disagreement\ncompeting_approaches: Exascale lattice QCD HVP and hadronic light-by-light; CERN MUonE spacelike μ-e elastic scattering; J-PARC ultra-cold muon g-2; Belle II & BaBar ISR e+e- → π+π- cross-section re-measurements"
+}

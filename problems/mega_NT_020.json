@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_020",
+  "title": "Landau's Fourth Problem & Bunyakovsky Conjecture (n^2 + 1 Primes)",
+  "statement": "Are there infinitely many primes of the form n^2 + 1, and more generally produced by any irreducible integer polynomial f(n) with positive leading coefficient and no fixed prime divisor?",
+  "field": "Analytic Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1857,
+  "originators": [
+    "Viktor Bunyakovsky & Edmund Landau (1912)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-021",
+    "NT-004",
+    "NT-016",
+    "NT-025"
+  ],
+  "related": [],
+  "notes": "formal_expression: |{n ∈ ℕ : n^2 + 1 ∈ ℙ}| = ∞\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Landau's 4th Problem; Bunyakovsky Conjecture; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Iwaniec (1978) proved infinitely many n^2 + 1 have at most 2 prime factors (P_2); Merikoski (2022) proved largest prime factor of n^2 + 1 exceeds n^1.279; no degree >= 2 single-variable polynomial is yet proved to represent infinitely many primes\ncompeting_approaches: Iwaniec half-dimensional sieve; bilinear forms in Kloosterman sums; Friedlander-Iwaniec & Heath-Brown two-variable polynomial prime sieves"
+}

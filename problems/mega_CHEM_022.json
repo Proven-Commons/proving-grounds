@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_022",
+  "title": "Site-Selective Unactivated sp3 C–H Bond Activation & Functionalization Without Directing Groups",
+  "statement": "Can general, earth-abundant catalysts selectively activate and functionalize ANY targeted unactivated sp3 C–H bond in a complex molecule containing dozens of nearly identical C–H bonds—without pre-installed directing groups, excess substrate, or precious metals?",
+  "field": "Organic Synthesis & Organometallic Catalysis",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Robert Bergman, William Graham, Jin-Quan Yu, Melanie Sanford & Huw Davies"
+  ],
+  "prize": {
+    "label": "NSF Center for Selective C–H Functionalization / Nobel Horizon",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-021",
+    "CHEM-040",
+    "CHEM-042",
+    "CHEM-043",
+    "HUB:DRUG_DESIGN"
+  ],
+  "related": [],
+  "notes": "formal_expression: R—C(sp^3)—H + FG  →  R—C(sp^3)—FG   with >95% site- & enantio-selectivity using 1 equiv substrate & Fe/Co/Cu\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; ML site-selectivity predictors guide ligand screening, yet arbitrary distal C–H targeting remains open\nregistry_source: ACS Grand Challenges in Organic Synthesis / NSF Center for Selective C–H Functionalization\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Meta- and para-selective templates, photoredox HAT, and directed-evolution enzymes transformed late-stage drug diversification, yet overriding innate steric/electronic reactivity to surgically hit arbitrary distal secondary/primary sp3 C–H sites on demand remains unsolved\ncompeting_approaches: Supramolecular enzyme-like molecular-recognition template ligands (Yu, Phipps); photoredox hydrogen-atom transfer (HAT) polarity-matched catalysis (MacMillan); directed evolution of engineered P450/non-heme iron C–H enzymes (Arnold); rhodium-carbene steric discriminators"
+}

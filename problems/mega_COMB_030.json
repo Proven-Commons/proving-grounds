@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_030",
+  "title": "Erdős–Lovász Tihany Conjecture",
+  "statement": "If a finite graph G satisfies χ(G) > ω(G) and integers s, t ≥ 2 satisfy s + t = χ(G) + 1, can V(G) ALWAYS be partitioned into two vertex-disjoint subsets A and B such that χ(G[A]) ≥ s and χ(G[B]) ≥ t?",
+  "field": "Graph Coloring & Structural Graph Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1966,
+  "originators": [
+    "Paul Erdős & László Lovász"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-001",
+    "COMB-003",
+    "COMB-006",
+    "COMB-007"
+  ],
+  "related": [],
+  "notes": "formal_expression: χ(G) > ω(G), s + t = χ(G) + 1 (s,t ≥ 2)  ==>  ∃ A ⊔ B = V(G) with χ(G[A]) ≥ s, χ(G[B]) ≥ t ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; Stiebitz's topological/critical-graph methods solved small values without reaching general (s, t).\nregistry_source: Erdős (1968) Tihany Colloquium / Jensen-Toft Problem 2.13\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all (s, t) with s ≤ 2, (3,3), (3,4), (3,5), graphs with α(G) = 2, and quasi-line graphs; remarkably, EVEN (s, t) = (3, 6) and (4, 4) (for 7-chromatic K_7-free graphs!) remain completely open after 60 years.\ncompeting_approaches: Brown-Jung (s=2); Mozhan & Stiebitz (1987) proof for (s, t) ∈ {(2,t), (3,3), (3,4), (3,5)}; Kostochka-Rabern-Stiebitz line graphs & quasi-line graphs; Balogh-Kostochka-Prince-Stiebitz α(G) = 2 proof (connects to Hadwiger!)"
+}

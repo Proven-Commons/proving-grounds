@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_044",
+  "title": "Rigorous Causal Inference & External Validity in Complex Non-Stationary Social Systems",
+  "statement": "Because human agents anticipate and adapt to policy rules (Lucas Critique & Goodhart's Law) and local RCTs fail to transport cleanly across cultures and scales (external validity), how can social science reliably forecast nationwide general-equilibrium impacts before enacting policy?",
+  "field": "Econometrics & Computational Social Science",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Robert Lucas (Lucas Critique) / Joshua Angrist, Guido Imbens & David Card / Nancy Cartwright / Judea Pearl"
+  ],
+  "prize": {
+    "label": "Nobel Economics Lineage (Card, Angrist, Imbens 2021)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:CAUSAL_INFERENCE",
+    "ECON-001",
+    "ECON-055",
+    "PHIL-012",
+    "HUM-033"
+  ],
+  "related": [],
+  "notes": "formal_expression: Local Average Treatment Effect (LATE) in Trial A  ≠>  Scaled General-Equilibrium Impact in Society B\nstatus_2026: Completely Open\nai_verification_nov2026: Double/Debiased ML Improves Internal CATE — General-Equilibrium Transport Open\nregistry_source: Nobel Economics Lineage (Card-Angrist-Imbens 2021) / Econometrica\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: The Credibility Revolution mastered internal causal validity for narrow historical interventions, yet predicting scaled-up general-equilibrium consequences (tariffs, zoning reform, AI regulation, UBI) remains notoriously fragile\ncompeting_approaches: Design-Based Quasi-Experiments (DiD, RDD, IV) + Double/Debiased Machine Learning (Chernozhukov); Structural Equilibrium Econometrics; Pearl-Bareinboim Formal Transportability Graphs; Synthetic Controls & Calibrated ABM Digital Populations"
+}

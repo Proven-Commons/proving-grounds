@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_005",
+  "title": "Inverse Design of Emergent Decentralized Swarm Intelligence (Micro-Rules to Macro-Behavior)",
+  "statement": "Given an arbitrary desired complex macroscopic 3D behavior (e.g., 10,000 heterogeneous micro-robots building an adaptive bridge or searching collapsed rubble with zero central leader or GPS), can we automatically synthesize minimal local rules guaranteed to converge without deadlock?",
+  "field": "Swarm Robotics & Cybernetics",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Craig Reynolds / Marco Dorigo / Radhika Nagpal / Swarm Robotics Community"
+  ],
+  "prize": {
+    "label": "DARPA OFFSET / Autonomous Swarm Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-011",
+    "SYS-020",
+    "SYS-025",
+    "SYS-048",
+    "SYS-049"
+  ],
+  "related": [],
+  "notes": "formal_expression: Desired Macro Global Goal G  ==[Inverse Emergence]==>  Local Decentralized Policy π_i(local neighbors)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Open inverse-emergence problem; forward swarm simulation is trivial, whereas automatically synthesizing provably deadlock-free local rules for complex 3D goals remains unsolved\nregistry_source: DARPA OFFSET / IEEE Swarm Intelligence Grand Challenge\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Commercial drone light shows still rely on centralized offboard GPS choreography; truly decentralized, GPS-denied, failure-tolerant physical swarms executing complex unstructured construction or rescue tasks remain open\ncompeting_approaches: Mean-field PDE continuum swarm control; automated evolutionary/MARL local-rule synthesis; bio-inspired stigmergy & morphogenetic reaction-diffusion gradients; Graph Neural Network local message passing"
+}

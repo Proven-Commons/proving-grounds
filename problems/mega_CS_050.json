@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_050",
+  "title": "Explicit Binary Codes Achieving the Gilbert–Varshamov & List-Decoding Capacity Bounds",
+  "statement": "Can we explicitly construct polynomial-time encodable and decodable BINARY error-correcting codes that beat (or even deterministically match for ALL rates!) the random-coding Gilbert–Varshamov bound—and achieve binary list-decoding capacity R = 1 − H_2(p) − ε with optimal O(1/ε) list size?",
+  "field": "Coding Theory & Information Theory",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1952,
+  "originators": [
+    "Edgar Gilbert & Rom Varshamov / Peter Elias / Venkatesan Guruswami & Madhu Sudan"
+  ],
+  "prize": {
+    "label": "IEEE Information Theory Society Core Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-051",
+    "CS-061",
+    "CS-048",
+    "CS-028",
+    "STAT-027"
+  ],
+  "related": [],
+  "notes": "formal_expression: Explicit binary code C ⊂ {0,1}^n:   Rate R ≥ 1 − H_2(δ)  (GV bound)  &  Poly-time list-decoding up to p = H_2^{-1}(1−R−ε) ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active coding-theory frontier (Brakensiek–Gopi–Makam 2023–2024 Reed–Solomon list-decoding capacity breakthrough over linear alphabets!)\nregistry_source: Coding Theory Grand Open Problems (Guruswami–Rudra–Sudan)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Reed–Solomon codes were proved to achieve list-decoding capacity over linear-sized alphabets (2023–2024), yet for the fundamental BINARY alphabet {0, 1}, no explicit deterministic construction matches the Gilbert–Varshamov bound across constant rates, nor achieves binary list-decoding capacity with polynomial decoding\ncompeting_approaches: Algebraic-Geometry Tsfasman–Vlăduţ–Zink codes (beat GV over large alphabets q ≥ 49, NOT binary q = 2!); Ta-Shma (2017) explicit near-GV binary codes at tiny rate ε²; Brakensiek–Gopi–Makam & Guo–Zhang (2023–2024) GM-MDS proving random Reed–Solomon codes achieve list-decoding capacity over linear alphabets"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_030",
+  "title": "Higher-Dimensional Weinstein Conjecture (dim ≥ 5)",
+  "statement": "Does the Reeb vector field of every contact form on every closed contact manifold of dimension 2n - 1 ≥ 5 necessarily admit at least one closed periodic orbit?",
+  "field": "Contact & Symplectic Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1979,
+  "originators": [
+    "Alan Weinstein"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-029",
+    "GEOM-031",
+    "ANL-056",
+    "GEOM-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: (M^{2n-1}, α) closed contact (n ≥ 3)  ==>  ∃ periodic orbit of Reeb field R_α?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; pseudo-holomorphic curve compactness in higher-dimensional symplectizations remains open.\nregistry_source: Weinstein (1979) On the Hypotheses of Rabinowitz' Periodic Orbit Theorems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Completely proved in dimension 3 by Clifford Taubes (2007) and for overtwisted / Giroux-torsion / symplectic-fillable cases in higher dimensions; general tight contact manifolds of dim ≥ 5 stay open.\ncompeting_approaches: Hofer finite-energy holomorphic planes (overtwisted dim 3); Taubes Seiberg-Witten-to-Gromov proof (all dim 3, 2007); Albers-Hofer plastic/overtwisted high-dim cases; contact homology & SFT"
+}

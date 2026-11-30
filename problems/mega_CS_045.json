@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_045",
+  "title": "Adversarially Robust Streaming & Optimal Turnstile Sketching Complexity",
+  "statement": "When a streaming adversary adaptively chooses future stream updates based on past query outputs (adversarially robust streaming), what is the exact space penalty versus oblivious streaming for F_p moment estimation, heavy hitters, and graph matching—and is linear sketching universally optimal for ALL dynamic turnstile streams?",
+  "field": "Streaming, Sketching & Sublinear Algorithms",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1996,
+  "originators": [
+    "Noga Alon, Yossi Matias & Mario Szegedy / David Woodruff / Omri Ben-Eliezer & Moni Naor"
+  ],
+  "prize": {
+    "label": "Gödel Prize Lineage (Alon–Matias–Szegedy)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-023",
+    "CS-035",
+    "STAT-047",
+    "STAT-054"
+  ],
+  "related": [],
+  "notes": "formal_expression: Space_{Adaptive}(F_2, ε)  vs.  Space_{Oblivious} = O(ε^{-2} log n);   Turnstile Stream ──▶ Linear Sketching Optimal ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active streaming-complexity frontier\nregistry_source: Sublinear Algorithms & Streaming Open Problems (McGregor / Woodruff)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Differential privacy enabled √(flip-number) adaptive robustness for insertion-only streams, while adaptive turnstile (deletion) streams suffered startling lower bounds (Hardt–Woodruff, Chakrabarti–Ghosh–Stojanovic); exact optimal space for single-pass streaming graph matching and adaptive F_p estimation remains open\ncompeting_approaches: Ben-Eliezer–Jayaram–Woodruff–Yogev flip-number & differential-privacy adaptive streaming frameworks; Kaplan–Mansour–Nissim–Stemmer adaptive lower bounds; Assadi / Kapralov streaming graph matching lower bounds (Ruzsa–Szemerédi graphs); Kallaugher–Price non-linear turnstile counterexamples"
+}

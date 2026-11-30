@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_023",
+  "title": "Extreme-Environment Radiation-Hardened & >500 °C High-Temperature Electronics for Space, Venus & Reactors",
+  "statement": "Can complex VLSI digital processors, non-volatile memory, RF transmitters, and packaging survive simultaneously >500–800 °C ambient temperatures, 90-bar corrosive atmospheres, and >10 Mrad ionizing radiation for multi-year missions without heavy active refrigeration?",
+  "field": "Extreme-Environment Electronics",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "NASA Glenn / Aerospace & Nuclear Instrumentation Communities"
+  ],
+  "prize": {
+    "label": "NASA HOTTech / Venus Surface Electronics Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-009",
+    "HW-044",
+    "SYS-018",
+    "HUB:SPACE_PROPULSION",
+    "HUB:COMMERCIAL_FUSION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Intrinsic Carrier Density n_i(T) ≪ N_d at T > 500 °C  ∧  Total Ionizing Dose > 10 Mrad  ∧  10^4-Hour Metallization Stability\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active harsh-environment frontier; silicon fails above ~200 °C due to intrinsic carrier flooding, whereas Venus (465 °C), fusion walls, and deep-geothermal wells exceed 500–800 °C\nregistry_source: NASA Extreme Environments Electronics / DOE Geothermal & Fusion Diagnostics\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: NASA Glenn ran simple 4H-SiC JFET ICs for 60+ days in simulated Venus conditions and 600 °C AlScN memory emerged in 2024, yet high-density VLSI processors, wirebonds, and passives degrade rapidly under combined >500 °C heat and harsh neutron/gamma flux\ncompeting_approaches: Silicon Carbide (4H-SiC) & AlN/GaN CMOS logic; ScAlN ferroelectric high-temperature non-volatile memory (demonstrated at 600 °C in 2024!); refractory tungsten/iridium interconnects & ceramic hermetic packaging; vacuum nano-channel field-emission transistors"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_042",
+  "title": "Catalytic Asymmetric Fluorination & Enantioselective Quaternary Stereocenter Construction",
+  "statement": "Can general, mild catalytic methods forge congested all-carbon quaternary stereocenters and enantioselective C(sp3)–F / C(sp3)–CF3 bonds directly from abundant inorganic fluoride salts (CaF2/KF) without toxic fluorinating reagents or high-energy precursors?",
+  "field": "Asymmetric Organic Synthesis",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Stephen Buchwald, Veronique Gouverneur, Tobias Ritter, Eric Jacobsen & Brian Stoltz"
+  ],
+  "prize": {
+    "label": "Green Fluorine & Asymmetric Synthesis Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-022",
+    "CHEM-040",
+    "CHEM-046",
+    "CHEM-047",
+    "HUB:DRUG_DESIGN"
+  ],
+  "related": [],
+  "notes": "formal_expression: C(sp^3)—X + F^- (from CaF_2)  →  Enantiopure C*(sp^3)—F (>98% ee)  &  Acyclic All-Carbon Quaternary Centers\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; DFT steric-electronic maps & HTE guide chiral ligand discovery\nregistry_source: Chemical Reviews / Pharmaceutical Process Chemistry Grand Challenges\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Gouverneur bypassed toxic HF gas via mechanochemical fluorspar (CaF2) activation (Science 2023) and radical nickel catalysis unlocked select quaternary centers, yet general catalytic asymmetric nucleophilic fluorination of unactivated sp3 centers and arbitrary acyclic quaternary stereocenters remain unsolved\ncompeting_approaches: Mechanochemical CaF2 activation bypassing hazardous HF (Gouverneur, Science 2023); chiral hydrogen-bond-donor phase-transfer catalysis (Jacobsen/Gouverneur); photoredox/nickel enantioconvergent radical cross-coupling; engineered fluorinase enzymes"
+}

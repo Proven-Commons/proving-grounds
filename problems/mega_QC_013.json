@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_013",
+  "title": "Ultra-Low-Overhead Magic-State Distillation & Transversal Non-Clifford Gate Synthesis",
+  "statement": "Because the Eastin–Knill theorem forbids any quantum code from having a universal transversal gate set, how can we execute billions of fault-tolerant non-Clifford (T / CCZ) gates with constant or O(1) spacetime overhead rather than massive magic-state factory footprints?",
+  "field": "Fault-Tolerant Quantum Architecture",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2005,
+  "originators": [
+    "Sergey Bravyi & Alexei Kitaev / Craig Gidney / Earl Campbell"
+  ],
+  "prize": {
+    "label": "Fault-Tolerant Resource Reduction Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-001",
+    "QC-004",
+    "QC-033",
+    "QC-034"
+  ],
+  "related": [],
+  "notes": "formal_expression: Eastin-Knill No-Go  ==>  Minimize Spacetime Volume(Magic State |T⟩ at p_L < 10^{-12}) toward O(1) Overhead\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active QEC breakthrough frontier; 2024-2026 'magic state cultivation' slashed overheads 10× yet universal sub-10^-12 non-Clifford factories stay costly\nregistry_source: Fault-Tolerant Quantum Resource Optimization Literature\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Constant-overhead magic-state distillation was proved asymptotically possible in 2024 and magic-state cultivation shrank practical 10^-9 T-gate costs 10×, yet bringing practical finite-size factories below 10^-12 logical error with minimal qubit overhead stays open\ncompeting_approaches: Magic-state cultivation (Gidney-Shutty-Jones 2024 breakthrough); asymptotically good qLDPC codes with transversal CCZ (Wills-Hsieh-Yamasaki 2024 constant-overhead theorem!); 3D color-code gauge fixing; code switching"
+}

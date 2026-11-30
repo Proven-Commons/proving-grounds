@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_027",
+  "title": "Quantifying the Tropical Pacific 'Pattern Effect' & Decadal Ocean Heat Uptake Bias in Climate Models",
+  "statement": "Earth's radiative feedback strength depends strongly on WHERE the ocean warms (the 'pattern effect'): recent Western Pacific warming + Eastern Pacific cooling temporarily damped historical global warming—how much steeper will global warming accelerate once this SST pattern flips?",
+  "field": "Climate Physics & Radiative Feedbacks",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "Bjorn Stevens / Kyle Armour / Timothy Andrews / Cristi Proistosescu"
+  ],
+  "prize": {
+    "label": "WCRP GFMIP / NASA CERES / IPCC AR7",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-002",
+    "GEO-013",
+    "GEO-012",
+    "GEO-003"
+  ],
+  "related": [],
+  "notes": "formal_expression: ΔN = F + Integral G(x) ΔSST(x) dx  (Green's Function Spatial Sensitivity Bias Between Historical & Long-Term ECS)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Climate Feedback & Radiative Physics Frontier\nregistry_source: WCRP Grand Challenge on Clouds & Climate Sensitivity / IPCC AR7\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: The pattern effect resolved why historical energy-budget ECS estimates (~2.0 °C) sat lower than paleoclimate/model values (~3.0-4.0 °C), yet predicting the exact future SST pattern transition over 2026-2060 remains open\ncompeting_approaches: Green's Function Model Intercomparison Project (GFMIP); CERES Earth radiation budget satellite tracking; coupled paleoclimate SST-gradient reconstructions; eddy-resolving Southern Ocean heat uptake models"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_037",
+  "title": "Algorithmic Fairness Impossibility Trade-offs & Pluralistic Social Value Aggregation in AI",
+  "statement": "Because mathematical impossibility theorems prove calibration, equal false-positive rates, and equal false-negative rates cannot simultaneously hold when base rates differ, how should deployed AI systems legitimately aggregate conflicting fairness norms and global cultural values?",
+  "field": "AI Ethics, Fairness & Social Choice",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 2016,
+  "originators": [
+    "Jon Kleinberg, Sendhil Mullainathan, Manish Raghavan, Alexandra Chouldechova"
+  ],
+  "prize": {
+    "label": "ACM FAccT / Democratic AI Governance Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-001",
+    "AI-044",
+    "HUB:SOCIAL_CHOICE",
+    "HUB:ETHICS_IS_OUGHT"
+  ],
+  "related": [],
+  "notes": "formal_expression: Calibration ∧ Equalized Odds ∧ Demographic Parity  ==>  Impossible when Base Rates p_A ≠ p_B\nstatus_2026: Completely Open\nai_verification_nov2026: Mathematical impossibility theorems proved (Kleinberg et al.); operational resolution of value pluralism remains fundamentally normative\nregistry_source: ACM FAccT / Pluralistic Alignment Research Community\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Kleinberg-Chouldechova impossibility extends to LLM preference aggregation via Arrow's Theorem (RLHF flattens minority views); designing steerable pluralistic AI that avoids both value tyranny and dangerous relativism remains unsolved\ncompeting_approaches: Pluralistic & steerable alignment (overton/distributional alignment); participatory democratic AI governance (Collective Constitutional AI); causal counterfactual fairness; context-specific legal audit frameworks"
+}

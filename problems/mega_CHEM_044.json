@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_044",
+  "title": "Complete Ab Initio Molecular Structure Elucidation from Tandem Mass Spectrometry (MS/MS) Alone",
+  "statement": "Given only a high-resolution tandem mass spectrum (MS/MS) of an unknown small molecule absent from reference libraries (~90% of detected biological and environmental metabolites), can we deterministically reconstruct its exact 2D connectivity and 3D stereochemistry de novo?",
+  "field": "Analytical Chemistry & Metabolomics",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "Fred McLafferty, Joshua Lederberg (DENDRAL), Pieter Dorrestein & Sebastian Böcker"
+  ],
+  "prize": {
+    "label": "Dark Metabolome & MassSpecGym Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-041",
+    "CHEM-065",
+    "FLD-022",
+    "HUB:WHOLE_CELL"
+  ],
+  "related": [],
+  "notes": "formal_expression: MS/MS Fragment Spectrum {(m/z)_i, I_i}  ⇒  Exact Constitutional & Stereochemical Molecular Graph G (De Novo)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; deep generative models (MassSpecGym, MIST, DiffMS) still fail >70% of truly novel dark-metabolome compounds\nregistry_source: Nature Biotechnology / MassSpecGym Benchmark (2024–2026 'Dark Matter of Metabolomics')\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Over 85–95% of features in untargeted human blood, microbiome, and environmental MS/MS runs remain unannotated ('dark metabolome'); 2024–2025 MassSpecGym benchmarks showed even top deep-learning models achieve <10–25% exact de novo structure recovery on out-of-distribution molecules\ncompeting_approaches: Quantum-chemical ab initio fragmentation dynamics (QCxMS, Grimme); foundation neural models trained on million-spectrum benchmarks (MassSpecGym, SIRIUS/CSI:FingerID); ion-mobility collisional cross-section (IMS) + cryogenic IR ion spectroscopy coupling"
+}

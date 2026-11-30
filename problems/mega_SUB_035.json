@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_035",
+  "title": "Analog-Gravity Acoustic Hawking Radiation Backreaction & Trans-Planckian Dispersion",
+  "statement": "In sonic horizons inside Bose–Einstein condensates, optical fibers, and superfluid helium, how do nonlinear quantum backreaction and short-wavelength Bogoliubov dispersion alter Hawking-pair entanglement—and does this mirror true gravitational horizon evaporation?",
+  "field": "Analog Gravity & Quantum Fluid Horizons",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "William Unruh / Jeff Steinhauer"
+  ],
+  "prize": {
+    "label": "ERC / NSF AMO Physics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:BH_INFO",
+    "HUB:QUANTUM_GRAVITY",
+    "HUB:TURBULENCE",
+    "HUB:QM_MEASUREMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: Acoustic Metric g_μν^{eff}(v_fluid, c_s)  |  Bogoliubov ω² = c_s² k² + (ħ k² / 2m)²\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; BEC sonic black holes observe Hawking entanglement, nonlinear backreaction stays open.\nregistry_source: Quantum Fluids & Analog Gravity Open Problems\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Steinhauer measured stationary thermal Hawking spectra and phonon entanglement in BECs and Svancara et al. (2024) imaged giant vortex ringdown in superfluid helium, yet self-consistent quantum backreaction remains unmeasured.\ncompeting_approaches: Ultracold Rb-87 BEC sonic horizons, superfluid He-4 giant quantum vortices, nonlinear optical Kerr horizons, quantum-field-on-curved-background numerics"
+}

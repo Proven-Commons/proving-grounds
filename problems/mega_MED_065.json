@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_065",
+  "title": "Combating Environmental Microplastic, PFAS & Endocrine-Disrupting Chemical Bioaccumulation Toxicity in Humans",
+  "statement": "Now detected inside human arterial plaques, placentas, testes, and brains (rising ~50% from 2016 to 2024), what is the true causal dose-response toxicity of nanoplastics, 'forever chemicals' (PFAS), and phthalates on human cardiovascular, neurodevelopmental, and fertility decline—and can we safely accelerate their elimination from human bodies?",
+  "field": "Environmental Medicine, Toxicology & Public Health",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2004,
+  "originators": [
+    "Richard Thompson / Shanna Swan / Matthew Campen / Raffaele Marfella / Philippe Grandjean"
+  ],
+  "prize": {
+    "label": "UN Global Plastics Treaty Science Panel / NIEHS / EU Horizon Exposome",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-052",
+    "MED-058",
+    "MED-048",
+    "MED-001",
+    "BIO-058"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ubiquitous Nanoplastics (< 1 μm) + PFAS Half-Life (3–8 yr) ==> Causal Cardiovascular, Brain & Fertility Burden + Clearance?\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Empirical / Non-Formalizable — Pyrolysis-GC/MS found micro/nanoplastics in carotid plaques (NEJM March 2024: 4.5× cardiovascular event hazard!) and human brain tissue (Nature Medicine 2025); proving direct causality, measuring nanoplastics reliably without lab contamination & developing human clearance therapies remain unsolved\nregistry_source: NEJM March 2024 Plaque Microplastics Study / Nature Medicine 2025 Brain Bioaccumulation / WHO\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: A landmark March 2024 NEJM study linked microplastics in human carotid plaques to 4.5× higher heart-attack/stroke/death risk and Nature Medicine 2025 reported rising nanoplastic mass in human brains (with heated metrological debate over exact quantification)—yet establishing causal mechanisms and safe human detoxification remains wide open\ncompeting_approaches: Contamination-controlled stimulated Raman & pyrolysis-MS nanoplastic metrology (resolving lipid-misidentification critiques 2024–2025!); prospective cohort causal toxicology linking plaque plastics (NEJM 2024) to inflammation; bile-acid-sequestrant / plasmapheresis PFAS human clearance trials; green biodegradable polymer substitution"
+}

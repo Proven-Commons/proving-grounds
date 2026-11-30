@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_003",
+  "title": "Safe, Controllable Human Biological Age Reversal & Healthspan Extension",
+  "statement": "Can targeted geroscience interventions—partial OSK epigenetic reprogramming, precision senolytic/CAR-T clearance, immune/thymic rejuvenation, and metabolic geroprotectors—safely reverse biological age across all human organs without inducing dedifferentiation or malignancy?",
+  "field": "Longevity Medicine & Regenerative Bioengineering",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "Shinya Yamanaka / Aubrey de Grey / Judith Campisi / Nir Barzilai / David Sinclair"
+  ],
+  "prize": {
+    "label": "XPRIZE Healthspan ($101M) / Hevolution / Altos Labs / Retro Biosciences",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-002",
+    "MED-014",
+    "MED-012",
+    "MED-004",
+    "BIO-024"
+  ],
+  "related": [],
+  "notes": "formal_expression: Partial OSK Reprogramming + Senolysis ==> Δ(Biological Age) < 0  with  P(Teratoma / Identity Loss) → 0\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Partial OSK reprogramming and senolytics extend aged animal tissue function; safe systemic human biological-age reversal without cancer or identity loss remains unproven\nregistry_source: XPRIZE Healthspan ($101M) / NIA Interventions Testing Program (ITP)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Partial reprogramming restored optic-nerve vision in aged primates and entered first human clinical safety studies, while senolytic CAR-T extended metabolic youth in mice—yet safe systemic multi-organ human rejuvenation without oncogenic risk remains unsolved\ncompeting_approaches: Inducible tissue-safe OSK epigenetic reprogramming (entering first human ocular/glaucoma trials 2025–2026!); uPAR-targeted senolytic CAR-T cells (Amor-Lowe); rapamycin/SGLT2/GLP-1 multi-pathway geroprotectors; youthful blood-factor & extracellular-matrix crosslink reversal"
+}

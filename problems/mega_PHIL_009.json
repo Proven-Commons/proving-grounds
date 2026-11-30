@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_009",
+  "title": "Philosophy of Time: Presentism, Growing Block & Eternalism (McTaggart's A/B-Series)",
+  "statement": "Does only the present moment objectively exist (Presentism), does the past accumulate (Growing Block), or are past, present, and future equally real in a 4D block universe (Eternalism)—and how does relativistic lack of absolute simultaneity square with experienced temporal passage?",
+  "field": "Metaphysics & Philosophy of Physics",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1908,
+  "originators": [
+    "J. M. E. McTaggart / Hermann Minkowski / C. D. Broad / Huw Price"
+  ],
+  "prize": {
+    "label": "Core Philosophy of Time & Spacetime",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:ARROW_OF_TIME",
+    "HUB:QUANTUM_GRAVITY",
+    "HUB:CONSCIOUSNESS",
+    "PHIL-015",
+    "PHIL-020"
+  ],
+  "related": [],
+  "notes": "formal_expression: Relativity of Simultaneity (Special Relativity)  vs.  Objective Moving 'Now' & Temporal Becoming (A-Theory)\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Metaphysics of Spacetime)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Causal-set and quantum-gravity programs revived debates over local temporal becoming without global simultaneity, while cognitive neuroscience investigates why an apparently B-theoretic physics yields vivid A-theoretic flow\ncompeting_approaches: B-Theory Eternalism / Block Universe; Causal Set Theory discrete local becoming (Sorkin, Dowker); Fragmentalism (Kit Fine); Presentism with preferred cosmic foliation (CMB frame); Moving Spotlight theory"
+}

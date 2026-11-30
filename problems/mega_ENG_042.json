@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_042",
+  "title": "Autonomous Swarm Demolition, Deconstruction & Salvage of Aging Reinforced-Concrete Megastructures",
+  "statement": "Millions of mid-20th-century concrete towers, dams, and bridges are reaching end-of-life, creating >30% of global landfill waste; how can autonomous robotic teams safely dissect high-rise concrete structures in dense cities to salvage intact steel beams and uncontaminated aggregates?",
+  "field": "Construction Robotics & Civil Deconstruction",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2010,
+  "originators": [
+    "Circular Construction & Demolition Robotics Community"
+  ],
+  "prize": {
+    "label": "EU Circular Construction / IAARC Robotics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-007",
+    "ARC-019",
+    "ENG-003",
+    "HUB:SAFE_AUTONOMY",
+    "ENG-027"
+  ],
+  "related": [],
+  "notes": "formal_expression: Sequential Partial-Collapse Stability Safety + Automated Selective Concrete-Rebar Separation (>90% Recovery)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Field Robotics & Structural Mechanics Frontier\nregistry_source: ASCE / EU Circular Construction / Robotics in Construction\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Explosive implosion and wrecking balls pulverize reusable steel and concrete into low-grade road fill while spreading toxic silica/asbestos dust; safe, cost-competitive robotic selective deconstruction remains rare outside pilot projects\ncompeting_approaches: High-voltage electrodynamic concrete fragmentation (liberating intact clean aggregates); hydro-demolition & wire-saw autonomous robots; real-time structural stability monitoring during top-down deconstruction"
+}

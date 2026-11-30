@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_042",
+  "title": "Mechanistic Etiology, Biomarkers & Curative Therapy for Long COVID (PASC) & ME/CFS",
+  "statement": "Why do millions develop years-long debilitating post-exertional malaise, dysautonomia (POTS), and neurocognitive 'brain fog' after SARS-CoV-2, EBV, or other acute infections—driven by persistent tissue viral reservoirs, autoantibodies, microclots, or mitochondrial collapse—and how do we cure it?",
+  "field": "Post-Infectious Medicine & Neuroimmunology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "Akiko Iwasaki / Avindra Nath / Michael Peluso / Resia Pretorius / Ron Davis"
+  ],
+  "prize": {
+    "label": "NIH RECOVER Initiative ($1.6B+) / PolyBio / Solve M.E.",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-038",
+    "MED-040",
+    "NEURO-050",
+    "MED-043"
+  ],
+  "related": [],
+  "notes": "formal_expression: Acute Viral Trigger --> {Viral Persistence, Autoantibodies, Complement/Microclots, Mitochondrial Injury} ==> Chronic PASC / ME-CFS\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Multi-omic plasma proteomics & tissue biopsies identify complement dysregulation, viral persistence & mitochondrial myopathy; definitive diagnostic tests and FDA-approved curative therapies remain absent\nregistry_source: NIH RECOVER ($1.6B+) / National Academies Long COVID Report (2024)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: 2024–2025 landmark studies proved severe post-exertional muscle mitochondrial injury, complement-mediated microvascular damage, and tissue viral RNA persisting >2 years in subsets of Long COVID patients—yet no single unified diagnostic test or proven curative therapy has succeeded in Phase III RCTs\ncompeting_approaches: Persistent tissue SARS-CoV-2 antigen/RNA reservoir clearance (antiviral + monoclonal antibody trials); complement-cascade & endothelial thromboinflammation profiling (Science Jan 2024 Cervia-Hasler); post-exertional skeletal-muscle mitochondrial myopathy (Nature Comms 2024 Appelman); vagal/autonomic & autoantibody immunoadsorption"
+}

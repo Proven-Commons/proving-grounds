@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_008",
+  "title": "Albertson's Conjecture on Crossing Number and Chromatic Number",
+  "statement": "Must EVERY finite graph G with chromatic number χ(G) = r ≥ 17 have planar crossing number at least as large as the crossing number of the complete graph K_r?",
+  "field": "Topological Graph Theory & Coloring",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2007,
+  "originators": [
+    "Michael O. Albertson"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-001",
+    "COMB-022",
+    "COMB-021",
+    "COMB-007"
+  ],
+  "related": [],
+  "notes": "formal_expression: χ(G) = r  ==>  cr(G) ≥ cr(K_r)   (open for all r ≥ 17)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; Crossing Lemma gives asymptotic constant ~1/1.75 of conjectured value while exact bound stays open for χ ≥ 17.\nregistry_source: Albertson (2007) / Schaefer Crossing Numbers of Graphs\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all r ≤ 16 (Barát-Tóth 2010) and for graphs of order n ≤ 2r + O(1), and known up to a small constant factor for all r via the Crossing Lemma; exact inequality for r ≥ 17 remains open (and is strictly weaker than Hajós, incomparable to Hadwiger).\ncompeting_approaches: Oporowski-Zhao (r ≤ 6); Albertson-Cranston-Fox (2009, r ≤ 12); Barát-Tóth (2010, r ≤ 16); Ackerman (2019) Crossing Lemma sharpening (constant 1/29); critical-graph minimum-degree density bounds (Kostochka-Yancey)"
+}

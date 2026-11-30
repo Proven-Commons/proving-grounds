@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_037",
+  "title": "Autonomous Bio-Inspired Flapping-Wing Micro-Air-Vehicle Unsteady Aerodynamics at Low Reynolds Numbers",
+  "statement": "Insects hover, dart through turbulent gusts, and perch upside-down on milliwatts via attached leading-edge vortices (LEVs) and passive wing aeroelasticity; how can we analytically master Re ~ 10^2-10^4 unsteady flapping aerodynamics and micro-actuation for untethered, long-endurance insect-scale MAVs?",
+  "field": "Bio-Inspired Mechanical & Micro-Aerospace Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1996,
+  "originators": [
+    "Charles Ellington / Michael Dickinson / Robert Wood"
+  ],
+  "prize": {
+    "label": "DARPA SHRIMP / NSF Bio-Inspired Flight",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:TURBULENCE",
+    "ENG-016",
+    "ENG-041",
+    "HUB:OPTIMAL_CONTROL",
+    "HUB:SAFE_AUTONOMY"
+  ],
+  "related": [],
+  "notes": "formal_expression: Re ~ 10^2-10^4: Unsteady Clap-and-Fling + Leading-Edge Vortex Lift + Elastomeric Wing Resonance\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Unsteady Fluid & Micro-Robotics Frontier\nregistry_source: NSF/DARPA Bio-Inspired Micro-Air Vehicles\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: RoboBee and soft-actuated insect robots achieved brief untethered flights and passive perching, yet onboard power density, gust-rejection flight controllers, and actuator lifetime remain orders of magnitude behind biological bees and dragonflies\ncompeting_approaches: Dielectric elastomer & piezoelectric artificial muscles; passive flexible hinge aeroelastic tuning; neuromorphic event-camera optic-flow control; micro-supercapacitor & photovoltaic power"
+}

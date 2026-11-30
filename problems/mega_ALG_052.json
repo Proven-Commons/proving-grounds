@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_052",
+  "title": "Hochster's Small Cohen-Macaulay Modules Conjecture",
+  "statement": "Does every complete Noetherian local ring R of dimension d >= 3 admit a finitely generated ('small') maximal Cohen-Macaulay module M (depth M = dim R)?",
+  "field": "Commutative Algebra",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "Melvin Hochster"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-051",
+    "ALG-047",
+    "ALG-045",
+    "ALG-049"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ complete Noetherian local ring R:  ∃ finitely generated R-module M ≠ 0 with depth(M) = dim(R)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Hochster Homological Conjectures (1973); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: While Yves André (2016) & Bhargav Bhatt (2018) triumphantly settled the Direct Summand Conjecture and existence of *big* (infinitely generated) Cohen-Macaulay algebras via perfectoid spaces, the existence of *finitely generated* (small) MCM modules remains WIDE OPEN even for 3-dimensional normal domains over C!\ncompeting_approaches: Yves André's perfectoid proof of Big Cohen-Macaulay Algebras & Direct Summand Conjecture (2016); Bhatt absolute integral closures; Ulrich modules & graded hypersurface matrix factorizations"
+}

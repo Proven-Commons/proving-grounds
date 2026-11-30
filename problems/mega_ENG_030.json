@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_030",
+  "title": "Micro- and Meso-Scale Mechanical Metamaterials with Programmable Auxetic, Bistable & Impact-Absorbing Responses",
+  "statement": "Can we scale architected micro-lattices—combining ultralight stiffness, negative Poisson's ratio, reusable snapping shock absorption, and directional wave-guiding—from millimeter lab curiosities into affordable, fatigue-resistant ton-scale engineering components?",
+  "field": "Architected Materials & Mechanical Design",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Roderic Lakes / Julia Greer / Katia Bertoldi"
+  ],
+  "prize": {
+    "label": "NSF DMREF / DARPA Architected Materials",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-005",
+    "ENG-014",
+    "ENG-009",
+    "ARC-006",
+    "ARC-036"
+  ],
+  "related": [],
+  "notes": "formal_expression: Inverse Homogenization: Prescribed Nonlinear Stress-Strain Tensor C_ijkl(epsilon) -> Printable 3D Micro-Topology\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Inverse Material-Geometry Design Frontier (AI generative lattices active)\nregistry_source: NSF Designing Materials to Revolutionize Future / MRS\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Micro-scale nanolattices demonstrated extraordinary strength-to-density and recoverable compression, yet fabrication throughput sits 10^5x too slow for automotive/aerospace mass production and strut-node fatigue limits durability\ncompeting_approaches: Two-photon & volumetric rapid additive manufacturing; snap-through bistable energy-trapping lattices; AI inverse topology generators; hierarchical hollow-strut ceramic-metal nanolattices"
+}

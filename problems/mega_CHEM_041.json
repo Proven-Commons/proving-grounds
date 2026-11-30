@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_041",
+  "title": "Universal Autonomous Closed-Loop Self-Driving Synthesis & Inverse Reaction Discovery",
+  "statement": "Can a unified, general-purpose 'chemputer' and AI-driven closed-loop laboratory autonomously execute arbitrary multi-step wet-lab syntheses—including heterogeneous solids, air-sensitive reagents, real-time purification, and genuine serendipitous discovery of new reaction mechanisms?",
+  "field": "Automated Chemistry & Cheminformatics",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "Lee Cronin, Martin Burke, Alán Aspuru-Guzik, Klavs Jensen & Andrew Cooper"
+  ],
+  "prize": {
+    "label": "Acceleration Consortium / NSF Molecular Maker Lab",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-040",
+    "CHEM-044",
+    "CM-065",
+    "HUB:OOD_AGI",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: Target Molecular Property Y*  ⇄  Autonomous AI Planner + Universal Robotic Chemputer + Online NMR/MS Feedback\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; LLM-coupled robotic labs execute narrow reaction classes but fail general purification/solids handling\nregistry_source: Acceleration Consortium / Nature & Science Self-Driving Laboratory Reviews (2024–2026)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Self-driving labs accelerated narrow optimization loops (e.g., organic lasers, cross-couplings, photocatalysts) 10–100×, yet sticky solids/slurries, air-sensitive pyrophorics, chromatographic purification bottlenecks, and inability to invent genuinely new chemical reactivity limit universality\ncompeting_approaches: Modular flow/batch Chemputer hardware & XDL chemical programming language (Cronin); MIDA-boronate iterative molecular building blocks (Burke); Bayesian multi-objective optimization + autonomous robotic mobile chemists (Cooper); inline NMR/LC-MS closed-loop purification"
+}

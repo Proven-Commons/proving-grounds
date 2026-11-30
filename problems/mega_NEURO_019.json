@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_019",
+  "title": "Extreme Sample Efficiency, Local Credit Assignment & 20-Watt Power Budget of Biological Intelligence",
+  "statement": "How does a human child acquire language, intuitive physics, and causal generalization from ~10^7–10^8 words on 20 watts using strictly local synaptic plasticity—without global weight-transport backpropagation across 10^13 tokens and megawatts?",
+  "field": "NeuroAI & Computational Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Francis Crick / Yann LeCun / Joshua Tenenbaum / Blake Richards / Timothy Lillicrap"
+  ],
+  "prize": {
+    "label": "Cold Spring Harbor NeuroAI / Allen Institute / Intel Neuromorphic",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-002",
+    "NEURO-023",
+    "NEURO-026",
+    "HUB:OOD_AGI",
+    "HUB:LANDAUER"
+  ],
+  "related": [],
+  "notes": "formal_expression: Human Brain: ~20 W, ~10^8 tokens, local plasticity  vs.  Frontier AI: ~10^7 W, ~10^{13} tokens, global backprop\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Local plasticity rules (burstprop, predictive coding) match small nets; scaling biological local learning to rival 10^13-token transformers at 20 W remains unsolved\nregistry_source: NeuroAI Grand Challenge / DARPA & Neuromorphic Benchmarks\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Local predictive-coding and dendritic credit-assignment networks train deeper models without weight transport, yet still lag global backpropagation at frontier scale—and baby-headcam models (2024–2026) show data efficiency still lags toddlers by 3–4 orders of magnitude\ncompeting_approaches: Dendritic burst-dependent local credit assignment (burstprop, Naud/Richards); equilibrium propagation & predictive-coding energy minimization; evolutionary innate inductive biases ('genomic bottleneck'); event-driven sparse spiking neuromorphics"
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_kakeya_conjecture",
+  "title": "The Kakeya Conjecture",
+  "statement": "Every Kakeya set (containing a unit segment in every direction) in R^n has Hausdorff and Minkowski dimension n.",
+  "field": "Harmonic Analysis",
+  "subfields": [
+    "Geometric Measure Theory",
+    "Additive Combinatorics"
+  ],
+  "tags": [
+    "Kakeya",
+    "dimension",
+    "restriction",
+    "Wang-Zahl"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "Sōichi Kakeya (1917 problem)",
+    "Abram Besicovitch",
+    "Roy Davies"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 90,
+    "centrality": 75,
+    "tractability": 30,
+    "css": 69.167,
+    "rank": 29,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/kakeya-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": "Source atlas status: active-progress."
+}

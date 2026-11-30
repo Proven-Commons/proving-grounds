@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_004",
+  "title": "Dixmier Conjecture for the First Weyl Algebra A_1",
+  "statement": "Is every C-algebra endomorphism of the first Weyl algebra A_1(C) = C⟨p, q⟩ / (pq - qp - 1) necessarily an automorphism?",
+  "field": "Noncommutative & Differential Algebra",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1968,
+  "originators": [
+    "Jacques Dixmier"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-002",
+    "ALG-041",
+    "ALG-042",
+    "ALG-009"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀φ ∈ End_ℂ(A_1(ℂ)):  φ ∈ Aut_ℂ(A_1(ℂ)) ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: July 2026 Jacobian n >= 3 counterexample refuted Dixmier for A_n (n >= 3); A_1(C) remains open with active human & automated study\nregistry_source: Dixmier's 1st Problem (1968); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Because Belov-Kanel-Kontsevich & Tsuchimoto proved stable equivalence with the Jacobian Conjecture, the July 2026 disproof of Jacobian for n >= 3 automatically refuted Dixmier for A_n (n >= 3); however, Dixmier's original problem for the FIRST Weyl algebra A_1(C) remains open (and implies the planar Jacobian Conjecture n = 2)\ncompeting_approaches: Poisson bracket & Belov-Kanel-Kontsevich / Tsuchimoto reduction mod p; commutative subalgebras of A_1 (Burchnall-Chaundy / Zheglov); Dixmier automorphism group structure"
+}

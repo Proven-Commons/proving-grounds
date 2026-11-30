@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_018",
+  "title": "Autonomous In-Space Assembly, Servicing & Refueling of Kilometer-Scale Orbital Structures",
+  "statement": "Fairing volume limits monolithic satellites to ~10 m; how can autonomous free-flying and truss-crawling robots assemble, weld, wire, and align kilometer-scale telescopes, solar power stations, and habitats with sub-millimeter precision in microgravity?",
+  "field": "Spacecraft Engineering & Orbital Robotics",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1968,
+  "originators": [
+    "Peter Glaser / NASA In-Space Assembly Community"
+  ],
+  "prize": {
+    "label": "DARPA NOM4D / NASA In-Space Servicing, Assembly & Manufacturing (ISAM)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-012",
+    "ENG-034",
+    "ENG-049",
+    "ENG-007",
+    "HUB:SAFE_AUTONOMY"
+  ],
+  "related": [],
+  "notes": "formal_expression: Zero-g Flexible Multi-Body Assembly Dynamics + Thermal Snap Distortions -> Micron Optical/Structural Tolerance\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Space Robotics & Control Frontier\nregistry_source: NASA iSAT / DARPA NOM4D / ESA In-Orbit Servicing\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Geostationary life-extension docking (MEV) succeeded, yet autonomous multi-robot structural assembly and cryogenic transfer of hundreds of tons of propellant in LEO remain at early demonstration stages\ncompeting_approaches: Modular cellular truss-assembling robots (NASA ARMADAS / DARPA NOM4D); in-space electron-beam welding and pultrusion manufacturing; autonomous cryogenic orbital refueling; standardized docking interfaces"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_052",
+  "title": "Universal Human-Robot Haptic Tactile Dexterity & Soft-Contact Manipulation",
+  "statement": "Why do humanoid and industrial hands still lag a 5-year-old child at buttoning shirts, peeling fruit, or manipulating cluttered deformable objects—and how can high-resolution artificial skin, compliant soft tendons, and visuotactile world models close Moravec's dexterity gap?",
+  "field": "Tactile Robotics, Soft Matter & Haptics",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Kenneth Salisbury / Rodney Brooks / Ken Goldberg"
+  ],
+  "prize": {
+    "label": "IEEE RAS / DARPA / NSF Robotics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:SAFE_AUTONOMY",
+    "HUB:OPTIMAL_CONTROL",
+    "HUB:ERGONOMICS",
+    "SUB-046"
+  ],
+  "related": [],
+  "notes": "formal_expression: Contact-Rich Control: min_u E[Slip, Force-Impulse]  over Hybrid Non-Smooth Friction & Deformable Dynamics\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; Moravec's paradox persists—humanoid fingers still fail routine deformable/tactile tasks.\nregistry_source: IEEE Robotics & Automation Grand Challenges\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Visuomotor foundation policies enabled impressive kitchen demos, yet durable whole-hand artificial skin, slip-feedback reflexes, and zero-shot deformable manipulation remain far below human dexterity.\ncompeting_approaches: Optical tactile fingertips (GelSight/DIGIT), compliant cable/pneumatic soft hands, visuotactile diffusion policies, differentiable non-smooth contact simulators"
+}

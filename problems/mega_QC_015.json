@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_015",
+  "title": "Overcoming Correlated Cosmic-Ray, Quasiparticle & Two-Level-System (TLS) Burst Errors in Solid-State Qubits",
+  "statement": "What atomic-scale surface-oxide defects cause fluctuating Two-Level Systems (TLS) that limit superconducting qubit coherence, and how can solid-state quantum processors neutralize chip-wide correlated error bursts from ionizing cosmic rays and background gamma radiation?",
+  "field": "Quantum Hardware Physics & Materials",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2020,
+  "originators": [
+    "John Martinis, Robert McDermott, Alexey Ustinov, Google & IBM Superconducting Qubit Teams"
+  ],
+  "prize": {
+    "label": "DOE Superconducting Quantum Materials and Systems (SQMS) Center",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-001",
+    "QC-009",
+    "QC-034",
+    "HUB:SUPERCONDUCTIVITY"
+  ],
+  "related": [],
+  "notes": "formal_expression: Correlated Burst Event P(k Errors Simultaneously) ≫ p^k  ==>  Breaks Standard QEC Independence Threshold!\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Critical physical QEC killer; standard error correction assumes independent errors, whereas ionizing radiation creates chip-wide correlated bursts\nregistry_source: Superconducting & Solid-State Qubit Materials Consortia (SQMS / C2QA)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Tantalum substrates pushed superconducting T1 past 1 ms and phonon traps reduced quasiparticle burst footprints significantly, yet microscopic TLS frequency jitter and residual correlated error floors still cap logical error rates around 10^-6–10^-7\ncompeting_approaches: Tantalum/niobium encapsulated surface-oxide suppression; phonon-trapping normal-metal backside islands & gap engineering; deep underground shielding vs. real-time burst-aware erasure/code-switching decoders"
+}

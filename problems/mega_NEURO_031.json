@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_031",
+  "title": "Thalamocortical Loop Dynamics: Higher-Order Thalamic Gating of Cortical Communication & Routing",
+  "statement": "Far from being a passive sensory relay, how do higher-order thalamic nuclei (pulvinar, mediodorsal, intralaminar) dynamically control effective connectivity, context switching, and conscious broadcasting between distant cortical areas?",
+  "field": "Systems Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1996,
+  "originators": [
+    "S. Murray Sherman & Ray Guillery / Michael Halassa / Sabine Kastner"
+  ],
+  "prize": {
+    "label": "NIH BRAIN Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-004",
+    "NEURO-005",
+    "NEURO-010",
+    "NEURO-022",
+    "NEURO-037"
+  ],
+  "related": [],
+  "notes": "formal_expression: Cortico-Thalamo-Cortical Transthalamic Loops ==> Dynamic Context-Dependent Inter-Cortical Routing Matrix\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Simultaneous multi-probe thalamic-cortical recordings reveal context switching; full routing architecture across 30+ higher-order nuclei remains unmapped\nregistry_source: Systems Neuroscience / Thalamocortical Function Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Optogenetic manipulation of mediodorsal thalamus and pulvinar proved higher-order thalamus directly sustains prefrontal working memory and routes inter-cortical synchrony—and central-thalamic stimulation awakened anesthetized primates—yet general routing principles remain open\ncompeting_approaches: Transthalamic driver-vs-modulator routing theory (Sherman/Guillery); mediodorsal thalamus executive-context gain modulation (Halassa); central-lateral thalamus arousal & consciousness gating (Saalmann/Schiff); multi-site Neuropixels causal optogenetics"
+}

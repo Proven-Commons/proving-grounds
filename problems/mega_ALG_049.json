@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_049",
+  "title": "Buchsbaum-Eisenbud-Horrocks Rank Conjecture on Betti Numbers",
+  "statement": "For every nonzero finite-length module M over a d-dimensional regular local ring R, must the i-th Betti number (rank of the i-th syzygy) satisfy β_i^R(M) >= C(d, i) for every 0 <= i <= d (and total rank >= 2^d in char 2)?",
+  "field": "Commutative & Homological Algebra",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1977,
+  "originators": [
+    "David Buchsbaum, David Eisenbud & Geoffrey Horrocks"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-050",
+    "ALG-051",
+    "ALG-044",
+    "ALG-052"
+  ],
+  "related": [],
+  "notes": "formal_expression: ℓ(M) < ∞ over regular local (R, 𝔪) of dim d  ==>  β_i^R(M) ≥ C(d, i)  (∀0 ≤ i ≤ d)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Buchsbaum-Eisenbud-Horrocks Conjecture (1977); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Mark Walker (Annals 2017) famously proved the Total Rank Conjecture ∑ β_i >= 2^d whenever 2 is invertible (char ≠ 2); however, the INDIVIDUAL Betti number inequality β_i >= C(d, i) for d >= 5 AND the Total Rank Conjecture in characteristic 2 remain wide open\ncompeting_approaches: Mark Walker's Adams-operations proof of the Total Rank Conjecture (∑ β_i >= 2^d for char ≠ 2, 2017); Carlsson's Halperin toral rank analogy in algebraic topology; Koszul & Boij-Söderberg theory"
+}

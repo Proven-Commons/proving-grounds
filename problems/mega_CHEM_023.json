@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_023",
+  "title": "Artificial Photosynthesis: Earth-Abundant Water Oxidation Catalysts Matching Photosystem II OEC",
+  "statement": "Can a synthetic, self-healing, earth-abundant molecular or heterogeneous catalyst oxidize water to O2 via four proton-coupled electron transfers at <150 mV overpotential and turnover frequencies >100 s^-1 (matching Photosystem II's Mn4CaO5 OEC) for years?",
+  "field": "Solar Fuels & Bioinorganic Catalysis",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1972,
+  "originators": [
+    "Akira Fujishima, Kenichi Honda, Daniel Nocera, Thomas Meyer & Licheng Sun"
+  ],
+  "prize": {
+    "label": "DOE Liquid Sunlight Alliance (LiSA) / Artificial Leaf Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-006",
+    "CHEM-020",
+    "CHEM-027",
+    "CHEM-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: 2 H_2O  →  O_2 + 4 H^+ + 4 e^-   (E° = 1.23 V vs. RHE;  PSII TOF ~ 100–400 s^{-1} at η < 0.2 V)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; ML screening & XFEL PSII insights guide multi-metal Mn/Co/Fe-oxide designs\nregistry_source: DOE Solar Fuels Hub (LiSA / JCAP) / ACS Holy Grails of Chemistry\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Molecular Ru catalysts surpassed PSII turnover frequency (>1,000 s^-1) and NiFeOOH excels in alkaline media, yet earth-abundant molecular/heterogeneous water-oxidation catalysts stable in neutral/acidic conditions matching PSII's ultralow overpotential and self-repair longevity remain open\ncompeting_approaches: Self-healing CoPi / NiFeOOH & manganese-calcium cubane biomimetic clusters; Ru-free multi-site radical-coupling (I2M) vs. nucleophilic-attack (WNA) O–O bond pathways; integrated wireless 'artificial leaf' photoelectrochemical tandem cells"
+}

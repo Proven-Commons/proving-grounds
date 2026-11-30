@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_044",
+  "title": "International Law Without a Sovereign: Sovereignty, Jus Cogens & Cyber/Space Treaty Architecture",
+  "statement": "Without a global police force or compulsory world court, how is international law genuinely binding rather than merely great-power epiphenomena—and how can enforceable norms govern gray-zone cyber warfare, autonomous lethal weapons, geoengineering, and lunar/orbital resource claims?",
+  "field": "Public International Law & Global Governance",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1625,
+  "originators": [
+    "Hugo Grotius / Hans Kelsen / Martti Koskenniemi / Oona Hathaway & Scott Shapiro"
+  ],
+  "prize": {
+    "label": "UN International Law Commission & Global Governance Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-003",
+    "ECON-053",
+    "PHIL-054",
+    "PHIL-060",
+    "HUM-040"
+  ],
+  "related": [],
+  "notes": "formal_expression: Consent-Based Sovereign Equality + Veto Politics  vs.  Peremptory Jus Cogens Norms & Novel Cyber/AI/Space Commons\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Not Applicable (Public International Law & Geopolitical Compliance)\nregistry_source: American Journal of International Law / ICJ / UN ILC\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Escalating great-power conflicts, state-sponsored cyber operations, orbital-debris crowding, and stalled UN autonomous-weapons treaties exposed acute enforcement cracks in the post-1945 UN Charter legal order\ncompeting_approaches: Hathaway-Shapiro Outcasting Enforcement (denying cooperative club benefits rather than military force); Customary International Law & Tallinn Manual Cyber Norms; Polycentric Technical Standards (ICAO/ITU/IAEA models) for AI & Space"
+}

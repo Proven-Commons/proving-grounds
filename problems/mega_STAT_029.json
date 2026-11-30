@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_029",
+  "title": "Extremal Processes & Critical Multiplicative Chaos for Non-Gaussian Log-Correlated Fields",
+  "statement": "Does the local maximum of log|ζ(1/2 + it)| on short intervals [T, T+1] obey the exact Fyodorov–Hiary–Keating log-correlated extremal distribution (with universal (3/4) log log T subleading shift and critical Gaussian Multiplicative Chaos derivative-martingale limit), and does universality hold for general non-Gaussian log-correlated fields?",
+  "field": "Extreme Value Probability & Analytic Number Theory",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "Yan Fyodorov, Ghaith Hiary & Jonathan Keating / Jean-Pierre Kahane / Ofer Zeitouni"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-012",
+    "STAT-013",
+    "HUB:RIEMANN",
+    "STAT-051"
+  ],
+  "related": [],
+  "notes": "formal_expression: max_{h ∈ [0,1]} log|ζ(1/2 + i(T+h))|  =  log log T − (3/4) log log log T + G_{FHK} ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active probability–number-theory frontier (Arguin–Bourgade–Radziwiłł 2020–2025)\nregistry_source: Fyodorov–Hiary–Keating Conjecture & GMC Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Arguin, Bourgade & Radziwiłł (2020–2024) proved the Fyodorov–Hiary–Keating sharp upper bound and matching lower bound for the Riemann zeta maximum up to O(1), while exact convergence in law to the shifted Gumbel–GMC distribution remains open\ncompeting_approaches: Arguin–Belius–Bourgade–Radziwiłł–Soundararajan (proved leading & tight upper/lower bounds on the 3/4 shift in 2020–2024!); Paquette–Zeitouni CUE characteristic polynomial extremes; Berestycki–Powell critical GMC universality"
+}

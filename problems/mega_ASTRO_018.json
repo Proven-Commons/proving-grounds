@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_018",
+  "title": "Cosmic Reheating & Preheating Dynamics After Inflation",
+  "statement": "How exactly did the vacuum energy of the inflaton field decay into the hot thermal plasma of Standard Model quarks, leptons, and dark matter—via perturbative decay, violent parametric-resonance preheating, or oscillon fragmentation?",
+  "field": "Early Universe Particle Cosmology",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Lev Kofman, Andrei Linde, Alexei Starobinsky & Mustafa Amin"
+  ],
+  "prize": {
+    "label": "Simons Observatory / High-Frequency GW Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-005",
+    "QM-005",
+    "ASTRO-019",
+    "ASTRO-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: T_{reh} ∈ [4 MeV (BBN bound), 10^{16} GeV];   w_{reh} ∈ [-1/3, 1]  shifts inflationary (n_s, r) predictions\nstatus_2026: Completely Open\nai_verification_nov2026: No AI resolution; reheating temperature T_reh spans 20 orders of magnitude (MeV to 10^16 GeV) without direct probes\nregistry_source: Early Universe Cosmology / High-Frequency Gravitational Wave Roadmap\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Simulations showed violent preheating generates oscillons and stochastic GWs in the MHz–GHz band (currently far beyond LIGO/LISA); improving n_s precision via Simons Observatory/Euclid indirectly narrows the reheating equation of state\ncompeting_approaches: 3D lattice nonlinear preheating & oscillon simulations; precision CMB n_s + r constraints linking e-folds N_* to w_reh; ultra-high-frequency (MHz–GHz) gravitational-wave cavity detectors; dark-radiation ΔN_eff bounds"
+}

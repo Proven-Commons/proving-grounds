@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_018",
+  "title": "Hopf Conjecture on Positive Sectional Curvature of S² × S²",
+  "statement": "Does the product manifold S² × S² admit any Riemannian metric with strictly positive sectional curvature everywhere?",
+  "field": "Riemannian Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1931,
+  "originators": [
+    "Heinz Hopf"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Yau Problem #1)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-019",
+    "GEOM-022",
+    "GEOM-023",
+    "ANL-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ Riemannian metric g on S² × S² with sec_g(σ) > 0 ∀ 2-plane σ?\nstatus_2026: Completely Open\nai_verification_nov2026: No credible AI proof claim; numerical neural-metric optimizations (2024-2026) failed to find positive sectional curvature on S² × S², reinforcing belief in impossibility without proving an obstruction.\nregistry_source: Yau's Open Problems in Differential Geometry (1982, Problem 1)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Known impossible if the metric admits an isometric S¹ symmetry (Hsiang-Kleiner 1989) or finite symmetry of large rank; completely open for asymmetric metrics after nearly a century.\ncompeting_approaches: Hsiang-Kleiner / Grove-Wilking isometric symmetry obstructions; Ricci flow & curvature pinching; Gauss-Bonnet integrand analysis; minimal hypersurface stability"
+}

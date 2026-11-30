@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_013",
+  "title": "Supply-Chain Network Fragility, Input-Output Cascade Propagation & Optimal Industrial Resilience",
+  "statement": "Because modern global supply chains form ultra-concentrated, nonlinear Leontief bottleneck networks (e.g., EUV lithography, rare-earth refining, APIs), how do micro-shocks cascade into macro recessions—and what incentive-compatible policy balances lean just-in-time efficiency against catastrophic fragility?",
+  "field": "Network Economics & Industrial Organization",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "Daron Acemoglu, Vasco Carvalho, Asuman Ozdaglar & Alireza Tahbaz-Salehi / Wassily Leontief"
+  ],
+  "prize": {
+    "label": "Production Networks & Systemic Resilience Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:CASCADING_NETS",
+    "ECON-001",
+    "ECON-008",
+    "ECON-053"
+  ],
+  "related": [],
+  "notes": "formal_expression: Y = F(A_network, z):   Micro-Shock Δz_k at Hub k  ==>  Macro Aggregate Volatility ~ ||v_Domar||_2 (Non-Diversifiable)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Graph-Neural Supply-Chain Twins Active — Systemic Equilibrium Design Open\nregistry_source: Econometrica / Complexity Science Hub / NBER Production Networks\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Post-COVID semiconductor shortages and Red Sea / geopolitical chokepoints proved private firms systematically under-invest in multi-tier visibility and resilience (a network externality), yet firm-level global supply graphs remain largely proprietary and opaque\ncompeting_approaches: Acemoglu-Carvalho Production-Network Propagation & Nonlinear Bottleneck Elasticity (Baqaee-Farhi); Firm-Level VAT Transaction Graph Mapping (Hungary/Belgium/Japan); Strategic Buffer Inventories & Dual-Sourcing Subsidies"
+}

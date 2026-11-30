@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_010",
+  "title": "XR Spatial Computing Ergonomics: Eliminating Vergence–Accommodation Conflict & Cybersickness",
+  "statement": "Why do ~25-40% of users still experience nausea, eye strain, and neck fatigue in VR/AR headsets—disproportionately affecting women—and can compact varifocal/holographic optics and vestibular-visual cues achieve all-day zero-fatigue wearability (<50 g)?",
+  "field": "Spatial Computing, Visual & Vestibular Ergonomics",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1992,
+  "originators": [
+    "Martin Banks / Robert Kennedy / Spatial Computing Ergonomics Community"
+  ],
+  "prize": {
+    "label": "IEEE VR / SIGGRAPH Optics & Human Factors",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-005",
+    "ARC-001",
+    "ARC-033",
+    "HUB:NEURAL_CODE",
+    "HUB:POST_MOORE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Fixated Focal Plane != Stereo Vergence Depth (VAC) + Vestibular-Optic Mismatch -> Motion Sickness & Neck Torque\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Optical-Neurological Ergonomics Frontier\nregistry_source: IEEE VR / SIGGRAPH / HFES Human Factors\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: 2024-2026 spatial headsets pushed pixel density past retina limits, yet mass (>400-600 g front-heavy torque), fixed focal planes, waveguide rainbow artifacts, and cybersickness sex-disparities still prevent 8-hour workday adoption\ncompeting_approaches: Liquid-crystal pancake varifocal & waveguide holographic light-field optics; sub-10 ms motion-to-photon rendering; galvanic vestibular stimulation; dynamic foveated depth-of-field blurring"
+}

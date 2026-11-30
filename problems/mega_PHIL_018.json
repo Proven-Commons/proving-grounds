@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_018",
+  "title": "Panpsychism, Cosmopsychism & the Combination Problem of Micro-Experiences",
+  "statement": "If panpsychism avoids the emergence of consciousness from dead matter by making proto-experience fundamental to microphysics, how do billions of tiny micro-subjects ever combine into one unified human subject of experience (James's Combination Problem)?",
+  "field": "Philosophy of Mind & Metaphysics",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1890,
+  "originators": [
+    "William James / Bertrand Russell / David Chalmers / Philip Goff"
+  ],
+  "prize": {
+    "label": "Core Philosophy of Consciousness",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 2,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-001",
+    "PHIL-010",
+    "HUB:CONSCIOUSNESS",
+    "HUB:SENTIENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∑ Micro-Subjects {s_1, ..., s_N}  =?=>  Single Unified Macro-Subject S   (Subject-Summing Gap)\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Metaphysics of Consciousness)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Chalmers' taxonomy decomposed the issue into subject-summing, palette, and structural mismatch sub-problems; cosmopsychism flips the puzzle into the equally unsolved 'decombination problem' of how one cosmic mind individuates into separate humans\ncompeting_approaches: Constitutive Russellian Panpsychism; Cosmopsychism & Decombination (Shani, Goff: the cosmos is the fundamental subject); Panprotopsychism; Phenomenal Bonding Relation (Goff); Emergent Panpsychism (Mørch)"
+}

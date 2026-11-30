@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_043",
+  "title": "Kurosh Problem for Finitely Generated Algebraic Division Algebras",
+  "statement": "Must every division algebra D that is finitely generated as a division ring and algebraic over its center (or base field k) necessarily be finite-dimensional over k?",
+  "field": "Ring Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1941,
+  "originators": [
+    "Alexander Kurosh & Nathan Jacobson"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-022",
+    "ALG-036",
+    "ALG-040",
+    "ALG-037"
+  ],
+  "related": [],
+  "notes": "formal_expression: D a division algebra finitely generated as a division ring, algebraic over k  ==>  dim_k D < ∞ ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Kurosh Problem for Division Rings (1941); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: While Golod-Shafarevich (1964) refuted the Kurosh problem for general associative algebras and Zelmanov/Bell-Smoktunowicz studied nil algebras, NO infinite-dimensional finitely generated algebraic division algebra has ever been constructed (nor ruled out) over any field\ncompeting_approaches: Golod-Shafarevich counterexamples for ordinary algebras (1964) fail to produce division rings; Ore localization & Cohn free ideal rings; Amitsur-Small PI/nilpotent transcendence bounds"
+}

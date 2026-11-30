@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_058",
+  "title": "Banach's Problem on Measure-Preserving Transformations with Simple Lebesgue Spectrum",
+  "statement": "Does there exist an invertible measure-preserving transformation T of a standard probability space (X, μ) whose induced Koopman unitary operator U_T on L²_0(X, μ) has simple (multiplicity-1) Lebesgue spectrum?",
+  "field": "Ergodic Theory & Spectral Analysis",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1932,
+  "originators": [
+    "Stefan Banach / Stanisław Ulam (Scottish Book)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Scottish Book Classic)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-059",
+    "ANL-051",
+    "ANL-038",
+    "ANL-062"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ measure-preserving T: (X, μ) → (X, μ) such that U_T|_{L²_0} ≅_unitary M_{e^{iθ}} on L²(S¹, dθ) ?\nstatus_2026: Completely Open\nai_verification_nov2026: No credible AI proof claim; rank-one constructions give singular/mixed spectra without attaining pure simple Lebesgue spectrum.\nregistry_source: Scottish Book / Katok-Thouvenot Spectral Theory of Dynamical Systems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Finite even multiplicity Lebesgue spectrum (e.g., multiplicity 2) WAS constructed (Mathew-Nadkarni, Ageev, Lemańczyk), and simple Lebesgue spectrum exists for infinite-measure systems; for a PROBABILITY space, multiplicity 1 remains completely open after 94 years!\ncompeting_approaches: Guenais (1999) generalized Morse sequences (if ultraflat Fekete polynomials with bounded L¹ norm existed); Prikhod'ko / Ryzhikov / El Abdalaoui-Lemańczyk rank-one & Maharam skew-product constructions; Mathew-Nadkarni finite-multiplicity Lebesgue spectrum (even multiplicity ≥ 2 exists!)"
+}

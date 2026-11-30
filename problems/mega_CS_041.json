@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_041",
+  "title": "Randomized k-Server Conjecture & Optimal Competitive Metrical Task Systems",
+  "statement": "Does there exist a randomized online algorithm for the k-server problem on EVERY metric space with competitive ratio O(log k) (matching the known Ω(log k) lower bound on uniform metrics), and is the deterministic k-server competitive ratio strictly k (vs. Koutsoupias–Papadimitriou 2k − 1)?",
+  "field": "Online Algorithms & Competitive Analysis",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "Mark Manasse, Lyle McGeoch & Daniel Sleator / Amos Fiat / Sébastien Bubeck, Michael Cohen, James Lee & Yin Tat Lee"
+  ],
+  "prize": {
+    "label": "STOC Best Paper Lineage (2018)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-034",
+    "CS-047",
+    "CS-040",
+    "STAT-052"
+  ],
+  "related": [],
+  "notes": "formal_expression: R_{k-server}(M) ≤? O(log k)   (Bubeck–Cohen–Lee–Lee 2018: O(log² k · log n); Deterministic: k ≤ D_k ≤ 2k − 1)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — flagship open conjecture of online algorithms\nregistry_source: Online Algorithms Open Problems (Borodin–El-Yaniv)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Mirror descent on hierarchically separated trees solved the Metrical Task Systems O(log² n) barrier and yielded polylog(k, n) for k-server (2018–2023), yet removing the log n dependence on metric size to achieve pure O(log k)—and proving deterministic k vs. 2k − 1—remain open\ncompeting_approaches: Bubeck–Cohen–Lee–Lee (2018) mirror-descent regularization on HST metric trees (solved O(log² k) for fractional/tree metrics!); Bubeck–Coester–Rabani / Coester–Lee randomized k-server & chasing convex bodies; Koutsoupias–Papadimitriou Work Function Algorithm"
+}

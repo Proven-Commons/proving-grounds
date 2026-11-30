@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_014",
+  "title": "Hydrophobic Effect Scale Crossover, Dewetting Kinetics & Solute-Induced Water Restructuring",
+  "statement": "How do nanoscale solute curvature, chemical heterogeneity (polar/nonpolar patchiness), and nanosecond capillary dewetting fluctuations quantitatively control hydrophobic assembly from sub-nanometer cavity entropy to nanometer-scale interfacial free energy?",
+  "field": "Physical & Biophysical Chemistry",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1959,
+  "originators": [
+    "Walter Kauzmann, David Chandler, Ka Lum & John Weeks"
+  ],
+  "prize": {
+    "label": "Biophysical Solvation Core Problem",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-008",
+    "CHEM-010",
+    "CHEM-012",
+    "HUB:PROTEIN_DYNAMICS"
+  ],
+  "related": [],
+  "notes": "formal_expression: ΔG_{hyd}(R) ~ R^3 (R < 1 nm, entropic cavity)  →  4π R^2 γ_{lv} (R > 1 nm, enthalpic vapor-like interface)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; indirect water-fluctuation simulations & Raman-MCR spectroscopy map hydration shells\nregistry_source: Nature (Chandler 2005) / Annual Review of Physical Chemistry (Ben-Amotz)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: The ~1 nm length-scale crossover is confirmed for idealized smooth spheres, yet predicting non-additive cooperative hydrophobic forces on chemically corrugated protein surfaces, amphiphilic drugs, and gating ion-channel nanopores remains unsolved\ncompeting_approaches: Lum–Chandler–Weeks (LCW) density-fluctuation theory; Raman multivariate curve resolution (Raman-MCR) hydration spectroscopy; dewetting-transition rare-event sampling in protein-protein interfaces & ion channels"
+}

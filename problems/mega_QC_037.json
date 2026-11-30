@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_037",
+  "title": "SIC-POVM Existence in All Finite Hilbert-Space Dimensions (Zauner's Conjecture)",
+  "statement": "Does every finite-dimensional complex Hilbert space ℂ^d admit a maximal set of d^2 equiangular unit vectors (a Symmetric Informationally Complete POVM)—and why are their exact coordinates governed by Stark units of real quadratic number fields (Hilbert's 12th Problem)?",
+  "field": "Foundations of Quantum Information & Algebraic Number Theory",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1999,
+  "originators": [
+    "Gerhard Zauner / Joseph Renes / Christopher Fuchs / Marcus Appleby & Steven Flammia"
+  ],
+  "prize": {
+    "label": "Quantum Information & Algebraic Number Theory Prize Problem",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-018",
+    "HUB:LANGLANDS",
+    "HUB:SPHERE_PACK",
+    "HUB:QM_MEASUREMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ { |ψ_j⟩ ∈ ℂ^d }_{j=1}^{d^2}:  |⟨ψ_j | ψ_k⟩|^2 = 1/(d+1)  ∀ j ≠ k  (Proved only for finitely many d ≤ ~39604!)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No general proof for all d ∈ ℕ as of Nov 20, 2026; stunningly linked to Hilbert's 12th Problem (Stark units & real quadratic ray class fields)!\nregistry_source: OPLQIT #23 / Quantum Foundations & Algebraic Number Theory Bridge\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Appleby, Flammia, and Kopp revealed an astonishing deep bridge connecting Zauner's quantum-tomography conjecture directly to Stark's conjectures and Hilbert's 12th Problem, producing exact solutions in dimensions up to tens of thousands—yet an all-d proof remains open\ncompeting_approaches: Real-quadratic Stark unit exact algebraic constructions (Appleby-Flammia-Kopp 2022-2025!); Weyl-Heisenberg group fiducial symmetries; numerical precision searches up to d ~ 200+ & prime dimensions p ≡ 2 mod 3"
+}

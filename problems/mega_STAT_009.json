@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_009",
+  "title": "Conformal Scaling Limits of 2D Critical Potts Models (q = 3, 4)",
+  "statement": "Do the critical 2D q-state Potts and Fortuin–Kasteleyn random-cluster models for q ∈ (0, 4]—especially the physical integer cases q = 3 and q = 4—converge rigorously in the scaling limit to Conformal Loop Ensembles CLE_κ?",
+  "field": "Lattice Statistical Mechanics & SLE/CLE",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1952,
+  "originators": [
+    "Renfrey Potts / Bernard Nienhuis / Stanislav Smirnov / Hugo Duminil-Copin"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-007",
+    "STAT-008",
+    "STAT-013",
+    "STAT-018"
+  ],
+  "related": [],
+  "notes": "formal_expression: FK-Potts_{ℤ²}(q ∈ (0, 4], p_c)  ──▶  CLE_{κ(q)}   (Proved for q = 2 Ising [Smirnov]; OPEN for q = 3, 4)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active planar-lattice probability frontier\nregistry_source: Planar Random-Cluster & SLE Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Duminil-Copin and collaborators proved sharpness, continuity for 1 ≤ q ≤ 4, discontinuity for q > 4, and asymptotic rotational invariance (2017–2024), leaving full conformal invariance for q = 3, 4 as the crowning missing piece\ncompeting_approaches: Parafermionic observables & Baxter Yang–Baxter integrability; Duminil-Copin–Sidoravicius–Tassion continuity proof for q ≤ 4 & discontinuous transition for q > 4; rotational invariance via six-vertex height functions"
+}

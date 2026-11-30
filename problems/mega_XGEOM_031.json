@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_031",
+  "title": "Existence of an Integrable Complex Structure on the 6-Sphere S^6 (Hopf Problem)",
+  "statement": "Does the 6-dimensional sphere S^6 — which inherits a canonical non-integrable almost-complex structure from the imaginary octonions — admit ANY integrable complex-manifold structure?",
+  "field": "Complex Differential Geometry & Octonions",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1947,
+  "originators": [
+    "Heinz Hopf (1947) & Shiing-Tung Yau (Problem #52)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Yau Problem #52 / Iconic 79-Year Enigma)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XGEOM-032",
+    "XGEOM-009",
+    "XGEOM-034"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ almost-complex J on TS^6 with Nijenhuis tensor N_J ≡ 0  (making S^6 a complex 3-manifold) ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; notorious for high-profile retracted claims (including Atiyah 2016 and Etesi 2015), leaving the 79-year mystery completely open\nregistry_source: Hopf 1947 / Yau Problem List (#52) / Agricola–Borówka–Friedrich Survey\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Any hypothetical complex S^6 must be non-Kähler (since H^2(S^6) = 0), have algebraic dimension 0 (no non-constant meromorphic functions, Campana–Demailly–Peternell), and cannot be orthogonal to the round metric (LeBrun); despite 79 years of effort and multiple retracted proof announcements, both existence and non-existence remain completely open\ncompeting_approaches: Borel–Serre proof that only S^2 and S^6 admit almost-complex structures; LeBrun (1987) proof that NO orthogonal complex structure exists for the round metric; Campana–Demailly–Peternell non-Kähler algebraic-dimension zero obstructions"
+}

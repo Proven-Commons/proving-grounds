@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_026",
+  "title": "Local Spectral Universality for Sparse, Heavy-Tailed & Non-Hermitian Random Matrices",
+  "statement": "Does universal Ginibre/Wigner–Dyson local eigenvalue and eigenvector statistics extend to ultra-sparse random matrices (average degree O(1)), heavy-tailed α-stable Lévy matrices across the entire spectrum, and non-Hermitian structured/band matrices?",
+  "field": "Random Matrix Theory",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "Jean Ginibre / Eugene Wigner / László Erdős, Horng-Tzer Yau & Terence Tao"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-006",
+    "STAT-027",
+    "STAT-050",
+    "HUB:RIEMANN"
+  ],
+  "related": [],
+  "notes": "formal_expression: Local eigenvalues of sparse (p ~ c/N) & heavy-tailed (α ∈ (0,2)) matrices:  Exact Mobility Edge & Bulk Universality ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active random matrix universality frontier\nregistry_source: Random Matrix Theory Open Problems (Erdős / Bordenave / Tao)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Complex/real Ginibre edge and bulk universality for dense non-Hermitian i.i.d. matrices were proved (2021–2024), and Lévy matrix localization transitions were clarified, yet exact mobility edges for α < 1 Lévy matrices and constant-degree sparse non-Hermitian spectra remain open\ncompeting_approaches: Cipolloni–Erdős–Schröder (2021–2025) non-Hermitian Girko Hermitization & zig-zag dynamics; Aggarwal–Bordenave–Lopatto Lévy matrix GOE universality & mobility edge; Alt–Ducatez–Knowles sparse Erdős–Rényi phase transitions"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_048",
+  "title": "Identifiability & Sample Complexity of Matrix/Tensor Completion Under MNAR Missingness",
+  "statement": "Beyond uniform Missing-Completely-at-Random (MCAR) sampling, under what exact graph-theoretic, propensity, and structural conditions can low-rank matrices and higher-order tensors be uniquely recovered with minimax sample complexity when missingness depends on the unobserved entries themselves (MNAR)?",
+  "field": "High-Dimensional Statistics & Inverse Problems",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2009,
+  "originators": [
+    "Emmanuel Candès & Benjamin Recht / Devavrat Shah / Ankur Moitra"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-002",
+    "STAT-037",
+    "STAT-045",
+    "CS-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: Observe M_{ij} with prob p_{ij}(M_{ij}, U_i, V_j):   Unique recovery of rank-r M & optimal sample size m(n, r) ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — open high-dimensional statistics & econometrics problem\nregistry_source: Matrix/Tensor Completion & Causal Panel Data Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: MCAR matrix completion is mature and deterministic rigidity conditions exist for rank 1–2, yet general polynomial-time recovery for rank-r MNAR matrices and order-k ≥ 3 tensors without stringent uniform sampling remains open\ncompeting_approaches: Synthetic interventions & causal panel data (Agarwal–Dahleh–Shah); inverse-propensity-weighted nuclear norm & spectral estimators; algebraic rigidity / determinantal varieties for deterministic observation patterns"
+}

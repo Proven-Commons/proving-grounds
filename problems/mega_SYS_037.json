@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_037",
+  "title": "Real-Time Non-Destructive Predictive Maintenance & Remaining Useful Life Forecasting Under Rare Failure Modes",
+  "statement": "How can cyber-physical prognostic systems forecast exact Remaining Useful Life (RUL) with calibrated confidence bounds for jet engines, lithium-ion packs, offshore wind gearboxes, and bridges—especially for catastrophic failure modes that occur once in 10^6 operating hours and never appear in training logs?",
+  "field": "Prognostics, Health Management & Reliability Systems",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "PHM Society / NASA Prognostics Center of Excellence / Industrial Reliability Community"
+  ],
+  "prize": {
+    "label": "PHM Society / NASA Prognostics Data Challenges",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-015",
+    "SYS-031",
+    "HUB:FATIGUE_STRUCT",
+    "HUB:GRID_STORAGE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Calibrated P(RUL ≤ Δt | Sparse Multimodal Telemetry)  for Unseen 10^{-6} Rare Catastrophic Degradation Modes\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active industrial-AI bottleneck; safety-critical turbines, batteries & bridges rarely fail to destruction, starving pure ML models of true run-to-failure training trajectories\nregistry_source: NASA Prognostics Center / PHM Society Grand Challenges\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Vibration/acoustic anomaly detectors catch common bearing wear reliably, yet false-alarm fatigue and inability to predict sudden rare thermal runaway, fatigue cracking, or composite delamination still force costly conservative scheduled replacements\ncompeting_approaches: Physics-informed hybrid fracture/electrochemical + Bayesian telemetry fusion; embedded distributed fiber-optic & ultrasonic structural health monitoring; federated cross-fleet anomaly transfer learning; causal root-cause fault isolation"
+}

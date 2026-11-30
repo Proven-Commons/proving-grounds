@@ -1,0 +1,53 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_cohen_lenstra_heuristics",
+  "title": "The Cohen–Lenstra Heuristics",
+  "statement": "As K ranges over imaginary (or real) quadratic number fields ordered by discriminant, the odd part of the ideal class group Cl(K) is conjectured to be distributed like a random finite abelian group G weighted inversely by |Aut(G)| (for imaginary quadratic fields, u = 0) or by |G| * |Aut(G)| (for real quadratic fields, u = 1).",
+  "field": "Number Theory",
+  "subfields": [
+    "Algebraic Number Theory",
+    "Arithmetic Statistics",
+    "Class Groups"
+  ],
+  "tags": [
+    "class-groups",
+    "arithmetic-statistics",
+    "quadratic-fields",
+    "Cohen-Lenstra",
+    "Selmer-groups"
+  ],
+  "year_posed": 1984,
+  "originators": [
+    "Henri Cohen",
+    "Hendrik W. Lenstra Jr."
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 91,
+    "centrality": 79,
+    "tractability": 24,
+    "css": 70.5,
+    "rank": 23,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/cohen-lenstra-heuristics",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": "Source atlas status: active-progress."
+}

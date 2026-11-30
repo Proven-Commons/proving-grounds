@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_028",
+  "title": "Decision Theory Foundations: Newcomb's Paradox & Causal vs. Functional Decision Theory (FDT)",
+  "statement": "When facing near-perfect predictors, transparent source-code inspection, or exact copies of oneself, should a rational agent maximize Causal Expected Utility (two-boxing), Evidential Expected Utility, or Functional/Timeless Decision Theory (one-boxing & logical cooperation)?",
+  "field": "Formal Epistemology & Decision Theory",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1969,
+  "originators": [
+    "William Newcomb / Robert Nozick / Yudkowsky & Soares (Functional Decision Theory)"
+  ],
+  "prize": {
+    "label": "Formal Decision Theory & Cooperative AI",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-031",
+    "ECON-042",
+    "PHIL-030",
+    "PHIL-040",
+    "HUB:AI_ALIGNMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: CDT (Causal Dominance: Two-Box $1k)  vs.  EDT / FDT (Logical Counterfactual Output: One-Box $1M)\nstatus_2026: Completely Open\nai_verification_nov2026: Active Multi-Agent AI Formalization — Unsolved Normative Foundation\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / MIRI & Cooperative AI\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Transparent AI agents inspecting one another's weights or code literally instantiate Newcomb-like Prisoner's Dilemmas; Oesterheld and Critch advanced open-source game theory, yet FDT still lacks a universally accepted formal semantics for impossible logical counterfactuals\ncompeting_approaches: Causal Decision Theory (Lewis, Joyce); Evidential Decision Theory (Ahmed); Updateless / Functional Decision Theory (Yudkowsky, Soares); Program Equilibrium & Löb's Theorem Cooperation (Critch, Barasz, Oesterheld)"
+}

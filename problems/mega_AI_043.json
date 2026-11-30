@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_043",
+  "title": "True Cross-Modal Unified Grounding Across Vision, Audio, Touch, Proprioception & Symbolic Language",
+  "statement": "How can a single unified representation space bind language natively to 3D spatial geometry, acoustic physics, force/tactile sensation, and motor proprioception so reasoning in any modality transfers seamlessly without modality-specific blind spots?",
+  "field": "Multimodal Intelligence",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1990,
+  "originators": [
+    "Stevan Harnad (Symbol Grounding) / Native Multimodal AI Community"
+  ],
+  "prize": {
+    "label": "Multimodal Spatial Intelligence Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-012",
+    "AI-033",
+    "SYS-004",
+    "HUB:SYMBOL_GROUNDING"
+  ],
+  "related": [],
+  "notes": "formal_expression: Unified Latent Space 𝒵:  Text ↔ 3D Vision ↔ Audio ↔ Tactile Force ↔ Motor Action (Zero Modality Gap)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active multimodal frontier; native omnimodels process text/vision/audio yet fail fine spatial geometry and physical tactile grounding\nregistry_source: Symbol Grounding & Native Omnimodal AI Literature\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Omnimodal models handle conversational vision and audio seamlessly, yet systematic geometric benchmarks reveal persistent failures on 3D mental rotation, counting, occlusion, and tactile-visual physics alignment\ncompeting_approaches: Early-fusion native token/continuous omnimodels; 3D-aware geometric vision encoders; multimodal JEPA alignment; embodied interactive sensorimotor pretraining"
+}

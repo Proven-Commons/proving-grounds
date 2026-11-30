@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_041",
+  "title": "Log-Optimal E-Values & Anytime-Valid Sequential Inference for Composite Nulls",
+  "statement": "For arbitrary nonparametric composite null hypotheses (such as conditional independence, causal effects, or shape-constrained distributions), how can we constructively compute log-optimal (numeraire) sequential e-processes achieving maximal asymptotic power under optional stopping and continuation?",
+  "field": "Sequential Statistics & Game-Theoretic Probability",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2019,
+  "originators": [
+    "Glenn Shafer / Peter Grünwald / Aaditya Ramdas / Ruodu Wang / Martin Larsson"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-036",
+    "STAT-040",
+    "STAT-042",
+    "STAT-053"
+  ],
+  "related": [],
+  "notes": "formal_expression: sup_{E ∈ ℰ(ℋ_0)} 𝔼_Q[log E]   with   ∀ stopping time τ,  sup_{P ∈ ℋ_0} 𝔼_P[E_τ] ≤ 1   (Constructive optimal e-processes?)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active mathematical-statistics breakthrough area (Larsson–Ramdas–Ruf 2024 numeraire e-value)\nregistry_source: Safe Testing & Anytime-Valid Inference Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Larsson–Ramdas–Ruf (2024) proved the numeraire e-variable always exists abstractly for any composite null and simple alternative, yet explicit computationally tractable constructions for high-dimensional nonparametric composite nulls and optimal sequential e-processes remain open\ncompeting_approaches: Larsson–Ramdas–Ruf (2024) universal existence of the numeraire e-variable via Reverse Information Projection (RIPr); universal inference (Wasserman–Ramdas–Balakrishnan); sequential betting martingales & e-BH multiple testing"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_006",
+  "title": "Random Band Matrix Localization–Delocalization Transition & 3D Anderson Extended States",
+  "statement": "For d-dimensional random band matrices of bandwidth W and the discrete 3D Anderson tight-binding model H = −Δ + λV_ω, can we rigorously prove the existence of delocalized extended eigenstates and Wigner–Dyson bulk universality across the metal–insulator transition?",
+  "field": "Random Matrix Theory & Disordered Systems",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1958,
+  "originators": [
+    "Philip W. Anderson / Casati, Molinari & Izrailev (1991) / Thomas Spencer"
+  ],
+  "prize": {
+    "label": "Fields / Henri Poincaré Prize Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-026",
+    "STAT-027",
+    "HUB:RIEMANN",
+    "HUB:SUPERCONDUCTIVITY"
+  ],
+  "related": [],
+  "notes": "formal_expression: 1D RBM: delocalized iff W ≫ √N (proved Gaussian 2025!);   3D Anderson (−Δ + λV_ω): ∃ extended states at small λ ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — major 2025 breakthrough by Horng-Tzer Yau & Jun Yin on 1D random band matrices\nregistry_source: Random Matrix Theory & Mathematical Physics Core Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: In a 2025 landmark breakthrough, Horng-Tzer Yau and Jun Yin proved delocalization and quantum unique ergodicity for 1D Gaussian random band matrices down to the optimal threshold W ≫ √N; proving extended states for the 3D Anderson model (W = 1) remains one of mathematical physics' greatest unsolved problems\ncompeting_approaches: Yau–Yin (2025) loop-hierarchy & quantum-diffusion breakthrough for 1D Gaussian band matrices; supersymmetric hyperbolic sigma models (Disertori–Spencer–Zirnbauer); Bourgade–Erdős–Yau–Yin Dyson Brownian motion"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XSPEC_006",
+  "title": "Space Law, Celestial Resource Property Rights & Extraterrestrial Governance Regimes",
+  "statement": "How can international law reconcile Article II of the 1967 Outer Space Treaty (forbidding national sovereign appropriation of celestial bodies) with enforceable commercial extraction rights, lunar 'safety zones', orbital debris liability, and equitable benefit-sharing?",
+  "field": "International Space Law & Jurisprudence",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "UN Outer Space Treaty (1967) vs. Artemis Accords (2020) & ILRS Frameworks"
+  ],
+  "prize": {
+    "label": "UN COPUOS / International Space Governance Mandate",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XSPEC-015",
+    "XSPEC-024",
+    "HUB:COLLECTIVE_ACTION",
+    "HUB:SPACE_PROPULSION"
+  ],
+  "related": [],
+  "notes": "formal_expression: OST Art. II (non-appropriation)  ∧  Commercial ISRU property & non-interference safety zones  ==>  ?\nstatus_2026: Completely Open\nai_verification_nov2026: No binding global legal resolution; competing US/Artemis Accords national-appropriation interpretations vs. Moon Agreement 'common heritage' regimes sharpen ahead of 2026–2030 lunar landings\nregistry_source: UN COPUOS Working Group on Space Resources / Hague International Framework\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Over 45 nations have signed the non-binding Artemis Accords while competing Sino-Russian ILRS governance norms emerge and private lunar landers proliferate; no binding multilateral treaty resolves lunar polar ice claims or Kessler-syndrome orbital liability\ncompeting_approaches: UN COPUOS multilateral space-resource working principles; bilateral Artemis Accords deconfliction zones; maritime/Antarctic/ITU orbital-slot legal analogies"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_040",
+  "title": "Evolutionary Game Theory of Direct/Indirect Reciprocity, Punishment & Institutional Stability",
+  "statement": "Because costly punishment of defectors creates a 'second-order free-rider problem' (who punishes those who refuse to punish?), how do indirect-reciprocity gossip, reputational norms, and formal enforcement co-evolve to prevent anti-social punishment and institutional decay?",
+  "field": "Evolutionary Game Theory & Behavioral Ecology",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Robert Axelrod & W. D. Hamilton / Martin Nowak / Ernst Fehr / Samuel Bowles & Herbert Gintis"
+  ],
+  "prize": {
+    "label": "Evolutionary Dynamics & Cooperation Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-010",
+    "ECON-038",
+    "ECON-047",
+    "HUB:ABIOGENESIS"
+  ],
+  "related": [],
+  "notes": "formal_expression: First-Order Defection  ==>  Costly Punishment  ==>  Second-Order Free-Riding & Anti-Social Retaliation Instability\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Evolutionary Multi-Agent RL Explores Norm Stability — Unified Theory Open\nregistry_source: Science / Nature Human Behaviour / Journal of Theoretical Biology\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Recent studies showed that private noisy assessments (when observers disagree on reputations) easily destabilize classic 'Leading Eight' indirect-reciprocity norms, mirroring real-world online cancel/reputation failures\ncompeting_approaches: Nowak Five Rules & Leading-Eight Indirect Reciprocity Social Norms; Press-Dyson Zero-Determinant Extortion Strategies; Institutional Pool-Punishment vs. Peer-Punishment Models (Sigmund); Evolutionary Graph & Higher-Order Hypergraph Games"
+}

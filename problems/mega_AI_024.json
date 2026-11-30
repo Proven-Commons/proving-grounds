@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_024",
+  "title": "Credit Assignment Across Million-Step Sparse-Reward Horizons in Reinforcement Learning",
+  "statement": "When a critical decision made today determines success or failure millions of actions later (e.g., long-horizon scientific projects, autonomous company operation, or multi-year robotic missions), how can an agent assign credit without exponential sample-complexity blowup?",
+  "field": "Reinforcement Learning",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1961,
+  "originators": [
+    "Marvin Minsky / Richard Sutton & Andrew Barto"
+  ],
+  "prize": {
+    "label": "Reinforcement Learning Grand Challenges",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-002",
+    "AI-021",
+    "SYS-001",
+    "SYS-033"
+  ],
+  "related": [],
+  "notes": "formal_expression: Var(∇_θ J(θ)) ~ O(γ^{-2H})  for Horizon H > 10^6 with Sparse Delayed Terminal Feedback\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Classic 65-year open RL problem; variance explosion over ultra-long horizons remains unsolved without dense shaped rewards\nregistry_source: Foundations of Reinforcement Learning\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Language-guided hierarchical agents and process verifiers extend practical horizons to thousands of tool calls, yet credit assignment over genuinely unshaped million-step partially observable environments remains intractable\ncompeting_approaches: Hierarchical RL & temporal abstraction (options); hindsight credit assignment & causal counterfactual returns; world-model dreaming over abstract timelines; LLM-generated intermediate subgoals & process reward models"
+}

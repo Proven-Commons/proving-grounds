@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_059",
+  "title": "Self-Organized Criticality (SOC) Universality & Exact Predictability of Cascading Avalanches",
+  "statement": "When do slowly driven dissipative physical systems (granular piles, crystal dislocations, magnetic Barkhausen domains, solar flares, crustal faults) genuinely self-organize to a parameter-free critical point—and are extreme system-spanning 'dragon-king' avalanches intrinsically unpredictable or foreshadowed by precursors?",
+  "field": "Complex Systems & Avalanche Dynamics",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Per Bak, Chao Tang, Kurt Wiesenfeld, Deepak Dhar & Gunnar Pruessner"
+  ],
+  "prize": {
+    "label": "Complex Systems & Avalanche Criticality Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-028",
+    "FLD-029",
+    "CM-052",
+    "HUB:EARTHQUAKES",
+    "HUB:CASCADING_NETS"
+  ],
+  "related": [],
+  "notes": "formal_expression: P(S) ~ S^{-τ},   P(T) ~ T^{-α},   ⟨S⟩(T) ~ T^{1/σνz}   with slow-drive / fast-dissipation separation\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; graph/abelian sandpile mathematics & acoustic-emission avalanche experiments advance field\nregistry_source: Physics Reports (Watkins et al.) / Complex Systems Statistical Physics Canon\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Many natural power laws turned out to reflect near-critical tuning or sweeping rather than strict parameter-free SOC; lab friction experiments show ML can predict imminent stick-slip failure from subtle acoustic precursors, yet exact universality and real-world extreme-cascade prediction remain open\ncompeting_approaches: Absorbing-state phase transition mapping (Dickman–Muñoz–Vespignani); Manna vs. BTW abelian sandpile universality classes; lab earthquake/granular-avalanche acoustic ML precursor tests; dragon-king outlier bifurcation theory (Sornette)"
+}

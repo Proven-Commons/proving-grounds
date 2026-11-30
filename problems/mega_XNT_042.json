@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_042",
+  "title": "Existence of Odd Weird Numbers (Benkoski–Erdős Conjecture)",
+  "statement": "Does there exist ANY odd 'weird' number — an odd abundant integer (σ(n) > 2n) that is NOT semiperfect (no subset of its proper divisors sums to n)?",
+  "field": "Elementary Number Theory & Divisor Sums",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1974,
+  "originators": [
+    "Stan Benkoski & Paul Erdős"
+  ],
+  "prize": {
+    "label": "Erdős Cash Prize ($10 for example / $25 for proof of non-existence)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 3,
+    "interdisciplinarity": 3,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-011",
+    "XNT-013",
+    "XNT-007"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ odd n ∈ ℤ+:  σ(n) > 2n  ∧  ∄ S ⊆ {d | n, d < n} with ∑_{d ∈ S} d = n ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; Fang & Amato ruled out all odd weird numbers below 10^{21} (and up to 10^{28} with ≤ 6 prime factors)\nregistry_source: Guy UPINT B2 / Benkoski–Erdős 1974 ($10 Erdős Prize)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Infinitely many even weird numbers exist (starting with 70, 836, 4030), and Sidney Kravitz / Melfi generated giant primitive weird families; for ODD weird numbers, Amato–Hasler–Melfi–Parton proved any odd weird number must exceed 10^{21} and have ≥ 6 distinct prime factors (≥ 7 if not divisible by 3)\ncompeting_approaches: Melfi & Amato–Hasler–Melfi–Parton primitive weird number prime-factor trees; Kravitz–Fang abundant-odd subset-sum packing; computational branch-and-bound sweeps"
+}

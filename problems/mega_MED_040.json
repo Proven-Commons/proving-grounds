@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_040",
+  "title": "Sterilizing Cure & Latent Viral Reservoir Eradication for HIV-1, Hepatitis B (cccDNA) & Herpesviruses",
+  "statement": "While daily or twice-yearly antiretrovirals suppress replication, how can we completely eliminate or permanently lock down transcriptionally silent HIV-1 proviral DNA, Hepatitis B episomal cccDNA, and sensory-ganglion HSV/VZV reservoirs to achieve a scalable sterilizing cure?",
+  "field": "Virology & Translational Infectious Disease",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Robert Siliciano / Steven Deeks / Keith Jerome / Françoise Barré-Sinoussi"
+  ],
+  "prize": {
+    "label": "NIH Martin Delaney Collaboratories / Gates Foundation / WHO Elimination",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-016",
+    "MED-023",
+    "MED-018",
+    "BIO-009",
+    "BIO-025"
+  ],
+  "related": [],
+  "notes": "formal_expression: Latent Provirus / Episomal cccDNA Reservoir (~10^6–10^8 Silent Copies) ==> Zero Rebound Off Therapy Forever\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Twice-yearly capsid inhibitor lenacapavir achieved 100% HIV prevention (PURPOSE-1 NEJM 2024!); excising or permanently silencing every integrated provirus / HBV cccDNA / latent HSV ganglion copy in vivo remains unsolved\nregistry_source: IAS Towards an HIV Cure / ICE-HBV / NIH Martin Delaney Collaboratories\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Twice-yearly lenacapavir delivered 100% HIV prevention in PURPOSE-1 (Science 2024 Breakthrough of the Year!) and 7 patients achieved rare CCR5Δ32 stem-cell HIV cures—yet a scalable non-transplant sterilizing cure purging hidden tissue reservoirs across HIV, HBV, and HSV remains unsolved\ncompeting_approaches: In vivo CRISPR/meganuclease proviral excision & HSV ganglion editing (Jerome Nature Comms 2024); 'block-and-lock' epigenetic permanent silencing (Tat inhibitors / CRISPRoff); 'shock-and-kill' + broadly neutralizing antibodies (bNAbs); HBV siRNA + capsid + therapeutic vaccine functional cure"
+}

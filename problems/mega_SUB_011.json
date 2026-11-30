@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_011",
+  "title": "Ice-Free Vitrification & Zero-Toxicity Cryopreservation of Whole Human Organs",
+  "statement": "How can we perfuse, ice-free vitrify, and uniformly rewarm human-sized organs (kidneys, hearts, livers) at >50 °C/min without cryoprotectant chemical toxicity, thermal cracking, or devitrification ice crystallization?",
+  "field": "Cryobiology & Organ Biobanking",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1984,
+  "originators": [
+    "Gregory Fahy / John Bischof"
+  ],
+  "prize": {
+    "label": "NIH / DARPA Biostasis / Organ Preservation Alliance",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:GLASS_TRANSITION",
+    "HUB:AGING",
+    "HUB:DRUG_DESIGN",
+    "HUB:FRACTURE"
+  ],
+  "related": [],
+  "notes": "formal_expression: T_glass ≈ -123 °C  |  dT/dt_rewarm > CCR_critical without ΔT_thermal_stress > σ_fracture\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; major 2023–2025 rat-kidney nanowarming breakthrough now facing human-scale thermal wall.\nregistry_source: Organ Preservation Alliance / NIH Cryobiology Grand Challenge\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Han et al. (2023) achieved life-sustaining 100-day vitrified rat-kidney transplants via nanowarming, yet scaling uniform RF heating and CPA washout to 100x larger human organs remains unsolved.\ncompeting_approaches: Iron-oxide magnetic nanoparticle RF nanowarming, low-toxicity CPA cocktails (M22/VMP), isochoric high-pressure preservation, ice-recrystallization inhibitors"
+}

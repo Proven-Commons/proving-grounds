@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_014",
+  "title": "Boiling Critical Heat Flux (CHF), Leidenfrost Vapor-Layer Stability & Pool-Boiling Crisis Prediction",
+  "statement": "What exact coupled hydrodynamic, surface-wicking, and dry-spot percolation mechanism triggers sudden Critical Heat Flux (boiling crisis) and Leidenfrost vapor-film collapse—and how can micro/nanostructured surfaces reliably triple CHF for nuclear and AI chip cooling?",
+  "field": "Phase-Change Heat Transfer & Multiphase Flows",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1934,
+  "originators": [
+    "Shiro Nukiyama, Novak Zuber, Matteo Bucci & Vijay Dhir"
+  ],
+  "prize": {
+    "label": "DOE Nuclear Safety & AI Data-Center Thermal Crisis Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-013",
+    "FLD-039",
+    "FLD-042",
+    "CM-064",
+    "HUB:PERCOLATION"
+  ],
+  "related": [],
+  "notes": "formal_expression: q''_{CHF} = C h_{fg} ρ_v^{1/2} [σ g (ρ_l - ρ_v)]^{1/4}  (Zuber hydrodynamic)  vs.  Percolative Dry-Spot Instability\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; high-speed IR thermometry + computer-vision percolation analysis model dry-spot crisis\nregistry_source: International Journal of Heat & Mass Transfer / DOE Nuclear Thermal-Hydraulics Challenge\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Synchronized high-speed IR/optical imaging proved CHF arises from scale-free percolation of dry hot spots rather than pure far-field Zuber instability alone, yet a fully predictive first-principles CHF model incorporating arbitrary surface chemistry, aging, pressure, and flow subcooling remains open\ncompeting_approaches: MIT infrared-thermometry bubble-footprint percolation theory (Bucci); micro-pillar capillary wicking & decoupled vapor-escape metamaterials; electrohydrodynamic Leidenfrost suppression; interface-resolved DNS of nucleate boiling"
+}

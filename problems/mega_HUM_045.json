@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_045",
+  "title": "Formalizing Legal Reasoning, Statutory Ambiguity & Computable Law Without Eroding Judicial Equity",
+  "statement": "Can complex statutory codes (tax, welfare, contracts, regulatory compliance) be formalized into machine-verified computable logic (eliminating costly compliance errors and ambiguity) while preserving defeasible legal argumentation, Aristotelian equity, and deliberate 'constructive ambiguity' needed for justice in unforeseen edge cases?",
+  "field": "Legal Informatics, Deontic Logic & Computational Law",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "Layman Allen / L. Thorne McCarty / Mireille Hildebrandt / Denis Merigoux (Catala) / Stanford CodeX"
+  ],
+  "prize": {
+    "label": "ICAIL / Stanford CodeX Computable Law Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-040",
+    "HUM-043",
+    "PHIL-026",
+    "PHIL-040",
+    "HUM-009"
+  ],
+  "related": [],
+  "notes": "formal_expression: Deontic Defeasible Logic + Formal DSL (Catala/Lean)  vs.  Intentional Statutory Open Texture ('Reasonable Care')\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Formal DSLs (Catala) + Neuro-Symbolic Legal LLMs Active — Defeasible Equity Open\nregistry_source: ICAIL (AI & Law) / Stanford CodeX / JURIX\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Catala successfully compiled real national tax and social-benefit statutes with formal verification (finding bugs in legacy government code!), yet automating open-textured standards ('good faith', 'undue hardship') without ossifying compassionate judicial equity remains unsolved\ncompeting_approaches: Literate Legal Programming Languages (Catala for French/US tax-benefit statutes); Non-Monotonic Defeasible Argumentation Frameworks (Prakken, Sartor); Neuro-Symbolic Legal Reasoning Pairing LLMs With Formal Verifiers; Contestability-by-Design (Hildebrandt)"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_049",
+  "title": "Accretion Disk Angular Momentum Transport Beyond MRI in Dead Zones",
+  "statement": "How is angular momentum transported outward so gas can accrete in weakly ionized protoplanetary 'dead zones' where Magnetorotational Instability (MRI) shuts off—and why do X-ray binary/AGN disks display anomalous viscosity α and state transitions?",
+  "field": "Astrophysical Fluid Dynamics & Disks",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "Nikolai Shakura, Rashid Sunyaev, Steven Balbus & John Hawley"
+  ],
+  "prize": {
+    "label": "ALMA / JWST Disks / Computational MHD",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-053",
+    "ASTRO-023",
+    "ASTRO-024",
+    "HUB:TURBULENCE",
+    "HUB:FUSION_PLASMA"
+  ],
+  "related": [],
+  "notes": "formal_expression: ν = α c_s H  (Shakura–Sunyaev α ≈ 10^{-4}–10^{-1});   MHD disk winds vs. vertical shear / zombie vortex instability\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; non-ideal Hall/ambipolar MHD winds and hydrodynamic instabilities in weakly ionized protoplanetary disks remain actively simulated\nregistry_source: ALMA Protoplanetary Disk & Black-Hole Accretion Physics\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: ALMA measured surprisingly low turbulence (α < 10^-3) in outer protoplanetary disks alongside rotating molecular outflows—boosting magnetized disk-wind accretion models—while exact wind-launching magnetic flux evolution remains open\ncompeting_approaches: Magnetized disk winds carrying angular momentum vertically (Bai–Stone); hydrodynamic Vertical Shear Instability (VSI) & convective overstability; ALMA molecular-line turbulence & wind kinematics; laboratory Taylor–Couette MRI plasma experiments"
+}

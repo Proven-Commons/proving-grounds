@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_019",
+  "title": "Basal Ice-Sheet Sliding Laws, Subglacial Hydrology & Rapid Ice-Stream Surge Physics",
+  "statement": "Ice sheets slide over hidden beds of saturated till, hard bedrock, and shifting subglacial lakes 2-4 km below the surface; what universal basal friction and subglacial drainage law governs whether glaciers accelerate smoothly or surge catastrophically?",
+  "field": "Glaciology & Continuum Ice Mechanics",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "Johannes Weertman / Barclay Kamb / Christian Schoof"
+  ],
+  "prize": {
+    "label": "NASA NISAR / SCAR Antarctic Glaciology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-018",
+    "GEO-003",
+    "ENG-015",
+    "GEO-047"
+  ],
+  "related": [],
+  "notes": "formal_expression: Basal Drag tau_b(u_b, N_eff) Coupled to Subglacial Channelized vs. Distributed Drainage Network\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Subglacial Mechanics Frontier\nregistry_source: SCAR / NASA IceBridge & NISAR / Glaciology Grand Challenges\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Lab ring-shear till experiments unified plastic Coulomb sliding for soft beds, yet mapping bed lithology and rapidly switching pressurized subglacial drainage channels across millions of square kilometers of Greenland and Antarctica remains elusive\ncompeting_approaches: Hot-water borehole subglacial sensors; active-source seismic imaging of basal till; Coulomb-regularized sliding laws (Schoof/Zoet-Iverson); NASA-ISRO NISAR continuous interferometric ice-velocity monitoring"
+}

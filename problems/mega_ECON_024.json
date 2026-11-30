@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_024",
+  "title": "Algorithmic & High-Frequency Trading Swarms: Flash Crashes & Tacit Algorithmic Collusion",
+  "statement": "When autonomous reinforcement-learning pricing and trading agents repeatedly interact without ever explicitly communicating, how do they spontaneously discover supra-competitive tacit collusion or synchronized flash-crash cascades—and how can antitrust law or market design legally detect and prevent it?",
+  "field": "Market Microstructure & Antitrust Economics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2010,
+  "originators": [
+    "Emilio Calvano, Giacomo Calzolari, Vincenzo Denicolò & Sergio Pastorello (AER 2020) / Eric Budish"
+  ],
+  "prize": {
+    "label": "Competition Economics & Algorithmic Market Design Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-018",
+    "ECON-020",
+    "ECON-042",
+    "ECON-050",
+    "HUB:CASCADING_NETS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Independent Q-Learning Agents {π_i}  ==>  Emergent Punish-Defector Cartel Equilibrium Without Explicit Communication!\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: RL Pricing Agents Empirically Learn Supra-Competitive Tacit Collusion — Unsolved Policy\nregistry_source: American Economic Review / SEC / FTC & EC Competition Policy\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Calvano et al.'s landmark RL collusion proofs expanded into LLM-agent pricing experiments (2024–2026) and active DOJ/EU antitrust litigation against third-party pricing algorithms, yet distinguishing unlawful coordination from lawful parallel adaptation remains unresolved\ncompeting_approaches: Budish-Cramton-Shim Frequent Batch Auctions (eliminating microsecond latency arbitrage); Algorithmic Collusion Audits & Counterfactual Perturbation Testing; Legal Reform for Shared-Pricing Algorithms (RealPage/platform cases); Multi-Agent RL Stability Bounds"
+}

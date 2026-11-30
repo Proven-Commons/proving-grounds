@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_010",
+  "title": "Tutte's 5-Flow, 4-Flow, and 3-Flow Conjectures",
+  "statement": "Does every bridgeless graph admit a nowhere-zero 5-flow (5-Flow), every bridgeless Petersen-minor-free graph a nowhere-zero 4-flow (4-Flow), and every 4-edge-connected graph a nowhere-zero 3-flow (3-Flow)?",
+  "field": "Nowhere-Zero Flows & Matroid Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1954,
+  "originators": [
+    "William T. Tutte"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-009",
+    "COMB-011",
+    "COMB-012",
+    "COMB-043"
+  ],
+  "related": [],
+  "notes": "formal_expression: 2-edge-conn => NZ 5-flow;  Petersen-minor-free => NZ 4-flow;  4-edge-conn => NZ 3-flow ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; Lovász-Thomassen-Wu-Zhang (2013) reached 6-edge-connected for 3-flows while original 4-edge-connected, 4-flow, and 5-flow remain open.\nregistry_source: Tutte (1954) / Seymour & Thomassen Nowhere-Zero Flow Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Seymour proved 6-flow (1981), RSST proved cubic 4-flow, and Lovász-Thomassen-Wu-Zhang (2013) proved 3-flow for 6-edge-connected graphs; dropping 6→5 for general bridgeless graphs, extending 4-flow beyond cubic, and dropping 6→4 edge-connectivity for 3-flows remain open!\ncompeting_approaches: Seymour (1981) 6-Flow Theorem (every bridgeless graph has a 6-flow); Robertson-Sanders-Seymour-Thomas cubic 4-flow proof; Thomassen (2012) & Lovász-Thomassen-Wu-Zhang (2013) 3-flow for all 6-edge-connected graphs; modulo-orientation & group-connectivity methods"
+}

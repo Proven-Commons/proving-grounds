@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_012",
+  "title": "Vanishing-Viscosity Selection Principle and Uniqueness for Weak Solutions of Incompressible Euler",
+  "statement": "Beyond the resolved Onsager 1/3 Hölder threshold, what physical admissibility or vanishing-viscosity selection criterion (if any) uniquely singles out physical weak solutions of the 2D/3D incompressible Euler equations—and can vanishing-viscosity limits themselves be non-unique?",
+  "field": "Fluid PDEs & Convex Integration",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1949,
+  "originators": [
+    "Lars Onsager / Camillo De Lellis & László Székelyhidi Jr."
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-001",
+    "ANL-002",
+    "ANL-017",
+    "ANL-018",
+    "HUB:TURBULENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: u^ν (NS, ν → 0^+) → u (Euler weak):  is the inviscid limit unique and energy-dissipative?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; Bruè-Colombo-De Lellis convex-integration refinements drive human research.\nregistry_source: Post-Onsager Fluid Regularity Program (De Lellis-Székelyhidi / Isett / Buckmaster-Vicol)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Isett (2018) and BDLSV (2019) resolved Onsager's 1/3 conjecture, and Vishik proved non-uniqueness of L^p vorticity 2D Euler with forcing; finding a unique physical selection criterion for unforced vanishing-viscosity Euler remains wide open.\ncompeting_approaches: Convex integration / Nash-Kuiper h-principle (Isett 2018, BDLSV 2019); Bruè-Colombo-De Lellis anomalous dissipation constructions; Vishik / Albritton-Bruè-Colombo unstable vortex non-uniqueness; statistical/measure-valued Euler solutions"
+}

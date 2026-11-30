@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_005",
+  "title": "Global Regularity vs. Shock/Implosion Classification for 3D Compressible Navier–Stokes & Euler",
+  "statement": "For the 3D compressible Navier–Stokes equations (and general adiabatic-index compressible Euler with vorticity/entropy), can finite-time vacuum/implosion singularities occur for ALL physical adiabatic exponents γ > 1 and away from vacuum, and what is the maximal weak-solution development past shock formation?",
+  "field": "Compressible Fluid PDEs",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1848,
+  "originators": [
+    "Bernhard Riemann / Pierre-Simon Laplace / Demetrios Christodoulou"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Breakthrough / Clay Research Award Lineage)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-001",
+    "ANL-002",
+    "ANL-007",
+    "HUB:TURBULENCE",
+    "HUB:FUSION_PLASMA"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂_t ρ + ∇·(ρu) = 0,  ∂_t(ρu) + ∇·(ρu⊗u) + ∇p(ρ) = μΔu + λ∇(∇·u)  ==>  generic blowup taxonomy?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; Merle-Raphaël-Rodnianski-Szeftel implosion analysis remains advanced human PDE research.\nregistry_source: Christodoulou / Merle-Raphaël-Rodnianski-Szeftel Compressible Fluid Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: MRRS (2022) stunned PDE theory by proving smooth finite-time implosion for 3D barotropic compressible Navier-Stokes for almost all γ > 1 (except countable values including possibly γ=5/3!); full Navier-Stokes-Fourier with heat conduction, bounded density blowup, and post-shock continuation remain open.\ncompeting_approaches: Merle-Raphaël-Rodnianski-Szeftel (2022) smooth self-similar implosion for compressible Euler & Navier-Stokes (most γ > 1, density → ∞); Buckmaster-Shkoller-Vicol 3D shock formation & maximal development; Lions-Feireisl weak solutions"
+}

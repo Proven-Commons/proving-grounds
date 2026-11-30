@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_049",
+  "title": "Induced Seismicity Physics & Predictive Control During Fluid Injection, Mining & Reservoir Impoundment",
+  "statement": "Enhanced geothermal stimulation (Basel, Pohang M5.5), gigaton CO2 sequestration, and wastewater injection can awaken unseen pre-stressed basement faults far from the wellbore—and trigger runaway quakes even AFTER pumping stops; how can closed-loop adaptive injection control guarantee zero damaging induced earthquakes?",
+  "field": "Geomechanics & Applied Seismology",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1966,
+  "originators": [
+    "David Evans (Rocky Mountain Arsenal) / William Ellsworth / Stefan Wiemer"
+  ],
+  "prize": {
+    "label": "DOE Utah FORGE / EU DESTRESS Induced Seismicity",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-001",
+    "ENR-008",
+    "ENR-003",
+    "ENG-031",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: Pore Pressure Δp + Poroelastic Stress Transfer -> Prevent Runaway M > 3 Nucleation on Unmapped Basement Faults\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Subsurface Fluid-Fault Control Frontier\nregistry_source: DOE FORGE / ETH Swiss Seismological Service / USGS\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: The 2017 M5.5 Pohang geothermal quake shattered classic injected-volume scaling laws (McGarr limit), showing a tiny volume can unlock large tectonic energy—making proactive fault mapping and closed-loop seismicity control essential for scaling EGS and CCS\ncompeting_approaches: Real-time ML microseismic 'adaptive traffic-light' closed-loop pressure modulation; cyclic soft-stimulation protocols; ultra-dense fiber-optic DAS borehole arrays; distinguishing fluid-pressure vs. aseismic-slip stress transfer"
+}

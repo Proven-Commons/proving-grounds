@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_014",
+  "title": "Tarski's Exponential Function Problem (Decidability of ℝ_exp)",
+  "statement": "Is the first-order theory of the real ordered field expanded by the exponential function, Th(ℝ, +, ·, 0, 1, <, exp), algorithmically decidable?",
+  "field": "Model Theory & Real Algebraic Geometry",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1948,
+  "originators": [
+    "Alfred Tarski"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-015",
+    "LOG-045",
+    "LOG-050",
+    "HUB:ABC"
+  ],
+  "related": [],
+  "notes": "formal_expression: Th(ℝ, +, ·, 0, 1, <, e^x)  ∈?  Decidable   (Macintyre–Wilkie 1996: Schanuel's Conjecture ==> Decidable)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — unconditionally open; conditional on Schanuel's conjecture since Macintyre–Wilkie (1996)\nregistry_source: Tarski Decision Problem Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Wilkie proved model completeness and o-minimality (1996), and Macintyre–Wilkie proved decidability conditional on Schanuel's conjecture; removing Schanuel's conjecture unconditionally remains completely open\ncompeting_approaches: Wilkie's model completeness & o-minimality of ℝ_exp; Schanuel's conjecture in transcendental number theory; Pfaffian functions & Khovanskii effective bounds; automated real-exp SMT solvers (MetiTarski/dReal)"
+}

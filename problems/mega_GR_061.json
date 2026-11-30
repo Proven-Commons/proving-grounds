@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_061",
+  "title": "Fifth Forces & Chameleon / Symmetron / Vainshtein Screening Mechanisms",
+  "statement": "Could light scalar fields associated with dark energy or moduli mediate a fifth fundamental force that hides from solar-system tests via density-dependent screening (Chameleon, Symmetron, or Vainshtein mechanisms)?",
+  "field": "Experimental Gravity & Dark Energy Searches",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2004,
+  "originators": [
+    "Justin Khoury, Amanda Weltman, Kurt Hinterbichler & Arkady Vainshtein"
+  ],
+  "prize": {
+    "label": "Tabletop Quantum Sensing & Dark Energy Labs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-056",
+    "GR-058",
+    "GR-059",
+    "ASTRO-002",
+    "QM-063"
+  ],
+  "related": [],
+  "notes": "formal_expression: V_{eff}(φ) = V(φ) + ρ_{matter} A(φ)   (heavy mass m_φ(ρ) in dense matter, light in vacuum!)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI discovery; cold-atom vacuum interferometers and optomechanical traps systematically close screening windows\nregistry_source: Snowmass Tabletop Precision Frontier / Screened Fifth-Force Roadmap\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Cold-atom interferometers and levitated microspheres closed the canonical dark-energy Chameleon coupling band across many decades, pushing searches into generalized Symmetron, Dilaton, and non-minimal Vainshtein corners\ncompeting_approaches: In-vacuum cold-atom interferometers next to source spheres (Berkeley, Imperial); ultracold neutron bouncing-state spectroscopy (qBOUNCE); levitated microsphere force sensors; dwarf-galaxy stellar-offset screening tests"
+}

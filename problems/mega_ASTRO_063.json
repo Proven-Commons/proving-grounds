@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_063",
+  "title": "Planetary Magnetic Dynamos & Whether Magnetospheres Protect or Accelerate Atmospheric Loss",
+  "statement": "Does an intrinsic global planetary magnetic field genuinely shield a habitable planet's atmosphere from stellar-wind stripping—or does its larger polar-cusp cross-section actually enhance polar-wind ion escape to rates comparable to unmagnetized Venus and Mars?",
+  "field": "Planetary Geophysics & Habitability",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1958,
+  "originators": [
+    "Walter Elsasser / MAVEN & Cluster Space-Physics Teams / Gunell et al. (2018)"
+  ],
+  "prize": {
+    "label": "NASA ESCAPADE / MAVEN / SKA Exoplanet Magnetism",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-055",
+    "ASTRO-056",
+    "ASTRO-058",
+    "ASTRO-059",
+    "HUB:CLIMATE_ECS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Φ_{escape}(Earth, magnetized) ~ Φ_{escape}(Venus, unmagnetized) ~ 10^{25}–10^{26} ions s^{-1} !\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; spacecraft ion-escape comparisons across Earth, Mars, and Venus overturned naive 'magnetic shield' assumptions\nregistry_source: NASA MAVEN / Planetary Habitability & Exoplanet Radio Emission\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Comparative measurements revealed modern Earth loses oxygen/hydrogen ions at roughly similar total rates to unmagnetized Venus and Mars via polar cusps, overturning textbook dogma and launching intense debate over whether exoplanet magnetospheres help or hurt habitability under intense XUV stars\ncompeting_approaches: NASA MAVEN, ESCAPADE (2025–2026 twin Mars magnetosphere orbiters), and ESA BepiColombo comparative ion-escape measurements; SKA/LOFAR low-frequency radio searches for exoplanet auroral cyclotron emission; core-dynamo convection simulations for Super-Earths"
+}

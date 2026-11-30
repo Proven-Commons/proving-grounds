@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_032",
+  "title": "Gromov's Filling Area Conjecture",
+  "statement": "Among all orientable Riemannian surfaces (M, g) whose boundary is a circle of length 2π isometric in boundary-to-boundary distance to the equator of the unit sphere, does the standard round hemisphere (area 2π) uniquely minimize area?",
+  "field": "Systolic & Metric Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1983,
+  "originators": [
+    "Mikhail Gromov"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 3,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-021",
+    "GEOM-056",
+    "GEOM-064"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂M = S¹, d_M(x, y) ≥ d_{S¹}(x, y) ∀x,y ∈ ∂M  ==>  Area(M, g) ≥ 2π ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; non-hyperelliptic genus ≥ 2 fillings remain unresolved.\nregistry_source: Gromov (1983) Filling Riemannian Manifolds\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for disks (Pu/Gromov), genus 1, and all hyperelliptic surfaces (Bangert-Croke-Ivanov-Katz); open for general orientable surfaces of genus g ≥ 3!\ncompeting_approaches: Pu's systolic inequality (genus 0 proved); Bangert-Croke-Ivanov-Katz (2009) proof for hyperelliptic surfaces & genus 1; Burago-Ivanov boundary rigidity; integral geometry & minimal currents"
+}

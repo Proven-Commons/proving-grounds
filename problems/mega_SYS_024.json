@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_024",
+  "title": "Byzantine-Resilient, Cyber-Attack-Proof Control of Distributed Cyber-Physical Systems",
+  "statement": "How can distributed power plants, water treatment facilities, chemical refineries, and autonomous fleets detect and neutralize stealthy Byzantine cyber-physical attacks (false-data injection, replay, zero-dynamics stealth attacks) in real time without halting critical physical operation?",
+  "field": "Secure Control & Cyber-Physical Resilience",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2010,
+  "originators": [
+    "Stuxnet Incident / Paulo Tabuada / Shankar Sastry / Fabio Pasqualetti / Karl Henrik Johansson"
+  ],
+  "prize": {
+    "label": "DARPA HACMS / CISA Critical Infrastructure Cyber-Resilience",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-003",
+    "SYS-045",
+    "AI-041",
+    "HW-018"
+  ],
+  "related": [],
+  "notes": "formal_expression: Stealthy Attack a(t) in Nullspace of Observer Residuals r(t) = 0  ==>  Physical Destruction Invisible to SCADA!\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Urgent critical-infrastructure security problem; stealthy false-data-injection & zero-dynamics attacks mathematically evade classical residual detectors while physically destroying plants\nregistry_source: IEEE Control Systems Security / CISA ICS Cyber-Physical Resilience\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Dynamic watermarking catches replay attacks neatly, yet sophisticated adversaries with partial plant models can still craft stealthy zero-dynamics and coordinated multi-sensor spoofing attacks against legacy industrial OT/SCADA infrastructure\ncompeting_approaches: Dynamic physical watermarking (injecting secret stochastic excitation to expose replay attacks); moving-target physical topology perturbation; sparse error-correcting secure state estimation (Tabuada); formal hardware-enforced safety interlocks"
+}

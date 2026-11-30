@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_033",
+  "title": "Quantum Circuit Compilation, Routing & Optimal T-Count / Clifford+T Synthesis Scaling",
+  "statement": "How can automated quantum compilers synthesize arbitrary multi-qubit unitaries and fault-tolerant algorithms into provably near-optimal Clifford+T (or native neutral-atom/qLDPC) schedules at 10^9-gate scale without exponential compilation runtime?",
+  "field": "Quantum Software & Compilers",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Peter Selinger, Vadym Kliuchnikov, Matthew Amy, Alex Kissinger (ZX-Calculus)"
+  ],
+  "prize": {
+    "label": "Quantum Compiler & Resource Estimation Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-004",
+    "QC-013",
+    "QC-005",
+    "HUB:MATRIX_MULT"
+  ],
+  "related": [],
+  "notes": "formal_expression: min_{Circuit C ≈_ε U} ( T-Count(C) × LogicalQubits × RoutingDepth )  for n ≥ 1000 Logical Qubits\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active compiler-optimization frontier; exact minimum T-count synthesis is NP-hard, and multi-qubit synthesis remains vastly suboptimal\nregistry_source: Quantum Circuit Optimization & ZX-Calculus Literature\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Single-qubit exact synthesis is optimal (Ross-Selinger), and ZX-calculus + tensor-decomposition tools cut T-counts 30–70% on medium circuits, yet multi-qubit optimal synthesis and automated million-gate lattice-surgery layout still leave orders-of-magnitude overhead on the table\ncompeting_approaches: ZX-calculus graphical rewriting; algebraic/number-theoretic Ross-Selinger gridsynth extensions to multi-qubit gates; AlphaTensor/RL-guided T-count minimization (3D tensor rank); architecture-aware lattice-surgery space-time routers"
+}

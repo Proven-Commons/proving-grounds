@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_059",
+  "title": "Microbial Dark Matter: Physiology & Ecological Roles of Uncultured Candidate Phyla Radiation (CPR) & DPANN",
+  "statement": "Over a quarter of bacterial diversity (CPR/Patescibacteria) and ultra-small DPANN archaea possess stripped-down genomes lacking basic biosynthesis and remain almost entirely uncultured—what are their episymbiotic lifestyles and biogeochemical functions?",
+  "field": "Environmental Microbiology & Metagenomics",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Jillian Banfield / Tanja Woyke / Norman Pace"
+  ],
+  "prize": {
+    "label": "DOE Joint Genome Institute / Simons Foundation",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-006",
+    "BIO-037",
+    "BIO-055",
+    "BIO-062"
+  ],
+  "related": [],
+  "notes": "formal_expression: >99% Environmental Microbial Taxa Uncultured  |  CPR/DPANN Ultra-Small Cells (~0.009 μm^3) Obligate Syntrophy\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Metagenome-assembled genomes & AI protein annotation expand the tree of life; culturing >99% of microbial phyla remains an experimental bottleneck\nregistry_source: Earth Microbiome Project / JGI Microbial Dark Matter\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Reverse-genomics successfully co-cultured rare oral Saccharibacteria (TM7) and Nanoarchaeota on host bacteria, revealing unexpected immune-modulating roles in humans—yet >95% of CPR/DPANN lineages remain uncultivated dark matter\ncompeting_approaches: Reverse-genomics antibody cell sorting & co-cultivation; single-cell Raman-activated sorting & Boncat metabolic labeling; cryo-ET imaging of episymbiont attachment pili; AI functional mining of novel CRISPR/antibiotic enzymes"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_024",
+  "title": "Lightning Initiation Paradox, Runaway Relativistic Electron Avalanches & Terrestrial Gamma-Ray Flashes",
+  "statement": "Measured thundercloud electric fields sit 10x below the conventional dielectric breakdown voltage of air—how does a lightning bolt actually spark into existence, and how do ordinary storms act as natural relativistic particle accelerators producing antimatter positrons and Terrestrial Gamma-Ray Flashes (TGFs)?",
+  "field": "Atmospheric Electricity & Plasma Geophysics",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1752,
+  "originators": [
+    "Benjamin Franklin / C. T. R. Wilson / Joseph Dwyer / Martin Uman"
+  ],
+  "prize": {
+    "label": "ESA ASIM / NASA ALOFT Atmospheric Electricity",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-035",
+    "GEO-050",
+    "HUB:TURBULENCE",
+    "GEO-023"
+  ],
+  "related": [],
+  "notes": "formal_expression: E_measured ~ 0.2-0.4 MV/m << E_breakdown ~ 3.0 MV/m  ==>  Hydrometeor Streamers + RREA Cosmic-Ray Avalanche?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Atmospheric Plasma & High-Energy Physics Frontier\nregistry_source: NSF Atmospheric Electricity / ESA ASIM / NASA ALOFT\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: NASA's ALOFT flights revealed tropical thunderclouds simmer continuously with 'flickering' gamma-ray glows far more frequently than thought, yet the exact microsecond spark bridging hydrometeor corona to hot lightning leader remains unproven\ncompeting_approaches: LOFAR VHF 3D interferometric nanosecond lightning imaging; airborne gamma-ray storm overflights (NASA ALOFT 2023-2025); ice-crystal corona streamer + Relativistic Runaway Electron Avalanche (RREA) feedback models"
+}

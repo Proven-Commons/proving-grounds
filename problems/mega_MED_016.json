@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_016",
+  "title": "In Vivo Precise Large-Payload Gene Editing Across All Non-Dividing Human Somatic Tissues",
+  "statement": "Can we safely insert, replace, or rewrite arbitrary multi-kilobase genes (e.g., full dystrophin or CFTR) inside non-dividing human tissues in vivo with zero double-strand-break chromothripsis, off-target oncogenesis, or vector immunogenicity?",
+  "field": "Gene Editing & Genomic Medicine",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "Jennifer Doudna & Emmanuelle Charpentier / David Liu / Feng Zhang / Patrick Hsu"
+  ],
+  "prize": {
+    "label": "NIH Somatic Cell Genome Editing ($190M+) / Innovative Genomics Institute",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-004",
+    "MED-015",
+    "MED-018",
+    "MED-020",
+    "MED-023"
+  ],
+  "related": [],
+  "notes": "formal_expression: Extrahepatic In Vivo Delivery × Multi-kb Programmable Insertion ==> >80% Editing, <10^{-6} Genotoxicity\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Bridge RNA recombinases (Nature 2024) and eePASSIGE advance programmable kilobase insertion; safe >80% efficiency in non-dividing human brain, heart, muscle & lung tissues remains unsolved\nregistry_source: NIH Somatic Cell Genome Editing (SCGE) / Nobel 2020 Follow-on\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: In vivo CRISPR liver editing (PCSK9/TTR/angioedema) succeeded clinically and the 2025 bespoke baby-KJ base-editing cure proved N-of-1 rapid translation, while Bridge RNAs opened single-step programmable DNA rearrangements—yet efficient large-gene insertion in non-liver non-dividing human organs remains unsolved\ncompeting_approaches: Prime editing + evolved site-specific integrases (eePASSIGE, Nature Biomedical Engineering 2024); programmable Bridge RNA IS110 recombinases (Hsu/Arc Institute, Nature June 2024!); RNA-guided transposases (CASTs); engineered virus-like particles (eVLPs)"
+}

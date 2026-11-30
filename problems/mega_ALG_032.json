@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_032",
+  "title": "Farrell-Jones Conjecture in Algebraic K- and L-Theory",
+  "statement": "Are the algebraic K- and L-theoretic assembly maps from the family of virtually cyclic subgroups isomorphisms for every discrete group G and every ring R?",
+  "field": "Geometric Group Theory & Algebraic K-Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1993,
+  "originators": [
+    "F. Thomas Farrell & Lowell E. Jones"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-031",
+    "ALG-035",
+    "ALG-026",
+    "ALG-034"
+  ],
+  "related": [],
+  "notes": "formal_expression: H_n^G(E_{𝒱𝒞yc}(G); 𝕂_R)  --≃-->  K_n(R[G])   and   L-theory analogue\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Farrell-Jones Conjecture (1993); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved by Bartels, Lück, Reich, Wegner, Kammeyer et al. for hyperbolic, CAT(0), solvable, virtually solvable, mapping class, and arithmetic lattice groups (including GL_n(Z)); implies the Borel, Novikov, and Kaplansky idempotent conjectures; general discrete groups (e.g. Out(F_n), Thompson groups, infinite torsion groups) remain open\ncompeting_approaches: Bartels-Lück-Reich controlled topology & flow spaces; CAT(0), hyperbolic, solvable, and GL_n(Z) transfer methods; Borel rigidity conjecture in high-dimensional manifold surgery"
+}

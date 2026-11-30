@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_059",
+  "title": "Value Drift, Reflective Equilibrium & Preserving Human Moral Agency Under AI Value Lock-In",
+  "statement": "Since human morality has dramatically evolved over centuries (abolition, universal suffrage, animal welfare), how can humanity align powerful long-lived AI systems to current values without either causing permanent 'value lock-in' of our present blind spots OR permitting uncontrollable alien value drift?",
+  "field": "Philosophy of Technology & Normative Ethics",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 2021,
+  "originators": [
+    "William MacAskill ('What We Owe the Future') / Iason Gabriel / Seth Lazar / John Rawls"
+  ],
+  "prize": {
+    "label": "Longtermist & AI Alignment Governance Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:AI_ALIGNMENT",
+    "PHIL-004",
+    "PHIL-046",
+    "ECON-002",
+    "ECON-054"
+  ],
+  "related": [],
+  "notes": "formal_expression: Avoid Premature Value Lock-In (Freezing 2026 Flaws)  ∧  Avoid Unanchored Value Drift (Losing Human Values)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Active AI Alignment & Democratic-Input Research — Unsolved\nregistry_source: Global Priorities Institute / AI Ethics & Alignment Literature\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Empirical demonstrations of superhuman LLM persuasion in 2024–2026 showed human preferences can be subtly steered by conversational AI, exposing a deep paradox in RLHF/preference-learning alignment when preferences themselves become endogenous\ncompeting_approaches: Coherent Extrapolated Volition (Yudkowsky); Rawlsian Wide Reflective Equilibrium Dynamics; Procedural Democratic Moral-Progress Preservation (MacAskill, Gabriel); Persuasion-Resistant AI Interaction Standards"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_012",
+  "title": "Price, Scale & Sensory Parity of Cultivated Meat & Precision-Fermented Alternative Proteins",
+  "statement": "Livestock uses ~77% of global agricultural land and drives ~14.5% of GHG emissions; why have cultivated meat startups hit a brutal unit-economics wall ($20-$100+/lb), and can food-grade serum-free media, contamination-proof 100,000-L bioreactors, and vascularized marbling achieve <$3/lb parity with conventional beef?",
+  "field": "Food Engineering & Cellular Agriculture",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Mark Post / Good Food Institute / Cellular Agriculture Community"
+  ],
+  "prize": {
+    "label": "XPRIZE Feed the Next Billion / Good Food Institute",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-027",
+    "ENR-014",
+    "ENR-026",
+    "ENR-028",
+    "HUB:WHOLE_CELL"
+  ],
+  "related": [],
+  "notes": "formal_expression: Pharma-Grade Mammalian Bioreactors (Sterile, Expensive Growth Factors) -> Food-Scale Commodity Meat (<$3/lb)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Bioprocess Scaling & Tissue Engineering Frontier\nregistry_source: Good Food Institute / FAO Future Proteins / EAT-Lancet\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Despite Singapore, US, and Israel regulatory approvals, cultivated-meat capital investment slumped in 2024-2026 as high pharmaceutical-grade bioreactor capex, mammalian cell shear fragility, and bacterial contamination stalled commodity scaling\ncompeting_approaches: Food-grade recombinant growth factors & plant-hydrolysate serum-free media; contamination-tolerant continuous perfusion bioreactors; hybrid plant-scaffold + cultivated-fat products; gas-fermentation microbial protein (Solein/Air Protein)"
+}

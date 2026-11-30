@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_022",
+  "title": "Autonomous Surgical Robotics Mastering Deformable Tissue Mechanics & Sub-Millimeter Closed-Loop Suturing",
+  "statement": "Can autonomous surgical robots perform safe, sub-millimeter soft-tissue resection, vascular clamping, and intestinal suturing inside living breathing, bleeding, unpredictably deforming human anatomy—with zero iatrogenic injury and regulatory approval?",
+  "field": "Medical & Surgical Robotics",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "Russell Taylor / Ken Goldberg / Axel Krieger (STAR) / Surgical Robotics Community"
+  ],
+  "prize": {
+    "label": "NIH / Surgical Autonomy Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-004",
+    "SYS-002",
+    "SYS-010",
+    "SYS-016",
+    "SYS-006"
+  ],
+  "related": [],
+  "notes": "formal_expression: Real-Time Biomechanical Tissue Tracking (< 0.2 mm under Bleeding/Respiration) + Zero-Error Autonomous Force Suturing\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active clinical-robotics frontier; commercial systems (da Vinci) remain purely human-teleoperated, while autonomous soft-tissue suturing works only in controlled animal demos\nregistry_source: Science Robotics / NIH Autonomous Soft-Tissue Surgery Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Autonomous surgical research robots (STAR / SRT-H) performed soft-tissue anastomosis and multi-step porcine gallbladder tasks in 2024-2026, yet real-world bleeding, anatomical anomalies, smoke occlusion, and liability/FDA Class III certification keep commercial surgery 100% teleoperated\ncompeting_approaches: Imitation-learned bimanual surgical policies (SRT-H / Johns Hopkins 2025 autonomous gallbladder clipping demos!); real-time optical coherence tomography & ultrasound tissue deformation tracking; haptic force-sensing wristed micro-instruments"
+}

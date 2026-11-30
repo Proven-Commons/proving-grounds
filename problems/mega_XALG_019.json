@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XALG_019",
+  "title": "Kaplansky's u-Invariant Problem for Quadratic Forms over Fields",
+  "statement": "Which positive integers n can occur as the u-invariant u(F) (the maximum dimension of an anisotropic quadratic form) of a field F of characteristic ≠ 2 — in particular, can u(F) equal 11, 13, 15, or ANY odd integer ≥ 9 beyond 2^r + 1?",
+  "field": "Quadratic Forms & Field Arithmetic",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1953,
+  "originators": [
+    "Irving Kaplansky (post-Merkurjev 1991 & Vishik 2009)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XALG-020",
+    "XALG-021",
+    "HUB:HODGE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Spec(u) = {u(F) : char(F) ≠ 2}  ⊇  {0, 1, 2, 4, 6, 8, ... (all even), 9, 17, 33, ...};  is 11 ∈ Spec(u) ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; Merkurjev realized all even integers and Vishik realized 2^r + 1 (e.g., 9), leaving odd integers ≥ 11 (like 11, 13, 15) completely open\nregistry_source: Kaplansky 1953 / Lam Quadratic Forms / Vishik–Merkurjev Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Kaplansky originally conjectured u(F) must be a power of 2, which Merkurjev shattered (1991) by realizing EVERY even integer 2m; Izhboldin (2001) realized u = 9 and Vishik (2009) realized all 2^r + 1, while u = 3, 5, 7 are impossible; whether u = 11, 13, 15, or any odd integer outside 2^r + 1 can occur remains completely open\ncompeting_approaches: Merkurjev's index-reduction formula for Brauer severi / quadrics (solved all even 2m); Izhboldin (u = 9) & Vishik (u = 2^r + 1) motivic algebraic-cobordism Chow-motive decompositions; Karpenko generic splitting towers"
+}

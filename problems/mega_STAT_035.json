@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_035",
+  "title": "Non-Asymptotic Sample Complexity of Schrödinger Bridges, Entropic OT & Flow Matching",
+  "statement": "How do entropic regularization, Schrödinger bridges, and stochastic interpolants / flow-matching models evade the exponential O(n^{-1/d}) Wasserstein curse of dimensionality—and what are the exact minimax sample and iteration complexities on low-intrinsic-dimension data manifolds?",
+  "field": "Computational Optimal Transport & Generative Modeling",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Marco Cuturi / Gabriel Peyré / Jonathan Niles-Weed / Sinho Chewi"
+  ],
+  "prize": {
+    "label": "Academic / Frontier ML Theory",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-034",
+    "STAT-038",
+    "STAT-044",
+    "HUB:OOD_AGI"
+  ],
+  "related": [],
+  "notes": "formal_expression: 𝔼[W_2(μ̂_n^{EOT/Flow}, μ)]  vs.  Intrinsic Dimension d_0 ≪ d   (Sharp non-asymptotic rates & Sinkhorn scaling?)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active mathematical-statistics & generative-AI theory frontier\nregistry_source: Statistical Optimal Transport Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Entropic OT and score-based diffusion bounds achieved linear-in-dimension discretization bounds (2023–2026), yet tight end-to-end statistical + optimization guarantees for learned Schrödinger bridges and rectified flows on non-smooth real data manifolds remain open\ncompeting_approaches: Mena–Niles-Weed entropic OT sample complexity (1/√n parametric rate for fixed ε > 0!); Chewi–Pooladian–Stromme–Weed–Rigollet map estimation; Benton–De Bortoli–Doucet–Deligiannidis diffusion convergence bounds"
+}

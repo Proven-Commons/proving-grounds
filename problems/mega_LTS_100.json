@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_100",
+  "title": "Erdős Problem #101: Four-Point Lines in Planar Sets With No Five Collinear ($100 Prize)",
+  "statement": "Given n points in the Euclidean plane R^2 with no five points collinear, is the maximum number of lines containing exactly four points strictly o(n^2) (as opposed to Theta(n^2))?",
+  "field": "Discrete & Incidence Geometry",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1962,
+  "originators": [
+    "Paul Erdős ($100 Prize, Erdős #101)"
+  ],
+  "prize": {
+    "label": "Erdős Problems #101 ($100) / Left to Solve (Erdos101.erdos_101)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:KAKEYA",
+    "HUB:RAMSEY",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: max { |L_4(P)| : P subset R^2, |P| = n, no 5 collinear } = o(n^2) ?\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Erdős Problems (Erdos101.erdos_101)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Solymosi and Stojaković constructed no-5-collinear sets with n^{2 - c/sqrt(log n)} four-point lines (tantalizingly close to quadratic), leaving the exact o(n^2) vs. c n^2 dichotomy open for the $100 Erdős prize.\ncompeting_approaches: Szemerédi-Trotter incidence bounds (giving O(n^2) only), Solymosi-Stojaković / Grünbaum constructions yielding n^{2 - O(1/sqrt(log n))} 4-point lines, polynomial partitioning & algebraic curve incidence methods"
+}

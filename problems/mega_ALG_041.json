@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_041",
+  "title": "Gelfand-Kirillov Conjecture for sl_n (n >= 3) & Types C_n, G_2",
+  "statement": "For simple algebraic Lie algebras of type A_n (sl_{n+1}, n >= 2), C_n (sp_{2n}), and G_2, is the skew field of fractions Frac(U(g)) of the universal enveloping algebra isomorphic to a Weyl skew field D_{r,s}?",
+  "field": "Noncommutative Algebra & Lie Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1966,
+  "originators": [
+    "Israel Gelfand & Alexander Kirillov"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-004",
+    "ALG-056",
+    "ALG-057",
+    "ALG-037"
+  ],
+  "related": [],
+  "notes": "formal_expression: Frac(U(𝔰𝔩_n)) ≅ Frac(A_r(ℂ(t_1,...,t_s)))  for n ≥ 3?  (Likewise 𝔰𝔭_{2n}, 𝔤_2)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Gelfand-Kirillov Conjecture (1966); Premet (2010); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for solvable/nilpotent Lie algebras, gl_n, and sl_2; Alexander Premet (2010) famously DISPROVED the conjecture for types B_n (n >= 3), D_n (n >= 4), E_6, E_7, E_8, and F_4 via mod-p Brauer obstructions; types A_n (sl_n, n >= 3), C_n, and G_2 remain completely open\ncompeting_approaches: Reduction modulo p & Frobenius-center Azumaya splitting (Premet 2010); birational geometry of coadjoint orbits & Poisson fields; Calogero-Moser & Gelfand-Tsetlin coordinates"
+}

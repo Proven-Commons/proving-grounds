@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_035",
+  "title": "Multicolor Triangle Ramsey Asymptotics R_k(3) (Erdős–Chung Limit Conjecture)",
+  "statement": "As the number of edge colors k → ∞, is the k-color triangle Ramsey number R_k(3) purely exponential—i.e., is lim_{k→∞} R_k(3)^{1/k} < ∞—or does it grow super-exponentially toward k! (and what is exact R_4(3) ∈ [51, 62])?",
+  "field": "Ramsey Theory & Additive Combinatorics",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "Paul Erdős / Fan Chung / Issai Schur"
+  ],
+  "prize": {
+    "label": "Erdős Prize ($100/$250)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-002",
+    "COMB-036",
+    "COMB-048",
+    "COMB-037"
+  ],
+  "related": [],
+  "notes": "formal_expression: L = lim_{k→∞} R_k(3)^{1/k} < ∞ ?   (currently 3.2806... ≤ L ≤ ∞, R_k(3) ≤ ⌈e·k!⌉)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No proof; Schur sum-free set optimizers (Exoo, Fredricksen-Sweet, Xia-et-al.) improved exponential lower bounds to ~(3.2806)^k while upper bounds remain factorial O(k!).\nregistry_source: Erdős Problems Registry ($100 / $250) / Chung-Graham Erdős on Graphs\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Even R_4(3) lies in [51, 62] (Fettes-Kramer-Radziszowski); asymptotically, the colossal gap between exponential lower bound (3.2806)^k and factorial upper bound ~e·k! (unchanged in essence since Greenwood-Gleason 1955!) remains completely open.\ncompeting_approaches: Schur sum-free partition lower bounds (Abbas-et-al. / Exoo / Fredricksen-Sweet ~3.199^k, non-Schur product lower bound 3.2806^k by Ageron-Casteras-Pellerin-Portella-Rimmel-Tomasik 2021); Shannon capacity of complements; Wigderson/Conlon-Ferber upper-bound barriers"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_020",
+  "title": "Why Complex Numbers in Quantum Mechanics? (Real vs. Quaternionic Hilbert Spaces)",
+  "statement": "Why does fundamental quantum theory require the field of complex numbers C rather than real numbers R (which fail network entanglement swapping tests) or quaternions H (which lack standard tensor products)?",
+  "field": "Quantum Foundations & Mathematical Physics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1936,
+  "originators": [
+    "Garrett Birkhoff & John von Neumann / Ernst Stueckelberg / Renou et al. (2021)"
+  ],
+  "prize": {
+    "label": "Quantum Foundations Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-001",
+    "QM-007",
+    "QM-011",
+    "GR-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: ℋ_AB = ℋ_A ⊗_C ℋ_B:  Bell-network score S_real ≤ 7.66 < S_complex = 8.49\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof; network Bell tests rule out standard real tensor-product QM, yet deeper necessity stays open\nregistry_source: Nature 2021 Complex Quantum Theory / Quantum Foundations Canon\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Superconducting-qubit and photonic entanglement-swapping experiments decisively falsified standard tensor-product real quantum mechanics; why C specifically emerges from spacetime/information axioms remains open\ncompeting_approaches: Entanglement-swapping quantum network Bell tests (Renou–Trillo–Weilenmann–Acín); algebraic reconstruction axioms (local tomography); octonionic/Jordan algebraic extensions for particle symmetries"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_048",
+  "title": "Global Fertility Collapse & Demographic Transition: Causal Drivers Beyond Income and Urbanization",
+  "statement": "Why has total fertility plunged far below replacement (2.1) almost simultaneously across radically different cultures, religions, and welfare states (South Korea ~0.72, China ~1.0, Europe ~1.4, Latin America ~1.6)—and why have even generous Nordic-style cash/childcare subsidies failed to sustainably restore replacement?",
+  "field": "Demographic Economics & Sociology",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1960,
+  "originators": [
+    "Gary Becker / Warren Notestein / Matthias Doepke & Fabian Kindermann / Melissa Kearney"
+  ],
+  "prize": {
+    "label": "Global Demographic Economics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-009",
+    "ECON-006",
+    "ECON-017",
+    "PHIL-058",
+    "PHIL-041"
+  ],
+  "related": [],
+  "notes": "formal_expression: TFR_t → 0.7–1.5 Across Divergent Welfare, Housing & Cultural Regimes  ==>  Unexplained Synchronized Fertility Decline\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Not Applicable (Global Demographic Causal Mystery)\nregistry_source: Journal of Economic Perspectives / UN Population Division / Lancet Demography\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Unexpectedly rapid sub-replacement drops across Latin America, Southeast Asia, and the Middle East—plus Nordic declines despite strong childcare—falsified simple economic-only or culture-only stories, making below-replacement aging the defining macro-demographic puzzle of the century\ncompeting_approaches: Becker Quantity-Quality Tradeoff & Opportunity Cost of Time; Doepke-Kindermann Intra-Household Bargaining & Gender-Norm Mismatch; Housing Cost & Status-Competition Arms Races; Digital/Smartphone Social-Substitution & Shifting Parenting Norms"
+}

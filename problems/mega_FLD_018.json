@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_018",
+  "title": "Bubble Coalescence, Foam Drainage & Coarsening Dynamics in Surfactant-Laden Liquids",
+  "statement": "What exact microscopic interfacial rheology, Marangoni-immobilization, and disjoining-pressure laws govern thin-film rupture, bubble coalescence cascades, and wet 3D foam coarsening/yielding?",
+  "field": "Foams, Emulsions & Interfacial Rheology",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1952,
+  "originators": [
+    "John von Neumann (2D Coarsening), Robert MacPherson, David Srolovitz & Denis Weaire"
+  ],
+  "prize": {
+    "label": "ESA/NASA Microgravity Soft Matter Program",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-015",
+    "FLD-021",
+    "FLD-030",
+    "CHEM-012",
+    "CHEM-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: dV/dt = -2π M (L(D) - (1/6) ∑ e_i)  (3D MacPherson–Srolovitz dry foam)  vs.  Wet Surfactant-Immobilized Drainage\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; X-ray micro-tomography & microgravity ISS foam experiments track 3D Plateau borders\nregistry_source: Reviews of Modern Physics / ESA-NASA International Space Station Foam Coarsening Program\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: ISS microgravity experiments validated dry-limit coarsening scaling while revealing dramatic deviations in wet foams and surfactant-laden films where trace trace-electrolyte or Marangoni effects alter bubble coalescence lifetimes by orders of magnitude\ncompeting_approaches: ISS microgravity zero-drainage 3D foam coarsening experiments; ultrafast X-ray tomography of avalanche rearrangements (T1 events); surface-rheology coupling of molecular surfactants & Pickering nanoparticles"
+}

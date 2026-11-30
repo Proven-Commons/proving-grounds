@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_017",
+  "title": "Cavitation Erosion Prediction & Suppression in Ultra-High-Speed Marine Propulsors and Turbopumps",
+  "statement": "Microsecond vapor-bubble collapses generate >1 GPa shockwaves and micro-jets that pit titanium ship propellers and rocket turbopumps; can we predict cavitation cloud shedding and erosion rates from first principles without empirical scaling errors?",
+  "field": "Naval, Hydrodynamic & Turbomachinery Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1917,
+  "originators": [
+    "Lord Rayleigh / Milton Plesset / Naval Hydrodynamics Community"
+  ],
+  "prize": {
+    "label": "ONR / ASME Multiphase Hydrodynamics Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:NAVIER_STOKES",
+    "HUB:TURBULENCE",
+    "ENG-001",
+    "ENG-006",
+    "ENG-031"
+  ],
+  "related": [],
+  "notes": "formal_expression: Rayleigh-Plesset Single Bubble -> Collective Cloud Shock Collapse + Surface Pitting Rate (Erosion Incubation)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — Multiphase Shock-Physics Frontier\nregistry_source: ONR Naval Hydrodynamics / ASME Fluids Engineering\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Model-scale cavitation tunnels still fail to predict full-scale ship erosion incubation times accurately due to water-nuclei quality and Reynolds/Weber scaling mismatches\ncompeting_approaches: Compressible two-phase LES with bubble-population models; laser-textured hydrophobic/elastic damping coatings; supercavitating foil geometries; acoustic-emission erosion monitoring"
+}

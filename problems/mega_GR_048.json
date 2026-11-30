@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_048",
+  "title": "Type II_1 & III_1 von Neumann Algebras for Gravitational Subregions & Observer Entropy",
+  "statement": "How does coupling a gravitational observer/clock via the crossed-product algebra reduce UV-divergent Type III_1 QFT subregion algebras to renormalized Type II algebras—and how do finite-G_N non-perturbative effects finally produce discrete Type I microstates?",
+  "field": "Operator Algebras & Quantum Gravity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2021,
+  "originators": [
+    "Edward Witten, Samuel Leutheusser, Hong Liu, Ven Chandrasekaran, Geoff Penington & Roberto Longo"
+  ],
+  "prize": {
+    "label": "Operator Algebras & Quantum Gravity Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-002",
+    "GR-003",
+    "GR-042",
+    "QM-032"
+  ],
+  "related": [],
+  "notes": "formal_expression: 𝒜_{QFT} (Type III_1, S = ∞)  ⋊_α R_{obs}  →  𝒜_{grav} (Type II_∞ / II_1, S_{gen} finite)  →  Type I ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI completion; extending perturbative G_N→0 crossed-product Type II algebras to finite G_N non-perturbative Type I remains open\nregistry_source: Algebraic QFT & Gravitational Entropy Program (Witten 2022–2026)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Witten and collaborators proved gravitational dressing turns Type III_1 horizon algebras into Type II algebras with well-defined generalized entropy up to a constant in AdS, dS, and general subregions; achieving finite-G_N Type I discrete microstates remains open\ncompeting_approaches: Tomita–Takesaki modular theory & Takesaki crossed products; de Sitter static-patch Type II_1 maximal-entropy state (CLPW); general subregion graviton-dressed algebras (Jensen–Sorce–Speranza); non-perturbative finite-N transitions"
+}

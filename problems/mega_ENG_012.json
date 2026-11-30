@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_012",
+  "title": "Active Orbital Debris Remediation & Kessler Syndrome Cascading Collision Prevention",
+  "statement": "With >100,000 active megaconstellation satellites and >1 million untrackable 1-10 cm hypervelocity fragments in LEO, how can we track millimeter debris, automate autonomous collision avoidance, and economically deorbit large derelict rocket stages before runaway collisional cascades?",
+  "field": "Astrodynamics & Space Sustainability",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1978,
+  "originators": [
+    "Donald J. Kessler / Burton G. Cour-Palais / ESA Space Debris Office"
+  ],
+  "prize": {
+    "label": "ESA ClearSpace / Zero Debris Charter",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-045",
+    "ENG-018",
+    "HUB:CASCADING_NETS",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: dN/dt = S - D(h)N + k N^2 (Kessler Quadratic Collision Cascade Threshold in LEO Shells)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Space Operations & Astrodynamics Frontier\nregistry_source: ESA Zero Debris Charter / IADC / NASA Orbital Debris Program\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Proximity inspection of defunct upper stages succeeded (Astroscale ADRAS-J 2024), yet capturing rapidly tumbling multi-ton uncooperative debris at low cost and resolving dual-use anti-satellite treaty objections remain unsolved\ncompeting_approaches: Autonomous robotic tumbling-target capture (ClearSpace/Astroscale); ground-based pulsed laser momentum nudging; electrodynamic drag tethers; international space-traffic management & mandatory 5-year deorbit laws"
+}

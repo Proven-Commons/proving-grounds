@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_015",
+  "title": "Tunneling Time Problem (Larmor, Büttiker–Landauer & Attosecond Clock Controversy)",
+  "statement": "How much physical time—if any—does a quantum particle spend inside a classically forbidden potential barrier, and why do attoclock ionization and Larmor-spin experiments yield seemingly contradictory durations?",
+  "field": "Quantum Dynamics & Ultrafast Physics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1932,
+  "originators": [
+    "L. A. MacColl, Eugene Wigner, Markus Büttiker & Rolf Landauer"
+  ],
+  "prize": {
+    "label": "Ultrafast & Atomic Physics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-001",
+    "QM-014",
+    "GR-032",
+    "GR-043"
+  ],
+  "related": [],
+  "notes": "formal_expression: τ_Wigner = ℏ ∂φ/∂E  vs.  τ_Larmor = ⟨δθ⟩/ω_L  vs.  τ_BL = ∫ m dx / (ℏ κ(x))\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; competing operational time definitions still disputed in attosecond/cold-atom experiments\nregistry_source: Attosecond Science & Ultracold Atom Tunneling Literature\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Steinberg's Rb BEC Larmor-clock measurements recorded finite ~0.6 ms barrier traversal times, whereas hydrogen attoclock studies reported near-zero delay, highlighting operational distinction between arrival vs. interaction time\ncompeting_approaches: Attoclock strong-field ionization (Keller/Sainadh); Rb Bose–Einstein condensate Larmor-clock optical barriers (Steinberg group); weak-value complex traversal times; Bohmian dwell-time trajectories"
+}

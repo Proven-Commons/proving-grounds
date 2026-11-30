@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_006",
+  "title": "Origin of Eukaryogenesis (Asgard Archaea to Complex Nucleated Cells)",
+  "statement": "Why did complex nucleated eukaryotic life emerge apparently only once in 4 billion years—and did mitochondrial endosymbiosis precede or follow phagocytosis, cytoskeleton expansion, and the nucleus?",
+  "field": "Evolutionary Cell Biology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "Lynn Margulis / William Martin / Nick Lane"
+  ],
+  "prize": {
+    "label": "Gordon & Betty Moore Symbiosis in Aquatic Systems",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-001",
+    "BIO-008",
+    "BIO-009",
+    "BIO-012",
+    "BIO-052"
+  ],
+  "related": [],
+  "notes": "formal_expression: Asgard Archaeon + Alphaproteobacterium ==> Mitochondria + Nucleus + Endomembrane System\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Structural phylogenomics with AI fold-matching deepens Asgard homology; fossil/timeline ordering remains empirical\nregistry_source: Wikipedia List of Unsolved Problems in Biology / Moore Symbiosis Initiative\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Cultured Asgard archaea (Prometheoarchaeum, Lokiarchaeum ossiferum) revealed actin-rich tentacle protrusions supporting syntrophic interaction, yet the exact sequence of nucleus vs. mitochondrion acquisition remains unresolved\ncompeting_approaches: Mito-early bioenergetic leap (Lane/Martin); mito-late phagotrophic Asgard host; Entangle-Engulf-Endogenize (E3) syntrophy model; viral eukaryogenesis (nucleus from giant DNA virus)"
+}

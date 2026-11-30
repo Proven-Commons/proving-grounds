@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_051",
+  "title": "Prebiotic Phosphorylation Problem: Concentrated Activated Phosphate Chemistry on Early Earth",
+  "statement": "Because calcium precipitates phosphate into insoluble apatite and water thermodynamically opposes phosphorylation, how did early Earth concentrate and chemically activate phosphorus (as polyphosphates, diamidophosphate, or meteoritic phosphite) to continuously phosphorylate nucleotides, lipids, and ATP-like energy carriers?",
+  "field": "Prebiotic & Geochemical Chemistry",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1974,
+  "originators": [
+    "Leslie Orgel, Alan Schwartz, Matthew Pasek, David Catling & Jack Szostak"
+  ],
+  "prize": {
+    "label": "Simons Origins of Life Geochemistry Problem",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-050",
+    "CHEM-052",
+    "CHEM-016",
+    "HUB:ABIOGENESIS"
+  ],
+  "related": [],
+  "notes": "formal_expression: ROH + HPO_4^{2-}  ⇄  RO—PO_3^{2-} + H_2O   (ΔG°' > +14 kJ/mol in water; [PO_4^{3-}]_{ocean} < 10^{-6} M)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; carbonate-lake geochemical field surveys & prebiotic phosphorylation assays test routes\nregistry_source: PNAS / Nature (Carbonate Lake Phosphorus Solution, Toner–Catling 2020) / Origins of Life\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Field measurements in British Columbia soda lakes (Haas–Catling 2024) confirmed naturally high >30 mM dissolved phosphate, and diamidophosphate phosphorylates all three biopolymer classes in water; yet demonstrating continuous plausible prebiotic regeneration of activated high-energy phosphate bonds without human intervention remains open\ncompeting_approaches: Evaporative soda/carbonate lakes sequestering Ca2+ as CaCO3 to yield >50 mM phosphate (Toner–Catling, Haas 2024); meteoritic schreibersite (Fe,Ni)3P reduced phosphite chemistry (Pasek); diamidophosphate (DAP) universal aqueous phosphorylating agent (Krishnamurthy); eutectic urea-water microdroplets"
+}

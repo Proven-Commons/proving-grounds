@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_024",
+  "title": "Geographic Range, Culture & Interbreeding Legacy of Denisovans & 'Ghost' Hominins",
+  "statement": "What did Denisovans look like across Asia (from Siberia and Tibet to Laos, Taiwan, and Harbin 'Dragon Man'), what stone/symbolic cultures did they create, and who were the deep African and Eurasian 'ghost' hominin lineages detected solely via introgressed statistical signatures in modern genomes?",
+  "field": "Paleoanthropology & Paleoproteomics",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2010,
+  "originators": [
+    "Svante Pääbo & Johannes Krause / Qiaomei Fu / Frido Welker / Chris Stringer"
+  ],
+  "prize": {
+    "label": "Nobel Lineage (Svante Pääbo 2022) & ERC Paleoanthropology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-001",
+    "HUM-023",
+    "HUM-025",
+    "HUB:GENOTYPE_PHENO"
+  ],
+  "related": [],
+  "notes": "formal_expression: Introgressed Archaic DNA Fragments (Melanesians ~5% Denisovan; West Africans ~2–19% Deep Ghost)  ==>  Missing Fossil Counterparts\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: AI Fossil Morphometrics & Proteomics Active — Full Denisovan Taxonomy Unresolved\nregistry_source: Nobel Medicine Lineage (Pääbo 2022) / Nature / Science\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: 2024–2025 proteomic breakthroughs linked the Taiwanese Penghu jawbone and Harbin/Tibetan remains directly to Denisovans, revealing huge ecological range from icy highlands to subtropical coasts—yet full Denisovan cultural behavior and Africa's deep ghost hominins remain shadowy\ncompeting_approaches: Ancient Paleoproteomics (ZooMS & enamel peptides surviving >1 Myr in warm tropics!); Sedimentary Cave DNA (sedaDNA); Reassessment of Middle Pleistocene Chinese Crania (Harbin/Homo longi, Dali, Penghu); Deep-Divergence Demographic Modeling"
+}

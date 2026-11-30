@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_007",
+  "title": "Neurobiology of Volition, Conscious Agency & Libet Readiness Potential",
+  "statement": "How do conscious deliberation, stochastic baseline neural noise, and top-down prefrontal executive control interact during meaningful value-laden decisions—and is conscious intention causally efficacious or an epiphenomenal post-hoc readout?",
+  "field": "Cognitive Neuroscience & Neurophilosophy",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1983,
+  "originators": [
+    "Benjamin Libet / Aaron Schurger / Uri Maoz / Patrick Haggard"
+  ],
+  "prize": {
+    "label": "Neurophilosophy of Free Will Consortium",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-004",
+    "NEURO-001",
+    "NEURO-037",
+    "HUB:FREE_WILL"
+  ],
+  "related": [],
+  "notes": "formal_expression: Readiness Potential (-550 ms) vs. Conscious Urge W (-200 ms) vs. Stochastic Drift-Diffusion Threshold Crossing\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Intracranial human recordings and drift-diffusion models reinterpret readiness potentials; neural architecture of conscious causal deliberation remains open\nregistry_source: Neurophilosophy of Free Will Consortium (Templeton)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Maoz et al. dismantled naive Libet-style determinism by showing deliberate non-arbitrary choices lack classical readiness potentials, yet full single-neuron circuit tracking of real-time human volitional veto and deliberative commitment remains active\ncompeting_approaches: Schurger stochastic accumulator model (RP is ongoing noise crossing threshold, not unconscious motor fiat); Maoz deliberate-vs-arbitrary choice paradigm (no classical RP in meaningful moral choices); compatibilist hierarchical control vs. hard determinism"
+}

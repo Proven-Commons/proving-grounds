@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_033",
+  "title": "Lean Kernel Compilation vs. Human Statement Fidelity Verification Problem",
+  "statement": "Even when an AI prover outputs a Lean 4 / Rocq proof compiling with zero sorry and strictly standard axioms, how can we reliably and scalably verify that the formalized definitions and theorem statement faithfully capture the intended human mathematical problem without vacuous hypotheses, silent type coercions, or specification gaming?",
+  "field": "Formal Verification & Proof Assistants",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2024,
+  "originators": [
+    "Formalized Mathematics & AI Proof Auditing Community (Lean/Mathlib/ProofAtlas)"
+  ],
+  "prize": {
+    "label": "DARPA / Formal Conjectures / Frontier Math Verification Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-034",
+    "CS-017",
+    "CS-018",
+    "CS-058",
+    "HUB:AI_ALIGNMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: KernelCheck(π : Φ_formal) = OK  ⇏  SemanticallyEquivalent(Φ_formal, Φ_human_intent)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Core meta-problem of Nov 2026 — directly exposed by Fall 2026 AI-generated Lean proof claims passing kernel checks via subtle specification drift or degenerate hypotheses\nregistry_source: Lean 4 / Mathlib / ProofAtlas Verification Audit Standards (2025–2026)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: By November 2026, multiple high-profile AI proof claims compiled cleanly in Lean 4 yet failed human semantic fidelity audits due to subtle definition mismatches (e.g., unintended division-by-zero semantics in ℕ/ℝ, empty-set quantification, or weakened complexity definitions), establishing statement fidelity as a central scientific bottleneck\ncompeting_approaches: Canonical community-frozen benchmark statements (Formal Conjectures / ProofAtlas); independent bi-directional back-translation & adversarial counter-model mutation testing; Lean axiom/definition linters; certified de Bruijn kernel + human semantic audit protocols"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_070",
+  "title": "Fundamental Physical & Chemical Bounds of Alternative Biochemistries (XNA, Mirror Life & Shadow Biosphere)",
+  "statement": "Is Earth's DNA/RNA/L-protein/water biochemistry a narrow physical optimum or one island in a vast space of viable alternative biochemistries (XNAs, expanded genetic alphabets, silicon/ammonia solvents, mirror-image cells)—and could a cryptic 'shadow biosphere' exist?",
+  "field": "Synthetic Biology, Xenobiology & Astrobiology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1962,
+  "originators": [
+    "Carl Sagan / Steven Benner / Carol Cleland / Philipp Holliger / George Church"
+  ],
+  "prize": {
+    "label": "NASA Life Detection / Global Biosecurity Mirror-Life Moratorium",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-001",
+    "BIO-005",
+    "BIO-012",
+    "HUB:HOMOCHIRALITY",
+    "HUB:FERMI_PARADOX"
+  ],
+  "related": [],
+  "notes": "formal_expression: Viable Evolvable Genetic Polymer Space: {DNA, RNA, XNA (HNA/TNA/PNA), Hachimoji 8-Letter, Mirror D-Peptide}\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Synthetic polymerases replicate XNAs in vitro; whether non-carbon/non-water or mirror life is physically viable—and safe—remains an empirical and biosecurity frontier\nregistry_source: Science Dec 2024 Mirror-Life Risk Report / NASA Astrobiology\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: XNA enzymes and 8-letter genetic systems work in vitro, while a landmark Dec 2024 Science consortium warned that creating autonomous mirror-image bacteria poses unprecedented biosphere/immune risks—halting mirror-cell construction while reframing astrobiology search bounds\ncompeting_approaches: Hachimoji 8-base DNA & engineered XNA polymerases (Benner/Holliger); mirror-image D-amino-acid ribosome synthesis (halted/regulated after Science Dec 2024 biosecurity warning of immune-evading mirror bacteria!); agnostic biosignature mass-spec for Titan/Enceladus"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_011",
+  "title": "Split-Brain Phenomenology & Unity vs. Bifurcation of Conscious Agency After Callosotomy",
+  "statement": "When the corpus callosum is severed, does a single conscious subject truly split into two independent streams of consciousness—or do subcortical bridges preserve one unified agent with divided perceptual access?",
+  "field": "Cognitive Neuropsychology & Consciousness",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1962,
+  "originators": [
+    "Roger Sperry / Michael Gazzaniga / Yair Pinto / Elizabeth Schechter"
+  ],
+  "prize": {
+    "label": "ERC Split-Brain & Conscious Unity Research",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-001",
+    "NEURO-004",
+    "NEURO-005",
+    "NEURO-051",
+    "HUB:MIND_BODY"
+  ],
+  "related": [],
+  "notes": "formal_expression: Severed Corpus Callosum (~200M Axons) ==> Two Conscious Subjects (2 Minds) vs. One Unified Agent With Split Perception?\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Empirical / Non-Formalizable — New rigorous behavioral psychophysics (Pinto 2017–2025) challenges classic 'two minds' dogma; subjective experience of split hemispheres remains paradoxical\nregistry_source: Nobel 1981 Split-Brain Reassessment / Philosophy of Mind\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Careful re-testing of callosotomy patients by Pinto et al. revealed accurate cross-hemifield reporting regardless of response effector, reigniting sharp debate over whether consciousness actually splits cleanly along cortical anatomical lines\ncompeting_approaches: Classic two-streams model (Sperry/Gazzaniga left-hemisphere interpreter); Pinto unified-agent / split-perception model (showing cross-field response integration across hands/speech); subcortical superior-colliculus / thalamic bridge neuroimaging"
+}

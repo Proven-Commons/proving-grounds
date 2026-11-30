@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_037",
+  "title": "Grand Unification (GUT) & Proton Decay Lifetime",
+  "statement": "Do the strong, weak, and electromagnetic gauge forces unify into a single simple gauge group (SU(5), SO(10), E_6) near 10^16 GeV, and does the proton ultimately decay with a finite lifetime?",
+  "field": "Particle Physics & Gauge Unification",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1974,
+  "originators": [
+    "Howard Georgi, Sheldon Glashow, Jogesh Pati & Abdus Salam"
+  ],
+  "prize": {
+    "label": "Hyper-Kamiokande / DUNE / JUNO Collaborations",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-004",
+    "QM-038",
+    "QM-051",
+    "GR-001",
+    "ASTRO-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: SU(3)_C × SU(2)_L × U(1)_Y ⊂ G_{GUT};   τ(p → e^+ π^0) > 2.4 × 10^{34} yr\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI solution; experimental proton-decay detection at Hyper-K/DUNE is required\nregistry_source: PDG Grand Unified Theories Review / Hyper-Kamiokande Science Case\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: Minimal non-SUSY SU(5) and minimal SUSY SU(5) are strongly disfavored by Super-Kamiokande bounds (>2.4×10^34 yr); Hyper-Kamiokande and DUNE will extend sensitivity past 10^35 years across e+π0 and K+ν̄ channels\ncompeting_approaches: SO(10) and flipped SU(5) GUTs; split/high-scale SUSY-GUTs; string-scale gauge unification without 4D GUT; Pati–Salam partial unification; megaton water-Cherenkov & liquid-argon detectors"
+}

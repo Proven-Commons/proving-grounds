@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_015",
+  "title": "Indoor Air Quality, Airborne Pathogen Suppression & Low-Energy Displacement Ventilation Physics",
+  "statement": "Tightly sealed energy-efficient buildings trap CO2, wildfire PM2.5, VOCs, and respiratory aerosols, costing hundreds of billions in sick leave and cognitive loss; how can architectural airflow and Far-UVC deliver hospital-grade clean air (>12 eACH) at near-zero HVAC energy penalty?",
+  "field": "Architectural Building Physics & Healthy Buildings",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1955,
+  "originators": [
+    "William Wells / Richard Riley / Lidia Morawska / Healthy Buildings Community"
+  ],
+  "prize": {
+    "label": "ASHRAE 241 / Healthy Buildings Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-003",
+    "ARC-039",
+    "ARC-006",
+    "HUB:TURBULENCE",
+    "ENR-037"
+  ],
+  "related": [],
+  "notes": "formal_expression: Wells-Riley Airborne Infection Risk P = 1 - exp(-I q p t / Q)  vs.  HVAC Fan & Thermal Conditioning Energy\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Indoor Aerosol Fluid-Physics Frontier\nregistry_source: ASHRAE Standard 241 / WHO Indoor Air Quality / Lancet COVID Commission\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: ASHRAE Standard 241 codified infection-resilient airflow targets, yet retrofitting millions of schools and offices without huge HVAC energy spikes or 222-nm UV-generated secondary indoor ozone/VOC oxidation byproducts remains unsolved\ncompeting_approaches: Personalized displacement ventilation & laminar breathing-zone curtains; 222-nm Far-UVC upper-room germicidal irradiation (assessing indoor ozone chemistry); low-pressure-drop electrostatic nanofiber filtration; real-time CO2/PM/bioaerosol sensors"
+}

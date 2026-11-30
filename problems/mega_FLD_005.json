@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_005",
+  "title": "Ultimate Asymptotic Scaling Regime of High-Rayleigh-Number Rayleigh–Bénard Thermal Convection",
+  "statement": "Does turbulent Rayleigh–Bénard heat transport transition at Ra ~ 10^14–10^15 from classical Nu ~ Ra^{1/3} scaling to Kraichnan's shear-dominated 'ultimate regime' Nu ~ Ra^{1/2} (with logarithmic corrections), as required for stellar and planetary interiors?",
+  "field": "Thermal Convection & Geophysical Fluid Dynamics",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1962,
+  "originators": [
+    "Robert H. Kraichnan, Willem Malkus, Siegfried Grossmann & Detlef Lohse"
+  ],
+  "prize": {
+    "label": "Classical Thermal Turbulence Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-001",
+    "FLD-006",
+    "FLD-008",
+    "HUB:CLIMATE_ECS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Nu = f(Ra, Pr):   Classical Nu ~ Ra^{1/3}  vs.  Kraichnan Ultimate Nu ~ Ra^{1/2} / (ln Ra)^{3/2}  at Ra > 10^{14}\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI proof claim; cryogenic helium/SF6 mega-cells and exascale DNS test Ra > 10^15\nregistry_source: Reviews of Modern Physics (Ahlers–Grossmann–Lohse) / Nature Physics Convection Debate\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: Göttingen SF6 experiments report a transition near Ra ~ 10^14 to Nu ~ Ra^{0.38} while cryogenic helium and recent 3D DNS up to Ra = 10^15 still show classical ~0.33 scaling, leaving the onset and existence of the ultimate regime fiercely contested\ncompeting_approaches: Göttingen U-Boot pressurized SF6 experiments (Bodenschatz); cryogenic helium cells (Niemela–Sreenivasan); Grossmann–Lohse boundary-layer shear theory; exascale 2D/3D DNS with rough/smooth walls"
+}

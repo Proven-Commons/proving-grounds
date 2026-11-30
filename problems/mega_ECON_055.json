@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_055",
+  "title": "Replication Crisis, p-Hacking & Structural Credibility of Empirical Social Science",
+  "statement": "When large-scale replication projects find that 35–60% of high-profile psychology, management, and observational economics findings shrink dramatically or fail to replicate due to publication bias, researcher degrees of freedom, and non-stationary context drift, how do we redesign scientific incentives for durable truth?",
+  "field": "Metascience, Econometrics & Epistemology of Social Science",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2011,
+  "originators": [
+    "John Ioannidis / Brian Nosek (Open Science Collaboration) / Colin Camerer / Andrew Gelman"
+  ],
+  "prize": {
+    "label": "Center for Open Science / Institute for Replication",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-044",
+    "ECON-046",
+    "ECON-039",
+    "PHIL-035",
+    "HUB:CAUSAL_INFERENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: P(True | Published p < 0.05) ≪ 0.95  Under Low Base-Rate Priors, File-Drawer Bias & Specification Searching\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: AI Automated Statistical Audits & Replication Markets Active — Structural Fix Open\nregistry_source: Science / Nature Human Behaviour / Center for Open Science / I4R\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Many-Analysts studies showed independent expert econometricians given the *exact same dataset* reach wildly different effect sizes depending on modeling choices; pre-registration and data/code verification grew sharply yet publication-prestige incentives still favor flashy fragile results\ncompeting_approaches: Registered Reports (peer review before results); Pre-Analysis Plans & Computational Reproducibility Audits (Institute for Replication); Many-Analysts Crowdsourced Multiverse Estimation; Prediction Markets for Replication Forecasting"
+}

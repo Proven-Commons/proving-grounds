@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_002",
+  "title": "Black Hole Information Paradox, Firewalls & Interior Reconstruction",
+  "statement": "How exactly is quantum information encoded in outgoing Hawking radiation so evaporation remains unitary without destroying the smooth equivalence-principle horizon (AMPS firewall) for an infalling observer?",
+  "field": "Quantum Black Holes & Information",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "Stephen Hawking / Don Page / Almheiri–Marolf–Polchinski–Sully (AMPS)"
+  ],
+  "prize": {
+    "label": "Breakthrough Prize Lineage / It from Qubit Collaboration",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-001",
+    "GR-003",
+    "GR-045",
+    "GR-046",
+    "HUB:FAULT_TOL_QC"
+  ],
+  "related": [],
+  "notes": "formal_expression: S_{vN}(ρ_{rad}) = min_I ext [Area(∂I)/(4G_N) + S_{bulk}(I ∪ R)]  (Island Formula vs. Microstate Unitarity)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof; semiclassical Page curve reproduced via islands, yet Lorentzian micro-mechanism and firewall resolution remain open\nregistry_source: It from Qubit / Simons Quantum Gravity / Hawking Paradox Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Replica wormholes derived the unitary Page curve from semiclassical Euclidean gravity, yet the exact Lorentzian microscopic mechanism reconstructing interior operators and ruling out firewalls in 4D flat/dS space remains open\ncompeting_approaches: Quantum Extremal Surfaces & Replica Wormhole Islands (Penington, AEMM); ER=EPR; String Fuzzballs (Mathur); Non-isometric holographic codes (Akers–Engelhardt–Harlow–Penington–Vardhan); Soft Hair"
+}

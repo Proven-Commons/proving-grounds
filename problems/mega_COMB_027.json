@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_027",
+  "title": "Tuza's Conjecture on Triangle Packing and Covering",
+  "statement": "In EVERY finite graph G, is the minimum number τ(G) of edges whose deletion destroys all triangles at most twice the maximum number ν(G) of edge-disjoint triangles in G?",
+  "field": "Extremal Graph Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Zsolt Tuza"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-028",
+    "COMB-017",
+    "COMB-023",
+    "COMB-018"
+  ],
+  "related": [],
+  "notes": "formal_expression: τ_3(G) ≤ 2 ν_3(G)   for every finite graph G ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; Haxell's 66/23 = 2.8695... bound (1999) remains unbroken for general graphs after 27 years.\nregistry_source: Tuza (1981) / Kahn-Park & Haxell Packing-Covering Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for planar, chordal, tripartite, K_5-free-sparse, fractional relaxations, and random graphs G(n, p) (Kahn-Park 2022); remarkably, Haxell's 1999 bound 66/23 ≈ 2.8695 has not been improved for general graphs in nearly three decades!\ncompeting_approaches: Haxell (1999) upper bound τ ≤ (66/23)ν ≈ 2.8695 ν; Krivelevich fractional relaxation τ* ≤ 2 ν* (proved!); Baron-Kahn / Kahn-Park (2022) proof for almost all dense random graphs G(n, p); planar, chordal, tripartite, and treewidth-bounded proofs"
+}

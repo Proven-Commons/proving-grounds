@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_063",
+  "title": "Complete Complexity Dichotomy for Probabilistic Database Query Evaluation & Incremental Joins",
+  "statement": "Does EVERY first-order query on tuple-independent probabilistic databases exhibit a sharp dichotomy between polynomial-time evaluation and #P-hardness (extending Dalvi–Suciu's union-of-conjunctive-queries theorem to negation and inequalities), and what are the exact worst-case-optimal dynamic bounds for incremental join view maintenance?",
+  "field": "Database Theory & Finite Model Theory",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2004,
+  "originators": [
+    "Nilesh Dalvi & Dan Suciu / Hung Ngo, Ely Porat, Christopher Ré & Atri Rudra"
+  ],
+  "prize": {
+    "label": "PODS Test-of-Time / Alberto Mendelzon Lineage",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-021",
+    "CS-018",
+    "CS-042",
+    "CS-035"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ FO query Q on Probabilistic DB:  Eval(Q) ∈ P  ∨  Eval(Q) ∈ #P-hard ?   (Open once negation / ≠ is allowed!)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — central open problem of database theory (PODS/ICDT)\nregistry_source: PODS Database Theory Open Problems (Suciu / Amarilli / Ngo)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Dalvi–Suciu completely resolved UCQs and PANDA achieved near-optimal static join evaluation under polymatroid degree constraints (2017–2024), yet the full probabilistic dichotomy for arbitrary first-order queries with negation—and tight dynamic incremental join bounds—remain open\ncompeting_approaches: Dalvi–Suciu (2012) dichotomy for all Unions of Conjunctive Queries (UCQs); Amarilli–Kimelfeld probabilistic query tractability with homomorphisms & disequalities; AGM / PANDA worst-case optimal join algorithms (Abo Khamis–Ngo–Suciu) & dynamic IVM under OMv/3SUM"
+}

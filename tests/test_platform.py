@@ -1,0 +1,314 @@
+"""Offline tests for the platform layer: ingest mapping, registry validation,
+credit chain, PR headers, submission scopes, and bundle export. No network."""
+
+from __future__ import annotations
+
+import hashlib
+import importlib.util
+import json
+import sys
+import tempfile
+import unittest
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def _load(name: str, path: Path):
+    spec = importlib.util.spec_from_file_location(name, path)
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[name] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+va = _load("verify_attribution", ROOT / "scripts" / "verify_attribution.py")
+ing = _load("ingest_problems", ROOT / "tools" / "ingest_problems.py")
+cr = _load("check_registry", ROOT / "tools" / "check_registry.py")
+eb = _load("export_bundle", ROOT / "tools" / "export_bundle.py")
+
+E = va.VerificationError
+KH_A = "a" * 64
+KH_B = "b" * 64
+NONCE = "0123456789abcdef0123456789abcdef"
+
+
+def evidence(holder: str, at: str, kh: str = KH_A) -> va.Evidence:
+    return va.Evidence(
+        problem_id="p1",
+        credit_holder=holder,
+        verified_at=va.parse_ts(at),
+        evidence_type="commit_reveal_comment",
+        evidence_repo="o/r",
+        evidence_url=f"https://example.invalid/{holder}",
+        commit_sha=None,
+        kernel_expr_sha256=kh,
+    )
+
+
+def problem_fixture(pid: str = "p1", **overrides) -> dict:
+    p = {
+        "schema": va.PROBLEM_SCHEMA,
+        "id": pid,
+        "title": "T",
+        "statement": "S",
+        "field": "F",
+        "scores": {"note": "n"},
+        "verification": {"contract": "lean-proof", "mode": "named-theorem",
+                         "statement_decl": None, "type_sha256": None},
+        "status": "open",
+        "source": {"repo": "o/r", "path": "problems/p1.json", "commit": "0" * 40,
+                   "license": "MIT", "url": "https://example.invalid/p1",
+                   "authors": ["a"], "retrieved": "2026-11-30"},
+    }
+    p.update(overrides)
+    return p
+
+
+class IngestMappingTests(unittest.TestCase):
+    def test_slug_to_id(self):
+        self.assertEqual(ing.slug_to_id("uma_", "riemann-hypothesis"), "uma_riemann_hypothesis")
+        self.assertEqual(ing.slug_to_id("lts_", "ComplexityTheory.P_ne_NP"),
+                         "lts_ComplexityTheory_P_ne_NP")
+        # hostile input is sanitized into a valid identifier, never used raw
+        self.assertEqual(ing.slug_to_id("x_", "..bad/../etc"), "x_bad_etc")
+        self.assertIsNone(ing.slug_to_id("x_", "..."))
+
+    def test_norm_title_strips_articles_and_punctuation(self):
+        self.assertEqual(ing.norm_title("The Riemann Hypothesis!"),
+                         ing.norm_title("riemann  hypothesis"))
+        self.assertEqual(ing.norm_title("abc conjecture"), ing.norm_title("ABC Conjecture?"))
+
+    def test_uma_mapping_validates(self):
+        rec = {"slug": "riemann-hypothesis", "title": "The Riemann Hypothesis",
+               "statement_plain": "All nontrivial zeros have Re = 1/2.",
+               "field": "Analytic Number Theory", "year_posed": 1859,
+               "originators": ["Bernhard Riemann"], "millennium_prize": True,
+               "status": "open", "difficulty": 99, "centrality": 100,
+               "tractability": 8, "css": 89.9, "rank": 1, "tags": ["zeta"],
+               "subfields": ["L-functions"]}
+        p = ing.uma_to_problem(rec, "c" * 40, "2026-11-30")
+        va.validate_problem(p)
+        self.assertEqual(p["id"], "uma_riemann_hypothesis")
+        self.assertEqual(p["prize"]["amount_usd"], 1_000_000)
+        self.assertEqual(p["status"], "open")
+
+    def test_mega_mapping_listed_for_non_lean_pillars(self):
+        rec = {"id": "PHIL-001", "name": "Hard problem of consciousness",
+               "macro_pillar": "Philosophy, Social & Humanities",
+               "superdomain": "Philosophy", "subdomain": "Philosophy of Mind",
+               "problem_type": "Paradox / Foundational Apory",
+               "epistemic_class": "Normative-Philosophical",
+               "year_formulated": 1990, "originator": "Chalmers",
+               "status_2026": "Completely Open", "ai_verification_nov2026": "",
+               "registry_source": "Philpapers", "core_question": "Why is there something?",
+               "formal_expression": "", "difficulty_score": 10, "tractability_2050": 2,
+               "civilizational_impact": 8, "interdisciplinarity_index": 9,
+               "primary_bottleneck": "Conceptual", "competing_approaches": "",
+               "closest_progress_2026": "", "raw_links": ["https://example.invalid/x"],
+               "industries": "", "scale_regime": "Conceptual", "prize_or_initiative": "None",
+               "verification_type": "Philosophical Consensus", "contrast_axis": ""}
+        p = ing.mega_to_problem(rec, "d" * 40, "2026-11-30")
+        va.validate_problem(p)
+        self.assertEqual(p["id"], "mega_PHIL_001")
+        self.assertEqual(p["verification"]["contract"], "listed")
+        self.assertEqual(p["status"], "listed")
+
+    def test_lts_mapping_kinds(self):
+        base = {"fields": ["Number Theory"], "id": "ABC.abc", "prize": None,
+                "solved": False, "title": "abc conjecture"}
+        p = ing.lts_to_problem({**base, "kind": "open"}, "wikipedia", "e" * 40, "2026-11-30")
+        va.validate_problem(p)
+        self.assertEqual(p["status"], "open")
+        self.assertEqual(p["id"], "lts_ABC_abc")
+        p2 = ing.lts_to_problem({**base, "kind": "unformalized"}, "opg", "e" * 40, "2026-11-30")
+        self.assertEqual(p2["status"], "needs-statement")
+
+
+class ValidateProblemTests(unittest.TestCase):
+    def test_good(self):
+        va.validate_problem(problem_fixture())
+
+    def test_pinned_mode_rules(self):
+        bad = problem_fixture()
+        bad["verification"] = {"contract": "lean-proof", "mode": "pinned-statement",
+                               "statement_decl": "wrong_name", "type_sha256": KH_A}
+        with self.assertRaisesRegex(E, "pinned-statement"):
+            va.validate_problem(bad)
+        good = problem_fixture()
+        good["verification"] = {"contract": "lean-proof", "mode": "pinned-statement",
+                                "statement_decl": "p1_target", "type_sha256": KH_A}
+        va.validate_problem(good)
+
+    def test_named_mode_rejects_statement_fields(self):
+        bad = problem_fixture()
+        bad["verification"]["type_sha256"] = KH_A
+        with self.assertRaisesRegex(E, "named-theorem"):
+            va.validate_problem(bad)
+
+    def test_license_allowlist(self):
+        bad = problem_fixture()
+        bad["source"]["license"] = "GPL-3.0"
+        with self.assertRaisesRegex(E, "license"):
+            va.validate_problem(bad)
+
+    def test_reserved_ids(self):
+        for pid in ["index", "schema", "Init", "PGStatements"]:
+            with self.subTest(pid=pid), self.assertRaisesRegex(E, "reserved"):
+                va.validate_problem_id(pid)
+
+    def test_listed_contract_must_be_listed_status(self):
+        bad = problem_fixture()
+        bad["verification"]["contract"] = "listed"
+        with self.assertRaisesRegex(E, "listed"):
+            va.validate_problem(bad)
+
+
+class ChainTests(unittest.TestCase):
+    def test_chain_links_and_head(self):
+        rec = va.apply_evidence(None, evidence("alice", "2026-11-01T00:00:00Z"))
+        va.verify_chain(rec)
+        self.assertEqual(len(rec["chain"]), 1)
+        self.assertIsNone(rec["chain"][0]["prev_sha256"])
+        self.assertEqual(rec["head_sha256"], rec["chain"][0]["entry_sha256"])
+        rec2 = va.apply_evidence(rec, evidence("bob", "2026-10-01T00:00:00Z", kh=KH_B))
+        va.verify_chain(rec2)
+        self.assertEqual(rec2["chain"][1]["prev_sha256"], rec["chain"][0]["entry_sha256"])
+        self.assertEqual(rec2["head_sha256"], rec2["chain"][1]["entry_sha256"])
+        self.assertEqual(rec2["history"][0]["previous_holder"], "alice")
+
+    def test_tampered_chain_detected(self):
+        rec = va.apply_evidence(None, evidence("alice", "2026-11-01T00:00:00Z"))
+        bad = json.loads(json.dumps(rec))
+        bad["chain"][0]["credit_holder"] = "mallory"
+        with self.assertRaisesRegex(E, "hash mismatch"):
+            va.verify_chain(bad)
+        bad2 = json.loads(json.dumps(rec))
+        bad2["head_sha256"] = "0" * 64
+        with self.assertRaisesRegex(E, "head"):
+            va.verify_chain(bad2)
+
+    def test_old_schema_rejected(self):
+        with self.assertRaisesRegex(E, "schema"):
+            va.verify_chain({"problem_id": "p1", "chain": [], "head_sha256": "x"})
+        with self.assertRaisesRegex(E, "chain schema"):
+            va.apply_evidence({"problem_id": "p1", "credit_holder": "a",
+                               "verified_at": "2026-11-01T00:00:00Z"},
+                              evidence("b", "2026-10-01T00:00:00Z"))
+
+    def test_submitted_by_recorded(self):
+        ev = evidence("alice", "2026-11-01T00:00:00Z")
+        ev = va.Evidence(**{**ev.__dict__, "agent": "claude-code", "model": "claude-x"})
+        rec = va.apply_evidence(None, ev)
+        self.assertEqual(rec["submitted_by"],
+                         {"principal": "alice", "agent": "claude-code", "model": "claude-x"})
+
+
+class HeaderTests(unittest.TestCase):
+    def test_extract_headers(self):
+        body = "Some text\nnonce: " + NONCE + "\nAgent: claude-code\nmodel: claude-fable-5-2\n"
+        h = va.extract_headers(body)
+        self.assertEqual(h, {"nonce": NONCE, "agent": "claude-code", "model": "claude-fable-5-2"})
+
+    def test_missing_nonce(self):
+        with self.assertRaisesRegex(E, "nonce"):
+            va.extract_headers("agent: x\n")
+
+    def test_duplicate_nonce(self):
+        with self.assertRaisesRegex(E, "more than one"):
+            va.extract_headers(f"nonce: {NONCE}\nnonce: {NONCE}\n")
+
+    def test_bad_agent_chars(self):
+        with self.assertRaisesRegex(E, "agent"):
+            va.extract_headers(f"nonce: {NONCE}\nagent: bad`agent\n")
+
+
+class ScopeTests(unittest.TestCase):
+    def blob(self, path: str) -> str:
+        if path.endswith(".lean"):
+            return "theorem t : True := trivial\n"
+        return json.dumps(problem_fixture("p1"))
+
+    def test_problem_scope_allows_index_and_lock_and_statement(self):
+        out = va.submission_scope(
+            "problem",
+            ["problems/p1.json", "problems/index.json", "statements/PGStatements/p1.lean"],
+            ["problems/p1.json", "problems/index.json", "problems/sources.lock.json",
+             "statements/PGStatements/p1.lean"],
+            self.blob,
+        )
+        self.assertEqual(out["pid"], "p1")
+
+    def test_problem_scope_rejects_extra(self):
+        with self.assertRaisesRegex(E, "may only change"):
+            va.submission_scope("problem", ["problems/p1.json"],
+                                ["problems/p1.json", "scripts/verify_attribution.py"], self.blob)
+
+    def test_index_and_schema_are_not_submissions(self):
+        with self.assertRaisesRegex(E, "exactly one"):
+            va.submission_scope("problem", ["problems/index.json"],
+                                ["problems/index.json"], self.blob)
+
+    def test_statement_scope(self):
+        out = va.submission_scope(
+            "statement",
+            ["statements/PGStatements/p1.lean"],
+            ["statements/PGStatements/p1.lean", "problems/p1.json", "problems/index.json"],
+            self.blob,
+        )
+        self.assertEqual(out["pid"], "p1")
+
+    def test_proposal_scope(self):
+        out = va.submission_scope("proposal", ["problems/proposals/my-idea.json"],
+                                  ["problems/proposals/my-idea.json"], self.blob)
+        self.assertEqual(out["slug"], "my-idea")
+
+
+class RegistryCheckTests(unittest.TestCase):
+    def test_repo_registry_is_consistent(self):
+        rc = cr.main(["--root", str(ROOT)])
+        self.assertEqual(rc, 0)
+
+    def test_detects_stale_index(self):
+        with tempfile.TemporaryDirectory() as d:
+            probs = Path(d) / "problems"
+            probs.mkdir()
+            (probs / "p1.json").write_text(json.dumps(problem_fixture("p1")))
+            (probs / "index.json").write_text(json.dumps({"schema": ing.INDEX_SCHEMA,
+                                                            "problems": []}))
+            (probs / "sources.lock.json").write_text(json.dumps({"totals": {"imported": 1}}))
+            rc = cr.main(["--root", d])
+            self.assertEqual(rc, 2)
+
+
+class BundleTests(unittest.TestCase):
+    def test_bundle_shape_and_links(self):
+        problem = problem_fixture("p1")
+        rec = va.apply_evidence(None, evidence("alice", "2026-11-01T00:00:00Z"))
+        bundle = eb.build_bundle(problem, rec, [])
+        self.assertEqual(bundle["format"], eb.BUNDLE_FORMAT)
+        self.assertEqual(bundle["current_holder"], "alice")
+        self.assertEqual(len(bundle["records"]), 1)
+        r0 = bundle["records"][0]
+        self.assertEqual(r0["kind"], "contribution.accepted")
+        self.assertIsNone(r0["previous"])
+        self.assertEqual(r0["id"], eb.record_id(r0))
+        self.assertEqual(bundle["head"], r0["id"])
+        # a dispute appends a contribution.disputed record linked to the head
+        bundle2 = eb.build_bundle(problem, rec, [{
+            "problem_id": "p1", "filed_by": "bob", "filed_at": "2026-11-02T00:00:00Z",
+            "reason": "stolen", "evidence_url": "https://example.invalid/d"}])
+        self.assertEqual(bundle2["records"][1]["kind"], "contribution.disputed")
+        self.assertEqual(bundle2["records"][1]["previous"], r0["id"])
+
+    def test_bundle_rejects_tampered_chain(self):
+        problem = problem_fixture("p1")
+        rec = va.apply_evidence(None, evidence("alice", "2026-11-01T00:00:00Z"))
+        rec["chain"][0]["credit_holder"] = "mallory"
+        with self.assertRaises(E):
+            eb.build_bundle(problem, rec, [])
+
+
+if __name__ == "__main__":
+    unittest.main()

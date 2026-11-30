@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_023",
+  "title": "Agrippa's Trilemma (Münchhausen Trilemma) & Foundations of Epistemic Justification",
+  "statement": "When justifying any belief B_0 by citing reason B_1, and B_1 by B_2, justification must either halt at unproven axioms (Foundationalism), circle back on itself (Coherentism), or run infinitely (Infinitism)—which horn, if any, actually confers rational warrant?",
+  "field": "Epistemology",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 100,
+  "originators": [
+    "Agrippa the Skeptic / Sextus Empiricus / Hans Albert / Laurence BonJour"
+  ],
+  "prize": {
+    "label": "Two-Millennia Skeptical Regress Problem",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 2,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-002",
+    "PHIL-022",
+    "PHIL-024",
+    "PHIL-014"
+  ],
+  "related": [],
+  "notes": "formal_expression: Justify(B_0)  ==>  Dogmatic Halt (Foundationalism)  ∨  Circular Loop (Coherentism)  ∨  Infinite Regress (Infinitism)\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Foundational Epistemology)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Formal Bayesian coherentist and Haack's crossword-puzzle 'foundherentist' models softened the binary clash, yet the core skeptical challenge—how non-doxastic experience justifies propositional beliefs (Sellars' Myth of the Given)—remains open\ncompeting_approaches: Modest Foundationalism & Phenomenal Conservatism (Huemer, Pryor); Holistic Coherentism & Foundherentism (Susan Haack); Epistemic Infinitism (Peter Klein); Pragmatic Contextualism (Williams)"
+}

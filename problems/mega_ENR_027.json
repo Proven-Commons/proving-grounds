@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_027",
+  "title": "Eliminating Agricultural Enteric Methane & Nitrous Oxide Emissions Without Sacrificing Food Security",
+  "statement": "Ruminant burps (CH4) and fertilized soils (N2O) drive ~60% of global food-system warming—and most of Earth's 1.5 billion cattle graze open pasture where daily feed additives cannot easily reach them; can anti-methanogen vaccines, permanent CRISPR rumen-microbiome edits, or slow-release nitrification inhibitors slash agricultural GHGs >70%?",
+  "field": "Agricultural Climate Engineering & Rumen Microbiology",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "FAO Livestock's Long Shadow / Ermias Kebreab / Rumen Microbiome Community"
+  ],
+  "prize": {
+    "label": "Global Methane Hub / Bezos Earth Fund Enteric Methane",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-038",
+    "ENR-012",
+    "ENR-018",
+    "ENR-025",
+    "HUB:WHOLE_CELL"
+  ],
+  "related": [],
+  "notes": "formal_expression: Inhibit Rumen Methanogenesis (CO2 + 4 H2 -> CH4) Without Microbiome Adaptation + Cut Soil N2O > 70%\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Microbiome & Agricultural Mitigation Frontier\nregistry_source: Global Methane Hub / CGIAR / FAO Livestock Climate\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Feedlot inhibitor 3-NOP entered commercial dairy use (~30% cut), yet pasture-grazing delivery boluses, rumen microbial resistance over multi-year lifespans, bromoform ozone/safety concerns, and smallholder adoption remain unsolved\ncompeting_approaches: Red seaweed (Asparagopsis) bromoform & 3-NOP feed additives (30-80% cut in feedlots); early-life permanent rumen-microbiome editing; anti-methanogen mucosal vaccines for grazing herds; biological nitrification-inhibiting (BNI) wheat/maize roots"
+}

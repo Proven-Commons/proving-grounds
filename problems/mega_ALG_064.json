@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_064",
+  "title": "Bondal-Orlov & Kawamata D-Equivalence Conjecture for Derived Categories",
+  "statement": "Are any two smooth projective varieties X and Y that are K-equivalent (birationally equivalent with isomorphic pullbacks of canonical bundles on a common resolution) necessarily derived equivalent D^b(Coh(X)) ≃ D^b(Coh(Y))?",
+  "field": "Derived Categories & Algebraic Geometry",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Alexei Bondal, Dmitri Orlov (1995) & Yujiro Kawamata (2002)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-013",
+    "ALG-042",
+    "ALG-003",
+    "HUB:HOLOGRAPHY"
+  ],
+  "related": [],
+  "notes": "formal_expression: X, Y smooth projective K-equivalent (f^* K_X ≅ g^* K_Y)  ==>  D^b(Coh(X)) ≃ D^b(Coh(Y))\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Bondal-Orlov / Kawamata DK Conjecture; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all 3-dimensional flops (Bridgeland 2002), Mukai flops (Kawamata, Namikawa), and many GIT/toric/hyperkähler flops via window categories (Halpern-Leistner); wide open for general birational Calabi-Yau varieties and flops in dimension >= 4\ncompeting_approaches: Bridgeland flop equivalence (proved for 3-fold flops!); Halpern-Leistner GIT window categories; Donovan-Wemyss noncommutative contraction algebras; higher-dimensional D_5 / Calabi-Yau flops"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_063",
+  "title": "Metallic Hydrogen: Ambient Metastability & Exact Insulator-to-Metal Phase Boundary",
+  "statement": "At what exact megabar pressure and temperature does solid hydrogen transform into an atomic alkali-like metal (predicted to be a room-temperature superconductor), and could it remain metastable upon decompression to ambient pressure?",
+  "field": "High-Pressure Condensed Matter",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1935,
+  "originators": [
+    "Eugene Wigner, Hillard Bell Huntington & Neil Ashcroft (1968)"
+  ],
+  "prize": {
+    "label": "Holy Grail of High-Pressure Physics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-003",
+    "CM-062",
+    "FLD-048",
+    "CHEM-063"
+  ],
+  "related": [],
+  "notes": "formal_expression: H_2(insulator)  →  H(atomic metal, P > 425–500 GPa)   ⇒   T_c ~ 200–400 K & metastable at 1 atm?\nstatus_2026: Disputed Human Claim / Under Peer Review\nai_verification_nov2026: No AI resolution; path-integral QMC & ML potentials debate nuclear quantum proton tunneling\nregistry_source: Nature / Science High-Pressure Physics (Wigner–Huntington 1935 Legacy)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: Dias & Silvera's 2017 optical-reflectance claim at 495 GPa remains unconfirmed and disputed; Loubeyre et al. observed direct bandgap collapse at ~425 GPa (80 K), yet definitive electrical-transport proof of atomic metallic hydrogen and its metastability remain open\ncompeting_approaches: Toroidal diamond anvil cells (t-DACs) reaching >500 GPa; synchrotron IR & Raman spectroscopy of bandgap closure (Loubeyre–Occelli–Dumas 2020); dynamic NIF ramp compression; quantum Monte Carlo with nuclear zero-point motion"
+}

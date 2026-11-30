@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_038",
+  "title": "Atmospheric Methane Surge Attribution (2020–2026): Tropical Wetlands vs. OH Sink vs. Fossil Leaks",
+  "statement": "Atmospheric CH4 jumped at the fastest rate in modern history during 2020-2025 alongside increasingly 13C-depleted isotopic signatures; how much stems from warming tropical wetlands (a scary natural climate feedback), agricultural livestock, fossil super-emitters, or a weakened atmospheric hydroxyl (OH) cleansing sink?",
+  "field": "Atmospheric Chemistry & Global Carbon Cycle",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2020,
+  "originators": [
+    "Euan Nisbet / Xin Lan / Global Carbon Project Methane Budget"
+  ],
+  "prize": {
+    "label": "Global Methane Pledge / MethaneSAT / UNEP IMEO",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-003",
+    "GEO-042",
+    "ENR-027",
+    "ENR-030",
+    "GEO-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: d[CH4]/dt = S_wetland + S_agri + S_fossil + S_fire - k[OH][CH4]  (Isotopic δ13C-CH4 Biogenic Shift Mystery)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Satellite Spectroscopy & Atmospheric Inversion Frontier\nregistry_source: Global Methane Budget / UNEP IMEO / MethaneSAT\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Isotopic analyses strongly implicate surging tropical microbial wetland emissions amplified by warming and La Niña rainfall—raising urgent alarm that a self-reinforcing natural methane climate feedback may already have begun\ncompeting_approaches: Hyperspectral point-source satellites (MethaneSAT, Carbon Mapper, TROPOMI); 13C/D methane clumped-isotope fingerprinting; aircraft tropical wetland flux campaigns (Congo/Amazon/Sudd); global OH radical photochemical inversion"
+}

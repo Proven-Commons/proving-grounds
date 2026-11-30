@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_003",
+  "title": "Dynamic Protein Folding Pathways, Intrinsically Disordered Proteins & Biomolecular Condensates",
+  "statement": "Beyond static crystal snapshots, what physical laws govern real-time folding pathways, conformational ensembles of ~40% intrinsically disordered human proteins (IDPs), and liquid-liquid phase-separated biomolecular condensates in crowded cells?",
+  "field": "Structural & Molecular Biophysics",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1969,
+  "originators": [
+    "Cyrus Levinthal / Christian Anfinsen / Clifford Brangwynne"
+  ],
+  "prize": {
+    "label": "CASP Dynamic Protein Ensemble Expansion / NIH NIGMS",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-001",
+    "MED-002",
+    "BIO-005",
+    "BIO-038",
+    "HUB:GLASS_TRANSITION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Sequence S --> Boltzmann Ensemble P(x, t) + Phase Diagram φ(T, c, PTM) in Crowded Cytoplasm\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — AlphaFold 3, Boltz-2, and BioEmu advance static/ensemble prediction; in-cell IDP kinetics and condensate phase transitions remain open\nregistry_source: CASP Dynamic Ensemble Frontier / Nobel 2024 Chemistry Follow-on\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: AlphaFold 3, Boltz-2, and generative equilibrium samplers transformed complex structure prediction, yet accurately predicting point-mutation ΔΔG stability, IDP transition states, amyloid nucleation, and condensate material aging remains open\ncompeting_approaches: Generative Boltzmann ensemble models (BioEmu, AlphaFlow, Boltz-2); millisecond all-atom MD (Anton-3); single-molecule FRET & in situ cryo-ET; stickers-and-spacers polymer phase theory"
+}

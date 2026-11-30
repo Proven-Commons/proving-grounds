@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_029",
+  "title": "Anthropic Reasoning Paradoxes: Self-Sampling (SSA) vs. Self-Indication (SIA) & the Doomsday Argument",
+  "statement": "How should observers condition probabilities on their own existence in vast or infinite universes—given that SSA implies imminent human extinction (Doomsday Argument) while SIA implies absurd Presumptuous Philosopher certainty in gigantic worlds?",
+  "field": "Formal Epistemology & Philosophy of Cosmology",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1983,
+  "originators": [
+    "Brandon Carter / John Leslie / Nick Bostrom ('Anthropic Bias', 2002) / Ken Olum"
+  ],
+  "prize": {
+    "label": "Core Anthropic Epistemology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 4,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:FERMI_PARADOX",
+    "HUB:SIMULATION_HYP",
+    "PHIL-030",
+    "PHIL-044",
+    "PHIL-024"
+  ],
+  "related": [],
+  "notes": "formal_expression: SSA: P(o|H) ∝ 1/N_H  (Doomsday)   vs.   SIA: P(H|∃o) ∝ N_H·P(H)  (Presumptuous Philosopher)\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Anthropic & Cosmological Probability)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / Global Priorities Institute\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Directly affects existential-risk forecasting, eternal-inflation cosmology measure problems, Fermi Paradox inference, and simulation arguments; every proposed anthropic rule still triggers at least one severe paradox\ncompeting_approaches: Self-Sampling Assumption (SSA) & Strong SSA (Bostrom); Self-Indication Assumption (SIA, Olum, Dieks); Reference-Class Free Evidentialism (Neal's Full Non-Indexical Conditioning); Cosmological Measure Theory"
+}

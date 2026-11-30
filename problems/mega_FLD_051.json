@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_051",
+  "title": "Dusty (Complex) Plasma Strongly Coupled Crystallization, Void Formation & Non-Reciprocal Forces",
+  "statement": "How do supersonic ion-flow wakes generate fundamentally non-reciprocal interparticle forces (violating Newton's third law F_ij ≠ -F_ji) that drive spontaneous melting, heart-beat oscillations, electrorheological chains, and central particle-free voids in 3D microgravity dusty plasmas?",
+  "field": "Complex & Dusty Plasmas",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1994,
+  "originators": [
+    "Gregor E. Morfill, Hubertus Thomas, Lin I & John Goree"
+  ],
+  "prize": {
+    "label": "ESA/NASA ISS Complex Plasma Program",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-045",
+    "FLD-060",
+    "CM-020",
+    "CM-033"
+  ],
+  "related": [],
+  "notes": "formal_expression: F_{ij} ≠ -F_{ji}  (ion-wake non-reciprocity)  +  Γ_{Yukawa} > 170  ⇒  Active plasma crystals & void instability\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; ISS PK-4 microgravity experiments + GNN inverse force extraction measure non-reciprocal wakes\nregistry_source: Reviews of Modern Physics (Morfill–Ivlev) / ESA-Roscosmos ISS PK-4 Complex Plasma Program\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: 2025 neural-network force-inference on 3D dusty-plasma trajectories directly measured non-reciprocal wake forces with unprecedented precision, yet a self-consistent kinetic theory of 3D ion-drag void formation and active phase transitions in strongly coupled dusty plasmas remains open\ncompeting_approaches: ISS microgravity PK-4 / Ekoplasma facilities; neural-network inference of asymmetric interparticle wake potentials (Yu–Burton, PNAS 2025); strongly coupled Yukawa fluid viscosity & anomalous transport measurements"
+}

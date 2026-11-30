@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_042",
+  "title": "Quantum Reference Frames (QRFs) & Covariance Under Superposed Coordinate Transformations",
+  "statement": "How does Einstein's general covariance generalize when reference frames themselves are finite quantum systems in spatial or velocity superpositions—making entanglement, superposition, and localization frame-dependent?",
+  "field": "Quantum Covariance & Foundations of Gravity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1984,
+  "originators": [
+    "Yakir Aharonov & Tsvi Kaufherr / Flaminia Giacomini, Esteban Castro-Ruiz & Časlav Brukner (2019)"
+  ],
+  "prize": {
+    "label": "Perimeter / IQOQI Quantum Reference Frames Program",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-032",
+    "GR-034",
+    "GR-036",
+    "GR-048",
+    "QM-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ŝ_{A→C} = 𝒫_{AC} e^{(i/ℏ) x̂_C p̂_B}  (QRF transformation)  ==>  Quantum Equivalence Principle in 3+1D GR?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI completion; extending QRF covariance to full 3+1D general-relativistic diffeomorphisms remains open\nregistry_source: Quantum Reference Frames Program (Vienna/Perimeter/IQOQI)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Perspective-neutral QRFs unified operational and relational approaches for Galilean and special-relativistic groups and connected directly to gravitational crossed-product von Neumann algebras; full nonlinear GR diffeomorphism QRF stays open\ncompeting_approaches: Perspective-neutral Dirac constraint formalism (Vanrietvelde–Höhn–Giacomini); algebraic QRF extensions to local gauge and diffeomorphism symmetries (Fewster–Janssen–Loveridge–Rejzner); quantum equivalence principle tests"
+}

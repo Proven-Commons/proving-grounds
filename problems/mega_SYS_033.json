@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_033",
+  "title": "Unsupervised Long-Horizon Task & Motion Planning (TAMP) in Open-World Domestic Environments",
+  "statement": "How can a domestic or factory robot autonomously decompose a vague, hour-long open-world request ('clean and organize this unfamiliar kitchen and prep dinner') into geometrically feasible contact motions—seamlessly replanning whenever objects break, spill, or hide behind closed cabinets?",
+  "field": "Cognitive Robotics & Planning",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2010,
+  "originators": [
+    "Leslie Pack Kaelbling, Tomás Lozano-Pérez, Marc Toussaint, Pieter Abbeel"
+  ],
+  "prize": {
+    "label": "General-Purpose Home Robotics Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-012",
+    "AI-024",
+    "SYS-004",
+    "SYS-025"
+  ],
+  "related": [],
+  "notes": "formal_expression: Hierarchical Hybrid Plan (Discrete Symbolic Goals × Continuous 3D Contact Trajectories) under Partial Observability\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active neuro-symbolic robotics frontier; bridging high-level multi-hour symbolic reasoning with continuous geometric feasibility & error recovery in messy homes remains open\nregistry_source: RSS / ICRA Task and Motion Planning (TAMP) Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: VLM-guided TAMP robots perform multi-step kitchen pick-and-place routines cleanly in curated demos, yet failure rates compound geometrically (0.95^50 ≈ 7.7% end-to-end success!) across 50-step unstructured real-world chores without human resets\ncompeting_approaches: Vision-Language-Model symbolic planners grounded in geometric TAMP feasibility checkers (PDDLStream); end-to-end hierarchical VLA + low-level visuomotor diffusion controllers; belief-space POMDP active information gathering"
+}

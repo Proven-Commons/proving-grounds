@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_017",
+  "title": "Biological Substrate & Phenomenology of Synesthesia & Cross-Modal Sensory Fusion",
+  "statement": "Why do ~4% of humans automatically experience vivid cross-sensory qualia (grapheme-color, sound-taste, lexical-gustatory)—does synesthesia reflect incomplete neonatal synaptic pruning, disinhibited top-down feedback, or universal cross-modal priors amplified?",
+  "field": "Sensory Neurogenetics & Perception",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1880,
+  "originators": [
+    "Francis Galton / Vilayanur Ramachandran / Simon Baron-Cohen / Julia Simner"
+  ],
+  "prize": {
+    "label": "ERC / Cognitive Neurogenetics Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-001",
+    "NEURO-005",
+    "NEURO-036",
+    "NEURO-043"
+  ],
+  "related": [],
+  "notes": "formal_expression: Auditory/Grapheme Input S_1 --> Hyper-Connected / Disinhibited Cross-Modal Pathway --> Involuntary Qualia S_2\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Whole-exome sequencing found axonogenesis genes; why specific arbitrary letter-color qualia map consistently across a lifetime remains unsolved\nregistry_source: Cognitive Neurogenetics / Perception Open Questions\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Genomic studies linked familial synesthesia to axon-guidance genes and confirmed subtle cross-modal correspondences in non-synesthetes, yet why individual synesthetes lock onto specific idiosyncratic color/taste bindings and whether adult perceptual training induces genuine qualia remain open\ncompeting_approaches: Family whole-exome sequencing (axonogenesis/cell-migration gene enrichment, Tilot et al.); ultra-high-field 7T laminar fMRI separating feedforward V4 cross-activation from parietal feedback; developmental infant neonatal-synesthesia testing"
+}

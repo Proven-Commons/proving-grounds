@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_042",
+  "title": "Ultra-Low-Cost Climate-Adaptive Earth, Bamboo & Rammed-Earth Structural Codes for Global South Housing",
+  "statement": "Over 2 billion people in fast-growing tropical regions need affordable low-carbon homes, yet modern building codes and banks reject earthen and bamboo structures; how can we standardize seismic-resistant, moisture-proof, low-cement engineered earth and bamboo systems to unlock mainstream financing and insurance?",
+  "field": "Bio-Based & Vernacular Structural Architecture",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "CRAterre / Simón Vélez / Anna Heringer / Global Earth-Architecture Community"
+  ],
+  "prize": {
+    "label": "CRAterre / Aga Khan Architecture / INBAR",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-003",
+    "ARC-017",
+    "ARC-023",
+    "ARC-012",
+    "ENG-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: Unfired Stabilized Earth + Engineered Bamboo Connections -> Certified Seismic/Moisture Code Compliance at <$300/m^2\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Bio-Mineral Structural Engineering Frontier\nregistry_source: CRAterre / INBAR Bamboo Codes / UN-Habitat Sustainable Housing\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: ISO published bamboo structural design standards (ISO 22156) and poured-earth concrete analogues emerged, yet local clay variability, termite/rot durability, and entrenched mortgage-bank bias toward concrete blocks stall gigascale deployment\ncompeting_approaches: Cement-free bio-stabilized compressed earth blocks (CEB); standardized steel-free ductile bamboo joint connectors; rapid on-site soil-clay mineralogy testing kits; international ISO seismic-earth/bamboo structural standards"
+}

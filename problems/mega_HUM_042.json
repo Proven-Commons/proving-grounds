@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_042",
+  "title": "Legal Personhood, Tort Liability & Intellectual Property Regimes for Autonomous AI Agents",
+  "statement": "When autonomous AI systems independently invent drugs, author software/art, execute binding financial contracts, or inflict physical/reputational torts beyond developer foreseeability, how should legal systems allocate tort liability, contract agency, patent inventorship, and boundaries against corporate 'electronic personhood' liability shields?",
+  "field": "Technology Law, Jurisprudence & Economics",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 2017,
+  "originators": [
+    "Lawrence Solum (1992) / Ryan Abbott / Visa Kurki / EU AI Liability & Global Copyright Courts"
+  ],
+  "prize": {
+    "label": "Global AI Law & Jurisprudence Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-056",
+    "PHIL-005",
+    "ECON-014",
+    "ECON-027",
+    "HUM-047"
+  ],
+  "related": [],
+  "notes": "formal_expression: Autonomous Agent Action A (Unforeseen by Human)  ==>  Strict Product Liability vs. Negligence vs. Bounded Electronic Agency\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Active Global Litigation & Statutory Battles (2024–2026) — Unsettled Legal Doctrine\nregistry_source: Harvard Law Review / Stanford Law / EU AI Act & USCO AI Copyright Inquiries\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Major courts reaffirmed human-only inventorship/copyright authorship in 2023–2026, yet multi-agent autonomous commerce, medical AI malpractice, and massive copyright training lawsuits remain legally unsettled across jurisdictions\ncompeting_approaches: Mandatory Insurance & Strict Enterprise Liability Pools (no AI personhood shield!); Human-Inventorship Only Patent Doctrine (Thaler v. Vidal / UK Supreme Court) vs. AI-Generated Work Protection; Statutory Contract-Agency Safe Harbors for Agentic Commerce"
+}

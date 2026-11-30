@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_054",
+  "title": "Expected Signature Law-Uniqueness & Rough Path Theory for Infinite-Dimensional Processes",
+  "statement": "Under what exact general moment or tail conditions does the expected path signature 𝔼[S(X)] uniquely determine the probability law of an unbounded stochastic process (the non-commutative Hamburger moment problem on tensor algebras), and how does rough-path uniqueness extend to Banach-space-valued SPDEs?",
+  "field": "Stochastic Analysis & Rough Paths",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Terry Lyons / Ilya Chevyrev / Peter Friz / Horatio Boedihardjo"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-024",
+    "STAT-050",
+    "STAT-035",
+    "CS-045"
+  ],
+  "related": [],
+  "notes": "formal_expression: 𝔼[S(X)] = 𝔼[S(Y)]   ==>   Law(X) = Law(Y)   (beyond compact support / Chevyrev–Lyons characteristic-function radius)?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — core stochastic-analysis open problem\nregistry_source: Lyons Rough Path Theory Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Robust normalized signatures bypass moment explosion completely, yet the classical unbounded expected-signature uniqueness conjecture (e.g., whether Brownian motion stopped at general hitting times is determined by its expected signature) remains open\ncompeting_approaches: Chevyrev–Lyons characteristic functions on tensor algebras (2016); Chevyrev–Oberhauser robust normalized signatures (bounded, universally characteristic!); Boedihardjo–Geng–Lyons–Yang uniqueness up to tree-like equivalence"
+}

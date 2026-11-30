@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_026",
+  "title": "Neural Mechanisms of Continual Lifelong Learning Without Catastrophic Forgetting",
+  "statement": "How does the human brain continually acquire new motor skills, facts, and languages across an 80-year lifetime—in single trials—without overwriting previously consolidated synaptic weights or requiring offline full-dataset retraining?",
+  "field": "Learning, Plasticity & NeuroAI",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1989,
+  "originators": [
+    "Michael McCloskey & Neal Cohen / Stephen Grossberg (Stability-Plasticity Dilemma) / James McClelland"
+  ],
+  "prize": {
+    "label": "DARPA Lifelong Learning Machines / NeuroAI Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-018",
+    "NEURO-019",
+    "NEURO-023",
+    "BIO-043",
+    "HUB:OOD_AGI"
+  ],
+  "related": [],
+  "notes": "formal_expression: Maximize New-Task Plasticity ΔW_{new}  subject to  Zero Degradation of Old Memories L_{old}(W + ΔW) ≈ L_{old}(W)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Elastic weight consolidation & replay mitigate AI forgetting partially; matching seamless human zero-interference lifelong acquisition remains unsolved\nregistry_source: Stability-Plasticity Dilemma / NeuroAI Grand Challenges\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Discovery of Behavioral Timescale Synaptic Plasticity (BTSP) explained one-shot place-field formation in seconds, and orthogonal neural-subspace geometry showed how cortex shelters old memories—yet artificial continual learners still suffer severe interference compared to humans\ncompeting_approaches: Complementary Learning Systems (fast hippocampus + slow interleaved neocortical replay); metaplasticity & complex multi-timescale synaptic cascade states (Fusi/Benna); dendritic branch-specific gating & orthogonal subspace allocation; Behavioral Timescale Synaptic Plasticity (BTSP)"
+}

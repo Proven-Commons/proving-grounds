@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_003",
+  "title": "Gigaton-Scale Direct Air Carbon Capture Approaching Thermodynamic Minimum (<$50–100/ton)",
+  "statement": "Pulling 425 ppm dilute CO2 from ambient air hits a steep minimum mixing entropy (~20 kJ/mol); can novel sorbents, electrochemical pH swings, or enhanced rock weathering scale to 5-10 Gt/yr at <$50-100/ton without consuming vast land and clean power?",
+  "field": "Carbon Removal & Chemical Engineering",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1999,
+  "originators": [
+    "Klaus Lackner / Carbon Dioxide Removal (CDR) Community"
+  ],
+  "prize": {
+    "label": "XPRIZE Carbon Removal ($100M) / DOE Carbon Negative Shot",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-021",
+    "ENG-003",
+    "GEO-002",
+    "ENR-036",
+    "HUB:QUANTUM_CHEM"
+  ],
+  "related": [],
+  "notes": "formal_expression: ΔG_min = -RT ln(425e-6) ~ 19.3 kJ/mol  ==>  Real DAC Energy ~ 5-10x Minimum & Current Cost ~$400-800/t\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Sorbent Materials & Process Engineering Frontier (AI MOF screening active)\nregistry_source: XPRIZE Carbon Removal / DOE Carbon Negative Shot / IPCC CDR\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: First megaton-class commercial DAC facilities (Mammoth, Stratos) entered operation in 2024-2026, yet real levelized costs remain ~$500-1,000/ton (5-10x above target) and oxidative sorbent degradation limits lifetime\ncompeting_approaches: Solid amine/MOF moisture-swing & electro-swing sorbents; liquid KOH/CaCO3 solvent loops; Direct Ocean Capture (DOC); enhanced basalt rock weathering (ERW); deep basalt mineralization (Carbfix)"
+}

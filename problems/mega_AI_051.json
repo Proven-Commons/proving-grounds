@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_051",
+  "title": "AI-Driven Self-Improvement Stability, Recursive Optimization Limits & Intelligence Explosion Dynamics",
+  "statement": "When AI systems increasingly automate AI research, architecture design, kernel optimization, and chip layout, do physical bottlenecks (energy, fabrication, experimental feedback) cap progress to smooth exponential growth—or can software-only self-improvement trigger a destabilizing runaway takeoff?",
+  "field": "Recursive Self-Improvement & AI Forecasting",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "I. J. Good / Jürgen Schmidhuber (Gödel Machine) / Modern AI R&D Automation Community"
+  ],
+  "prize": {
+    "label": "AI Forecasting & Safe Self-Improvement Research",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-001",
+    "AI-014",
+    "AI-045",
+    "HW-001",
+    "HUB:MACRO_ECON"
+  ],
+  "related": [],
+  "notes": "formal_expression: dC/dt = f(C, Hardware, Data, ExperimentalLatency)  ==>  Sub-Linear Diminishing Returns vs. Singularity?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Central 2026 strategic frontier; AI now automates kernels and experiments yet physical compute/experimental bottlenecks bound takeoff\nregistry_source: AI R&D Automation & Recursive Self-Improvement Literature\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: AI agents now automate low-level GPU kernels, data curation, and bounded ML experiments, yet empirical returns to algorithmic search still encounter steep compute-verification walls; whether software self-improvement saturates or accelerates explosively remains fiercely debated\ncompeting_approaches: Empirical tracking of AI R&D speedups (kernel/algorithmic multipliers); formal Gödel-machine provable self-modification; economic endogenous-growth models with physical bottlenecks; safety kill-switch & capability-gating governance"
+}

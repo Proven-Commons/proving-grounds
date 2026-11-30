@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_037",
+  "title": "Automated Formalization-Statement Fidelity Auditing for Million-Line AI Proof Archives",
+  "statement": "Even when a 10⁶-line AI-generated Lean 4 archive compiles with zero sorry and standard axioms, how can we reliably and automatically audit that its definitions, quantifiers, and hypotheses faithfully match the literal human mathematical conjecture with zero subtle semantic drift?",
+  "field": "Formal Verification & Statement Fidelity",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2026,
+  "originators": [
+    "Kevin Buzzard / Terence Tao / Andrew Sutherland / 2026 AI-Math Community"
+  ],
+  "prize": {
+    "label": "ProofAtlas / Lean FRO / DARPA",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RIEMANN",
+    "HUB:NAVIER_STOKES",
+    "HUB:AI_ALIGNMENT",
+    "HUB:SYMBOL_GROUNDING"
+  ],
+  "related": [],
+  "notes": "formal_expression: KernelCheck(π : ⊢_Lean φ_formal) = OK   =/=>   SemanticFidelity(φ_formal, Φ_human) = True\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: DIRECTLY TRIGGERED BY NOV 20, 2026 RH LEAN CLAIM & SEPT 8 NAVIER–STOKES DISPUTE — defining crisis of AI-assisted math.\nregistry_source: ProofAtlas / Lean Prover Community / 2026 AI-Math Verification Crisis\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Nov 2026's multi-million-line Lean RH archive and Sept 2026's disputed Navier–Stokes prose-vs-Lean mismatch proved that kernel soundness alone cannot solve human statement-fidelity auditing.\ncompeting_approaches: Canonical community-frozen statement benchmarks (Formal Conjectures / ProofAtlas), automated informalization dependency graphs, adversarial mutation/counterexample fuzzing of definitions, dual independent formalizations"
+}

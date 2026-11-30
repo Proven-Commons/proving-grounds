@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_011",
+  "title": "Metaphysics of Laws of Nature: Humean Supervenience vs. Governing Necessitation",
+  "statement": "Are the laws of physics merely concise human summaries of the mosaic of all actual events (Lewis's Best-System Humeanism), or do laws genuinely govern, necessitate, and produce physical evolution over and above the events themselves?",
+  "field": "Metaphysics & Philosophy of Science",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "David Lewis / David Armstrong / Fred Dretske / Tim Maudlin"
+  ],
+  "prize": {
+    "label": "Core Metaphysics of Science",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 3,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-002",
+    "PHIL-006",
+    "PHIL-012",
+    "PHIL-020",
+    "HUB:QM_MEASUREMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: Humean Best-System (Laws Supervene on Mosaic)  vs.  Anti-Humean Primitivism / Dispositional Essentialism\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Philosophy of Physics & Metaphysics)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Quantum entanglement challenges Lewis's locality-based Humean Supervenience directly, prompting Super-Humeanism (Esfeld) and Package-Deal Accounts (Loewer), yet the explanatory circularity critique against Humeanism remains unresolved\ncompeting_approaches: Mill-Ramsey-Lewis Best-System Account (BSA) & Pragmatic Humeanism (Dorst); Armstrong-Dretske-Tooley Universals Necessitation; Maudlin's Law Primitivism; Dispositional Essentialism (Bird); Quantum-entanglement Humean critiques"
+}

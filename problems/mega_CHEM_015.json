@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_015",
+  "title": "Concentrated Electrolyte & Ionic Liquid Anomalous Underscreening (Long-Range Electrostatic Decay)",
+  "statement": "Why do Surface Force Apparatus measurements in concentrated salts (>1 M) and pure ionic liquids reveal an unexplained long-range electrostatic decay length scaling as λ_s ~ c^{3/2} (10–100× larger than Debye–Hückel theory), whereas bulk X-ray scattering and atomistic MD fail to reproduce its magnitude?",
+  "field": "Electrochemistry & Solution Physical Chemistry",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Susan Perkin, Matthew Gebbie, Jacob Israelachvili & Martin Bazant"
+  ],
+  "prize": {
+    "label": "Modern Solution Electrochemistry Crisis",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-012",
+    "CHEM-024",
+    "FLD-023",
+    "HUB:GRID_STORAGE"
+  ],
+  "related": [],
+  "notes": "formal_expression: λ_s / λ_D ~ (a / λ_D)^3   (Experimental SFA scaling at high c)   vs.   Standard MD/MSA bulk decay λ_s ~ a\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI proof claim; surface-force apparatus (SFA) measurements sharply contradict bulk simulations & scattering\nregistry_source: Nature / J. Phys. Chem. Lett. (Perkin 2016–2025 Anomalous Underscreening Controversy)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Independent non-SFA colloidal fluorescence/optical measurements corroborated long-range forces in some concentrated electrolytes while high-precision simulations and SAXS still find far shorter bulk screening lengths—leaving the giant ~10× theory-experiment gap an acute crisis\ncompeting_approaches: Ionic-crystal defect/charge-carrier dissociation models; surface-induced vs. bulk collective correlation theories; small-angle X-ray/neutron scattering (SAXS/SANS) & optical-tweezers single-colloid force measurements (2024–2025) checking SFA artifacts"
+}

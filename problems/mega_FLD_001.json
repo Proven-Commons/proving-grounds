@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_001",
+  "title": "Universal Statistical Theory of Fluid Turbulence & Intermittency Closure",
+  "statement": "Can the anomalous multifractal scaling exponents ζ_p of turbulent velocity structure functions and exact general sub-grid Reynolds-stress closure laws be derived from first principles directly from the 3D Navier–Stokes equations?",
+  "field": "Fluid Mechanics & Turbulence",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1941,
+  "originators": [
+    "Osborne Reynolds (1883), Andrey Kolmogorov (1941) & Richard Feynman"
+  ],
+  "prize": {
+    "label": "Last Great Unsolved Problem of Classical Physics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 5,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-004",
+    "FLD-006",
+    "FLD-043",
+    "HUB:NAVIER_STOKES",
+    "HUB:EULER_BLOWUP"
+  ],
+  "related": [],
+  "notes": "formal_expression: S_p(r) = ⟨|δu(r)|^p⟩ ~ r^{ζ_p}  with ζ_p ≠ p/3 (intermittency departure from K41);  closure of ⟨u'_i u'_j⟩\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claim; neural operators and RL sub-grid closures accelerate CFD without deriving analytical ζ_p\nregistry_source: APS Division of Fluid Dynamics / Classic Unsolved Problem of Classical Physics\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Exascale DNS on Frontier/Aurora reached Taylor Reynolds numbers Re_λ > 2,500 resolving extreme dissipation bursts, and ML sub-grid closures sped up engineering LES, yet no analytical first-principles derivation of ζ_p from Navier–Stokes exists\ncompeting_approaches: Parisi–Frisch multifractal formalism; functional Hopf equation & renormalization group; instantons & coherent vortex-tube geometry; exascale DNS + physics-constrained neural sub-grid turbulence closures"
+}

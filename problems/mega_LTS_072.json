@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_072",
+  "title": "Ono's Polynomial Parity Conjecture for Integer Partition Numbers p(g(n))",
+  "statement": "For every non-constant integer-valued polynomial g(n) that is eventually positive, must the integer partition number p(g(n)) be even for infinitely many n (and odd for infinitely many n — Parkin-Shanks / Subbarao extensions)?",
+  "field": "Partition Congruences & Modular Forms Mod 2",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2016,
+  "originators": [
+    "Ken Ono & Ashvin Swaminathan"
+  ],
+  "prize": {
+    "label": "Left to Solve / Papers (PartitionParity)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RIEMANN",
+    "HUB:LANGLANDS",
+    "HUB:BSD"
+  ],
+  "related": [],
+  "notes": "formal_expression: For all non-const integer-valued g(n) -> +inf:  #{n : p(g(n)) even} = inf  &  #{n : p(g(n)) odd} = inf\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Papers (PartitionParity.ono.polynomial)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Even Parkin-Shanks's 50/50 parity conjecture for p(n) itself remains completely open; generalized polynomial progressions g(n) are formalized in Lean 4 on Left to Solve.\ncompeting_approaches: Galois representations attached to mod-2 modular forms, Nicolas-Serre nilpotency of Hecke operators, Radu's Ramanujan-type congruence algorithms"
+}

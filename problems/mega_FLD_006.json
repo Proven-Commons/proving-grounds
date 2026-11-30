@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_006",
+  "title": "High-Reynolds-Number Wall-Bounded Turbulence, Log-Law Universality & Drag Reduction Limits",
+  "statement": "Is the von Kármán constant κ ≈ 0.39 truly universal across pipe, channel, and flat-plate boundary layers as Re_τ → ∞, how do outer superstructures modulate near-wall streaks, and what is the theoretical maximum net energy-saving turbulent drag reduction?",
+  "field": "Wall-Bounded Fluid Mechanics",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1930,
+  "originators": [
+    "Theodore von Kármán, Ludwig Prandtl, Alexander Smits & Ivan Marusic"
+  ],
+  "prize": {
+    "label": "NASA CFD Vision 2030 / Global Transport Decarbonization",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-001",
+    "FLD-004",
+    "FLD-025",
+    "FLD-013"
+  ],
+  "related": [],
+  "notes": "formal_expression: U^+(y^+) = (1/κ) ln(y^+) + B   (Is κ universal as Re_τ → ∞?);  f_drag(Re_τ) asymptotic scaling\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; RL active wall-actuation strategies discover novel drag-reduction wave controls\nregistry_source: Annual Review of Fluid Mechanics (Smits–McKeon–Marusic) / NASA CFD Vision 2030\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: High-Re facilities (Re_τ > 10^5) revealed subtle non-universality of κ across geometries and nonlinear amplitude modulation of near-wall turbulence by giant outer eddies; predicting rough-wall drag and achieving >30% net energy-positive active drag reduction remain open\ncompeting_approaches: CICLoPE underground long pipe & Princeton Superpipe facilities; Townsend attached-eddy hypothesis; active traveling-wave wall oscillation & riblet/superhydrophobic surfaces; wall-modeled LES (WMLES)"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_036",
+  "title": "Finiteness of Tate-Shafarevich Groups (Sha Conjecture)",
+  "statement": "Is the Tate-Shafarevich group Ш(A/K) — measuring failure of the Hasse local-global principle for principal homogeneous spaces — always finite for every abelian variety A over a number field K?",
+  "field": "Arithmetic Geometry",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "John Tate & Igor Shafarevich"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-006",
+    "NT-031",
+    "NT-049",
+    "NT-037"
+  ],
+  "related": [],
+  "notes": "formal_expression: |Ш(A/K)| = |ker(H^1(K, A) → ∏_v H^1(K_v, A))| < ∞\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Tate-Shafarevich Conjecture; BSD Prerequisite; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for modular elliptic curves over Q of analytic rank <= 1 (Rubin, Kolyvagin); not a single elliptic curve over Q of algebraic rank >= 2 is unconditionally known to have finite Ш(E/Q)\ncompeting_approaches: Kolyvagin Euler systems & Heegner points; p-descent & Selmer group bounding; flat duality & Cassels-Tate pairing; BSD rank >= 2 mechanisms"
+}

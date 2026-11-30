@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_031",
+  "title": "Algorithmic Game Theory: PPAD-Completeness & Realistic Market Equilibrium Dynamics",
+  "statement": "Since computing a Nash equilibrium (and Arrow-Debreu market equilibrium) is PPAD-complete—likely intractable even for computers—how do real markets and multi-agent systems navigate non-convergent chaotic learning dynamics, and is PPAD cryptographically hard under standard assumptions?",
+  "field": "Game Theory & Theoretical Economics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1994,
+  "originators": [
+    "John Nash (1950) / Christos Papadimitriou / Constantinos Daskalakis & Paul Goldberg"
+  ],
+  "prize": {
+    "label": "Nevanlinna / Gödel Prize Lineage (Daskalakis-Goldberg-Papadimitriou)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:P_VS_NP",
+    "HUB:CRYPTO_OWF",
+    "ECON-032",
+    "ECON-042",
+    "PHIL-028"
+  ],
+  "related": [],
+  "notes": "formal_expression: Nash Equilibrium ∈ PPAD-complete (DGP);   No-Regret Multiplicative Weights  ==>  Limit Cycles / Chaos\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No Verified Complexity Separation Proof (PPAD vs. FP Remains Open)\nregistry_source: STOC / FOCS / ACM EC Algorithmic Game Theory Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Proving PPAD hardness from plain standard cryptographic assumptions (without indistinguishability obfuscation) and characterizing smoothed-analysis / average-case complexity of Nash & market equilibria remain central open frontiers\ncompeting_approaches: Coarse Correlated Equilibria (tractable via no-regret learning); Cryptographic Hardness of PPAD from Learning With Errors / Fiat-Shamir (Choudhuri et al., Jawale et al.); Chaos & Recurrence in Replicator/Hedge Dynamics (Piliouras)"
+}

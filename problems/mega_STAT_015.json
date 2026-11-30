@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_015",
+  "title": "Rigorous Ultrametricity & Temperature Chaos in Sparse and Finite-Range Spin Glasses",
+  "statement": "Can Parisi ultrametricity of pure-state overlaps be proved WITHOUT artificial multi-spin perturbations for the pure Sherrington–Kirkpatrick model, and does ultrametricity (together with rigorous temperature chaos) hold for diluted sparse Bethe-lattice spin glasses?",
+  "field": "Spin Glasses & High-Dimensional Probability",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1983,
+  "originators": [
+    "Giorgio Parisi / Dmitry Panchenko / Sourav Chatterjee / Michel Talagrand"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-014",
+    "STAT-016",
+    "STAT-030",
+    "STAT-037"
+  ],
+  "related": [],
+  "notes": "formal_expression: ℙ(R_{12} ≥ min(R_{13}, R_{23}) − ε) → 1   (without perturbation for pure SK & diluted sparse models?)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — core mathematical spin-glass frontier\nregistry_source: Panchenko / Talagrand Spin Glass Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Panchenko proved ultrametricity for perturbed dense SK models and chaos for mixed even-p models, yet removing perturbations for pure SK (p=2) and proving the cavity/RSB free energy formula for sparse diluted spin glasses remain open\ncompeting_approaches: Panchenko's ultrametricity theorem via Ghirlanda–Guerra identities (2013); Chen–Panchenko temperature chaos for mixed p-spin models; sparse cavity-method exchangeability (Panchenko–Talagrand); El Alaoui–Montanari–Sellke algorithmic sampling"
+}

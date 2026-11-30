@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_023",
+  "title": "Scalable Zero-Carbon High-Temperature Industrial Process Heat (>1,000 °C) for Glass, Chemicals & Aluminum",
+  "statement": "Direct combustion of coal and natural gas for >1,000 °C industrial furnaces (steam crackers, cement kilns, glass melters, alumina calciners) produces ~15% of global CO2; how can electrified plasma torches, resistive thermal-brick batteries, or solar-concentrator kilns deliver 24/7 >1,500 °C heat at fossil gas parity?",
+  "field": "Industrial Energy & Thermal Engineering",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2018,
+  "originators": [
+    "DOE Industrial Heat Shot / Julio Friedmann / Thermal Decarbonization Community"
+  ],
+  "prize": {
+    "label": "DOE Industrial Heat Shot / EU Innovation Fund",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-002",
+    "ENR-009",
+    "ENG-003",
+    "ENR-024",
+    "ENG-032"
+  ],
+  "related": [],
+  "notes": "formal_expression: Continuous Industrial Heat T = 1,000-1,800 C at <$10/MMBtu From Intermittent Zero-Carbon Electricity\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — High-Temperature Industrial Process Frontier\nregistry_source: DOE Industrial Heat Shot / IEA Industry Decarbonization\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: First electric ethylene steam-cracker pilot ran in 2024 and brick thermal batteries hit 1,500-1,800 °C, yet industrial electricity-to-gas price ratios (3-5x spark spread) and refractory electrode wear stall gigawatt-scale factory retrofits\ncompeting_approaches: Resistive graphite/ceramic thermal energy storage bricks (Rondo, Antora, Electrified Thermal); electric steam-cracking furnaces (BASF/SABIC/Linde); concentrated solar thermal receivers (Heliogen); induction & plasma kilns"
+}

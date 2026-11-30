@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_014",
+  "title": "Metaphysical Grounding, Ontological Dependence & Fundamental Reality",
+  "statement": "Does reality bottom out in a bedrock fundamental level (Metaphysical Foundationalism), descend infinitely without a bottom ('turtles all the way down'—Infinitism), or form mutually interdependent webs (Coherentism)—and is 'grounding' one unified relation or many?",
+  "field": "Metaphysics",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 2009,
+  "originators": [
+    "Kit Fine / Jonathan Schaffer / Gideon Rosen / Jessica Wilson"
+  ],
+  "prize": {
+    "label": "Core Metametaphysics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 2,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:HOLOGRAPHY",
+    "HUB:QUANTUM_GRAVITY",
+    "PHIL-006",
+    "PHIL-010",
+    "PHIL-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: Well-Foundedness of Grounding (≺):  ∀S≠∅ ∃x∈S ¬∃y (y ≺ x)   vs.   Infinite Descent / Coherentist Loops\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Foundational Metaphysics)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: AdS/CFT holographic dualities in theoretical physics—where two radically different dimensional descriptions appear mutually equivalent without either obviously grounding the other—have fueled metaphysical coherentism and anti-foundationalism\ncompeting_approaches: Metaphysical Foundationalism (Schaffer); Metaphysical Infinitism / Gunky Worlds (Bliss, Morganti); Coherentist Structural Interdependence; Grounding Skepticism (Jessica Wilson: specific 'small-g' relations suffice)"
+}

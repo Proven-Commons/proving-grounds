@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_031",
+  "title": "Sendov's Conjecture on Critical Points of Complex Polynomials",
+  "statement": "If a complex polynomial P(z) of degree n ≥ 2 has all of its zeros inside the closed unit disk {|z| ≤ 1}, must the closed disk of radius 1 centered at EVERY zero of P contain at least one critical point (zero of P')?",
+  "field": "Complex Analysis & Geometry of Polynomials",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1959,
+  "originators": [
+    "Blagovest Sendov (formerly Ilieff's Conjecture)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 3,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-032",
+    "ANL-033",
+    "ANL-034"
+  ],
+  "related": [],
+  "notes": "formal_expression: P(z) = ∏_{k=1}^n (z - z_k), |z_k| ≤ 1  ==>  ∀k, ∃ζ with P'(ζ) = 0 and |ζ - z_k| ≤ 1 ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No proof for all remaining finite degrees; Terence Tao's 2020 proof for sufficiently large degree n ≥ n_0 left a finite but astronomically large range of middle degrees unclosed.\nregistry_source: Marden Geometry of Polynomials / Tao (2020) Annals of Math Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all degrees n ≤ 8 (Brown-Xiang 1999) and for all sufficiently large degrees n ≥ n_0 (Terence Tao 2020, non-effective n_0); bridging 9 ≤ n < n_0 with an explicit unified proof for all degrees remains open!\ncompeting_approaches: Brown-Xiang (n ≤ 8 exact proof); Dégot & Chalebgwa effective bounds; Terence Tao (2020, Annals of Math) proof for all sufficiently large degrees n ≥ n_0 via potential theory & measure concentration"
+}

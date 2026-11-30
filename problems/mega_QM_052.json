@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_052",
+  "title": "Existence of Sterile Neutrinos & Short-Baseline Reactor/Gallium Anomalies",
+  "statement": "Do gauge-singlet sterile neutrinos exist at the eV scale (explaining LSND, MiniBooNE, and the >4σ BEST gallium deficit), at the keV scale (warm dark matter), or at the GeV–TeV scale (seesaw heavy neutral leptons)?",
+  "field": "Neutrino Physics Beyond the Standard Model",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "LSND, MiniBooNE, GALLEX/SAGE & BEST Collaborations"
+  ],
+  "prize": {
+    "label": "Fermilab SBN / CERN SHiP / KATRIN TRISTAN",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-035",
+    "QM-055",
+    "ASTRO-001",
+    "ASTRO-020"
+  ],
+  "related": [],
+  "notes": "formal_expression: ν_α = ∑_{i=1}^{3+N_s} U_{αi} ν_i   (Δm^2_{41} ~ 1 eV^2 vs. keV warm DM vs. GeV HNL)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI closure; Fermilab SBN (SBND/ICARUS) and KATRIN TRISTAN directly test eV and keV sterile sectors\nregistry_source: PDG Sterile Neutrino Review / Fermilab Short-Baseline Neutrino Program\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: MicroBooNE strongly disfavored simple eV sterile explanations of MiniBooNE, yet the BEST gallium experiment reinforced a >4σ electron-neutrino disappearance deficit that sharply clashes with reactor and Planck cosmological bounds\ncompeting_approaches: Fermilab Short-Baseline Neutrino program (SBND + MicroBooNE + ICARUS); KATRIN/TRISTAN keV search; CERN SHiP beam-dump search for GeV heavy neutral leptons; cosmological N_eff bounds"
+}

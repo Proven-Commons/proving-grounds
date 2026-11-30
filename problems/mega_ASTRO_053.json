@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_053",
+  "title": "Planetesimal Formation Across the Meter-Size Radial Drift & Fragmentation Barrier",
+  "statement": "How do micron-sized dust grains in protoplanetary disks rapidly jump across the centimeter-to-meter 'radial drift & bouncing/fragmentation barrier'—where headwind drag spirals pebbles into the star within ~100 orbits—to form 100-km planetesimals?",
+  "field": "Planet Formation & Protoplanetary Disks",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1977,
+  "originators": [
+    "Stuart Weidenschilling / Andrew Youdin & Jeremy Goodman"
+  ],
+  "prize": {
+    "label": "ALMA / JWST / NASA OSIRIS-REx & Psyche",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-049",
+    "ASTRO-054",
+    "ASTRO-057",
+    "ASTRO-064",
+    "HUB:TURBULENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: t_{drift}(St ≈ 1) ~ 100 yr  ≪  t_{disk} ~ 3 Myr;   bouncing/fragmentation threshold v_{frag} ~ 1–10 m/s\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; exact threshold conditions for streaming instability across realistic turbulent magnetized disks remain open\nregistry_source: ALMA / JWST Planet Formation Frontiers / Planetary Decadal Survey\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: ALMA revealed ubiquitous concentric dust-trapping rings even in <0.5 Myr young disks (creating a chicken-and-egg puzzle of what carved rings before planets formed!), while 3D streaming-instability simulations struggle when disk turbulence exceeds α ~ 10^-3\ncompeting_approaches: Streaming Instability & pebble-trapping pressure bumps (ALMA rings/vortices); electrostatic/ice-sticking microphysics; pebble accretion onto planetary embryos; JWST water-snowline volatile chemistry + asteroid sample returns (OSIRIS-REx, Hayabusa2)"
+}

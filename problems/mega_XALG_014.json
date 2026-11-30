@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XALG_014",
+  "title": "Classification of Just-Infinite Pro-p Groups & Branch vs. p-adic Analytic Dichotomy",
+  "statement": "Can all hereditarily just-infinite pro-p groups (infinite pro-p groups in which every non-trivial closed normal subgroup of every open subgroup has finite index) be completely classified — specifically, do non-linear, non-Golod–Shafarevich, finite-width examples exist beyond p-adic/𝔽_p[[t]]-analytic groups?",
+  "field": "Profinite & Pro-p Group Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1994,
+  "originators": [
+    "Aner Shalev, Efim Zelmanov & Rostislav Grigorchuk"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XALG-004",
+    "XALG-017",
+    "XALG-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: Classify all hereditarily just-infinite pro-p groups G (positive-width vs. Nottingham / analytic families)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; Grigorchuk proved every just-infinite pro-p group is either branch or virtually a direct product of hereditarily just-infinite pro-p groups, leaving the hereditarily just-infinite classification wide open\nregistry_source: Kourovka Notebook / Klopsch–Barnea–Shalev Pro-p Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Coclass theorems completely classify finite-coclass pro-p groups (all p-adic analytic), and the Nottingham group sits in the finite-width non-analytic family; classifying all hereditarily just-infinite pro-p groups of finite width (and testing whether any have intermediate subgroup growth) remains open\ncompeting_approaches: Leedham-Green–McKay coclass theory (solved finite coclass); Klaas–Leedham-Green–Plesken finite-width Lie rings; Zelmanov restricted-Burnside pro-p criteria; Ershov–Jaikin-Zapirain Golod–Shafarevich pro-p groups"
+}

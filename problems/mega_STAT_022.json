@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_022",
+  "title": "Directed Polymers in Random Environment: Strong Disorder & 2D Critical Phase",
+  "statement": "For directed polymers in i.i.d. random environments in dimension d ≥ 3, does the strong-disorder phase strictly coincide with very strong disorder (free-energy gap p(β) < 0 whenever β > β_c), and what is the exact endpoint localization geometry of the critical 2D stochastic heat flow?",
+  "field": "Disordered Systems & Stochastic Mechanics",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "David Huse & Christopher Henley / Erwin Bolthausen / Francis Comets"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-004",
+    "STAT-011",
+    "STAT-015",
+    "STAT-019"
+  ],
+  "related": [],
+  "notes": "formal_expression: β_c =? β̄_c  (Weak-to-Strong vs. Very-Strong Disorder in d ≥ 3);   2D Critical SHF polymer path measure ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active probability frontier linked to 2D critical stochastic heat flow\nregistry_source: Comets Directed Polymers Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Junk & Lacoin (2024–2025) achieved major breakthroughs showing β_c = β̄_c in broad d ≥ 3 settings and 2D subcritical/critical limits were constructed via SHF, yet general unbounded environments, exact 3D fluctuation exponents, and 2D supercritical scaling remain open\ncompeting_approaches: Junk–Lacoin (2024–2025) breakthroughs proving β_c = β̄_c under mild/bounded-environment conditions; Caravenna–Sun–Zygouras 2D critical stochastic heat flow; Bates–Chatterjee endpoint localization"
+}

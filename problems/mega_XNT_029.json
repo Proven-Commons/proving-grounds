@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_029",
+  "title": "Mertens Function Optimal Growth Rate & Unboundedness of M(x) / √x",
+  "statement": "Does the Mertens summatory Möbius function M(x) = ∑_{n ≤ x} μ(n) satisfy limsup_{x→∞} |M(x)| / √x = ∞, and does its exact maximal envelope follow the Gonek–Ng law M(x) = O(√x (log log log x)^{5/4})?",
+  "field": "Analytic Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1897,
+  "originators": [
+    "Franz Mertens (modern Gonek–Ng conjecture after Odlyzko–te Riele 1985)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RIEMANN",
+    "XNT-023",
+    "XNT-043"
+  ],
+  "related": [],
+  "notes": "formal_expression: M(x) = ∑_{n ≤ x} μ(n):  limsup |M(x)|/√x = ∞ ?  and  M(x) ≪ √x (log log log x)^{5/4} ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; Odlyzko–te Riele disproved |M(x)| < √x in 1985, yet even proving limsup |M(x)| / √x = ∞ remains open unconditionally\nregistry_source: Odlyzko–te Riele 1985 / Ng 2004 / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Hurst (2018) proved limsup M(x)/√x > 1.826 and liminf M(x)/√x < -1.837 via LLL on thousands of zeta zeros, yet no explicit integer x with |M(x)| > √x has ever been computed (smallest suspected ~10^{500}), and proving unboundedness of M(x)/√x remains open\ncompeting_approaches: LLL lattice-basis-reduction Diophantine zero-alignment (Odlyzko–te Riele, Hurst 2018); Ng (2004) random-matrix / Gonek moments of 1/ζ'(ρ); explicit Riemann Hypothesis equivalence M(x) = O(x^{1/2 + ε})"
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_017",
+  "title": "Gilbreath's Conjecture on Iterated Prime Differences",
+  "statement": "If one repeatedly takes absolute forward differences of the sequence of primes (2, 3, 5, 7, 11, ...), does EVERY resulting row begin with 1?",
+  "field": "Elementary Number Theory & Prime Sequences",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1958,
+  "originators": [
+    "Norman L. Gilbreath (earlier François Proth 1878)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 3,
+    "civilizational_impact": 3,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-018",
+    "XNT-019",
+    "XNT-020"
+  ],
+  "related": [],
+  "notes": "formal_expression: d_0(n) = p_n, d_{k+1}(n) = |d_k(n+1) - d_k(n)|  ==>  ∀k ≥ 1: d_k(1) = 1\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; verified for first 10^{13} primes yet lacks a theoretical bridge to analytic prime-gap bounds\nregistry_source: Guy UPINT A10 / Wikipedia Unsolved Math\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Odlyzko (1993) verified up to π(10^{13}) ≈ 3.46 × 10^{11} rows and argued the phenomenon stems from initial (2, odd, odd...) parity plus modest gaps rather than deep prime arithmetic, yet a rigorous proof remains absent\ncompeting_approaches: Odlyzko binary cellular-automaton mixing heuristics; prime-gap maximal bounds; random parity-preserving sequence models"
+}

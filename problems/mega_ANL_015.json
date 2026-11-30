@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_015",
+  "title": "Higher-Dimensional Ricci Flow Singularity Classification and Canonical Surgery (n ≥ 4)",
+  "statement": "Can all finite-time singularities of Ricci flow on closed n-manifolds (n ≥ 4, especially 4-manifolds) be classified up to canonical singularity models and continued canonically through singularities to resolve smooth 4-manifold classification?",
+  "field": "Geometric Analysis & Parabolic PDEs",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Richard Hamilton / Grigori Perelman / Richard Bamler"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Fields Medal Lineage)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-002",
+    "GEOM-018",
+    "GEOM-020",
+    "ANL-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂g/∂t = -2 Ric(g) on M^n (n ≥ 4)  ==>  generic singularity taxonomy & canonical flow?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; Bamler's F-convergence compactness theory (2020-2025) drives purely human geometric analysis.\nregistry_source: Hamilton-Perelman Ricci Flow Program / Bamler Compactness Theory\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Completely resolved in dim 3 (Perelman 2003, Kleiner-Lott, Bamler-Kleiner); Bamler proved in all dimensions that singular sets have parabolic codimension ≥ 4 and tangent flows are metric solitons, yet generic 4D singularity classification and surgery stay open.\ncompeting_approaches: Bamler (2020-2023) Nash entropy & metric-flow compactness (codim-4 singular set); Perelman-Kleiner-Lott-Bamler 3D canonical flow; Kähler-Ricci flow (Song-Tian); non-collapsed shrinking gradient solitons"
+}

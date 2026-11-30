@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_035",
+  "title": "Heritage Conservation Engineering: Climate-Adapting Historic Masonry and Cultural Monuments Without Damage",
+  "statement": "Rising humidity swings, salt crystallization, extreme storms, and sea-level rise are rapidly eroding historic stone cathedrals, mudbrick cities, and archaeological sites; how can reversible, breathable, visually invisible interventions insulate and stabilize heritage structures without triggering hidden trapped-moisture decay?",
+  "field": "Architectural Conservation & Structural Heritage",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "Venice Charter / ICCROM / Heritage Science Community"
+  ],
+  "prize": {
+    "label": "Getty Conservation Institute / EU Horizon Heritage Science",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-003",
+    "ENG-005",
+    "ARC-019",
+    "ENG-050",
+    "ARC-042"
+  ],
+  "related": [],
+  "notes": "formal_expression: Hygrothermal Salt-Crystallization Fatigue + Sea-Level Intrusion -> Reversible Breathable Structural Stabilization\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Conservation Materials & Climate Adaptation Frontier\nregistry_source: UNESCO World Heritage / ICOMOS / Getty Conservation Institute\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Incompatible 20th-century Portland cement repairs and impervious sealants accelerated salt spalling across thousands of monuments; climate-proofing UNESCO sites under +2-3 °C extremes without destroying authenticity remains critically under-solved\ncompeting_approaches: Nano-lime and bio-mineralized carbonate stone consolidants; breathable aerogel/hemp-lime interior thermal plasters; reversible titanium/CFRP seismic ties; high-resolution LiDAR digital-twin monitoring"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_019",
+  "title": "Peto's Paradox: Molecular Mechanisms of Extreme Cancer Resistance in Whales & Elephants",
+  "statement": "Why do bowhead whales (1000× more cells, >200-year lifespan) and elephants suffer dramatically lower cancer mortality than tiny short-lived mice—and can their anti-neoplastic mechanisms be translated safely to humans?",
+  "field": "Evolutionary Oncology & Comparative Genomics",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1977,
+  "originators": [
+    "Richard Peto / Carlo Maley / Vera Gorbunova"
+  ],
+  "prize": {
+    "label": "Cancer Research UK / NIA Comparative Longevity",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-002",
+    "BIO-024",
+    "BIO-036",
+    "MED-003"
+  ],
+  "related": [],
+  "notes": "formal_expression: Risk(Cancer) ≠∝ N_{cells} × t_{lifespan}^k  across mammalian orders (Peto Scaling Breakdown)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Comparative genomics identifies candidate loci (TP53, CIRBP); causal translation to human cancer prevention requires wet-lab proof\nregistry_source: Evolutionary Oncology Grand Challenges / Wikipedia Unsolved Problems in Biology\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: 2024–2025 studies revealed bowhead whales rely on hyper-efficient CIRBP-mediated DNA repair rather than extra tumor-suppressor deaths, while cross-species somatic mutation scaling explained part—but not all—of cancer resistance across vertebrates\ncompeting_approaches: Elephant 20-copy TP53 & LIF6 'zombie gene' apoptosis; bowhead whale CIRBP ultra-accurate DNA double-strand break repair (2024–2025!); naked mole-rat high-molecular-weight hyaluronan; slower somatic mutation rates"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_053",
+  "title": "Tensor Network Models of Dynamical Lorentzian Spacetime (Beyond Static AdS MERA)",
+  "statement": "Can discrete tensor networks (such as MERA, HaPPY codes, or random tensor networks) be generalized from static hyperbolic spatial slices to capture real-time Lorentzian dynamics, diffeomorphism invariance, and sub-AdS bulk locality?",
+  "field": "Holography & Tensor Networks",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2009,
+  "originators": [
+    "Brian Swingle / Fernando Pastawski, Beni Yoshida, Daniel Harlow & John Preskill"
+  ],
+  "prize": {
+    "label": "Simons It from Qubit Collaboration",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-044",
+    "GR-046",
+    "GR-049",
+    "QM-019",
+    "HUB:FAULT_TOL_QC"
+  ],
+  "related": [],
+  "notes": "formal_expression: |Ψ_{CFT}⟩ = Tr_{bulk}(⊗_v T_v)  ==>  Exact Lorentzian time evolution & continuous Poincaré symmetry?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI construction; a tensor network capturing continuous Lorentzian time evolution, sub-AdS locality, and flat/dS dynamics stays open\nregistry_source: It from Qubit / Holographic Tensor Network Literature\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Random and hyperinvariant tensor networks reproduce static Ryu–Takayanagi area laws and error correction, yet constructing a fully covariant, Lorentzian, sub-AdS-local gravitational tensor network remains open\ncompeting_approaches: Continuous MERA (cMERA) & path-integral optimization (Caputa–Takayanagi); hyperinvariant & matchgate tensor networks; Lorentzian quantum-circuit spacetime nets (Milsted–Vidal); non-isometric dynamical networks"
+}

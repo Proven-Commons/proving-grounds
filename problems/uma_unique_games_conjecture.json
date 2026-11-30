@@ -1,0 +1,51 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_unique_games_conjecture",
+  "title": "The Unique Games Conjecture",
+  "statement": "For every ε, distinguishing unique-label-cover instances that are (1−ε)-satisfiable from ε-satisfiable is NP-hard; if true, it pins down the exact approximability threshold of many optimization problems.",
+  "field": "Computational Complexity Theory",
+  "subfields": [
+    "Hardness of Approximation",
+    "PCP Theory",
+    "Probabilistically Checkable Proofs"
+  ],
+  "tags": [
+    "approximation",
+    "PCP",
+    "2-to-2",
+    "hardness"
+  ],
+  "year_posed": 2002,
+  "originators": [
+    "Subhash Khot"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 86,
+    "centrality": 72,
+    "tractability": 35,
+    "css": 64.1,
+    "rank": 51,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/unique-games-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": "Source atlas status: active-progress."
+}

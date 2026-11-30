@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_047",
+  "title": "Rational Engineered Live Biotherapeutics & Durable Human Gut Microbiome Engraftment",
+  "statement": "Why do rationally designed synthetic bacterial consortia and engineered live biotherapeutics unpredictably wash out of individual patients' guts within days—and how can we guarantee safe, controllable, long-term ecological engraftment and therapeutic metabolite delivery?",
+  "field": "Microbiome Medicine & Synthetic Bioengineering",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Jeffrey Gordon / Michael Fischbach / Eric Pamer / Rob Knight / Timothy Lu"
+  ],
+  "prize": {
+    "label": "NIH Human Microbiome / ARPA-H Living Therapeutics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-055",
+    "MED-028",
+    "MED-034",
+    "NEURO-050",
+    "MED-039"
+  ],
+  "related": [],
+  "notes": "formal_expression: Defined Engineered Consortium C_0 + Resident Microbiome Priority Effects ==> Durable Engraftment & Clinical Effect?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Defined donor-derived consortia won FDA approval for recurrent C. difficile (Vowst/Rebyota); achieving predictable durable engraftment and clinical efficacy in IBD, oncology, metabolic & neuro disease remains unsolved\nregistry_source: FDA Live Biotherapeutic Products / Human Microbiome Translational Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: FDA-approved oral microbiome spores cured recurrent C. difficile (~88% success), yet several Phase II/III defined consortia trials for ulcerative colitis and oncology stumbled on variable patient engraftment—proving ecological colonization rules remain the prime bottleneck\ncompeting_approaches: Orthogonal dietary-prebiotic metabolic-niche carving (porphyran-exclusive engineered Bacteroides); defined 100+ strain synthetic human ecosystems (hCom2, Fischbach Cell 2022–2025!); CRISPR-phage targeted resident-niche clearing prior to engraftment; auxotrophic biocontainment"
+}

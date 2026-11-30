@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_026",
+  "title": "Sogge's Local Smoothing Conjecture for Wave Equations in Higher Dimensions (n ≥ 3)",
+  "statement": "For the linear wave equation in ℝ^{n+1} (n ≥ 3), does time-averaging over t ∈ [1, 2] yield the full sharp local smoothing gain of nearly 1/p derivatives in L^p space-time norms for all p ≥ 2n/(n - 1)?",
+  "field": "Harmonic Analysis & Hyperbolic PDEs",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1991,
+  "originators": [
+    "Christopher D. Sogge"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-003",
+    "ANL-024",
+    "ANL-025",
+    "ANL-009"
+  ],
+  "related": [],
+  "notes": "formal_expression: ‖e^{it√(-Δ)} f‖_{L^p(ℝ^n × [1,2])} ≤ C ‖f‖_{W^{s_p - 1/p + ε, p}(ℝ^n)}  (n ≥ 3)?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; Guth-Wang-Zhang (2020) completely solved the 2+1D case via square-function estimates, leaving n ≥ 3 open.\nregistry_source: Sogge (1991) Propagation of Singularities and Maximal Functions\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Completely proved in dimension n=2 by Guth, Wang & Zhang (2020), and proved for p ≥ 2(n+1)/(n-1) in all dimensions via Bourgain-Demeter decoupling; the critical range 2n/(n-1) ≤ p < 2(n+1)/(n-1) stays open for all n ≥ 3 (and implies Restriction & Bochner-Riesz!).\ncompeting_approaches: Guth-Wang-Zhang (2020, Annals of Math) sharp proof for n=2; Bourgain-Demeter l² decoupling for the light cone (implies sharp range for p ≥ 2(n+1)/(n-1)); Gan-Guth-Maldague & Gao-Liu-Miao-Xi cinematic curvature bounds"
+}

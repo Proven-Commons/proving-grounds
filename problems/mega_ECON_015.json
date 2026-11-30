@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_015",
+  "title": "Economics of Post-Labor Abundance: Pricing Scarcity, Compute Rents & Ownership in Automated Economies",
+  "statement": "If autonomous AI and robotics drive the marginal cost of cognitive and routine physical labor toward energy-and-compute costs, how do wages, interest rates, positional goods (land, status, trust), and sovereign tax bases equilibrate when human labor ceases to be the primary income conduit?",
+  "field": "Macroeconomics of AI & Political Economy",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2021,
+  "originators": [
+    "Anton Korinek & Joseph Stiglitz / Erik Brynjolfsson / Philip Trammell / Glen Weyl"
+  ],
+  "prize": {
+    "label": "NBER Economics of Transformative AI Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-004",
+    "ECON-005",
+    "PHIL-052",
+    "HUB:OOD_AGI",
+    "HUB:COMMERCIAL_FUSION"
+  ],
+  "related": [],
+  "notes": "formal_expression: As Wage w_L < Subsistence Under AGI Capital K_AI:   How Do Aggregate Demand, Positional Scarcity & Tax Bases Close?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active Macro-Modeling of AGI Scenarios — Empirically Untested Frontier\nregistry_source: NBER Economics of Transformative AI / Brookings / GPI\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Formal economic growth models of transformative AI (Korinek, Trammell, Erdil-Besiroglu) diverge radically—predicting anywhere from 2% modest growth constrained by physical/regulatory bottlenecks to 20%+ explosive growth requiring total tax-system redesign\ncompeting_approaches: Korinek-Suh Scenarios for Transformative AI Macroeconomics; Bottleneck-Factor Rents (energy, land, human-verified authenticity, compute); Sovereign Compute/Equity Dividends; Windfall Clause & Broad Capital Ownership Models"
+}

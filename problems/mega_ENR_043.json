@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_043",
+  "title": "Lignocellulosic Biomass Deconstruction & Sustainable Biorefineries Without Land-Use Competition",
+  "statement": "Agricultural residues and forestry wastes offer billions of tons of non-food carbon annually—yet recalcitrant crystalline cellulose and complex cross-linked lignin resist affordable breakdown ('you can make anything from lignin except money'); how can consolidated bioprocessing unlock cost-competitive cellulosic aviation fuels and bio-plastics without displacing food or forests?",
+  "field": "Bioenergy, Biorefineries & Lignin Valorization",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1978,
+  "originators": [
+    "DOE Bioenergy Research Centers / Lignin Valorization Community"
+  ],
+  "prize": {
+    "label": "DOE Bioenergy Research Centers (GLBRC/JBEI/CBI)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-016",
+    "ENR-029",
+    "ENR-025",
+    "ENR-036",
+    "HUB:WHOLE_CELL"
+  ],
+  "related": [],
+  "notes": "formal_expression: Lignin-Cellulose Recalcitrance Barrier -> One-Pot Consolidated Bioprocessing + High-Value Aromatic Lignin Co-Products\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — Enzymatic & Catalytic Biomass Engineering Frontier\nregistry_source: DOE Bioenergy Technologies Office (BETO) / IEA Bioenergy\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Multiple commercial cellulosic ethanol plants shuttered over enzyme cost and feedstock-handling clogs, leaving lignin valorization and sustainable residue-harvesting limits (protecting soil carbon) as decisive hurdles for bio-SAF and BECCS\ncompeting_approaches: Lignin-first reductive catalytic fractionation (RCF) yielding valuable phenolic monomers; consolidated thermophilic microbes (Clostridium thermocellum) combining enzyme production & fermentation; genetically 'zip-lignin' easy-deconstruct energy crops"
+}

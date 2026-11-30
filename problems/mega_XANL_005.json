@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XANL_005",
+  "title": "Iwaniec's Conjecture on the Exact L^p Norm of the Beurling–Ahlfors Transform",
+  "statement": "Does the L^p(ℂ) → L^p(ℂ) operator norm of the Beurling–Ahlfors singular integral transform Sf(z) = -(1/π) p.v. ∫_ℂ f(w)/(z - w)^2 dA(w) equal EXACTLY p* - 1 = max(p - 1, 1/(p - 1)) for every 1 < p < ∞?",
+  "field": "Harmonic Analysis & Quasiconformal Mappings",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Tadeusz Iwaniec"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XANL-004",
+    "XANL-017",
+    "XANL-006"
+  ],
+  "related": [],
+  "notes": "formal_expression: ‖S‖_{L^p(ℂ) → L^p(ℂ)}  =  max(p - 1, (p - 1)^{-1})  =:  p* - 1   (1 < p < ∞)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; Bañuelos–Janakiraman (2008) reached 1.575(p* - 1) via Burkholder martingale inequalities, while reaching the exact p* - 1 threshold remains open\nregistry_source: Iwaniec 1982 / Bañuelos–Wang–Janakiraman / Havin–Nikolski Problem Book\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Tightly coupled to Morrey's rank-1-convex vs. quasiconvex problem in 2D calculus of variations (Astala–Iwaniec–Saksman); Bañuelos–Janakiraman lowered the constant to 1.575(p* - 1) (and ~1.54 for large p via Borichev–Janakiraman–Volberg), yet reaching the sharp constant 1·(p* - 1) remains one of harmonic analysis's premier open conjectures\ncompeting_approaches: Burkholder's sharp martingale transform Bellman function (gives 2(p*-1), Bañuelos–Wang 1995); Nazarov–Volberg heat-extension Bellman functions; Bañuelos–Janakiraman (2008) 1.575(p*-1) space-time Brownian motion; Morrey rank-1 convexity vs. quasiconvexity equivalence"
+}

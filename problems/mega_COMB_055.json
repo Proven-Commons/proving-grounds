@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_055",
+  "title": "Positive Combinatorial Rule for Schubert Calculus Structure Constants",
+  "statement": "Does there exist a manifestly positive, subtraction-free combinatorial rule (generalizing Littlewood–Richardson tableaux and Knutson–Tao puzzles) for the Schubert polynomial structure constants c^w_{u, v} in the cohomology of the complete flag manifold Fl_n?",
+  "field": "Algebraic Combinatorics & Enumerative Geometry",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Alain Lascoux & Marcel-Paul Schützenberger / Hermann Schubert (Hilbert 15th Heritage)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Hilbert 15th Problem Lineage / Stanley #11)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-053",
+    "COMB-054",
+    "GEOM-001",
+    "COMB-044"
+  ],
+  "related": [],
+  "notes": "formal_expression: 𝔖_u · 𝔖_v = ∑_w c^w_{u, v} 𝔖_w  ==>  positive combinatorial count for all u, v, w ∈ S_n ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No general positive rule; Knutson-Zinn-Justin puzzle breakthroughs (up to 4-step flags, 2020-2024) and bumpless pipe dreams advance the frontier toward arbitrary flag manifolds.\nregistry_source: Hilbert's 15th Problem Legacy / Stanley Problem #11 / Knutson-Tao Puzzles\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Positive rules are known for Grassmannians (1-step), 2-step, 3-step, and 4-step (Knutson-Zinn-Justin via quantum integrability / Yang-Baxter R-matrices!), as well as separated-descent cases; general complete flag manifolds Fl_n (arbitrary u, v, w ∈ S_n) stay famously open!\ncompeting_approaches: Knutson-Tao (2003) & Knutson-Zinn-Justin (2020-2024) integrable-lattice-model puzzles (1-, 2-, 3-, and 4-step flag manifolds!); Billey-Jockusch-Stanley & Lam-Lee-Shimozono bumpless pipe dreams; separated-descent proofs (Knutson, Huang); Pak-Robichaux complexity analysis"
+}

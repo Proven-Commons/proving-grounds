@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_041",
+  "title": "Dixmier's Unitizability Problem for Amenable Groups",
+  "statement": "Is a discrete group G amenable if and only if every uniformly bounded representation π: G → GL(H) on a Hilbert space is similar to a unitary representation (unitizable)?",
+  "field": "Harmonic Analysis & Operator Theory",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "Jacques Dixmier"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-040",
+    "ANL-039",
+    "ANL-042",
+    "GEOM-054"
+  ],
+  "related": [],
+  "notes": "formal_expression: G discrete:  every uniformly bounded π: G → GL(H) is unitizable  <==>  G is amenable ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; non-amenable groups without free subgroups (Ol'shanskii monsters, Monod-Ozawa) complicate characterization.\nregistry_source: Dixmier (1950) Les moyennes invariantes dans les semi-groupes / Pisier Similarity Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Amenable => unitizable is classic (1950), and any group containing a free subgroup F₂ is non-unitizable; the mystery persists for non-amenable groups containing NO free subgroup (e.g., Ol'shanskii Tarski monsters and free Burnside groups B(m, n)).\ncompeting_approaches: Day & Dixmier (1950) proof that amenable => unitizable; Ehrenpreis-Mautner / Kunze-Stein non-unitizable representations of F₂; Epstein-Monod & Pisier (2001) length / exactness obstructions for Burnside/Tarski monster groups"
+}

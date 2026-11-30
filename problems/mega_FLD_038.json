@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_038",
+  "title": "Real-Gas Thermochemical Non-Equilibrium & Vibrational-Dissociation Coupling in Hypersonic Plasmas",
+  "statement": "How do tens of thousands of coupled rovibrational quantum states, radiative shock emission, surface catalysis, and ablating pyrolysis gases interact in Mach 15–40 planetary entry shock layers—and why do standard two-temperature models mispredict blackout and peak heating by >50%?",
+  "field": "Hypersonic Gas Dynamics & Plasma Chemistry",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1958,
+  "originators": [
+    "Chul Park, Graham Candler & NASA Entry Systems Community"
+  ],
+  "prize": {
+    "label": "NASA Planetary Entry, Descent & Landing Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-007",
+    "FLD-035",
+    "CHEM-005",
+    "HUB:SPACE_PROPULSION"
+  ],
+  "related": [],
+  "notes": "formal_expression: T_{trans} ≠ T_{rot} ≠ T_{vib} ≠ T_{elec}:  State-to-State master equations for N_2/O_2/CO_2 + radiative transfer\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; ab initio PES + ML state-to-state kinetic reductions replace empirical Park two-temperature models\nregistry_source: NASA Entry, Descent & Landing (EDL) Roadmap / AIAA Thermophysics\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Ab initio state-to-state databases for N2+N and O2+O revealed major non-Boltzmann vibrational depletion missed by Park's 1989 two-temperature model, yet coupled full 3D reacting-radiating-ablating simulations for Mars/Venus/Earth sample return remain intractable without heavy reduction\ncompeting_approaches: Ab initio potential energy surfaces (PES) + quasi-classical trajectory state-to-state rates (NASA Ames); coarse-grained grouped rovibrational bins; EAST shock-tube VUV radiative diagnostics; coupled gas-surface ablation catalysis"
+}

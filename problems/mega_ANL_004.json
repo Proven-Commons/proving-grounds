@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_004",
+  "title": "Global Regularity for the 2D Inviscid and Supercritical Surface Quasi-Geostrophic (SQG) Equation",
+  "statement": "Do smooth initial temperature fields for the 2D inviscid SQG equation (or fractionally dissipated supercritical SQG with (-Δ)^α, α < 1/2) remain globally smooth for all time, or do they blow up in finite time?",
+  "field": "Geophysical Fluid PDEs",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1994,
+  "originators": [
+    "Peter Constantin, Andrew Majda & Esteban Tabak"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-001",
+    "ANL-002",
+    "ANL-020",
+    "HUB:TURBULENCE",
+    "HUB:CLIMATE_ECS"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂θ/∂t + u·∇θ + κ(-Δ)^α θ = 0,  u = ∇^⊥(-Δ)^{-1/2} θ  (κ=0 or 0 < α < 1/2)  ==>  global C^∞?\nstatus_2026: Completely Open\nai_verification_nov2026: No credible AI proof claim; numerical patch-collapse simulations probe saddle singularities without analytical proof.\nregistry_source: Constantin-Majda-Tabak (1994) Geophysical Fluid Singularity Model\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Critical dissipation α = 1/2 solved (2007); finite-time blowup proved for SQG patches on half-plane (Kiselev et al.) and non-uniqueness of weak solutions (Buckmaster-Shkoller-Vicol 2019); smooth global regularity vs. blowup for inviscid and supercritical SQG on ℝ²/𝕋² stays open.\ncompeting_approaches: Caffarelli-Vasseur / Kiselev-Nazarov-Volberg critical α=1/2 De Giorgi & modulus-of-continuity proofs; Buckmaster-Shkoller-Vicol non-uniqueness of weak SQG; Kiselev-Ryzhik-Yao-Zlatos patch blowup with boundary"
+}

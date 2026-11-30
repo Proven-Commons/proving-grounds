@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_010",
+  "title": "Linguistic Typology Universals & Information-Theoretic Efficiency Trade-Offs",
+  "statement": "Why do virtually all ~7,000 human languages obey Zipf's frequency-length law, dependency-length minimization, and information-rate convergence (~39 bits/sec across fast Japanese and slow Vietnamese)—and which Greenbergian word-order universals reflect cognitive efficiency vs. historical shared ancestry?",
+  "field": "Quantitative Typology & Information Theory",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1949,
+  "originators": [
+    "George Kingsley Zipf / Joseph Greenberg / Ted Gibson, Richard Futrell & Steven Piantadosi"
+  ],
+  "prize": {
+    "label": "Grambank & Quantitative Typology Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-003",
+    "HUM-005",
+    "HUM-008",
+    "HUM-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: Information Rate R ≈ 39 bits/s Constant Across Languages;   Trade-Off: Minimize Speaker Effort + Listener Ambiguity\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Grambank & Universal Dependencies Scaling Laws Active — Deep Universals Debated\nregistry_source: PNAS / Trends in Cognitive Sciences / Grambank\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Grambank (2023–2025) revealed that functional communicative pressures explain word-order correlations far better than rigid parametric rules, yet why languages still preserve rampant 'inefficient' quirks (irregular verbs, opaque gender, complex ergativity) remains an active puzzle\ncompeting_approaches: Information-Theoretic Communicative Efficiency (Gibson, Futrell, Piantadosi, Coupé); Phylogenetic Typology Controlling Shared Descent (Grambank, WALS); Neural Memory-Bottleneck Models of Word-Order Harmony"
+}

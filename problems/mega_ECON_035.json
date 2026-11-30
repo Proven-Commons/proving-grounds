@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_035",
+  "title": "Bounded Rationality, Cognitive Hierarchy & Computationally Resource-Limited Strategic Play",
+  "statement": "Real humans and AI agents operate under strict time, memory, attention, and compute budgets rather than unbounded Bayesian optimization; what unified formal model of resource-rational bounded cognition predicts human and machine strategic play across unfamiliar games?",
+  "field": "Behavioral Game Theory & Decision Theory",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1955,
+  "originators": [
+    "Herbert Simon / Ariel Rubinstein / Colin Camerer / Christopher Sims (Rational Inattention)"
+  ],
+  "prize": {
+    "label": "Nobel Economics Lineage (Herbert Simon 1978)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-031",
+    "ECON-046",
+    "PHIL-031",
+    "HUB:OOD_AGI"
+  ],
+  "related": [],
+  "notes": "formal_expression: Maximize E[U(a)] - λ · Cost_Compute(Strategy π)   ==>   Infinite Regress of Meta-Optimization!\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: LLM & Resource-Rational Agent Benchmarks Active — Unified Theory Open\nregistry_source: Nobel Economics Lineage (Simon 1978) / Journal of Economic Theory\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Comparing human level-k strategic depth with test-time-compute reasoning LLMs revealed striking parallels in compute-bounded heuristics, yet solving the meta-level 'how much compute to spend deciding how much compute to spend' regress remains open\ncompeting_approaches: Sims Rational Inattention (Shannon mutual-information attention cost); Level-k & Cognitive Hierarchy Models (Camerer-Ho-Chong); Quantal Response Equilibrium (McKelvey-Palfrey); Computational Resource Rationality (Lieder-Griffiths); Automata-Bounded Game Theory (Rubinstein)"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_056",
+  "title": "Optimal Asynchronous Byzantine Consensus, MEV Elimination & Trustless Scalability",
+  "statement": "Under asynchronous planetary networks (where FLP proves deterministic consensus impossible), how can open-participation Byzantine fault-tolerant systems simultaneously achieve optimal O(1) expected latency, linear message complexity, provable censorship/MEV resistance, and succinct trustless light-client verification?",
+  "field": "Distributed Systems & Fault-Tolerant Consensus",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Michael Fischer, Nancy Lynch & Michael Paterson (FLP) / Leslie Lamport / Miguel Castro & Barbara Liskov"
+  ],
+  "prize": {
+    "label": "Dijkstra Prize Lineage",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-030",
+    "CS-055",
+    "CS-057",
+    "CS-065",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: FLP Impossibility (Det. Async)  ==>  Optimal Randomized DAG-BFT + Fair Ordering + Recursive zk-SNARK State Proof\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active distributed-systems & cryptographic-engineering frontier\nregistry_source: PODC / SOSP / Distributed Consensus Open Frontiers\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Sub-second DAG-BFT consensus protocols now run at hundreds of thousands of transactions per second in production, yet provably eliminating adversarial Maximal Extractable Value (MEV) without sacrificing liveness or decentralization—and verifying global execution trustlessly on mobile devices—remains open\ncompeting_approaches: Uncertified DAG-BFT (Narwhal–Tusk, Mysticeti, Shoal++); threshold encryption & encrypted mempools preventing front-running MEV; Kelkar et al. order-fairness impossibility relaxations; recursive post-quantum zk-STARK light clients"
+}

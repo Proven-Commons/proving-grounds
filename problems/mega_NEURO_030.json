@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_030",
+  "title": "Basal Ganglia Action Selection, Dopamine Reward-Prediction Error vs. Movement Vigor Multiplexing",
+  "statement": "How do midbrain dopamine neurons simultaneously multiplex temporal-difference reward prediction errors (distributional RL), instantaneous movement kinematics/vigor, salience, and causal retrospective credit assignment without corrupting learning?",
+  "field": "Systems & Computational Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1997,
+  "originators": [
+    "Wolfram Schultz, Peter Dayan & Read Montague / Ann Graybiel / Naoshige Uchida / Josh Berke"
+  ],
+  "prize": {
+    "label": "Michael J. Fox Foundation / Simons Global Brain",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-009",
+    "NEURO-038",
+    "NEURO-057",
+    "MED-001",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: δ(t) = r(t) + γ V(s_{t+1}) − V(s_t)  ⊕  Motor Vigor & Distributional Quantiles in Striatal Dopamine Waves\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Distributional RL matches single dopamine neurons (Nature 2020–2025); reconciling scalar reward learning with continuous motor vigor and novelty signaling remains open\nregistry_source: Computational Neuroscience & Parkinson's Disease Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Discovery of distributional-RL coding and retrospective causal-inference dopamine signaling revised 25 years of classic TD-RPE dogma, while local striatal acetylcholine release was shown to trigger dopamine independent of somatic spikes—leaving unified action-learning dynamics open\ncompeting_approaches: Distributional Reinforcement Learning in dopamine subpopulations (Dabney-Uchida); retrospective causal-contingency dopamine theory (Jeong-Namboodiri, Science 2022); striatal traveling dopamine waves & cholinergic interneuron local gating (Berke/Howe)"
+}

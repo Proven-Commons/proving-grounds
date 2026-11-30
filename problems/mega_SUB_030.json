@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_030",
+  "title": "Computational Complexity & Curse of Dimensionality in Wasserstein & Gromov–Wasserstein Transport",
+  "statement": "Can structured high-dimensional probability measures achieve dimension-free statistical estimation rates O(n⁻¹/²) and polynomial-time approximation for Gromov–Wasserstein alignment and Wasserstein barycenters without exponential sample/compute blowup?",
+  "field": "Optimal Transport & Metric Geometry",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1781,
+  "originators": [
+    "Gaspard Monge / Leonid Kantorovich / Facundo Mémoli"
+  ],
+  "prize": {
+    "label": "SIAM / NeurIPS / ERC",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:P_VS_NP",
+    "HUB:CAUSAL_INFERENCE",
+    "HUB:OOD_AGI",
+    "HUB:SPHERE_PACK"
+  ],
+  "related": [],
+  "notes": "formal_expression: W_2(μ, ν)² = inf_{π ∈ Π(μ,ν)} ∫ ||x-y||² dπ  |  Minimax Rate n⁻¹/ᵈ vs. Low-Intrinsic-Dim Manifold\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; entropic Sinkhorn regularization scales well in practice, exact GW remains NP-hard.\nregistry_source: Optimal Transport / NeurIPS & SIAM Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Entropic and sliced optimal transport unlocked generative flow matching and single-cell trajectory inference, yet exact high-dimensional Wasserstein barycenters and non-convex Gromov–Wasserstein remain NP-hard.\ncompeting_approaches: Entropic Sinkhorn/Debiased Sinkhorn divergences, sliced/projected Wasserstein distances, neural Brenier maps, low-rank Gromov–Wasserstein relaxations"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_016",
+  "title": "Soil Organic Carbon (SOC) Persistence & Microbial Necromass Stabilization Under Warming",
+  "statement": "What exact mineral–microbial necromass interactions allow soil organic matter to persist for millennia rather than oxidizing rapidly as planetary temperatures rise, and will soil respiration become a runaway positive climate feedback?",
+  "field": "Soil Biogeochemistry & Microbiomes",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1977,
+  "originators": [
+    "Johannes Lehmann / Markus Kleber"
+  ],
+  "prize": {
+    "label": "DOE BER / IPCC / USDA",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:CLIMATE_ECS",
+    "HUB:TIPPING_POINTS",
+    "HUB:CARBON_CAPTURE",
+    "SUB-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: dC_soil/dt = I_plant - k(T, θ, Mineral-Association, Microbiome) · C_soil\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI proof claim; largest terrestrial carbon-cycle uncertainty (~2,500 GtC stored in soils).\nregistry_source: IPCC / DOE Terrestrial Carbon Cycle Grand Challenges\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Paradigm shifted from chemical recalcitrance to mineral-associated microbial necromass, yet Earth System Models still diverge by >100 GtC in 21st-century soil-carbon projections.\ncompeting_approaches: NanoSIMS mineral-interface imaging, metagenomic carbon-use efficiency (CUE) profiling, multi-decade soil-warming plots, microbial-explicit Earth System Models"
+}

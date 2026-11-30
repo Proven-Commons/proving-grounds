@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_051",
+  "title": "OEIS A262403 Conjecture: Uniqueness of Fractional Parts of Reciprocal Prime-Triangular Sums",
+  "statement": "Are the fractional parts of interval sums sum_{i=j}^k 1 / pi(T(i)) (where T(i)=i(i+1)/2) uniquely determined by (j,k) except for the lone explicit collision (2,3) vs. (2,5)?",
+  "field": "Egyptian Fractions & Prime Counting Sums",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "Zhi-Wei Sun (OEIS A262403)"
+  ],
+  "prize": {
+    "label": "OEIS A262403 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RIEMANN",
+    "HUB:GOLDBACH",
+    "HUB:ABC"
+  ],
+  "related": [],
+  "notes": "formal_expression: frac(sum_{i=j}^k 1/pi(T(i))) = frac(sum_{r=s}^t 1/pi(T(r)))  ==>  (j,k)=(s,t) or {(2,3),(2,5)}\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: OEIS (OeisA262403.conjecture_4)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Formalized in Lean 4 on Left to Solve; illustrates deep arithmetic rigidity of consecutive reciprocal prime-count sums.\ncompeting_approaches: Bertrand-postulate prime-factor analysis of pi(T(i)), unit-fraction distinctness theorems, analytic bounds on prime-counting gaps"
+}

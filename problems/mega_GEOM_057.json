@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_057",
+  "title": "Mahler's Conjecture on the Volume Product of Centrally Symmetric Convex Bodies (d ≥ 4)",
+  "statement": "Among all centrally symmetric convex bodies K ⊂ ℝ^d (d ≥ 4), does the hypercube [-1, 1]^d (and Hanner polytopes) minimize the Mahler volume product P(K) = Vol(K) · Vol(K°), yielding P(K) ≥ 4^d / d!?",
+  "field": "Convex & Asymptotic Geometric Analysis",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1939,
+  "originators": [
+    "Kurt Mahler"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-059",
+    "GEOM-061",
+    "GEOM-062",
+    "GEOM-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: K = -K ⊂ ℝ^d convex body (d ≥ 4)  ==>  Vol(K) · Vol(K°) ≥ 4^d / d! ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; Iriyeh-Shibata's 3D proof (2020) relied on delicate 3D equipartition geometry not easily lifted to d ≥ 4.\nregistry_source: Mahler (1939) / Schneider Convex Bodies Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for d=2 (Mahler 1939), d=3 (Iriyeh-Shibata 2020, streamlined by Fradelizi-Hubard-Meyer-Roldán-Pensado-Zvavitch 2022), unconditional bodies, and zonoids; exact sharp bound open for all d ≥ 4.\ncompeting_approaches: Bourgain-Milman reverse Santaló inequality (up to c^d factor); Kuperberg (2008) (π/4)^d constant; Nazarov Bergman-kernel method; Iriyeh-Shibata (2020) & Fradelizi et al. 3D proof; Berndtsson complex pluripotential methods"
+}

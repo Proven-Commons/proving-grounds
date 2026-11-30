@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_036",
+  "title": "Deterministic Linear-Time Minimum Spanning Tree (MST)",
+  "statement": "Does there exist a deterministic comparison-based algorithm that computes the Minimum Spanning Tree of an arbitrary weighted graph with n vertices and m edges in strictly linear time O(m) without randomization or integer word-RAM bit tricks?",
+  "field": "Graph Algorithms",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1926,
+  "originators": [
+    "Otakar Borůvka / Bernard Chazelle / Seth Pettie & Vijaya Ramachandran"
+  ],
+  "prize": {
+    "label": "Classic Algorithms Centennial Frontier (1926–2026)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-034",
+    "CS-038",
+    "CS-062",
+    "CS-006"
+  ],
+  "related": [],
+  "notes": "formal_expression: Deterministic Comparison-Model MST(n, m) ∈? O(m)   (Randomized: O(m) [KKT 1995]; Deterministic: O(m α(m,n)) [Chazelle 2000])\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — century-old classic graph algorithms open problem\nregistry_source: Classic Graph Algorithms Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Astonishingly, Pettie & Ramachandran constructed a deterministic MST algorithm guaranteed to match the optimal comparison-tree complexity—yet we still do not know whether that optimal decision-tree complexity itself is O(m) or ω(m)!\ncompeting_approaches: Karger–Klein–Tarjan (1995) randomized O(m) via Borůvka + random edge sampling; Chazelle (2000) soft-heap O(m α(m,n)); Pettie–Ramachandran (2002) provably optimal comparison-model algorithm whose exact asymptotic runtime O(T*(m,n)) is STILL UNKNOWN!"
+}

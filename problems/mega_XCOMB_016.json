@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_016",
+  "title": "Stanley's Chromatic Symmetric Function Tree-Distinguishing Conjecture",
+  "statement": "Does Richard Stanley's chromatic symmetric function X_T(x_1, x_2, ...) uniquely determine every finite non-isomorphic tree T?",
+  "field": "Algebraic Combinatorics",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Richard P. Stanley"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XCOMB-013",
+    "XCOMB-028",
+    "XCOMB-017"
+  ],
+  "related": [],
+  "notes": "formal_expression: T_1, T_2 finite trees,  X_{T_1}(x) = X_{T_2}(x)  ==>  T_1 ≅ T_2 ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; verified computationally for ALL trees up to 29 vertices (>546 million trees, Heil–Ji 2019) and proved for caterpillars/spiders, while Tatsuyuki Hikita solved companion Stanley–Stembridge e-positivity in Oct 2024\nregistry_source: Stanley 1995 / Algebraic Combinatorics Canon / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Even after Tatsuyuki Hikita (Oct 2024) solved Stanley–Stembridge's companion e-positivity conjecture, Stanley's tree-isomorphism conjecture remains open despite exhaustive verification for all trees up to 29 vertices (Heil–Ji 2019) and proofs for spiders, caterpillars, and proper trees\ncompeting_approaches: Martin–Morin–Wagner subtree-polynomial invariants (recovers degree sequence & path counts); Aliste-Prieto–Zamora caterpillar proof; Crew–Spirkl vertex-weighted deletion-contraction; Aliste-Prieto–de Mier–Orellana–Zamora proper-tree invariants"
+}

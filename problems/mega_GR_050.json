@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_050",
+  "title": "Microscopic Holographic Dual of Pure 3D Gravity & 4D Kerr/CFT Correspondence",
+  "statement": "Does pure 3D Einstein gravity with negative Λ exist as a consistent unitary quantum theory dual to an extremal 2D CFT—and what explicit 2D chiral CFT microphysics underlies the near-horizon Kerr/CFT entropy formula for astrophysical black holes?",
+  "field": "Holographic Gravity & Black Holes",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2007,
+  "originators": [
+    "Edward Witten / Alexander Maloney / Monica Guica, Thomas Hartman, Wei Song & Andrew Strominger"
+  ],
+  "prize": {
+    "label": "Holographic Quantum Gravity Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-003",
+    "GR-022",
+    "GR-025",
+    "GR-047"
+  ],
+  "related": [],
+  "notes": "formal_expression: S_{Kerr} = (π^2 / 3) c_L T_L = 2π J / ℏ   (c_L = 12 J / ℏ);   Z_{3D pure grav}(τ) non-unitary without defects?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; pure 3D AdS gravity partition function yields negative state densities and Kerr/CFT lacks an explicit CFT\nregistry_source: Pure 3D Gravity & Kerr/CFT Holography Literature\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: 3D Virasoro TQFT clarified pure 3D gravity as an ensemble average over heavy CFT data (solving Maloney–Witten negativity via off-shell wormholes), yet a single unitary extremal CFT at large c and a microscopic Kerr/CFT dual stay open\ncompeting_approaches: Maloney–Witten–Keller sum over SL(2,Z) geometries + conical defect completions; Virasoro TQFT & random CFT ensemble averages (Collier–Eberhardt–Zhang); hidden conformal symmetry of non-extremal Kerr black holes"
+}

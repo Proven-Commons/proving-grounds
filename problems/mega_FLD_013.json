@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_013",
+  "title": "Moving Contact Line Paradox & Multiscale Dynamic Wetting Slip Boundary Condition",
+  "statement": "What exact multiscale physical law resolves the Huh–Scriven infinite viscous dissipation paradox at a moving solid–liquid–gas triple contact line—unifying nanometer molecular kinetics, precursor films, and macroscopic dynamic contact angle hysteresis?",
+  "field": "Capillarity & Interfacial Hydrodynamics",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "Chun Huh, L. E. Scriven, Pierre-Gilles de Gennes & Jacco Snoeijer"
+  ],
+  "prize": {
+    "label": "Classic Interfacial Hydrodynamics Paradox",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-014",
+    "FLD-017",
+    "FLD-021",
+    "FLD-023",
+    "CHEM-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: F_{viscous} = ∫_{l_{slip}}^L (μ U / r) dr ~ μ U ln(L / l_{slip}) → ∞  as l_{slip} → 0  (No-slip singularity)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; hybrid MD–continuum simulations and interferometric imaging probe nanometer slip zones\nregistry_source: Annual Review of Fluid Mechanics (Snoeijer–Andreotti 2013) / Interfacial Physics Canon\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Sub-micron interferometry and large-scale MD confirmed finite nanometer slip lengths and localized surface-tension dissipation, yet no single predictive boundary condition unifies rapid coating air-entrainment, rough/chemically heterogeneous surfaces, and volatile/evaporating contact lines\ncompeting_approaches: Cox–Voinov hydrodynamic matching + Blake molecular-kinetic theory; diffuse-interface Cahn–Hilliard / phase-field Navier–Stokes; nanoscale slip & disjoining-pressure precursor films; soft viscoelastic substrate elastocapillarity"
+}

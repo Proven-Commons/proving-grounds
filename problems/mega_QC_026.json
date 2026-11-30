@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_026",
+  "title": "Room-Temperature Solid-State Spin-Defect Qubit Scaling & Nanoscale Deterministic Placement",
+  "statement": "Can solid-state spin defects (diamond NV/SiV/SnV, silicon carbide divacancies, silicon T-centers) achieve deterministic nanometer-scale placement, identical spectral optical lines, and >99.9% two-qubit coupling without dilution refrigerators?",
+  "field": "Solid-State Quantum Hardware",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "Jörg Wrachtrup, Mikhail Lukin, David Awschalom"
+  ],
+  "prize": {
+    "label": "Solid-State Spin Quantum Hardware Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-008",
+    "QC-031",
+    "HW-009",
+    "HW-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: Deterministic Defect Placement Δr < 5 nm  ∧  Zero-Phonon Line > 50%  ∧  2Q Fidelity > 99.9% at 4–300 K\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active materials frontier; diamond NV/SiV & SiC defects show millisecond-to-second coherence yet deterministic <10 nm scalable coupling stays unsolved\nregistry_source: Solid-State Color-Center & Room-Temperature Quantum Tech Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Diamond nuclear-spin registers now store 10+ qubits coherently and silicon T-centers integrate into CMOS silicon photonics, yet spectral inhomogeneity, low Debye-Waller emission fractions, and stochastic ion-implantation straggle block large 2D arrays\ncompeting_approaches: Focused ion implantation + laser annealing with in-situ optical feedback; silicon T-centers naturally emitting in telecom O-band; photonic-crystal nanobeam cavities; nuclear-spin quantum registers around central electron spins"
+}

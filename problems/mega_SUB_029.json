@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_029",
+  "title": "Human Biological Countermeasures for Multi-Year Deep-Space Radiation & Microgravity",
+  "statement": "Can pharmaceutical, genetic, or magnetic/material shielding countermeasures prevent Galactic Cosmic Ray (HZE heavy-ion) neurocognitive decline, carcinogenesis, SANS ocular neuropathy, and bone/cardiovascular atrophy during 3-year Mars missions?",
+  "field": "Space Medicine & Radiobiology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1961,
+  "originators": [
+    "NASA Human Research Program"
+  ],
+  "prize": {
+    "label": "NASA HRP / TRISH / ESA",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:SPACE_PROPULSION",
+    "SUB-013",
+    "HUB:AGING",
+    "HUB:DRUG_DESIGN"
+  ],
+  "related": [],
+  "notes": "formal_expression: GCR Dose ≈ 0.6–1.2 Sv (High-LET Fe/Si Ions)  +  Microgravity Fluid Shift -> SANS & DNA DSBs\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; decisive biomedical bottleneck for crewed Mars transit and lunar bases.\nregistry_source: NASA Human Research Program Roadmap\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: ISS 1-year missions mitigated bone loss partially via exercise, yet high-LET GCR heavy-ion neural/cardiovascular risk outside Earth's magnetosphere remains largely unmitigated.\ncompeting_approaches: Hydrogen-rich polyethylene/water storm shelters, artificial-gravity short-arm centrifuges, radioprotective NRF2/senolytic drugs, synthetic torpor synergy"
+}

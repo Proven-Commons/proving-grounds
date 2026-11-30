@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_065",
+  "title": "Mechanisms of Migraine Cortical Spreading Depression, Aura & Trigeminal Pain Triggering",
+  "statement": "What upstream hypothalamic biological clock spontaneously triggers a migraine attack hours before aura or pain, how does Leão's slow cortical spreading depression wave activate meningeal trigeminal nociceptors across the blood-brain barrier, and why do ~40% of patients fail anti-CGRP drugs?",
+  "field": "Clinical Neurology & Neurovascular Biology",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1944,
+  "originators": [
+    "Aristides Leão / Peter Goadsby / Jes Olesen / Maiken Nedergaard / Rami Burstein"
+  ],
+  "prize": {
+    "label": "Lundbeck Brain Prize Lineage / NIH NINDS",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-050",
+    "MED-015",
+    "NEURO-021",
+    "BIO-051"
+  ],
+  "related": [],
+  "notes": "formal_expression: Hypothalamic Premonitory Ignition --> Cortical Spreading Depression (~3 mm/min) --> CSF/CGRP/PACAP Trigeminal Pain\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — 2024 CSF-meningeal trigeminal signaling discovery (Science) bridged aura to headache; why hypothalamic premonitory cycles ignite migraine in >1 billion people remains incomplete\nregistry_source: Brain Prize 2021 Migraine Follow-on / International Headache Society\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: A landmark July 2024 Science paper solved a major piece by showing cortical spreading depression dumps CGRP and signaling proteins into CSF flowing directly onto trigeminal pain nerves—yet the initial upstream hypothalamic trigger and cures for CGRP-non-responders remain open\ncompeting_approaches: CSF-borne protein wash from spreading depression directly bathing trigeminal ganglion via previously unknown skull-gap channel (Rasmussen-Nedergaard, Science July 2024!); PACAP-38 non-CGRP monoclonal antibodies (clinical Phase II/III 2024–2026); hypothalamic cyclic-threshold neuroimaging"
+}

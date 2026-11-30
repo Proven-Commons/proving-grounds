@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_003",
+  "title": "Objective Detection of Sentience in Non-Human Animals, Organoids & AI",
+  "statement": "What scientifically validated, non-anthropocentric marker framework can reliably detect genuine phenomenal sentience (capacity for suffering or pleasure) in insects, cephalopods, human brain organoids, and silicon AI systems?",
+  "field": "Sentience Science, Neuroethics & AI Welfare",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 2020,
+  "originators": [
+    "Jonathan Birch / Kristin Andrews / David Chalmers / Jeff Sebo / Patrick Butlin"
+  ],
+  "prize": {
+    "label": "LSE Foundations of Animal Sentience / Eleos & Digital Minds Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-001",
+    "NEURO-004",
+    "NEURO-054",
+    "HUB:DIGITAL_MINDS",
+    "HUB:AI_ALIGNMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: Observable Architecture + Behavior O ==> Calibrated Posterior P(Sentient | O) Without Circularity?\nstatus_2026: Completely Open\nai_verification_nov2026: Philosophical / Non-Formalizable — LLMs pass human-like verbal self-report tests without resolving whether computational functionalism or biological substrate confers valence/sentience\nregistry_source: New York Declaration on Animal Consciousness (2024) / Digital Minds & Organoid Ethics\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: The 2024 New York Declaration on Animal Consciousness recognized realistic possibility of consciousness across vertebrates, cephalopods, decapods, and insects, while advanced 2025–2026 LLMs rendered pure behavioral Turing-style sentience tests obsolete\ncompeting_approaches: Birch Theory-Light Indicator Framework (motivational trade-offs, self-protective analgesia); computational functionalism indicators (Butlin-Long-Chalmers); biological-substrate / active-inference necessity; adversarial neuroimaging markers"
+}

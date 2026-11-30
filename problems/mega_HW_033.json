@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_033",
+  "title": "Biodegradable, Stretchable & Imperceptible Epidermal Bioelectronics with Multi-Year Stability",
+  "statement": "How can intrinsically stretchable, tissue-modulus-matched (<100 kPa), skin-imperceptible or bioresorbable electronic circuits simultaneously achieve GHz wireless performance, ultra-low power, and multi-year hermetic stability inside salty warm living tissue?",
+  "field": "Flexible & Bio-Integrated Electronics",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2011,
+  "originators": [
+    "John A. Rogers, Zhenan Bao, Takao Someya, George Malliaras"
+  ],
+  "prize": {
+    "label": "NIH / Flexible Bioelectronics Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-007",
+    "HW-031",
+    "SYS-008",
+    "SYS-028",
+    "HUB:ERGONOMICS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Modulus E < 100 kPa, Strain > 100%  ∧  Mobility μ > 100 cm^2/Vs  ∧  Water-Vapor Barrier < 10^{-6} g/m^2/day\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active bio-materials frontier; elastic polymer semiconductors lag silicon mobility 1,000× and biofluid water permeation degrades implants within months\nregistry_source: Materials Science & Bio-Integrated Electronics Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Epidermal ICU neonatal patches and temporary bioresorbable pacemakers reached human clinical milestones (2024-2026), yet soft polymeric encapsulation still leaks body electrolytes over years and elastic semiconductors remain far slower than rigid silicon\ncompeting_approaches: Intrinsically stretchable conjugated polymer & organic electrochemical transistors (OECTs); serpentine ultrathin silicon nanomembranes; hydrogel bio-adhesive ionic interfaces; programmed transient bioresorbable implants (Mg/Si/PLGA)"
+}

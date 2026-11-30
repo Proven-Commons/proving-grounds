@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_041",
+  "title": "Mathematical Impossibility of Simultaneous Fairness Metrics in Algorithmic Justice & Risk Scoring",
+  "statement": "Kleinberg-Mullainathan-Raghavan and Chouldechova proved that whenever base rates differ between demographic groups, NO imperfect risk-scoring algorithm (bail, lending, hiring, healthcare) can simultaneously satisfy calibration within groups AND equal false-positive/false-negative error rates—what principled legal standard resolves this mathematical clash?",
+  "field": "Law, Algorithmic Fairness & Applied Statistics",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2016,
+  "originators": [
+    "Jon Kleinberg, Sendhil Mullainathan & Manish Raghavan / Alexandra Chouldechova / Cynthia Dwork / Sam Corbett-Davies"
+  ],
+  "prize": {
+    "label": "ACM FAccT & Algorithmic Justice Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-039",
+    "PHIL-055",
+    "ECON-051",
+    "HUM-040",
+    "HUB:CAUSAL_INFERENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Unequal Base Rates (p_A ≠ p_B) ∧ Imperfect Prediction  ==>  Calibration ⊥ Equalized Odds (Strict Impossibility!)\nstatus_2026: Completely Open\nai_verification_nov2026: Impossibility Theorems Proved — Normative Legal Resolution Remains Open\nregistry_source: ITCS (Kleinberg et al. 2017) / Big Data (Chouldechova) / ACM FAccT\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: EU AI Act and US civil-rights enforcement now classify judicial, credit, and hiring scoring as high-risk, yet statutes still mandate vague 'non-discrimination' without resolving which mutually incompatible mathematical fairness criterion dominates\ncompeting_approaches: Welfare-Consequentialist Threshold Optimization (Corbett-Davies et al.); Causal & Counterfactual Fairness (Kusner, Pearl); Procedural Due-Process & Contestability Over Metric Parity; Human-in-the-Loop Hybrid Judicial Oversight"
+}

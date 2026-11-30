@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_046",
+  "title": "Stopping Prion Diseases (CJD, FFI, CWD) & Misfolded Proteopathic Seed Propagation",
+  "statement": "How do infectious nucleic-acid-free PrP^Sc protein conformations encode distinct self-propagating 'strains', enforce or breach species transmission barriers (like deer Chronic Wasting Disease to humans), and how can we prevent or halt 100%-fatal human prion dementias?",
+  "field": "Neurology & Structural Proteopathy",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Stanley Prusiner / Sonia Vallabh & Eric Minikel / Adriano Aguzzi / John Collinge"
+  ],
+  "prize": {
+    "label": "Prion Alliance / Broad Institute / NIH NIAID",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-003",
+    "MED-001",
+    "MED-023",
+    "MED-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: Native PrP^C + Infectious Template PrP^{Sc} (Strain Polymorph) ==> Exponential Autocatalytic Neurodegeneration\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — PrP-lowering ASOs (ION717) entered human trials and CHARM epigenetic silencers (Science 2024) cut mouse brain PrP >80%; proving human disease prevention/arrest and determining Chronic Wasting Disease (CWD) zoonotic barrier remain open\nregistry_source: Prion Alliance / Nobel 1997 Prion Follow-on / CDC CWD Surveillance\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: While 100% fatal after symptom onset, PrP-depletion therapies represent a historic turning point: ION717 entered human trials and AAV-CHARM durably silenced brain PrP without cutting DNA—yet reversing symptomatic CJD and predicting deer CWD species-barrier spillover remain unresolved\ncompeting_approaches: Intrathecal PrP-lowering antisense oligonucleotides (ION717 Phase I/II human clinical trial 2024–2026!); one-shot AAV-CHARM epigenetic PRNP silencing (Weissman/Vallabh Science 2024!); base-editing PrP knockdown; cryo-EM prion-strain structural folding deciphering"
+}

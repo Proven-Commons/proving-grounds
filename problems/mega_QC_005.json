@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_005",
+  "title": "Provable Practical Industrial Quantum Advantage for Chemistry, Materials & Optimization",
+  "statement": "Beyond Shor factoring and artificial random-circuit sampling, for which commercially valuable problems (nitrogenase catalysis, high-Tc cuprates, battery electrolytes, logistics) do quantum algorithms deliver verified super-polynomial advantage over the BEST classical solvers?",
+  "field": "Quantum Algorithms & Applications",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Richard Feynman / Seth Lloyd / Matthias Troyer"
+  ],
+  "prize": {
+    "label": "XPRIZE Quantum Applications ($5M) / DARPA QBI",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-001",
+    "QC-014",
+    "QC-020",
+    "HUB:QUANTUM_CHEM",
+    "HUB:CATALYSIS_N2"
+  ],
+  "related": [],
+  "notes": "formal_expression: T_{quantum}(FeMoco / Hubbard / Dynamics)  ≪  T_{best classical}(DMRG, QMC, Neural-VMC, Tensor Networks)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active 2026 utility-benchmarking frontier; classical tensor-network & neural-VMC heuristics repeatedly narrowed claimed NISQ speedups\nregistry_source: XPRIZE Quantum Applications ($5M) / DARPA QBI\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Classical dequantization and GPU tensor networks caught up to nearly every noisy NISQ claim, and state-preparation overlap issues tempered exponential ground-state chemistry hopes—focusing 2026 research sharply on real-time quantum dynamics and strongly correlated materials\ncompeting_approaches: Qubitization + Quantum Phase Estimation for strongly correlated active spaces; Quantum Singular Value Transformation (QSVT); real-time non-equilibrium quantum dynamics & lattice gauge simulation; rigorous resource estimation against neural-VMC"
+}

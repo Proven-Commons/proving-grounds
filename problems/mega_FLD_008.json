@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_008",
+  "title": "Turbulent Mixing, Passive Scalar Intermittency & Rayleigh–Taylor / Richtmyer–Meshkov Instabilities",
+  "statement": "Does the asymptotic Rayleigh–Taylor mixing growth rate parameter α universally lose memory of initial interface perturbations, and why do passive scalar gradients show far stronger small-scale intermittency (anomalous Batchelor-regime ramp-cliffs) than velocity?",
+  "field": "Variable-Density & Mixing Turbulence",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "Lord Rayleigh, G. I. Taylor, R. D. Richtmyer, E. E. Meshkov & Ye Zhou"
+  ],
+  "prize": {
+    "label": "DOE NNSA Turbulent Mixing Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-001",
+    "FLD-005",
+    "FLD-047",
+    "FLD-037"
+  ],
+  "related": [],
+  "notes": "formal_expression: h(t) = α A g t^2   (A = (ρ_2-ρ_1)/(ρ_2+ρ_1);  α ≈ 0.025–0.07 initial-condition dependent?)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; exascale AMR hydrocodes & ML mixing-width closures guide ICF/astrophysics\nregistry_source: Physics Reports (Zhou 2017, 2024) / DOE Inertial Confinement Fusion Mixing Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Persistent 2× spread in measured vs. simulated α reflects subtle long-wavelength initial-condition memory and finite-Re mixing transitions; predicting multi-mode RT/RM mix across ICF ignition capsules and supernova explosions remains open\ncompeting_approaches: Shock-tube RM and drop-tower RT experiments; Kraichnan passive-scalar model exact zero-mode analysis; variable-density DNS with Schmidt-number scaling; ICF capsule implosion radiography"
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_027",
+  "title": "Poljak–Rödl Function Boundedness Problem for Tensor Graph Products (Post-Shitov)",
+  "statement": "Does the Poljak–Rödl function f(n) = min{χ(G × H) : χ(G) = χ(H) = n} diverge to infinity as n → ∞ (and at what exact asymptotic rate below n), or is f(n) surprisingly bounded above by a constant (≤ 9)?",
+  "field": "Graph Coloring & Homomorphisms",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Svatopluk Poljak & Vojtěch Rödl (amplified by Yaroslav Shitov 2019)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Post-Hedetniemi Crown Problem)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XCOMB-002",
+    "XCOMB-029",
+    "HUB:HADWIGER"
+  ],
+  "related": [],
+  "notes": "formal_expression: f(n) = min{χ(G × H) : χ(G) = χ(H) = n}:   lim_{n→∞} f(n) = ∞   or   f(n) ≤ 9 ∀n ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; after Shitov (2019, Annals) disproved Hedetniemi's Conjecture, it is STILL UNKNOWN whether χ(G × H) even grows to ∞ as min(χ(G), χ(H)) → ∞!\nregistry_source: Poljak–Rödl 1981 / Shitov 2019 Annals / Tardif–Zhu Survey\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Shitov (2019) shattered 53-year-old Hedetniemi's conjecture (f(n) = n), and Xuding Zhu (2021) proved f(n) ≤ (1/2 + o(1))n (breaking even linear ratio 1 down to 1/2!); astonishingly, we STILL cannot even rule out f(n) ≤ 9 for ALL n (i.e., two million-chromatic graphs having a 9-chromatic tensor product!)\ncompeting_approaches: Poljak–Rödl dichotomy theorem (if f(n) is bounded at all, then f(n) ≤ 9 for EVERY n!); Shitov (2019) & Tardif–Zhu (2019–2021) exponential-graph / fractional-coloring counterexamples (pushing f(n) ≤ n/2 + o(n) via Zhu 2021!); Wrochna–Živný topological Lovász-homomorphism bounds"
+}

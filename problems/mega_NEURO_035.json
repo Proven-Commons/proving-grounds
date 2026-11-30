@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_035",
+  "title": "Neural Mechanisms of Compositional Generalization, Analogy & Relational Reasoning",
+  "statement": "How does human prefrontal-parietal-hippocampal circuitry rapidly bind arbitrary variables to roles, discover deep structural analogies across unrelated domains, and systematically generalize zero-shot where deep networks still struggle?",
+  "field": "Cognitive & Computational Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "Jerry Fodor & Zenon Pylyshyn / Keith Holyoak / Dedre Gentner / Stefano Fusi"
+  ],
+  "prize": {
+    "label": "ARC Prize / Simons Collaboration on the Global Brain",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-002",
+    "NEURO-028",
+    "NEURO-019",
+    "NEURO-048",
+    "HUB:OOD_AGI"
+  ],
+  "related": [],
+  "notes": "formal_expression: Factorized Low-Dimensional Abstraction Geometry (CCGP > Chance) ==> Systematic Compositional Inference\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Factorized neural-manifold geometry explains abstract variable coding; how human cortex performs systematic zero-shot analogical transfer beyond LLM memorization remains open\nregistry_source: Cognitive Science & NeuroAI Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Primate and human single-neuron studies (2023–2025) uncovered parallel factorized 'abstract geometry' manifolds in hippocampus and PFC enabling one-shot context generalization, yet the exact synaptic binding algorithm supporting arbitrary nested analogy remains unsolved\ncompeting_approaches: Cross-Condition Generalization Performance (CCGP) disentangled manifold geometry (Bernardi-Fusi-Salzman); Vector Symbolic Architectures / Tensor Product Representations (Smolensky); frontopolar cortex (BA10) relational integration imaging; ARC-AGI human vs. AI reasoning comparisons"
+}

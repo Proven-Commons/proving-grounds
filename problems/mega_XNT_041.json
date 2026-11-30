@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_041",
+  "title": "Grimm's Conjecture on Distinct Prime Divisors of Consecutive Composites",
+  "statement": "To each integer in any block of consecutive composite numbers {n+1, ..., n+k}, can one assign a distinct prime divisor?",
+  "field": "Multiplicative & Analytic Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1969,
+  "originators": [
+    "Carl Albert Grimm"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-018",
+    "XNT-019",
+    "XNT-010"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ composite block [n+1, n+k], ∃ injective map f: [n+1, n+k] → ℙ with f(m) | m\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; implies prime gaps p_{n+1} - p_n ≪ p_n^{0.5 - c}, far stronger than Legendre's conjecture\nregistry_source: Guy UPINT B32 / Erdős–Selfridge Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Ramachandra–Shorey–Tijdeman proved Grimm's property holds for blocks of length k ≪ (log n)^3 / (log log n)^3; full conjecture implies dramatic prime-gap bounds far beyond current analytic methods\ncompeting_approaches: Hall's Marriage Theorem bipartite matching on divisor graphs; Ramachandra–Shorey–Tijdeman linear forms in logarithms; Laishram–Murty smoothness bounds"
+}

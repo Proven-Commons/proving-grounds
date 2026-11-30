@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_022",
+  "title": "Reliable, Non-Destructive Deep-Sea Polymetallic Nodule Mining vs. Terrestrial Critical-Mineral Supply Crises",
+  "statement": "Abyssal plains like the Clarion-Clipperton Zone hold vast nickel, cobalt, copper, and manganese nodules potentially easing tropical rainforest mining—yet deep-sea sediment plumes, noise, and nodule removal could permanently destroy unknown millennia-old ecosystems (and possibly dark-oxygen sources); can ethical, ultra-low-impact extraction exist, or should abyssal mining be banned?",
+  "field": "Critical Minerals, Deep-Sea Ecology & Resource Governance",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1970,
+  "originators": [
+    "John Mero / International Seabed Authority (ISA) / Deep-Ocean Ecology Community"
+  ],
+  "prize": {
+    "label": "ISA Mining Code / UN High Seas Treaty (BBNJ)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-025",
+    "GEO-034",
+    "ENR-039",
+    "ENR-032",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Terrestrial Rainforest Mining Harm vs. Irreversible Abyssal Ecosystem & Sediment-Plume Destruction\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Deep-Sea Ecological Impact & Resource Ethics Frontier\nregistry_source: International Seabed Authority (ISA) / IUCN / IEA Critical Minerals\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Over 30 nations called for a precautionary pause while commercial contractors pushed ISA exploitation codes; 1989 DISCOL plow tracks remain unrecovered 35+ years later, underscoring extreme millennia-scale abyssal fragility\ncompeting_approaches: Precision hovering robotic nodule pickers minimizing sediment disturbance; cobalt/nickel-free battery chemistries (LFP, sodium-ion) eliminating deep-sea demand; urban e-waste/battery recycling; ISA precautionary moratorium"
+}

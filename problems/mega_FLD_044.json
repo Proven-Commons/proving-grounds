@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_044",
+  "title": "Fast Magnetic Reconnection Rate (R ≈ 0.1 v_A) & Explosive Non-Thermal Particle Acceleration",
+  "statement": "Why does magnetic topology universally snap and convert magnetic energy at a normalized inflow rate R ≈ 0.1 v_A across solar flares, magnetospheres, and tokamaks—a million times faster than resistive Sweet–Parker theory—and how does it accelerate electrons to power-law cosmic-ray energies?",
+  "field": "Magnetic Reconnection & High-Energy Plasmas",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "Peter Sweet, Eugene Parker, Harry Petschek & Masaaki Yamada"
+  ],
+  "prize": {
+    "label": "NASA MMS / PPPL FLARE Magnetic Reconnection Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-002",
+    "FLD-010",
+    "FLD-043",
+    "FLD-052"
+  ],
+  "related": [],
+  "notes": "formal_expression: R_{rec} = v_{in} / v_A ≈ 0.1  (Universal!)   vs.   R_{Sweet-Parker} = S^{-1/2} ~ 10^{-7}  at Lundquist S ~ 10^{14}\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; kinetic PIC simulations & PPPL FLARE/MMS observations probe 3D plasmoid dynamics\nregistry_source: Reviews of Modern Physics (Yamada–Kulsrud–Ji) / Nature Communications (Liu et al. 2022)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Liu et al. derived the universal ~0.1–0.2 upper-bound Hall reconnection rate from upstream magnetic pressure constraints, yet extending this to 3D turbulent, collisional-to-collisionless plasmoid transitions and predicting exact non-thermal particle spectra remain open\ncompeting_approaches: Hall reconnection & maximal upstream-pressure localization theory (Liu et al. 2022); high-Lundquist plasmoid chain instability; 3D turbulent reconnection (Lazarian–Vishniac); Fermi acceleration in contracting magnetic islands"
+}

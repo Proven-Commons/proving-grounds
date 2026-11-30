@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_012",
+  "title": "Persistent Exchange-Rate Disconnect Puzzles & Optimal International Monetary Architecture",
+  "statement": "Why do macro fundamentals (interest differentials, inflation, trade balances) routinely fail to outperform a naive random walk in forecasting short-to-medium-term exchange rates (Meese-Rogoff puzzle), and can the global monetary system evolve safely beyond a single hegemonic reserve currency?",
+  "field": "International Finance & Macroeconomics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1983,
+  "originators": [
+    "Richard Meese & Kenneth Rogoff (1983) / Maurice Obstfeld & Kenneth Rogoff (Six Major Puzzles) / Hélène Rey"
+  ],
+  "prize": {
+    "label": "Obstfeld-Rogoff Six Puzzles of International Macroeconomics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-007",
+    "ECON-018",
+    "ECON-023",
+    "ECON-053"
+  ],
+  "related": [],
+  "notes": "formal_expression: E[e_{t+h} | Macro Fundamentals_t]  ≤_Accuracy  Random Walk (e_t);   Global Financial Cycle vs. Trilemma\nstatus_2026: Completely Open\nai_verification_nov2026: ML FX Models Still Rarely Beat Random Walk Out-of-Sample — Unsolved\nregistry_source: Journal of International Economics / NBER IFM\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Gabaix-Maggiori and Gopinath's Dominant Currency Paradigm improved structural understanding of dollar invoicing and balance-sheet frictions, yet Meese-Rogoff short-horizon FX disconnect and safe multipolar reserve transition remain unsolved\ncompeting_approaches: Gabaix-Maggiori Imperfect Financial Intermediation & Capital-Flow Demand; Hélène Rey Global Financial Cycle (Dilemma vs. Trilemma); Dominant Currency Paradigm (Gopinath); Multi-Polar Reserve & Wholesale CBDC Settlement Architectures"
+}

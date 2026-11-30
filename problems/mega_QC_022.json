@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_022",
+  "title": "Quantum Cryptographic Primitives Weaker Than One-Way Functions (Microcrypt & Pseudorandom Quantum States)",
+  "statement": "What is the exact minimal assumption unifying all of quantum cryptography—and can pseudorandom quantum states (PRS), EFI pairs, and one-way state generators be constructed unconditionally or cleanly mapped into a unified 'Microcrypt' hierarchy below classical OWFs?",
+  "field": "Quantum Cryptography Foundations",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2021,
+  "originators": [
+    "William Kretschmer / Dakshita Khurana / Tomoyuki Morimae / Takashi Yamakawa / Henry Yuen"
+  ],
+  "prize": {
+    "label": "CRYPTO / STOC Quantum Cryptography Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-023",
+    "QC-024",
+    "HUB:CRYPTO_OWF",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: Classical OWF ⊊? OWSG ⊆? PRS ⊆? EFI Pairs  (Secure Quantum Crypto Possible Even in Impagliazzo's Pessiland!)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Explosive 2023-2026 theoretical breakthrough area: quantum cryptography may survive even if P = NP or classical OWFs fail!\nregistry_source: Microcrypt / CRYPTO & STOC Quantum Foundations Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Researchers established EFI pairs as the minimal primitive for quantum commitments and proved PRUs exist from OWFs (Ma-Huang 2024), yet mapping the full Microcrypt zoo and identifying concrete non-OWF candidate constructions remain wide open\ncompeting_approaches: Oracle separations (Kretschmer: PRS exists relative to oracle where BQP = QMA); EFI-pair equivalence to quantum commitments & multiparty computation; unitary complexity & Haar-random pseudorandom unitaries (PRUs)"
+}

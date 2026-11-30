@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_038",
+  "title": "Reconfigurable Field-Programmable Analog & Mixed-Signal Arrays Matching Digital Flexibility",
+  "statement": "Can Field-Programmable Analog Arrays (FPAAs) and automated AI-driven analog layout compilers overcome parasitic switch capacitances, process mismatch, and thermal noise—giving analog RF/sensor/compute chips the rapid programmability of digital FPGAs?",
+  "field": "Analog & Mixed-Signal IC Design",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Jennifer Hasler / Glenn Gulak / Analog Automation & FPAA Community"
+  ],
+  "prize": {
+    "label": "DARPA IDEA / Analog Automation Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-004",
+    "HW-029",
+    "HW-032",
+    "HW-031"
+  ],
+  "related": [],
+  "notes": "formal_expression: Programmable Analog Fabric (FPAA) with Parasitic Loss < 1%, > 10-bit Linearity & Automated Analog Synthesis\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Open analog-design automation bottleneck; while digital FPGAs compile arbitrary code in minutes, analog circuits still rely on artisanal manual transistor layout\nregistry_source: IEEE JSSC / Analog Synthesis & FPAA Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Floating-gate FPAAs deliver impressive microwatt audio/edge-sensor processing, yet routing-switch parasitics still cripple GHz RF performance and automated analog IC layout tools remain far from matching expert human analog designers on tight noise/power specs\ncompeting_approaches: Floating-gate / FeFET non-volatile programmable analog switches (Hasler); open-source & AI-guided analog schematic-to-GDSII compilers (ALIGN / MAGICAL); digitally assisted background mismatch calibration"
+}

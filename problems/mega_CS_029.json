@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_029",
+  "title": "Near-Native Efficiency & Circuit Privacy for Fully Homomorphic Encryption (FHE)",
+  "statement": "Can Fully Homomorphic Encryption (FHE) overcome noise-growth bootstrapping bottlenecks, ciphertext expansion, and malicious-evaluator circuit-privacy overhead to execute arbitrary encrypted general-purpose programs and neural inference within 10× of native plaintext compute speed?",
+  "field": "Applied & Theoretical Cryptography",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1978,
+  "originators": [
+    "Ron Rivest, Len Adleman & Michael Dertouzos / Craig Gentry (2009)"
+  ],
+  "prize": {
+    "label": "DARPA DPRIVE / Global Privacy-Preserving Compute Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-026",
+    "CS-027",
+    "CS-030",
+    "CS-032",
+    "HUB:POST_MOORE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Eval(pk, f, Enc(x)) = Enc(f(x))   with   Overhead(FHE) ≤ 10× Plaintext  &  Zero Noise-Leakage Circuit Privacy ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active hardware-crypto co-design & lattice-bootstrapping frontier\nregistry_source: DARPA DPRIVE / HomomorphicEncryption.org Open Frontiers\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: FHE now executes small neural models and private database queries in seconds on custom accelerators, yet general arbitrary-depth encrypted computation still incurs 1,000×–100,000× memory/compute overhead and lacks cheap malicious-security verifiability\ncompeting_approaches: TFHE / CKKS / BGV amortized & functional bootstrapping (Liu–Wang 2023–2025); dedicated FHE ASIC/GPU accelerators (DARPA DPRIVE); verifiable FHE combining succinct SNARKs with encrypted computation; non-interactive multi-key FHE"
+}

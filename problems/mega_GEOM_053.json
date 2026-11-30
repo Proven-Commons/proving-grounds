@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_053",
+  "title": "Halperin's Toral Rank Conjecture",
+  "statement": "If an r-dimensional torus T^r acts continuously and almost freely on a finite-dimensional CW complex X, must the sum of the rational Betti numbers of X be at least 2^r?",
+  "field": "Algebraic Topology & Rational Homotopy Theory",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Stephen Halperin"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-022",
+    "GEOM-023",
+    "GEOM-052",
+    "COMB-060"
+  ],
+  "related": [],
+  "notes": "formal_expression: T^r acts almost freely on finite CW complex X  ==>  dim_ℚ H*(X; ℚ) ≥ 2^r ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; differential-graded commutative algebra bounds remain analytically open.\nregistry_source: Halperin (1985) Rational Homotopy and Torus Actions\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for r ≤ 3, hard Lefschetz / Kähler spaces, homogeneous spaces, and nilmanifolds; despite Mark Walker's 2017 breakthrough on the commutative-algebra Horrocks rank conjecture, Halperin's topological conjecture stays open for r ≥ 4.\ncompeting_approaches: Sullivan minimal models & commutative DGAs; Walker (2017) proof of Buchsbaum-Eisenbud-Horrocks algebraic analogue (char ≠ 2); Carlsson's (ℤ/p)^r analogue; Amann-Kennard-Wiemeler geometric cases"
+}

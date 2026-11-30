@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_027",
+  "title": "Green's Conjecture on Syzygies of Canonical Curves (Arbitrary Smooth Curves & Char p > 0)",
+  "statement": "For EVERY smooth projective algebraic curve C of genus g (including special Brill–Noether-nongeneric curves in char 0 AND curves over fields of positive characteristic p > 0), does the Clifford index Cliff(C) strictly equal the largest integer p such that the Koszul cohomology K_{p, 1}(C, K_C) vanishes?",
+  "field": "Algebraic Geometry & Commutative Algebra",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1984,
+  "originators": [
+    "Mark L. Green (post-Voisin 2002/2005 generic char-0 breakthrough)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XGEOM-026",
+    "XALG-022",
+    "XALG-026"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ smooth curve C of genus g:  K_{p, 1}(C, K_C) = 0  <==>  p < Cliff(C)   (open for non-generic & char p)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for arbitrary non-generic smooth curves; Voisin (2002–2005) and Aprodu–Farkas–Papadima–Raicu–Weyman (2019) proved generic char 0, while arbitrary smooth curves and small char p > 0 remain open\nregistry_source: Green 1984 / Voisin 2005 / AFPRW 2019 Inventiones\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Generic Green's Conjecture is proved in char 0 (Voisin 2005, AFPRW 2019) and for large primes p ≥ (g+2)/2; however, proving the exact Clifford-index syzygy identity for EVERY individual smooth curve (especially curves on higher-rank Brill–Noether strata and in small char p < g/2) remains completely open\ncompeting_approaches: Voisin Hilbert-scheme-of-K3-surfaces proof (generic char 0); Aprodu–Farkas–Papadima–Raicu–Weyman (2019) tangential-variety & Koszul-module proof (solved generic curves for char p ≥ (g+2)/2); Kemeny–Farkas special-curve syzygy degenerations"
+}

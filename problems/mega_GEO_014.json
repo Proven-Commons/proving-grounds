@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_014",
+  "title": "Triggering Mechanics & Tsunami Generation Potential of Giant Submarine Landslides",
+  "statement": "Giant submarine landslides (such as Norway's Storegga Slide) can fail on gentle <1° seafloor slopes, sever transoceanic internet cables across 1,000 km, and launch catastrophic local tsunamis with zero earthquake warning; what triggers gentle-slope failure and how does landslide rheology couple to tsunami wave height?",
+  "field": "Marine Geology, Geohazards & Tsunami Physics",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1929,
+  "originators": [
+    "Grand Banks Cable-Break Study / Storegga Slide & Marine Geohazards Community"
+  ],
+  "prize": {
+    "label": "UNESCO-IOC / IODP Geohazards",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-015",
+    "GEO-001",
+    "GEO-047",
+    "ENG-050",
+    "GEO-009"
+  ],
+  "related": [],
+  "notes": "formal_expression: Gentle Slope (<1 deg) Overpressured Clay + Gas-Hydrate Dissociation -> Turbidity Runout (>500 km) & Tsunami\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Marine Geotechnical & Hydrodynamic Frontier\nregistry_source: UNESCO-IOC Tsunami Programme / IODP / Marine Geohazards\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Recent unexpected non-tectonic tsunamis (Palu 2018, Anak Krakatau 2018, Greenland fjord slides 2023) exposed fatal blind spots in earthquake-only tsunami warning networks and submarine internet-cable vulnerability\ncompeting_approaches: Seafloor fiber-optic DAS cable strain monitoring; autonomous multibeam sonar slope mapping; gas-hydrate dissociation and seismic-loading pore-pressure experiments; coupled two-phase landslide-tsunami solvers"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_009",
+  "title": "Two-Dimensional & Quasi-Geostrophic Inverse Energy Cascade, Condensates & Rossby Wave Turbulence",
+  "statement": "How does the bidirectional energy-enstrophy cascade partition between 2D inverse-cascade zonal jets/condensates and 3D forward dissipative wave breakdown in rotating stratified planetary atmospheres and oceans?",
+  "field": "Geophysical & Quasi-2D Fluid Dynamics",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "Robert H. Kraichnan, Gregory Falkovich, Peter Rhines & Jule Charney"
+  ],
+  "prize": {
+    "label": "Geophysical Fluid Dynamics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-001",
+    "FLD-011",
+    "HUB:CLIMATE_ECS",
+    "HUB:TIPPING_POINTS"
+  ],
+  "related": [],
+  "notes": "formal_expression: E(k) ~ ε^{2/3} k^{-5/3} (inverse, k < k_f)  +  η^{2/3} k^{-3} (forward enstrophy)  +  Rhines scale k_β = √(β/2U)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; high-resolution baroclinic QG DNS & satellite altimetry probe ocean/planetary jets\nregistry_source: Annual Review of Fluid Mechanics (Boffetta–Ecke 2012) / Geophysical Fluid Dynamics\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: SWOT satellite imagery and DNS revealed vigorous submesoscale 3D forward cascades breaking pure 2D ocean geostrophy; deriving closed energy-dissipation budgets for planetary jets and eddy parameterizations in climate models remains open\ncompeting_approaches: SWOT satellite submesoscale ocean-eddy altimetry; rotating stratified tank experiments; weak wave-turbulence theory for Rossby & internal gravity waves; Jupiter/Saturn Juno zonal-jet dynamics"
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_007",
+  "title": "Gluck Twist Conjecture on Smooth 4-Spheres from Knotted 2-Spheres",
+  "statement": "For EVERY smoothly embedded 2-sphere K ⊂ S^4, is the smooth 4-manifold Σ(K) obtained by cutting out a tubular neighborhood S^2 × D^2 and regluing via the non-trivial Gluck twist always diffeomorphic to the standard 4-sphere S^4?",
+  "field": "4-Dimensional Differential Topology",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1962,
+  "originators": [
+    "Herman Gluck (Kirby Problem 4.23)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Kirby List #4.23)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:SPC4",
+    "XGEOM-001",
+    "XGEOM-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ smooth 2-knot K ⊂ S^4:  Σ(K) = (S^4 \\ ν(K)) ∪_τ (S^2 × D^2)  ≅_{diff}  S^4 ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; every Gluck twist yields a homotopy 4-sphere homeomorphic to S^4, yet whether ANY twisted-spun or satellite 2-knot yields an EXOTIC S^4 remains completely open\nregistry_source: Kirby Problem List (#4.23) / Gompf–Stipsicz / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Standardness Σ(K) ≅ S^4 is proved for ALL ribbon 2-knots, spun knots, and twist-spun 2-bridge knots (Gluck, Gordon, Melvin, Nash–Stipsicz); however, non-ribbon satellite and Cappell–Shaneson-type 2-knots remain prime candidates for producing an exotic smooth 4-sphere\ncompeting_approaches: Gluck (1962) & Gordon spun/ribbon 2-knot standardness proofs; Nash–Stipsicz & Melvin twist-spun 2-knot diffeomorphisms; Manolescu–Piccirillo / Rasmussen s-invariant exotic-4-sphere obstruction attempts"
+}

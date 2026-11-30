@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_erdos_turan_additive_bases",
+  "title": "The Erdős–Turán Conjecture on Additive Bases",
+  "statement": "If A is a subset of the natural numbers such that every sufficiently large integer can be written as a sum of two elements of A (an asymptotic additive basis of order 2), then the representation function r_A(n) = |{(a, b) in A x A : a + b = n}| must be unbounded.",
+  "field": "Number Theory",
+  "subfields": [
+    "Additive Number Theory",
+    "Additive Combinatorics",
+    "Analytic Number Theory"
+  ],
+  "tags": [
+    "Erdos-prize",
+    "additive-bases",
+    "representation-function",
+    "Sidon",
+    "number-theory"
+  ],
+  "year_posed": 1941,
+  "originators": [
+    "Paul Erdős",
+    "Pál Turán"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 87,
+    "centrality": 66,
+    "tractability": 18,
+    "css": 68.467,
+    "rank": 30,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/erdos-turan-additive-bases",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [
+    "mega:NT-077"
+  ],
+  "notes": null
+}

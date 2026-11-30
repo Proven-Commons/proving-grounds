@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_015",
+  "title": "Erdős–Gyárfás–Pyber Linear Constant Problem for Monochromatic Cycle Partitions",
+  "statement": "Does there exist an absolute constant C (independent of r and n) such that the vertices of EVERY r-edge-colored complete graph K_n can ALWAYS be partitioned into at most C · r vertex-disjoint monochromatic cycles?",
+  "field": "Ramsey Theory & Graph Partitioning",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1991,
+  "originators": [
+    "Paul Erdős, András Gyárfás & László Pyber (post-Pokrovskiy 2016)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RAMSEY",
+    "XCOMB-008",
+    "XCOMB-009"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃C > 0:  ∀r ≥ 2, ∀ r-coloring of E(K_n),  V(K_n) partitions into ≤ C · r monochromatic cycles ?   (best: O(r log r))\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof of O(r); Pokrovskiy (2016) disproved exact r cycles for r ≥ 3, while Gyárfás–Ruszinkó–Sárközy–Szemerédi achieved 100 r log r, leaving pure linear O(r) open\nregistry_source: Erdős–Gyárfás–Pyber 1991 / Pokrovskiy 2016 / Korándi–Mousset–Nenadov–Škorić–Sudakov\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Bessy & Thomassé (2010) solved r = 2 with 2 cycles, while Pokrovskiy proved r cycles is FALSE for all r ≥ 3 (requiring at least r + 1); however, improving the 20-year-old Gyárfás–Ruszinkó–Sárközy–Szemerédi upper bound O(r log r) down to pure linear O(r) (even for r = 3: is 4 cycles enough?!) remains completely open\ncompeting_approaches: Bessy–Thomassé (2010) proof of Lehel's conjecture (exact 2 cycles for r = 2); Pokrovskiy (2014–2016) counterexamples forcing > r cycles for r ≥ 3; Gyárfás–Ruszinkó–Sárközy–Szemerédi (2006) Szemerédi-regularity O(r log r) bound; Sárközy & Balogh–Barát–Gerbner–Gyárfás–Sárközy"
+}

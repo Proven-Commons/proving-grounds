@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_046",
+  "title": "Scalable Automated Software Engineering Verification & Zero-Bug Full-Repository Synthesis",
+  "statement": "Can autonomous AI software engineers synthesize, refactor, and maintain million-line distributed production systems together with machine-checked formal specifications and proofs—eliminating security bugs, race conditions, and architectural drift?",
+  "field": "AI Software Engineering & Formal Methods",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2021,
+  "originators": [
+    "Program Synthesis, Formal Methods & Autonomous Coding Agent Community"
+  ],
+  "prize": {
+    "label": "Verified Code Synthesis & SWE-bench Pro Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-005",
+    "AI-041",
+    "HW-032",
+    "SYS-031"
+  ],
+  "related": [],
+  "notes": "formal_expression: Spec Φ  ==>  (Code C_{10^6 LOC}, FormalProof π: C ⊨ Φ)  with  Zero Regressions & Real-Time Maintainability\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active 2025-2026 breakthrough wave; coding agents solve isolated tickets well yet introduce subtle architectural & concurrency regressions across million-line repos\nregistry_source: SWE-bench / Verified Software Synthesis Grand Challenge\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Autonomous coding agents transformed developer productivity on bounded PRs, yet generating trustworthy specifications and maintaining global invariants across large legacy distributed repositories with zero subtle security flaws remains unsolved\ncompeting_approaches: Proof-carrying code generation (Dafny, Verus, Lean 4, Kani Rust verifier); repository-scale neuro-symbolic static analysis + multi-agent CI loops; specification mining from legacy tests and telemetry"
+}

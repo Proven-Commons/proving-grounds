@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_035",
+  "title": "Autonomous Agricultural & Ecological Field Robotics for Selective Zero-Chemical Crop & Forest Care",
+  "statement": "Can durable, low-cost swarms of autonomous solar field robots perform selective millimeter-precision laser weeding, delicate occluded fruit/vegetable harvesting, and automated polyculture reforestation—eliminating chemical pesticides and soil compaction at competitive farm economics?",
+  "field": "Agricultural & Ecological Robotics",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "Precision Agriculture & Ecological Robotics Community"
+  ],
+  "prize": {
+    "label": "USDA / EU Horizon Precision Ecological Robotics Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-004",
+    "SYS-005",
+    "SYS-008",
+    "HUB:TIPPING_POINTS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Zero-Chemical Selective Plant-Level Care (< $0.01/plant) across Mud, Canopy Occlusion & Diverse Polycultures\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active food-security & sustainability frontier; delicate fruit harvesting, zero-herbicide laser weeding & polyculture care still fail under mud, glare & occlusion at farm economics\nregistry_source: FAO / USDA Precision Ag Robotics Grand Challenges\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Laser weeders already slash herbicide use on flat row-crop lettuce/onion farms, yet harvesting delicate occluded berries, apples, and tomatoes reliably without bruising—and managing diverse polyculture crops profitably—remains an unsolved manipulation and cost barrier\ncompeting_approaches: Computer-vision CO2/diode laser weeders (Carbon Robotics); soft compliant occluded-fruit pickers with branch-pushing planners; lightweight swarm micro-tractors ending soil compaction; autonomous forest-fire fuel clearing & drone reforestation"
+}

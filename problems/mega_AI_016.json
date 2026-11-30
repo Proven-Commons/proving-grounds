@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_016",
+  "title": "Grokking, Phase Transitions & Exact Generalization Theory of Overparameterized Deep Networks",
+  "statement": "Why do massively overparameterized neural networks trained with SGD generalize cleanly (double descent) rather than catastrophically overfitting—and what exact dynamical mechanism causes abrupt 'grokking' generalization long after 100% training memorization?",
+  "field": "Statistical Learning Theory",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2017,
+  "originators": [
+    "Chiyuan Zhang, Samy Bengio, Moritz Hardt, Mikhail Belkin, Alethea Power (Grokking 2022)"
+  ],
+  "prize": {
+    "label": "COLT Open Problems / Simons Institute Theory of Deep Learning",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-006",
+    "AI-025",
+    "AI-047",
+    "HUB:PERCOLATION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Params p ≫ Samples n  yet  GenGap(SGD_θ) → 0  (Beyond Vacuous VC / Rademacher Complexity Bounds)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Open theoretical ML problem; classical VC/Rademacher bounds remain vacuous for modern deep networks\nregistry_source: COLT / NeurIPS Deep Learning Generalization Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Double descent and grokking are understood in toy modular-arithmetic and linear models via weight-decay circuit competition, yet a tight, non-vacuous, predictive generalization bound for frontier autoregressive transformers remains absent\ncompeting_approaches: Implicit bias of SGD & sharpness-aware geometry; Neural Tangent Kernel (NTK) vs. rich feature-learning regimes (μP); Singular Learning Theory (local learning coefficients); PAC-Bayes compression bounds"
+}

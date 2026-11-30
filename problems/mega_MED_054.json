@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_054",
+  "title": "Pathophysiology, Early Prevention & Curative Treatment of Preeclampsia & Spontaneous Preterm Birth",
+  "statement": "Why do ~5–8% of pregnancies suffer preeclampsia (causing >70,000 maternal and 500,000 fetal deaths/year) where the ONLY definitive cure remains delivering the placenta—and what triggers the human 'parturition clock' prematurely in ~10% of all births worldwide?",
+  "field": "Maternal–Fetal Medicine & Reproductive Biology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1939,
+  "originators": [
+    "S. Ananth Karumanchi / Roberto Romero / Stephen Quake / Ashley Moffett"
+  ],
+  "prize": {
+    "label": "NIH NICHD / Gates Foundation / March of Dimes",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-018",
+    "MED-062",
+    "MED-060",
+    "NEURO-013"
+  ],
+  "related": [],
+  "notes": "formal_expression: Defective Spiral Artery Remodeling --> Placental sFlt-1 Anti-Angiogenic Storm ==> Maternal Endothelial Crisis\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Cell-free RNA liquid biopsies & sFlt-1/PlGF ratios forecast risk months early; curing established preeclampsia without forced premature delivery and stopping spontaneous preterm labor remain unsolved\nregistry_source: WHO Maternal Mortality Priorities / Gates Foundation Maternal Health\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: FDA-cleared sFlt-1/PlGF blood tests improved short-term triage and placenta-selective siRNA/LNP candidates advanced toward early human safety evaluation, yet historical exclusion of pregnant women from clinical drug trials leaves preeclampsia and preterm birth with virtually zero targeted disease-modifying drugs\ncompeting_approaches: Placenta-targeted siRNA/LNP silencing of pathogenic sFlt-1 (saving maternal vasculature while prolonging fetal gestation in primates!); maternal plasma cfRNA first-trimester predictive diagnostics (Quake); decidual NK-cell / trophoblast maternal-fetal immune-tolerance organoids"
+}

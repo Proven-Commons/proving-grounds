@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_041",
+  "title": "Decoupling AI Data-Center Exponential Electricity & Cooling Water Demand from Grid Carbon Emissions",
+  "statement": "Gigawatt AI training campuses are straining national power grids, reviving retired coal/gas plants, and evaporating millions of liters of freshwater daily in drought zones; how can thermodynamic/photonic compute leaps, zero-water two-phase liquid cooling, and grid-flexible AI scheduling achieve 24/7 carbon-free compute?",
+  "field": "Digital Energy Sustainability & Compute-Grid Coupling",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2023,
+  "originators": [
+    "IEA Electricity & AI / Computing Sustainability Community"
+  ],
+  "prize": {
+    "label": "DOE Data Center Energy Efficiency / 24/7 Carbon-Free Energy Compact",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-022",
+    "ENR-008",
+    "ENR-033",
+    "ENR-015",
+    "HUB:LANDAUER"
+  ],
+  "related": [],
+  "notes": "formal_expression: AI Compute Power Scaling (>100 GW Projected) vs. 24/7 Carbon-Free Firm Power & Zero Freshwater Consumption\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Compute-Energy Co-Design Frontier\nregistry_source: IEA Energy and AI / DOE Data Center Power / Green Software Foundation\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Tech hyperscalers saw operational GHG emissions spike 30-50% during the 2023-2026 AI buildout despite annual REC matching, forcing an urgent pivot toward 24/7 hourly carbon-matched firm clean power and strict water-use limits\ncompeting_approaches: Direct-to-chip closed-loop dry/immersion liquid cooling (zero evaporative water, waste-heat district reuse); workload temporal/spatial carbon-aware load shifting; co-located EGS geothermal, SMR nuclear & solar+LDES; ultra-low-energy optical/analog inference"
+}

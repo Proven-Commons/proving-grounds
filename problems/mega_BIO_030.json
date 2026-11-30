@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_030",
+  "title": "Organelle Size Control, Cellular Scaling Laws & Cytoplasmic Crowding Homeostasis",
+  "statement": "How do cells actively measure and maintain constant nuclear-to-cytoplasmic ratios, organelle volumes, mitotic spindle sizes, and macromolecular crowding (~300 mg/mL) without a central geometric ruler?",
+  "field": "Quantitative Cell Biology & Biophysics",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1903,
+  "originators": [
+    "Richard Hertwig (Karyoplasmic Ratio) / Wallace Marshall / Rebecca Heald"
+  ],
+  "prize": {
+    "label": "NSF Center for Cellular Construction / Allen Institute for Cell Science",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-003",
+    "BIO-005",
+    "BIO-035",
+    "BIO-011"
+  ],
+  "related": [],
+  "notes": "formal_expression: V_{nucleus} / V_{cell} ≈ const.  &  Cytoplasmic Crowding φ ≈ 0.30 maintained across 10^4× volume shifts\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Image-based AI segments whole-cell organelles; biophysical sensing feedback laws remain open\nregistry_source: ASCB / Quantitative Cell Biology Grand Challenges\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Cell-free droplet experiments and genetically encoded nanoparticle rheology revealed crowding directly tunes phase separation and enzyme diffusion, yet how cells detect global macromolecular density and halt organelle overgrowth remains incomplete\ncompeting_approaches: Limiting-pool precursor models; osmotic pressure & cytoplasmic viscosity mechanosensors (mTORC1/WNK kinases); synthetic droplet/cell-free Xenopus extract scaling assays"
+}

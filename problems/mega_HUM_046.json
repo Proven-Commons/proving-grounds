@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_046",
+  "title": "Computational Aesthetics, Universals of Beauty & Why Music Evokes Deep Emotion",
+  "statement": "Why does organized non-referential sound (music) or visual proportion reliably trigger frisson chills, tears, and deep reward across every known human culture—despite lacking obvious direct survival utility—and what separates transcendent enduring art from statistically pleasing formulaic slop?",
+  "field": "Aesthetics, Musicology & Neurohumanities",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": -500,
+  "originators": [
+    "Pythagoras / Immanuel Kant / Charles Darwin ('Music Mystery') / Anjan Chatterjee / David Huron / Samuel Mehr"
+  ],
+  "prize": {
+    "label": "Max Planck Institute for Empirical Aesthetics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-047",
+    "HUM-049",
+    "HUM-050",
+    "HUM-001",
+    "HUB:CONSCIOUSNESS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Acoustic/Visual Entropy & Predictive Tension-Resolution  ==>  Sublime Aesthetic Awe, Meaning & Cultural Universals\nstatus_2026: Completely Open\nai_verification_nov2026: Generative Music/Art AI Tests Predictive Structure — True Aesthetic Awe Unsolved\nregistry_source: Max Planck Institute for Empirical Aesthetics / Science (Mehr et al.) / BBS\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Cross-cultural corpora (Natural History of Song) established universal acoustic signatures for lullabies, healing, and dance music worldwide, while fluent generative music/image AI exposed a glaring gap between statistical polish and deeply resonant human artistic meaning\ncompeting_approaches: Predictive-Processing Musical Expectation & Resolution (Huron, Koelsch, Vuust); Evolutionary Social-Bonding & Credible-Coalition Signaling (Savage, Mehr); Pinker 'Auditory Cheesecake' Exaptation; Neuroaesthetics Default-Mode & Striatal Reward Coupling (Vessel, Chatterjee)"
+}

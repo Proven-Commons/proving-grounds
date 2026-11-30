@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_011",
+  "title": "Geodesic Deletion Connectivity Conjecture for Vertex-Transitive Graphs (Luc Gillibert)",
+  "statement": "In every finite connected vertex-transitive graph G on at least three vertices, does deleting all vertices of an arbitrary shortest path (geodesic) P always leave a connected graph (or empty)?",
+  "field": "Graph Connectivity & Metric Geodesics",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2020,
+  "originators": [
+    "Luc Gillibert"
+  ],
+  "prize": {
+    "label": "Left to Solve / Conjectures of Luc Gillibert",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:HADWIGER",
+    "HUB:CASCADING_NETS",
+    "HUB:RAMSEY"
+  ],
+  "related": [],
+  "notes": "formal_expression: For all geodesics P in connected vertex-transitive G (|V|>=3): G - V(P) is connected (or empty)\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Conjectures of Luc Gillibert (gillibert-geodesic-deletion)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Open even for high-girth Cayley graphs where geodesic lengths approach the diameter and interact subtly with small vertex cutsets.\ncompeting_approaches: Watkins vertex-connectivity bounds for vertex-transitive graphs, Mader atom decompositions, Cayley-graph metric ball structure, counterexample search on small transitive censuses"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_021",
+  "title": "Meta-Complexity: Worst-Case NP-Hardness of MCSP & Time-Bounded Kolmogorov Complexity",
+  "statement": "Are the Minimum Circuit Size Problem (MCSP) and Minimum Time-Bounded Kolmogorov Complexity Problem (MKtP) worst-case NP-complete—and can meta-complexity worst-case-to-average-case reductions break through the Natural Proofs barrier to establish P ≠ NP or OWFs?",
+  "field": "Meta-Complexity & Algorithmic Information",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "Andrey Kolmogorov / Leonid Levin / Valentine Kabanets & Jin-Yi Cai / Shuichi Hirahara / Rafael Pass"
+  ],
+  "prize": {
+    "label": "Academic Prestige (TCS Breakthrough Frontier)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-001",
+    "CS-002",
+    "CS-010",
+    "LOG-031",
+    "LOG-032"
+  ],
+  "related": [],
+  "notes": "formal_expression: MCSP, MKtP ∈? NP-complete;   Avg-Hard(K^t) <==> ∃ OWF (Liu–Pass 2020);   Worst-Case NP ==> Avg-Case K^t ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — one of the fastest-moving theoretical CS breakthroughs of the 2020s\nregistry_source: Meta-Complexity Frontier (Allender / Hirahara / Oliveira / Santhanam)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Liu–Pass (2020) and follow-ups (2021–2025) characterized One-Way Functions exactly via average-case meta-complexity, and Ilango proved NP-hardness for oracle/multi-output MCSP, yet proving plain MCSP or MKtP is NP-complete remains wide open\ncompeting_approaches: Liu–Pass (2020) OWF equivalence via K^t & randomized K^{poly} (Ilango–Ren–Santhanam); Hirahara worst-case-to-average-case meta-complexity reductions; Ilango NP-hardness for partial/oracle MCSP; Murray–Williams barriers to standard polynomial reductions"
+}

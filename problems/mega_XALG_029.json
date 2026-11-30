@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XALG_029",
+  "title": "Baez–Dolan Tangle Hypothesis for Extended (∞, n)-Category Cobordisms",
+  "statement": "Is the (∞, n)-category of framed k-dimensional tangles embedded in ℝ^{n+k} freely generated as a k-tuply monoidal (∞, n)-category with duals by a single 0-dimensional point object?",
+  "field": "Higher Category Theory & Topological Quantum Field Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "John C. Baez & James Dolan"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XALG-028",
+    "XALG-030",
+    "XGEOM-005",
+    "HUB:YANG_MILLS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Tang_{k,n}^{fr}  ≃  Free_{k-monoidal, duals}(*)   (for all n, k ≥ 1)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No complete published proof for arbitrary (k, n); low dimensions n + k ≤ 3 proved while general framed-tangle freeness remains open\nregistry_source: Baez–Dolan 1995 / Ayala–Francis Factorization Homology / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for low dimensions (n + k ≤ 3) and connected to the Cobordism Hypothesis via Ayala–Francis / Grady–Pavlov frameworks; a complete, peer-reviewed proof of the universal (k, n) Tangle Hypothesis for arbitrary codimension k and dimension n remains open\ncompeting_approaches: Ayala–Francis factorization homology & stratified spaces; Lurie's (∞,n)-category cobordism-hypothesis framework; Grady–Pavlov bordism-category proofs; Homotopy Type Theory formalization"
+}

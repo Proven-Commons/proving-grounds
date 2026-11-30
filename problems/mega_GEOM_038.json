@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_038",
+  "title": "Slice–Ribbon Conjecture (Fox)",
+  "statement": "Does every smoothly slice knot K ⊂ S³ (bounding a smooth embedded disk in B⁴) also bound a ribbon disk in B⁴ (a disk with no local maxima of the radial distance function)?",
+  "field": "Knot Theory & 4-Manifold Topology",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1962,
+  "originators": [
+    "Ralph Fox"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-002",
+    "GEOM-034",
+    "GEOM-039",
+    "GEOM-045"
+  ],
+  "related": [],
+  "notes": "formal_expression: K smoothly slice in B⁴  ==>  K is ribbon ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; ML-assisted slice-knot classifiers (Gukov et al. 2021-2025) find ribbon bands for tens of thousands of knots while potential counterexamples stay elusive.\nregistry_source: Kirby Problem List (Problem 1.33) / Fox (1962)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for 2-bridge knots (Lisca 2007), quasi-alternating/3-braid classes, and checked up to 12+ crossings; Gompf-Scharlemann-Thompson candidate counterexamples and general case remain open.\ncompeting_approaches: Lisca's proof for 2-bridge knots; Donaldson diagonalization & Heegaard Floer d-invariants; Piccirillo-style trace embeddings (Conway knot non-slice proof 2020); Khovanov homology obstructions"
+}

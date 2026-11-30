@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_001",
+  "title": "Root Cause, Prevention & Curative Reversal of Neurodegenerative Diseases (Alzheimer's, Parkinson's, ALS)",
+  "statement": "What upstream cellular trigger initiates misfolded amyloid-β, tau, α-synuclein, and TDP-43 cascades decades before clinical onset—and how can we completely halt and reverse cognitive and motor decline rather than modestly slowing it?",
+  "field": "Neurology & Translational Medicine",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1906,
+  "originators": [
+    "Alois Alzheimer / James Parkinson / Jean-Martin Charcot / John Hardy"
+  ],
+  "prize": {
+    "label": "NIH ADRD / Michael J. Fox Foundation / Chan Zuckerberg NDN",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-003",
+    "BIO-002",
+    "MED-015",
+    "NEURO-018",
+    "NEURO-021"
+  ],
+  "related": [],
+  "notes": "formal_expression: Proteinopathy + Microglial Neuroinflammation + Lysosomal/Vascular Failure ==> Progressive Neuronal Loss\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Blood p-tau217/α-synuclein assays detect pathology 15 years early and AI aids target discovery; arresting or reversing neuronal loss in human RCTs remains unsolved\nregistry_source: NIH ADRD Grand Challenges / WHO Global Dementia Action Plan / CZI NDN\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Blood p-tau217 diagnostics and α-synuclein seed-amplification assays transformed pre-symptomatic detection, and 2024–2025 natural-experiment studies linked herpes-zoster vaccination to ~20% lower dementia incidence—yet true disease arrest or reversal across AD/PD/ALS remains unsolved\ncompeting_approaches: Anti-amyloid antibodies (lecanemab/donanemab ~27–35% slowing only); anti-tau & anti-SOD1/STMN2 antisense oligonucleotides; microglial TREM2/NLRP3 immunomodulation; viral trigger prevention (shingles/EBV vaccine epidemiology!); iPSC dopaminergic/neuronal replacement"
+}

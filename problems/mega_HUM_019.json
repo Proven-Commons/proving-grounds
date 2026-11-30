@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_019",
+  "title": "Nature & Decoding of the 15th-Century Voynich Manuscript",
+  "statement": "What exact text-generation process created Beinecke MS 408 (parchment radiocarbon-dated 1404–1438 CE, ~38,000 words in an unknown script with unidentifiable plants and astronomical diagrams)—a natural language in an unfamiliar cipher/abjad, a constructed philosophical tongue, or a Cardan-grille hoax with bizarrely low character entropy?",
+  "field": "Historical Cryptology, Codicology & Computational Linguistics",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1912,
+  "originators": [
+    "Wilfrid Voynich / William Friedman / Gordon Rugg / Claire Bowern & Luke Lindemann"
+  ],
+  "prize": {
+    "label": "Beinecke Library / Voynich Studies International Conference",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-016",
+    "HUM-017",
+    "HUM-010",
+    "HUB:CRYPTO_OWF"
+  ],
+  "related": [],
+  "notes": "formal_expression: Zipf Word-Freq Law + Bizarrely Low Conditional Character Entropy (h_2 ≈ 2.0 bits) + Rigid Word-Slot Morphology  ==>  ?\nstatus_2026: Completely Open\nai_verification_nov2026: Statistical & Neural Cryptanalysis Active — Zero Reproducible Reading Verified\nregistry_source: Annual Review of Linguistics (Bowern-Lindemann) / Beinecke MS 408\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Every sensational claimed decipherment (Hebrew, Turkic, Proto-Romance, Nahuatl) failed rigorous peer replication; statistical forensics shows Voynichese deviates weirdly from ALL known medieval languages in word-internal predictability and repeating-word patterns, keeping cipher vs. hoax vs. exotic transcription completely open\ncompeting_approaches: Statistical & Information-Theoretic Anomaly Analysis (Bowern-Lindemann, Montemurro-Zanette); Cardan-Grille / Naibbe-Style Mechanical Cipher Models (Rugg, Greshko 2025); Multispectral Ink & Pigment Forensics; Neural Unsupervised Decipherment Benchmarks"
+}

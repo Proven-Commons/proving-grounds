@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_023",
+  "title": "Gravitational Wave Ringdown Echoes & Near-Horizon Planckian Structure",
+  "statement": "Do quantum modifications at a Planck length outside the classical event horizon (fuzzballs, firewalls, gravastars) reflect infalling gravitational waves to produce delayed post-merger ringdown echoes?",
+  "field": "Observational Quantum Gravity & Black Holes",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2016,
+  "originators": [
+    "Vitor Cardoso, Paolo Pani, Niayesh Afshordi & Samir Mathur"
+  ],
+  "prize": {
+    "label": "LVK / Einstein Telescope / Cosmic Explorer",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-002",
+    "GR-021",
+    "GR-028",
+    "ASTRO-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δt_{echo} ≈ (4 G M / c^3) ln(r_s / ℓ_P)  ~  10–100 ms  for stellar-mass binary mergers\nstatus_2026: Disputed Human Claim / Under Peer Review\nai_verification_nov2026: No AI confirmation; tentative O1–O3 echo claims remain statistically unconfirmed by LVK official searches\nregistry_source: LVK Strong-Field GR Tests / Exotic Compact Object Literature\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Official LIGO–Virgo–KAGRA searches through O3/O4 found no statistically significant echoes above noise, constraining horizon reflectivity; 3G detectors (ET/CE) will definitively probe Planck-scale reflectivity\ncompeting_approaches: Template-matched and unmodeled LVK O4/O5 post-merger echo pipelines; Boltzmann-reflectivity horizon models; Einstein Telescope & Cosmic Explorer high-SNR (>100) ringdowns"
+}

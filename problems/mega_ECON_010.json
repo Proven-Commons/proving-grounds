@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_010",
+  "title": "Evolutionary Emergence of Institutions, Cultural Norms & Large-Scale Stranger Cooperation",
+  "statement": "How did humans scale cooperation from 150-person hunter-gatherer bands to billion-person anonymous nation-states overcoming free-riding, and why do extractive vs. inclusive institutions lock societies into diverging wealth trajectories for centuries?",
+  "field": "Institutional Economics, Sociology & Cultural Evolution",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "Mancur Olson / Elinor Ostrom / Douglass North / Daron Acemoglu / Joseph Henrich"
+  ],
+  "prize": {
+    "label": "Nobel Economics Lineage (2009, 2024)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-003",
+    "ECON-011",
+    "ECON-040",
+    "HUM-029",
+    "HUM-033"
+  ],
+  "related": [],
+  "notes": "formal_expression: N-Player Public Goods Free-Riding  vs.  Observed High-Trust Stranger Cooperation & Institutional Path Dependence\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: AI Multi-Agent Cultural Evolution Simulations Active — Causal Playbook Open\nregistry_source: Nobel Economics Lineage (Ostrom 2009, Acemoglu-Johnson-Robinson 2024)\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: The 2024 Economics Nobel honored institutional-divergence causal research, yet development economics still lacks a reliable policy blueprint for peacefully transitioning entrenched extractive/low-trust states into stable inclusive equilibria\ncompeting_approaches: Cultural Group Selection & Gene-Culture Coevolution (Henrich, Boyd-Richerson); Ostrom Polycentric Commons Governance; Acemoglu-Johnson-Robinson Inclusive Institutions; Moralizing 'Big Gods' Hypothesis (Norenzayan); Repeated-Game Reputation Theory"
+}

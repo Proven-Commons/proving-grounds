@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_024",
+  "title": "Convex Aperiodic Monotile & Low-Dimensional Periodic Tiling Conjecture (d = 3, 4)",
+  "statement": "Does there exist a CONVEX aperiodic monotile in ℝ^d (d ≥ 3), and does every single-tile translational tiling of ℤ^d in low dimensions d = 3 or d = 4 admit a periodic tiling?",
+  "field": "Discrete Geometry & Aperiodic Tilings",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1966,
+  "originators": [
+    "Hao Wang / Jeffrey Lagarias & Yang Wang (post-Hat 2023 & Chair44 Sept 2026)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XGEOM-018",
+    "XGEOM-017",
+    "HUB:SPHERE_PACK"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ convex K ⊂ ℝ^d tiling ℝ^d ONLY aperiodically?  And Periodic Tiling Conjecture in ℤ^3, ℤ^4?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Non-convex 3D aperiodic monotile 'Chair44' solved in Sept 2026 (Tsiokos, Flicker, Goodman-Strauss); whether a CONVEX aperiodic monotile exists in ℝ^d (d ≥ 3) or translational monotile in d = 3, 4 remains completely open\nregistry_source: Lagarias–Wang 1996 / Greenfeld–Tao 2022 / Chair44 2026 Follow-Up\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: With 2D non-convex Hat/Spectre (2023) and 3D non-convex strongly aperiodic Chair44 (Sept 2026) resolved, and Greenfeld–Tao (2022) disproving translational PTC in huge dimension d while Bhattacharya proved d = 2, the remaining core frontiers are CONVEX monotiles (d ≥ 3) and translational PTC in d = 3, 4\ncompeting_approaches: Greenfeld–Tao (2022) Sudoku-based disproof of translational PTC in huge dimension d; Smith–Myers–Kaplan–Goodman-Strauss 2D Hat/Spectre (2023) & Chair44 3D polycube (Sept 2026); convex face-matching rigidity"
+}

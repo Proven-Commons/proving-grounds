@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_057",
+  "title": "The Paradox of the Plankton & Coexistence of Competing Phytoplankton Species",
+  "statement": "How do hundreds of phytoplankton species coexist in seemingly uniform, well-mixed surface ocean waters while competing for only a handful of limiting nutrients (N, P, Fe, Si, light), violating Gause's competitive exclusion principle?",
+  "field": "Aquatic Ecology & Nonlinear Dynamics",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1961,
+  "originators": [
+    "G. Evelyn Hutchinson / Jef Huisman & Franz Weissing"
+  ],
+  "prize": {
+    "label": "Tara Oceans Consortium / Simons Foundation Marine Microbial Ecology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-055",
+    "BIO-069",
+    "BIO-063",
+    "HUB:TURBULENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: N_{species} (~10^2–10^3)  ≫  N_{limiting resources} (~3–6)  in Turbulent Photic Zone\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Hybrid Computational-Empirical — Chaotic multispecies ODEs show supersaturated coexistence; exact field balance of chaos, turbulence, and viral lysis remains open\nregistry_source: Classic Theoretical Ecology Paradoxes / Ocean Biogeochemistry\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Tara Oceans metagenomics and high-resolution satellite oceanography revealed extraordinary micro-scale turbulence partitioning and giant-virus bloom collapses, yet quantitatively predicting phytoplankton community shifts under ocean warming remains unsolved\ncompeting_approaches: Huisman-Weissing endogenous multispecies chaos; sub-mesoscale oceanic eddy micro-patchiness; host-specific viral/grazing Kill-the-Winner mortality; metabolic trade-off manifolds & storage effect"
+}

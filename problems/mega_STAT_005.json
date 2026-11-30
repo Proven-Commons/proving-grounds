@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_005",
+  "title": "Rigorous Kinetic & Hydrodynamic Limits Beyond Classical Hard Spheres (Post-2025 Hilbert's 6th)",
+  "statement": "Following the landmark 2025 Deng–Hani–Ma derivation of Boltzmann, Euler, and Navier–Stokes equations from classical hard-sphere dynamics over arbitrary finite kinetic lifetimes, can rigorous microscopic-to-macroscopic derivations be extended to long-range/soft potentials, quantum many-body gases, global-in-time post-shock flows, and turbulent regimes?",
+  "field": "Kinetic Theory, Interacting Particles & Mathematical Physics",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1900,
+  "originators": [
+    "David Hilbert (6th Problem) / Oscar Lanford / Yu Deng, Zaher Hani & Xiao Ma (2025)"
+  ],
+  "prize": {
+    "label": "Hilbert's 6th Problem (Fields-Level Frontier)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-023",
+    "STAT-056",
+    "HUB:NAVIER_STOKES",
+    "HUB:ARROW_OF_TIME",
+    "HUB:TURBULENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: N-body Microscopic Dynamics ──[N→∞, Boltzmann–Grad / Hydrodynamic]──▶ Boltzmann / Quantum Boltzmann / NS–Euler\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — monumental 2025 human proof by Deng–Hani–Ma undergoing detailed community verification; major extensions remain open\nregistry_source: Hilbert's 23 Problems (#6) / Mathematical Kinetic Theory\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: In March 2025, Yu Deng, Zaher Hani, and Xiao Ma achieved a historic milestone on Hilbert's 6th Problem—rigorously deriving the classical Boltzmann equation (and consequently compressible Euler and incompressible Navier–Stokes) from deterministic hard-sphere collisions for the full existence time of the solution; extending this triumph to soft/Coulomb interactions, quantum statistics, and global t…\ncompeting_approaches: Deng–Hani–Ma (2025) Feynman-graph cumulant / collision-history recollision control; Bodineau–Gallagher–Saint-Raymond–Simonella fluctuation theory; quantum Hartree/Boltzmann limits (Erdős–Salmhofer–Yau); Landau/Vlasov–Poisson Coulomb grazing-collision limits"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_018",
+  "title": "Sponge-City Urban Hydrology & Permeable Watershed Retrofitting Against Cloudburst Flash Floods",
+  "statement": "Climate-driven 100-mm/hr urban cloudbursts overwhelm century-old concrete storm sewers; how can existing impervious megacities retrofit bioswales, permeable pavements, multifunctional flood-parks, and underground cisterns to absorb extreme deluges while recharging depleted aquifers?",
+  "field": "Landscape Architecture & Urban Water Design",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Kongjian Yu (Sponge Cities) / Copenhagen Cloudburst Plan / Urban Hydrologists"
+  ],
+  "prize": {
+    "label": "Copenhagen Cloudburst / International Sponge City Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-002",
+    "ENG-050",
+    "GEO-037",
+    "ENG-046",
+    "ARC-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: Impervious Runoff Coefficient C ~ 0.90 -> Distributed Retention & Infiltration Handling >100 mm/hr Cloudbursts\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Urban Hydrological Design Frontier\nregistry_source: IWA Water-Wise Cities / C40 / ASLA Landscape Architecture\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Chinese sponge-city pilots absorbed routine storms well yet still suffered devastating subway and street floods during extreme 200-mm/hr deluges (Zhengzhou/Beijing), revealing limits of green infrastructure alone without integrated watershed conveyance\ncompeting_approaches: Linked surface cloudburst boulevards and sunken retention parks (Copenhagen); clog-resistant porous concrete/asphalt; AI-controlled real-time smart retention valves; wetland restoration integrated with grey deep tunnels"
+}

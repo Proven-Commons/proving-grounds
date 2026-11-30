@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_004",
+  "title": "Hypersonic Aerothermodynamics, Boundary-Layer Transition & Reusable Thermal Protection (M > 5)",
+  "statement": "How can we accurately predict laminar-to-turbulent boundary-layer transition (which jumps heating 5-10x) and survive dissociated plasma shock heating (>3,000 K) in fully reusable Mach 5-25 vehicles?",
+  "field": "Aerospace & Aeronautical Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "H. Julian Allen / Hypersonic Aerodynamics Community"
+  ],
+  "prize": {
+    "label": "NASA Entry Systems / Commercial Reusable Launch Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:TURBULENCE",
+    "HUB:NAVIER_STOKES",
+    "ENG-002",
+    "ENG-022",
+    "ENG-032"
+  ],
+  "related": [],
+  "notes": "formal_expression: M > 5-25: Coupled Non-Equilibrium Shock-Layer Plasma Chemistry + Turbulence + UHTC Surface\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Multiscale Experimental/CFD Frontier\nregistry_source: AIAA Hypersonics / NASA Entry Systems / DARPA\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: No ground wind tunnel simultaneously replicates Mach > 10 enthalpy, Reynolds number, and clean freestream noise; reusable orbital ceramic tiles still suffer thermal-shock cracking and plasma burn-through under rapid turnaround\ncompeting_approaches: Ultra-High-Temperature Ceramics (HfC, ZrB2-SiC); active transpiration and magnetohydrodynamic (MHD) flow control; dual-mode scramjets; reusable orbital ceramic heat-shield tiles"
+}

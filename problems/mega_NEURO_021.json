@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_021",
+  "title": "Glial, Astrocytic & Oligodendrocytic Active Computation in Higher Cognition",
+  "statement": "Do astrocytes (each contacting >100,000 synapses), adaptive-myelinating oligodendrocytes, and synapse-pruning microglia execute active slower-timescale computation essential for memory and intelligence, or primarily metabolic/homeostatic support?",
+  "field": "Cellular & Systems Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1999,
+  "originators": [
+    "Alfonso Araque / Philip Haydon / Ben Barres / Michelle Monje / Andrea Volterra"
+  ],
+  "prize": {
+    "label": "Allen Institute / CZI Neurodegeneration & Glial Biology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-002",
+    "NEURO-018",
+    "NEURO-020",
+    "MED-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: Tripartite Neuron-Astrocyte Ca^{2+} Networks + Activity-Dependent Myelin Conduction Timing ==> Extended Compute?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Neuron-astrocyte mathematical models map onto transformer self-attention (2023–2025); quantifying causal glial compute contribution in behaving mammals remains open\nregistry_source: Glial Neurobiology Frontier / Allen Institute\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: 2023–2025 studies identified specialized synaptic-glutamate-releasing astrocytes essential for memory consolidation and showed adaptive myelination tunes conduction delays during skill learning—challenging the century-old neuron-only computational doctrine\ncompeting_approaches: Specialized glutamatergic astrocyte subtypes directly regulating memory circuits (Volterra, Nature 2023); neuron-astrocyte attention-like associative memory architectures (Kozachkov-Krotov); adaptive myelination learning control (Monje); 3D two-photon astrocyte Ca2+ imaging"
+}

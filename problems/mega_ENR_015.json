@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_015",
+  "title": "100% Inverter-Based Renewable Power Grid Stability, Synthetic Inertia & Zero-Blackout Protection",
+  "statement": "Legacy grids relied on massive spinning steam turbines for physical rotational inertia and high fault current; as grids approach 100% solar, wind, and battery inverters, how do we prevent millisecond sub-synchronous oscillations, protective-relay blindness, and continental cascading blackouts?",
+  "field": "Power Systems & Grid Control Engineering",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "NREL UNIFI Consortium / IEEE Power & Energy Society"
+  ],
+  "prize": {
+    "label": "DOE UNIFI ($25M) / IEEE 2800 Grid-Forming Standards",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-002",
+    "ENR-031",
+    "ARC-044",
+    "HUB:CASCADING_NETS",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: Physical Synchronous Inertia H -> 0: Grid-Forming (GFM) Virtual Oscillators Must Guarantee Global Lyapunov Stability\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Nonlinear Power-Electronics Grid Control Frontier\nregistry_source: DOE UNIFI Consortium / IEEE 2800 / NERC Inverter Reliability\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Major 2024-2025 grid-disturbance events (including widespread Iberian/regional inverter trip investigations) highlighted urgent interoperability flaws among multi-vendor grid-forming inverters under fault transients and cyber-physical disturbances\ncompeting_approaches: Grid-Forming (GFM) inverters with virtual synchronous machine & dispatchable virtual oscillator control; synchronous condensers; wide-area synchronized phasor protection; solid-state fast circuit breakers"
+}

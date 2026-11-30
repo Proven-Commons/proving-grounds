@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_049",
+  "title": "Sub-AdS Bulk Locality & Flat-Space Limit of Conformal Field Theories",
+  "statement": "Are large central charge (N → ∞) and a large higher-spin gap (Δ_gap ≫ 1) truly sufficient conditions for a CFT to have a local Einstein-gravity bulk dual below the AdS curvature scale (HPPS Conjecture)?",
+  "field": "AdS/CFT & Holographic Locality",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2009,
+  "originators": [
+    "Idse Heemskerk, Joao Penedones, Joseph Polchinski & James Sully (HPPS)"
+  ],
+  "prize": {
+    "label": "Simons Bootstrap & Holography Program",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-003",
+    "GR-044",
+    "QM-023",
+    "GR-054"
+  ],
+  "related": [],
+  "notes": "formal_expression: Large N + Δ_{gap}(spin > 2) ≫ 1  ⟹  Local Bulk Effective Action  S = ∫ √g (R + c_1 R^2/Δ_{gap}^2 + …) ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; necessary and sufficient CFT axioms guaranteeing local Einstein gravity below the AdS radius remain unproved\nregistry_source: HPPS Conjecture / Simons Bootstrap & Holography Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Bootstrap dispersive sum rules rigorously bounded higher-derivative Wilson coefficients by powers of 1/Δ_gap in agreement with HPPS, yet proving sharp sub-AdS locality for all correlators and ruling out pathological sparse CFTs remains open\ncompeting_approaches: CFT dispersive sum rules & Caron-Huot–Mazáč–Rastelli–Simmons-Duffin bounds; Mellin amplitude flat-space limit (Penedones); Camanho–Edelstein–Maldacena–Zhiboedov (CEMZ) causality bounds on higher-spin couplings"
+}

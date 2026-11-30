@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XANL_025",
+  "title": "Kadison–Kaplansky Idempotent Conjecture for Reduced Group C*-Algebras",
+  "statement": "If Γ is a torsion-free discrete group, are 0 and 1 the ONLY projections (or idempotents) in the reduced group C*-algebra C*_r(Γ)?",
+  "field": "Operator Algebras & Noncommutative Topology",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Richard V. Kadison & Irving Kaplansky (Baum–Connes Program)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XANL-008",
+    "XANL-009",
+    "XALG-015",
+    "XGEOM-033"
+  ],
+  "related": [],
+  "notes": "formal_expression: Γ torsion-free discrete group, p ∈ C*_r(Γ), p^2 = p = p*  ==>  p ∈ {0, 1}\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for arbitrary torsion-free discrete groups; open even for the classic arithmetic lattice SL_3(ℤ) (torsion-free finite-index subgroups)\nregistry_source: Valette Baum–Connes Canon / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for amenable, hyperbolic (Mineyev–Yu / Lafforgue), CAT(0), and a-T-menable groups; still completely open for torsion-free finite-index subgroups of SL_3(ℤ) and for general torsion-free groups with Kazhdan Property (T)\ncompeting_approaches: Baum–Connes K-theory assembly surjectivity (Higson–Kasparov proved a-T-menable groups; Lafforgue proved hyperbolic groups); Puschnigg spectral-density & Bost conjecture; Higson–Lafforgue–Skandalis Gromov-monster obstructions"
+}

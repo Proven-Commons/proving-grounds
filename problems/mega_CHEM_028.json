@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_028",
+  "title": "Multivalent Metal-Ion (Mg2+, Ca2+, Al3+, Zn2+) Desolvation & High-Energy Reversible Intercalation",
+  "statement": "How can we overcome the severe electrostatic desolvation penalty and sluggish solid-state lattice diffusion of doubly/triply charged Mg2+, Ca2+, and Al3+ ions to build safe, abundant, dendrite-free multivalent batteries exceeding lithium-ion volumetric energy density?",
+  "field": "Post-Lithium Electrochemistry",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "Doron Aurbach, Gerbrand Ceder, Linda Nazar & Kristin Persson"
+  ],
+  "prize": {
+    "label": "DOE Energy Storage Grand Challenge / JCESR Legacy",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-015",
+    "CHEM-024",
+    "CHEM-064",
+    "HUB:GRID_STORAGE"
+  ],
+  "related": [],
+  "notes": "formal_expression: M^{z+}(solv)_n  →  M^{z+}_{host}  (z = 2, 3):   E_a(diffusion) < 0.5 eV & non-passivating Mg/Ca anode interface\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; high-throughput DFT migration-barrier & solvation-shell ML searches cathode hosts\nregistry_source: DOE JCESR (Joint Center for Energy Storage Research) / Chemical Reviews Multivalent Batteries\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Borate-based non-corrosive electrolytes enabled reversible room-temperature Ca and Mg metal plating/stripping, yet high-voltage (>3 V) oxide cathodes with fast room-temperature divalent solid-state diffusion and long cycle life remain elusive\ncompeting_approaches: Weakly coordinating fluorinated alkoxyborate/aluminate Mg/Ca electrolytes; soft polarizable sulfide/selenide Chevrel & spinel cathodes; co-intercalation solvent-shielded hosts; aqueous rechargeable Zn-metal dendrite/HER suppression"
+}

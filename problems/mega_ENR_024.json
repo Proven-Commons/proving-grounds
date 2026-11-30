@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_024",
+  "title": "Inert Carbon-Free Anodes for Zero-Emission Aluminum Smelting (Replacing the 1886 Hall–Héroult Process)",
+  "statement": "Every ton of primary aluminum consumes ~0.4 tons of sacrificial carbon anodes in 960 °C molten cryolite—emitting pure O2-replacing CO2 and potent PFCs (~2% of global GHG); can an inert cermet or metallic anode survive years in corrosive 960 °C fluoride bath to emit pure oxygen at cost parity?",
+  "field": "Electrochemical Metallurgy & Industrial Sustainability",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1886,
+  "originators": [
+    "Charles Martin Hall & Paul Héroult / ELYSIS Consortium"
+  ],
+  "prize": {
+    "label": "Mission Possible Partnership Aluminum / ELYSIS",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-009",
+    "ENR-023",
+    "ENG-032",
+    "ARC-007",
+    "HUB:QUANTUM_CHEM"
+  ],
+  "related": [],
+  "notes": "formal_expression: 2 Al2O3 ==[Inert Anode, 960 C Cryolite]==> 4 Al + 3 O2  (Zero Carbon Consumption & Zero PFCs)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — High-Temperature Molten-Salt Materials Frontier\nregistry_source: International Aluminium Institute / ELYSIS / DOE\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: ELYSIS installed its first commercial-scale 450-kA inert-anode demonstration cells in Quebec (2024-2026), yet higher thermodynamic cell voltage (+1 V extra electricity), anode corrosion metal contamination in pure Al, and retrofitting legacy smelters remain tough barriers\ncompeting_approaches: Nickel-ferrite cermet & copper-nickel-iron alloy inert anodes (ELYSIS); wetted TiB2 drained cathodes cutting cell voltage; low-temperature ionic-liquid aluminum electrolysis; closed-loop alloy-sorted scrap recycling"
+}

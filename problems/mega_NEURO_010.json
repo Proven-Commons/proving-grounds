@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_010",
+  "title": "Covert Consciousness & Diagnostic Detection of Cognitive Motor Dissociation in Coma & Vegetative States",
+  "statement": "How can clinicians reliably detect, quantify, and communicate with covertly conscious patients who appear completely unresponsive at the bedside—and what thalamocortical interventions can restore behavioral consciousness after severe brain injury?",
+  "field": "Clinical Neurology & Consciousness Medicine",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "Adrian Owen / Nicholas Schiff / Steven Laureys / Jan Claassen"
+  ],
+  "prize": {
+    "label": "Neurocritical Care Society Curing Coma Campaign",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-004",
+    "NEURO-003",
+    "NEURO-031",
+    "NEURO-062",
+    "MED-036"
+  ],
+  "related": [],
+  "notes": "formal_expression: Zero Bedside Motor Response + Positive fMRI/EEG Command-Following (~25% of UWS/MCS-) ==> Covert Consciousness\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Bedside EEG-ML & Perturbational Complexity Index (PCI) detect hidden awareness; ~25% unresponsive patients show covert command-following (NEJM 2024)\nregistry_source: Curing Coma Campaign / NEJM 2024 International CMD Consortium\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: A landmark 2024 NEJM six-center study (241 behaviorally unresponsive patients) proved 25% exhibited clear cognitive motor dissociation on fMRI/EEG, exposing massive bedside misdiagnosis and urgent need for scalable clinical BCI communication\ncompeting_approaches: TMS-EEG Perturbational Complexity Index (Massimini PCI); bedside task-based fMRI/EEG motor-imagery classifiers; central-thalamic deep brain stimulation (Schiff); low-intensity focused ultrasound thalamic arousal"
+}

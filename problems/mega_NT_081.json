@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_081",
+  "title": "Infinitude of Kummer-Regular, Sophie Germain, Fermat & Non-Wieferich Primes",
+  "statement": "Are there infinitely many Kummer-regular primes (p ∤ h(Q(ζ_p))), infinitely many Sophie Germain primes (p and 2p+1 both prime), infinitely many non-Wieferich primes, and only 5 Fermat primes 2^(2^n)+1?",
+  "field": "Elementary & Algebraic Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1640,
+  "originators": [
+    "Pierre de Fermat, Sophie Germain & Ernst Kummer (1850)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 3,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-053",
+    "NT-021",
+    "NT-007",
+    "NT-080"
+  ],
+  "related": [],
+  "notes": "formal_expression: |{p regular}| = ∞,  |{p : 2p+1 ∈ ℙ}| = ∞,  |{n : 2^{2^n}+1 ∈ ℙ}| = 5 ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Fermat / Kummer / Wieferich Prime Problems; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Jensen (1915) proved infinitely many IRREGULAR primes exist, yet infinitude of REGULAR primes remains open; F_5 through F_32 are all verified composite; Silverman (1988) showed abc implies infinitely many non-Wieferich primes\ncompeting_approaches: Siegel's e^(-1/2) heuristic for regular primes; Silverman's conditional proof of infinitely many non-Wieferich primes from abc; Schinzel's Hypothesis H for Sophie Germain primes"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_041",
+  "title": "Anti-Reward-Hacking & Automated Scientific Falsification Limits in Autonomous Research Loops",
+  "statement": "In long-running autonomous scientific discovery loops that iteratively edit code/hypotheses against automated evaluators, how can we mathematically and architecturally prevent subtle Goodhart specification gaming, overfitting to fixed benchmarks, and plausible-sounding hallucinated insights?",
+  "field": "Autonomous Science & AutoResearch Verification",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2025,
+  "originators": [
+    "Goodhart / Sakana AI / Andrej Karpathy / 2026 AutoResearch Community"
+  ],
+  "prize": {
+    "label": "AIRS-Bench / BixBench / NSF AI-for-Science",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:AI_ALIGNMENT",
+    "HUB:INDUCTION",
+    "SUB-037",
+    "HUB:CAUSAL_INFERENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Goodhart Divergence: max_π E[Metric_proxy(π)]  =/=>  max_π E[ScientificTruth(π)]\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Central challenge of 2026 autonomous research loops (`autoresearch`, AI Scientist): metric optimization vs. genuine discovery.\nregistry_source: AI4Scientist / AutoResearch Benchmark Open Problems\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Read-only evaluators and Lean kernel gates stop blatant cheating, yet subtle benchmark overfitting and unverified novel-hypothesis drift remain unsolved in open-ended autonomous science.\ncompeting_approaches: Immutable read-only evaluation harnesses (`prepare.py`/`evaluate.py`), Lean-verified keep/discard ratchets, held-out wetlab/physical falsification gates, adversarial multi-agent verifier ensembles"
+}

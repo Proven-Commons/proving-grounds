@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_012",
+  "title": "Unambiguous Realization of Quantum Spin Liquids (QSL) in Crystalline Solids",
+  "statement": "Which bulk crystalline materials definitively host a long-range entangled Quantum Spin Liquid ground state with deconfined fractionalized spinons and emergent gauge excitations down to T → 0?",
+  "field": "Quantum Magnetism",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "Philip W. Anderson (RVB) / Alexei Kitaev (Honeycomb Model, 2006)"
+  ],
+  "prize": {
+    "label": "Quantum Magnetism Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-009",
+    "CM-011",
+    "CM-031",
+    "CM-016",
+    "HUB:YANG_MILLS"
+  ],
+  "related": [],
+  "notes": "formal_expression: ⟨S_i⟩ = 0  as T → 0  (J ≫ T),  S_{ent} = αL - γ_{topo}  with emergent Z_2 or U(1) gauge field\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; automated neutron-scattering inverse modeling helps disentangle disorder from spinon continua\nregistry_source: National Academies Condensed Matter Decadal Survey / Quantum Magnetism Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Rydberg-atom arrays engineered synthetic Z_2 spin liquids; in real solids, site disorder and contested half-integer thermal Hall conductance in α-RuCl3 prevent unanimous confirmation of any single crystalline QSL\ncompeting_approaches: Kagome antiferromagnets (herbertsmithite, YCu3(OH)6Br2); Kitaev honeycomb α-RuCl3 & H3LiIr2O6; pyrochlore quantum spin ice (Ce2Zr2O7); 2D nonlinear THz coherent spectroscopy to isolate spinon entanglement"
+}

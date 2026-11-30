@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_037",
+  "title": "Global Groundwater Depletion, Aquifer Subsidence & Coupled Land–Atmosphere Mega-Drought Feedbacks",
+  "statement": "Half of humanity's drinking water and ~40% of irrigated crops depend on rapidly depleting fossil aquifers (Indus-Ganges, North China, High Plains, Central Valley); what are the true remaining usable volumes, irreversible clay-compaction subsidence thresholds, and land-atmosphere drought amplification feedbacks?",
+  "field": "Hydrogeology & Land-Surface Climate",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1990,
+  "originators": [
+    "Jay Famiglietti / Inge de Graaf / Global Hydrogeology Community"
+  ],
+  "prize": {
+    "label": "NASA GRACE-C / UN Water Decade",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-038",
+    "ARC-018",
+    "GEO-011",
+    "ENR-007",
+    "ENR-035"
+  ],
+  "related": [],
+  "notes": "formal_expression: Aquifer Storage dS/dt = Recharge - Pumping << 0 + Irreversible Clay Compaction + Soil-Moisture Drought Loop\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Satellite Gravimetry & Hydrogeology Frontier\nregistry_source: UNESCO IHP / NASA GRACE-FO / World Bank Groundwater\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: A 2024 global Nature survey of 170,000 wells confirmed accelerating groundwater drops across 30% of regional aquifers while coastal aquifer pumping drives centimeter-per-year city sinking faster than climate sea-level rise\ncompeting_approaches: GRACE-FO/GRACE-C satellite gravimetry fused with InSAR subsidence and millions of well piezometers; Managed Aquifer Recharge (MAR) flood capture; coupled groundwater-crop-atmosphere Earth System Models"
+}

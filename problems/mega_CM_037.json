@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_037",
+  "title": "Microscopic Origin of the Boson Peak & Two-Level Systems in Structural Glasses at Cryogenic Temperatures",
+  "statement": "What exact atomistic tunneling defects create the nearly universal linear specific heat C_p ∝ T, T^2 thermal conductivity, and terahertz Boson peak across all amorphous solids—and cause fatal decoherence in superconducting qubits?",
+  "field": "Amorphous & Disordered Solids",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "R. C. Zeller, R. O. Pohl, Philip W. Anderson, B. I. Halperin & C. M. Varma"
+  ],
+  "prize": {
+    "label": "LIGO Coating Thermal Noise & Superconducting Qubit Coherence Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-002",
+    "CM-039",
+    "HUB:FAULT_TOL_QC",
+    "CHEM-010"
+  ],
+  "related": [],
+  "notes": "formal_expression: g_{non-Debye}(ω) ~ A_4 ω^4  (quasi-localized modes) + Universal Q^{-1}_0 ≈ 10^{-4} tunneling TLS plateau\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; large-scale atomistic simulations isolate quasi-localized non-phononic ω^4 modes\nregistry_source: Simons Cracking the Glass Problem / Cryogenic Quantum Decoherence Literature\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Simulations confirmed universal ω^4 non-phononic density of states across computer glasses and ultrastable silicon films dramatically reduced TLS microwave loss, yet why the dimensionless tunneling strength C_0 ≈ 10^-4 is universal across chemically unrelated glasses remains unsolved\ncompeting_approaches: Quasi-localized vibrational modes (QLMs) & elastic dipole interactions (Leggett–Vural); ultrastable vapor-deposited glasses suppressing TLS density; superconducting-resonator single-TLS spectroscopy"
+}

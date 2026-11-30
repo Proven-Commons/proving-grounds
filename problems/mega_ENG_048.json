@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_048",
+  "title": "Electrostatic Lunar & Martian Regolith Dust Adhesion Mitigation for Seals, Optics & Spacesuits",
+  "statement": "Jagged, electrostatically charged, iron-bearing lunar dust slices through spacesuit fibers, jams airlock seals, blinds solar arrays, and damages lungs within days; can active electrodynamic dust shields and lotus-textured coatings protect permanent lunar surface hardware for years?",
+  "field": "Space Surface Physics & Mechanical Reliability",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1969,
+  "originators": [
+    "Apollo Lunar Surface Crews / NASA Dust Mitigation Community"
+  ],
+  "prize": {
+    "label": "NASA Lunar Surface Innovation Initiative (LSII)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-007",
+    "ENG-008",
+    "ENG-029",
+    "ENG-041",
+    "ARC-034"
+  ],
+  "related": [],
+  "notes": "formal_expression: Triboelectric & Photoelectric Adhesion F_elec + F_vdW >> F_grav (1/6 g) for Jagged 1-50 um Glassy Regolith\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Surface Electrostatics & Mechanics Frontier\nregistry_source: NASA Lunar Surface Innovation Consortium (LSIC)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: NASA's EDS underwent lunar lander flight testing (2025), yet high-voltage vacuum arcing risks, sub-10-micron dust stubbornness on flexible spacesuit joints, and zero-leak dust-proof rotary bearings remain unsolved\ncompeting_approaches: Electrodynamic Dust Shield (EDS) traveling-wave electrodes; liquid-nitrogen cryo-spray cleaning; magnetic separation of nanophase-iron regolith; work-function-matched non-tribocharging suit textiles"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_008",
+  "title": "Long-Distance Quantum Internet, Quantum Repeaters & Microwave-to-Optical Transduction",
+  "statement": "How can we engineer >90% efficiency, sub-0.01-added-noise cryogenic microwave-to-telecom-optical quantum transducers and fault-tolerant quantum repeaters distributing high-fidelity entanglement globally at megahertz rates?",
+  "field": "Quantum Networking & Photonics",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "H.-J. Briegel, W. Dür, J. I. Cirac, P. Zoller / H. Jeff Kimble"
+  ],
+  "prize": {
+    "label": "EU Quantum Internet Alliance / DOE Q-NEXT",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-001",
+    "QC-025",
+    "QC-031",
+    "HW-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: Fiber Loss ~ 0.2 dB/km (No-Cloning Blocks Repeaters)  ==>  η_{μw→opt} > 0.9, n_{add} ≪ 1, Swapping > 1 MHz\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active engineering frontier; metropolitan 3-node networks exist yet >90% zero-noise cryo-microwave-to-telecom transduction remains unachieved\nregistry_source: EU Quantum Internet Alliance / DOE Q-NEXT Blueprint\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Deployed fiber networks in Boston, Delft, and Hefei entangled solid-state memories over tens of kilometers, yet microwave-to-optical transduction efficiency and added thermal photons remain far short of scalable distributed superconducting computing\ncompeting_approaches: Diamond SiV/SnV & rare-earth solid-state spin-photon interfaces; trapped-ion/neutral-atom optical cavities; piezo-optomechanical & thin-film lithium-niobate electro-optic cryo-transducers; LEO satellite entanglement relays"
+}

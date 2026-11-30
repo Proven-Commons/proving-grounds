@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_054",
+  "title": "Exoplanet Radius Valley (Fulton Gap): Photoevaporation vs. Core-Powered Loss vs. Water Worlds",
+  "statement": "What exact physical process carves the sharp dearth of exoplanets between ~1.5 and ~2.0 Earth radii (splitting rocky Super-Earths from volatile-rich Sub-Neptunes)—stellar XUV photoevaporation, core-powered atmospheric escape, or bimodal rocky vs. water-world formation?",
+  "field": "Exoplanet Demographics & Interiors",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2017,
+  "originators": [
+    "Benjamin Fulton, Erik Petigura, James Owen, Hilke Schlichting & Rafael Luque"
+  ],
+  "prize": {
+    "label": "JWST / ESA PLATO & Ariel / TESS",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 10,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-053",
+    "ASTRO-055",
+    "ASTRO-061",
+    "ASTRO-064"
+  ],
+  "related": [],
+  "notes": "formal_expression: R_p ≈ 1.3 R_⊕ (Super-Earth peak)  |  Gap ~1.7–1.9 R_⊕  |  R_p ≈ 2.4 R_⊕ (Sub-Neptune / Water-World peak)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; JWST sub-Neptune atmospheric C/O/H2O spectra and PLATO/TESS precision masses are discriminating mechanisms\nregistry_source: NASA Exoplanet Exploration Program / JWST Sub-Neptune Surveys / ESA PLATO\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: JWST revealed rich methane/CO_2 atmospheres and magma-ocean atmospheric reactions on sub-Neptunes, while M-dwarf density measurements sparked sharp debate over whether 2–2.5 R_⊕ worlds are H_2-enveloped rocky cores or 50% water-ice worlds\ncompeting_approaches: JWST transmission/emission spectra of sub-Neptunes (H_2O/CO_2/CH_4/SO_2 inventory & magma-ocean interaction); ESA PLATO & Ariel atmospheric census; precise radial-velocity density tracking across stellar ages and M-dwarf vs. FGK hosts"
+}

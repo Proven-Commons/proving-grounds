@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_042",
+  "title": "Long-Duration Autonomous Underwater Vehicle (AUV) Persistent Energy Harvesting, Acoustic Networking & Ice-Shelf Mapping",
+  "statement": "Because electromagnetic radio and GPS die within meters of seawater while acoustic bandwidth is tiny (~kbps) with huge multipath delay, how can fleets of long-endurance AUVs harvest ocean thermal/current energy, communicate reliably, and map abyssal trenches and melting Antarctic ice-shelf cavities autonomously for years?",
+  "field": "Marine & Subsea Autonomous Systems",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "WHOI / MBARI / Marine Robotics & Ocean Exploration Community"
+  ],
+  "prize": {
+    "label": "Nippon Foundation-GEBCO Seabed 2030 / Shell Ocean Discovery XPRIZE Lineage",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-012",
+    "SYS-018",
+    "SYS-013",
+    "HUB:CLIMATE_ECS",
+    "HUB:TIPPING_POINTS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Zero GPS/RF + Acoustic Bitrate < 10 kbps + 1,000-Bar Pressure  ==>  Multi-Year Cooperative Sub-Ice & Abyssal Autonomy\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active marine-systems frontier; radio waves vanish in seawater (~meters), leaving 75% of Earth's seafloor and Antarctic sub-ice cavities unmapped at high resolution\nregistry_source: Seabed 2030 / NOAA & ONR Autonomous Ocean Systems Roadmaps\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Autonomous gliders patrol upper oceans for months and specialized AUVs ventured beneath Thwaites Glacier (2023-2025, with some vehicles lost!), yet persistent deep-benthic intervention, real-time video telemetry, and years-long autonomous sub-ice survival remain unsolved\ncompeting_approaches: Thermal-gradient phase-change buoyancy gliders & subsea docking/inductive-charging stations; high-bandwidth short-range blue-green laser + long-range acoustic hybrid modems; terrain-relative bathymetric & quantum-gravimetric SLAM; bio-inspired silent soft propulsors"
+}

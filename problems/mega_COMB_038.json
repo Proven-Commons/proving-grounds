@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_038",
+  "title": "Erdős–Turán Conjecture on Arithmetic Progressions (Divergent Reciprocal Sums)",
+  "statement": "Does EVERY set A ⊂ ℤ_+ of positive integers whose sum of reciprocals diverges (∑_{a ∈ A} 1/a = ∞) necessarily contain arbitrarily long arithmetic progressions (implying the Green–Tao theorem for primes purely from Euler's ∑ 1/p = ∞)?",
+  "field": "Additive Combinatorics",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1936,
+  "originators": [
+    "Paul Erdős & Pál Turán"
+  ],
+  "prize": {
+    "label": "Erdős Prize ($5,000)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-039",
+    "COMB-037",
+    "COMB-049",
+    "HUB:GOLDBACH",
+    "HUB:TWIN_PRIME"
+  ],
+  "related": [],
+  "notes": "formal_expression: A ⊂ ℤ_+, ∑_{a ∈ A} 1/a = ∞  ==>  ∀k ≥ 3, A contains a k-term arithmetic progression ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No proof; Bloom-Sisask (2020) and Kelley-Meka (2023) solved the k = 3 case spectacularly, leaving k ≥ 4 (including k = 4!) completely open for the $5,000 Erdős prize.\nregistry_source: Erdős Problems Registry ($5,000 — Highest-Value Classic Erdős Prize)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Bloom & Sisask (2020) proved the k = 3 case (sharpened dramatically to exp(-c(log N)^{1/12}) by Kelley-Meka 2023), and Leng-Sah-Sawhney (2024) broke Gowers's log-log barrier for k ≥ 5 to exp(-(log log N)^{c_k}); yet reaching o(1 / log N) even for k = 4 remains completely open!\ncompeting_approaches: Bloom-Sisask (2020) & Kelley-Meka (2023) resolution of the k = 3 case (density o(1 / log N)); Green-Tao (2008) & Green-Tao-Ziegler inverse Gowers norms for primes; Leng-Sah-Sawhney (2024) quasi-logarithmic density bounds for k ≥ 5; higher-order nilsequence Fourier analysis"
+}

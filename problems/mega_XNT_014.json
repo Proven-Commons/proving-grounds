@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_014",
+  "title": "Existence and Infinitude of Wall–Sun–Sun (Fibonacci–Wieferich) Primes",
+  "statement": "Does even a SINGLE Wall–Sun–Sun prime p > 5 exist — i.e., a prime p such that p^2 divides the Fibonacci number F_{p - (p/5)} — and are there infinitely many?",
+  "field": "Algebraic & Computational Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1960,
+  "originators": [
+    "Donald D. Wall (1960) & Zhi-Hong Sun, Zhi-Wei Sun (1992)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 3,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-038",
+    "XNT-039",
+    "XNT-003",
+    "HUB:ABC"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ prime p > 5:  p^2 | F_{p - (p/5)}  (equivalently, Pisano period π(p^2) = π(p)) ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; zero Wall–Sun–Sun primes discovered below 9.7 × 10^{14} despite heuristic O(log log x) expectation\nregistry_source: PrimeGrid WW Search / Sun–Sun 1992 / Guy UPINT A3\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Exhaustive GPU sweeps by PrimeGrid have ruled out EVERY Wall–Sun–Sun prime up to ~10^{15}; heuristic independence predicts ~ln(ln(10^{15})) ≈ 3.5 should exist in the universe eventually, yet not a single example is known\ncompeting_approaches: PrimeGrid distributed GPU Lucas-sequence modular powering; algebraic number theory of ℚ(√5) fundamental unit quotients; Sun–Sun Fermat Last Theorem first-case connections"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_029",
+  "title": "Exact Origin of the 100-kyr Mid-Pleistocene Glacial Transition (Milankovitch Eccentricity Paradox)",
+  "statement": "About 1.2-0.7 million years ago, Earth's ice ages abruptly shifted from regular 41-kyr obliquity cycles to massive asymmetric 100-kyr glaciations—even though 100-kyr orbital eccentricity changes solar insolation by <0.1% and orbital pacing itself did not change; what internal Earth-system threshold caused this shift?",
+  "field": "Paleoclimatology & Quaternary Geology",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Milutin Milanković / Hays, Imbrie & Shackleton / Maureen Raymo"
+  ],
+  "prize": {
+    "label": "Beyond EPICA Oldest Ice (EU) / COLDEX (NSF)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-008",
+    "GEO-003",
+    "GEO-019",
+    "GEO-012"
+  ],
+  "related": [],
+  "notes": "formal_expression: Weak 100-kyr Eccentricity Forcing (<0.1% Insolation) -> Dominant Sawtooth 100-kyr Ice-Sheet Collapse Cycle\nstatus_2026: Completely Open\nai_verification_nov2026: None — Paleoclimate Ice-Core & Orbital Dynamics Frontier\nregistry_source: Beyond EPICA Oldest Ice / IODP / PAGES\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Beyond EPICA reached bedrock at Little Dome C in Antarctica (2025), recovering continuous >1.2-Myr ice cores now being analyzed to test directly whether atmospheric CO2 drawdown preceded or followed the 41-to-100 kyr jump\ncompeting_approaches: Subglacial regolith stripping exposing sticky hard bedrock beneath North American ice sheets (Clark-Pollard); deep Southern Ocean CO2 drawdown & sea-ice capping; Beyond EPICA 1.5-million-year continuous Antarctic ice-core drilling"
+}

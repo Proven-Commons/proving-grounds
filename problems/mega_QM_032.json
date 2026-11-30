@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_032",
+  "title": "Rigorous Interacting QFT in Generic Dynamical Curved Spacetimes",
+  "statement": "How is an interacting quantum field theory—with a unique physical vacuum state, renormalized stress-energy tensor, and backreaction on the metric—rigorously constructed on arbitrary globally hyperbolic curved spacetimes?",
+  "field": "QFT in Curved Spacetime",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1969,
+  "originators": [
+    "Leonard Parker, Stephen Hawking, Robert Wald, Stefan Hollands"
+  ],
+  "prize": {
+    "label": "Mathematical Relativity & QFT Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-021",
+    "GR-001",
+    "GR-002",
+    "GR-037",
+    "GR-048"
+  ],
+  "related": [],
+  "notes": "formal_expression: G_μν = (8πG/c^4) ⟨ω | T_μν^{ren} | ω⟩  (Hadamard states + locally covariant algebraic QFT)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; non-perturbative interacting QFT without global time-translation symmetry remains open\nregistry_source: Wald QFT in Curved Spacetime / Semiclassical Gravity Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Perturbative renormalization of interacting QFT in curved spacetime is rigorously established via microlocal analysis, but non-perturbative interacting constructions and stable semiclassical backreaction dynamics remain open\ncompeting_approaches: Locally covariant algebraic QFT (Brunetti–Fredenhagen–Verch); Hollands–Wald operator product expansion axioms; microlocal Hadamard condition; stochastic semiclassical gravity"
+}

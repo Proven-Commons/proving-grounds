@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_003",
+  "title": "BQP vs. NP, PH & Exact Boundaries of Quantum Computational Power",
+  "statement": "Does bounded-error quantum polynomial time (BQP) unconditionally surpass classical probabilistic computation (BPP), can quantum computers solve any NP-complete problem in subexponential time, and where exactly do BQP and QMA sit relative to the Polynomial Hierarchy?",
+  "field": "Quantum & Classical Complexity Theory",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1993,
+  "originators": [
+    "Ethan Bernstein & Umesh Vazirani / Peter Shor / Scott Aaronson"
+  ],
+  "prize": {
+    "label": "Theoretical Quantum Computing Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-001",
+    "CS-005",
+    "CS-026",
+    "HUB:FAULT_TOL_QC",
+    "HUB:QUANTUM_PCP"
+  ],
+  "related": [],
+  "notes": "formal_expression: P ⊆ BPP ⊆ BQP ⊆ PSPACE;   BQP ⊄ PH (oracle-separated: Raz–Tal 2019);   NP ⊄ BQP ?   QMA =? QCMA ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — unconditional BPP ⊊ BQP requires separating P from PSPACE\nregistry_source: Quantum Complexity Theory Open Problems (Aaronson / Watrous)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Raz–Tal (2019) proved an oracle separation BQP ⊄ PH and Yamakawa–Zhandry demonstrated an exponential quantum advantage for verifiable NP search in the random-oracle model, yet unconditionally proving BPP ≠ BQP requires breaking the P vs. PSPACE wall\ncompeting_approaches: Oracle separations (Raz–Tal Forrelation separating BQP from PH); Yamakawa–Zhandry exponential quantum speedup for unstructured-like NP search in random-oracle model; BosonSampling & Random Circuit Sampling; QMA vs. QCMA & Quantum PCP"
+}

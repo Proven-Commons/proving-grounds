@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_024",
+  "title": "Relativistic Jet Launching, Collimation & Composition in AGN and Microquasars",
+  "statement": "How exactly do spinning black holes and accretion disks launch, accelerate to Lorentz factors Γ > 10–50, and collimate megaparsec-long relativistic jets—and are jets powered by spin (Blandford–Znajek) or disk winds, composed of e+e- pairs or protons?",
+  "field": "Relativistic Plasma Astrophysics",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1977,
+  "originators": [
+    "Roger Blandford & Roman Znajek / Roger Blandford & David Payne"
+  ],
+  "prize": {
+    "label": "Event Horizon Telescope / ngEHT / IceCube-Gen2",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-029",
+    "ASTRO-036",
+    "ASTRO-047",
+    "ASTRO-035",
+    "HUB:FUSION_PLASMA"
+  ],
+  "related": [],
+  "notes": "formal_expression: P_{BZ} ≈ (κ / 4π c) Φ_B^2 Ω_H^2   (Magnetically Arrested Disk vs. pair-plasma / hadronic loading)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; EHT polarized horizon-scale movies and GRMHD/PIC simulations probe the jet-base physics\nregistry_source: Event Horizon Telescope (EHT/ngEHT) Science Case / Relativistic Jets\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: EHT polarized images of M87* revealed strong ordered poloidal magnetic fields consistent with Magnetically Arrested Disks (MAD) fueling Blandford–Znajek extraction, yet exact pair-creation loading, dissipation into TeV photons/neutrinos, and collimation scales remain unresolved\ncompeting_approaches: Event Horizon Telescope & ngEHT horizon-scale polarization movies of M87*; global general-relativistic PIC (GRPIC) & GRMHD simulations; IceCube/KM3NeT blazar neutrino detection testing hadronic jet loading; IXPE X-ray polarimetry"
+}

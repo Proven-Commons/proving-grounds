@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_078",
+  "title": "Erdős-Straus Conjecture (4/n Egyptian Fractions)",
+  "statement": "Can the fraction 4/n be expressed as the sum of three unit fractions 1/x + 1/y + 1/z in positive integers for every integer n >= 2?",
+  "field": "Elementary & Additive Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1948,
+  "originators": [
+    "Paul Erdős & Ernst G. Straus"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 4,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 3,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-077",
+    "NT-079",
+    "NT-064",
+    "NT-003"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀n ∈ ℤ_{≥2}, ∃x, y, z ∈ ℤ_{>0}:  4/n = 1/x + 1/y + 1/z\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Erdős-Straus Conjecture (Guy D11); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Verified computationally for all n <= 10^18; Elsholtz & Tao (2013) proved the number of prime exceptions up to N is O(N exp(-c(log N)^(1/2))); only primes n ≡ 1, 121, 169, 289, 361, 529 (mod 840) remain unaddressed by elementary identities\ncompeting_approaches: Modular covering congruences modulo 840 and higher moduli; Mordell's residue class reductions; Elsholtz-Tao analytic upper bounds on exceptional prime densities"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_019",
+  "title": "Polaritonic Chemistry: Vibrational Strong Coupling Modification of Ground-State Reaction Rates in Optical Cavities",
+  "statement": "Can confining thermal liquid-phase reactants inside dark infrared Fabry–Pérot optical cavities under Vibrational Strong Coupling (VSC) genuinely accelerate, decelerate, or steer ground-state chemical reaction selectivity—and how could a single vacuum mode overcome the 1/N collective dilution factor?",
+  "field": "Quantum Optics & Chemical Kinetics",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2016,
+  "originators": [
+    "Thomas W. Ebbesen, Joel Yuen-Zhou, Wei Xiong & Abraham Nitzan"
+  ],
+  "prize": {
+    "label": "Polaritonic Chemistry Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-044",
+    "CHEM-005",
+    "CHEM-040",
+    "CHEM-045"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ω_R = 2 g_0 √N > γ_c, γ_v  (Rabi splitting)   ⇒   k_{cavity}(ω_c = ω_{vib}) ≠ k_{free}  in the dark?\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI resolution; cavity-MD & transition-state theory struggle to explain collective N-molecule rate shifts\nregistry_source: Science / Nature Chemistry (Ebbesen VSC Catalysis & Independent Replication Debates)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: While Ebbesen's group and several collaborators report resonant rate slowdowns/enhancements and selectivity switches in dark IR cavities, multiple careful independent attempts failed to replicate flagship desilylation and cyanate-hydrolysis shifts, and standard theory predicts negligible 1/N effects—making VSC one of chemistry's hottest controversies\ncompeting_approaches: Independent double-blind microfluidic cavity replications (Imperatore, Wiesehan–Xiong, Simpkins); cavity transition-state & Grote–Hynes solvent-friction resonance theory; polariton-assisted intermolecular vibrational energy redistribution (IVR)"
+}

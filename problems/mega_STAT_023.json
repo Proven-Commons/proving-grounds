@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_023",
+  "title": "3D Stochastic Navier–Stokes: Uniqueness in Law, Ergodicity & Anomalous Dissipation",
+  "statement": "Do the randomly forced 3D stochastic Navier–Stokes equations admit a unique physically relevant Markov selection / ergodic invariant measure—given that convex integration yields infinitely many weak martingale solutions—and does this invariant measure exhibit Kolmogorov anomalous energy dissipation as viscosity ν → 0?",
+  "field": "Stochastic PDEs & Turbulence",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "A. Bensoussan & R. Temam / Franco Flandoli / Martin Hairer & Jonathan Mattingly"
+  ],
+  "prize": {
+    "label": "Millennium-Adjacent Turbulence Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-005",
+    "STAT-024",
+    "HUB:NAVIER_STOKES",
+    "HUB:TURBULENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: du + (u·∇u + ∇p − νΔu)dt = dW_t   in 3D:   Unique physical stationary measure μ_ν  &  lim_{ν→0} ν 𝔼_ν‖∇u‖² > 0 ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active stochastic PDE / convex-integration frontier\nregistry_source: Stochastic Fluid Dynamics Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Hairer–Mattingly proved uniqueness/ergodicity in 2D and Bedrossian et al. proved Batchelor's passive scalar spectrum for stochastic fluids, yet 3D stochastic Navier–Stokes uniqueness in law (matching Leray–Hopf physicality) and inviscid anomalous dissipation remain wide open\ncompeting_approaches: Hairer–Mattingly asymptotic strong Feller ergodicity (solved 2D!); Hofmanová–Zhu–Zhu stochastic convex integration (non-uniqueness of weak solutions in 3D); Bedrossian–Blumenthal–Punshon-Smith Batchelor-law passive scalar turbulence"
+}

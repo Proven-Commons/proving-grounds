@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_037",
+  "title": "Smallest Sierpiński Number (k = 78,557) & Smallest Riesel Number (k = 509,203)",
+  "statement": "Is k = 78,557 the smallest odd integer such that k·2^n + 1 is composite for all n ≥ 1 (Sierpiński problem), and is k = 509,203 the smallest odd integer such that k·2^n - 1 is composite for all n ≥ 1 (Riesel problem)?",
+  "field": "Computational Number Theory & Covering Systems",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1962,
+  "originators": [
+    "John L. Selfridge (1962) & Hans Riesel (1956)"
+  ],
+  "prize": {
+    "label": "Academic & PrimeGrid Collaborative Milestone",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-006",
+    "XNT-014",
+    "XNT-038"
+  ],
+  "related": [],
+  "notes": "formal_expression: min{odd k : ∀n ≥ 1, k·2^n + 1 ∉ ℙ} = 78557 ?   min{odd k : ∀n ≥ 1, k·2^n - 1 ∉ ℙ} = 509203 ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof; PrimeGrid Seventeen-or-Bust has eliminated 12 of 17 Sierpiński candidates, leaving only 5 remaining odd k below 78,557\nregistry_source: PrimeGrid Seventeen-or-Bust / Riesel Problem / Guy UPINT B21\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Only 5 Sierpiński candidates remain below 78,557 (21181, 22699, 24737, 55459, 67607, tested past n > 35,000,000) and ~42 Riesel candidates remain below 509,203; if any survivor lacks a finite covering system yet stays composite forever, computational search alone can never finish\ncompeting_approaches: Selfridge covering systems of prime divisors; distributed GPU Proth & Lucas–Lehmer–Riesel (LLR) primality sweeps; Filaseta–Finch–Kozek algebraic factorizations"
+}

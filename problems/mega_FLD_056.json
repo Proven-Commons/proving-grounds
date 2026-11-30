@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_056",
+  "title": "KPZ Universality Class Exact Analytical Solution in Two and Three Spatial Dimensions",
+  "statement": "What are the exact roughness (α) and dynamic (z) scaling exponents, universal height distributions, and upper critical dimension d_c (if finite—is d_c = 4 or ∞?) of the Kardar–Parisi–Zhang (KPZ) stochastic interface growth equation in d ≥ 2 dimensions?",
+  "field": "Non-Equilibrium Growth & Stochastic PDEs",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Mehran Kardar, Giorgio Parisi, Yi-Cheng Zhang, Martin Hairer & Ivan Corwin"
+  ],
+  "prize": {
+    "label": "Stochastic PDE & Statistical Physics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-055",
+    "FLD-001",
+    "FLD-059",
+    "HUB:PERCOLATION",
+    "HUB:NAVIER_STOKES"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂h/∂t = ν ∇^2 h + (λ/2) |∇h|^2 + η(x,t)   (Exact 1D: α=1/2, z=3/2, Tracy–Widom;  2D/3D: exact exponents & d_c open!)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claim; non-perturbative FRG & high-precision lattice simulations estimate d = 2, 3 exponents\nregistry_source: Fields Medal Legacy (Hairer 2014) / Open Problems in Stochastic PDEs & Statistical Physics\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: 1D KPZ fixed point and Tracy–Widom universality are rigorously solved and verified experimentally (including in quantum spin chains), yet in d = 2 the equation is renormalization-critical and in d ≥ 3 supercritical—leaving exact exponents and whether an upper critical dimension exists completely open\ncompeting_approaches: Regularity structures & subcritical SPDE renormalization (Hairer, limited to d=1); non-perturbative functional renormalization group (Canet–Chaté–Delamotte); directed polymers in random environments; liquid-crystal electroconvection & turbulent-front experiments"
+}

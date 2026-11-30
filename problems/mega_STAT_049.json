@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_049",
+  "title": "Exact Recovery Thresholds for Asymmetric Multi-Community & Hypergraph Stochastic Block Models",
+  "statement": "What are the exact information-theoretic and polynomial-time weak-recovery (Kesten–Stigum) thresholds for general asymmetric q-community Stochastic Block Models (especially q ≥ 4), degree-corrected SBMs, and sparse hypergraph SBMs?",
+  "field": "Network Statistics & Random Graphs",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2011,
+  "originators": [
+    "Aurelien Decelle, Florent Krzakala, Cristopher Moore & Lenka Zdeborová / Emmanuel Abbe / Elchanan Mossel"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-037",
+    "STAT-030",
+    "STAT-027",
+    "HUB:CASCADING_NETS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Weak Recovery in SBM(n, p, W):   Exact Kesten–Stigum threshold λ_2² > λ_1  vs.  Information-Theoretic threshold (q ≥ 4)?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — active community-detection frontier\nregistry_source: Abbe Community Detection & SBM Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Exact and weak recovery thresholds are completely solved for symmetric 2-community SBMs and logarithmic-degree exact recovery, while pinning down the precise information-theoretic threshold vs. Kesten–Stigum computational gap for general asymmetric q-community and hypergraph SBMs remains open\ncompeting_approaches: Mossel–Neeman–Sly & Massoulié (solved symmetric 2-community KS threshold); Abbe–Sandon (multi-community exact recovery); Mossel–Sly–Sohn (2023–2025) sharp non-backtracking & belief-propagation analysis for q ≥ 4 and asymmetric blocks"
+}

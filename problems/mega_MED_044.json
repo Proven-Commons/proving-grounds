@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_044",
+  "title": "True Curative Therapy & Transmission-Blocking Elimination of Drug-Resistant Tuberculosis (MDR/XDR-TB)",
+  "statement": "Why does Mycobacterium tuberculosis require 4–6 months of multi-drug antibiotics due to metabolically dormant granuloma persisters—and how can we achieve an effective adult transmission-blocking TB vaccine (beating 100-year-old BCG) and a 2-week pan-TB regimen resistant to emerging bedaquiline escape?",
+  "field": "Global Infectious Disease & Mycobacteriology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1882,
+  "originators": [
+    "Robert Koch / Barry Bloom / Sarah Fortune / Stewart Cole"
+  ],
+  "prize": {
+    "label": "WHO End TB / Gates Foundation & Wellcome M72 Trial ($550M) / TB Alliance",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-039",
+    "MED-041",
+    "MED-040",
+    "BIO-025"
+  ],
+  "related": [],
+  "notes": "formal_expression: Waxy Mycolic Cell Wall + Necrotic Caseous Granuloma Persisters ==> 6-Month Therapy & 1.25M Annual Deaths\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — 6-month oral BPaLM slashed MDR-TB treatment duration, and M72/AS01E Phase III vaccine launched (2024); eradicating dormant granuloma persisters in <4 weeks & overcoming rising bedaquiline resistance remains unsolved\nregistry_source: WHO End TB Strategy (~1.25M deaths/yr — Top Single Infectious Killer)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: TB reclaimed its position as the world's #1 single-agent infectious killer (~1.25M deaths/yr) even as oral BPaLM transformed MDR-TB care; rising clinical resistance to bedaquiline and uncertainty over M72 Phase III efficacy leave global elimination heavily contingent on new breakthroughs\ncompeting_approaches: M72/AS01E recombinant adult TB vaccine (20,000-participant Phase III launched 2024–2026!) & intravenous BCG correlates of sterilizing immunity (Seder/Flynn); next-gen diarylquinoline & DprE1/ClpP persister-killing combinations; host-directed granuloma-remodeling therapies"
+}

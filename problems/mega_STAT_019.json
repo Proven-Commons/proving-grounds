@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_019",
+  "title": "Random Walk in Random Environment (RWRE): Zero-One Law & Ballisticity in d ≥ 2",
+  "statement": "For an i.i.d. uniformly elliptic Random Walk in a Random Environment on ℤ^d (d ≥ 2), does directional transience obey a 0–1 law (ℙ(lim X_n · l = +∞ or −∞) ∈ {0, 1}), and does directional transience imply ballisticity (nonzero asymptotic speed v ≠ 0) in d ≥ 2?",
+  "field": "Random Media & Stochastic Processes",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Alain-Sol Sznitman / Martin Zerner / Noam Berger"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-020",
+    "STAT-021",
+    "STAT-022",
+    "STAT-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: ℙ(X_n · l → +∞) ∈? {0, 1};   Sznitman's (T') condition  <==>  Ballisticity (v · l > 0) in d ≥ 2 ?\nstatus_2026: Completely Open\nai_verification_nov2026: None — classic open problem in disordered random walks\nregistry_source: Sznitman RWRE Open Problems Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Zero-one law for directional transience was proved in d = 2 (Zerner–Merkl 2001) and effective polynomial ballisticity conditions were unified, yet the 0–1 law in d ≥ 3 and whether transient non-ballistic traps can exist in uniformly elliptic d ≥ 2 RWRE remain open\ncompeting_approaches: Sznitman's renewal-time & polynomial ballisticity conditions (T), (T'), (P)_M; Berger–Drewitz–Ramírez proof of equivalence of (T') and effective polynomial criteria; Zerner–Merkl 2D zero-one law (proved only in d = 2!)"
+}

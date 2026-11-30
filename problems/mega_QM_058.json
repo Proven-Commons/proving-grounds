@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_058",
+  "title": "Leptoquarks, Heavy Z' Bosons & Extended Multi-TeV Gauge Symmetries",
+  "statement": "Do TeV-scale leptoquarks (coupling quarks directly to leptons) or extra neutral/charged gauge bosons (Z', W') exist as low-energy remnants of Pati–Salam or flavor-unified gauge extensions?",
+  "field": "Beyond the Standard Model Physics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1974,
+  "originators": [
+    "Jogesh Pati & Abdus Salam / Flavor-Unified TeV Models"
+  ],
+  "prize": {
+    "label": "CERN ATLAS / CMS / LHCb",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-036",
+    "QM-037",
+    "QM-047",
+    "QM-054"
+  ],
+  "related": [],
+  "notes": "formal_expression: ℒ_{LQ} = λ_{ij} q̄_i ℓ_j S_{LQ} + h.c.;   M_{LQ} > 1.5–2.0 TeV,  M_{Z'} > 5.1 TeV (LHC)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI discovery; direct collider searches and precision flavor/high-pT Drell–Yan tails probe 2–50 TeV\nregistry_source: PDG Searches for Leptoquarks & Z' Bosons / Snowmass\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: LHC excluded sequential SM-like Z' below ~5.1 TeV and scalar leptoquarks below ~1.5–2 TeV, while third-generation U_1 vector leptoquarks motivated by B-decay R(D*) tensions remain viable around 2–4 TeV\ncompeting_approaches: LHC Run 3 and HL-LHC high-mass di-lepton, di-tau, and third-generation leptoquark searches; high-pT mono-lepton tails; future 10 TeV muon collider and 100 TeV FCC-hh"
+}

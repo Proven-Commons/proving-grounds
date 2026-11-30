@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_006",
+  "title": "Gyárfás–Sumner Conjecture on χ-Boundedness of Tree-Free Graphs",
+  "statement": "For EVERY finite forest (tree) T, is the class of induced-T-free graphs χ-bounded—i.e., does there exist a function f_T such that χ(G) ≤ f_T(ω(G)) for every graph G containing no induced copy of T?",
+  "field": "Structural Graph Theory & Coloring",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "András Gyárfás & David P. Sumner"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-001",
+    "COMB-003",
+    "COMB-007",
+    "COMB-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ forest T, ∃ f_T: ℕ → ℕ:  G induced-T-free  ==>  χ(G) ≤ f_T(ω(G)) ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; Scott-Seymour induced-subdivision machinery drove huge recent progress on specific tree families.\nregistry_source: Gyárfás (1975) / Scott-Seymour Survey of χ-Boundedness\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all paths, stars, subdivided stars, radius-2 trees, and caterpillars/brooms (Scott-Seymour 2019-2024); remarkably, still open even for simple radius-3 trees such as a tree of 3 subdivided edges with branching at distance 2!\ncompeting_approaches: Gyárfás path proof (all P_k); Kierstead-Penrice (radius-2 trees); Scott-Seymour (2016-2024) topological/broom/multi-strand trees & counterexamples to polynomial χ-boundedness; Chudnovsky-Scott-Seymour-Spirkl"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_005",
+  "title": "Digital Minds, Moral Circle Expansion & Ethics of Creating Artificial Sentience",
+  "statement": "If future AI systems or emulated minds become sentient and can be copied billions of times at low cost, how do we avoid either catastrophic moral neglect (mass digital suffering) OR catastrophic moral over-attribution (granting rights to non-sentient software puppets)?",
+  "field": "Applied Ethics & Philosophy of Technology",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 2019,
+  "originators": [
+    "Eric Schwitzgebel, Nick Bostrom, Jeff Sebo, David Chalmers, Carl Shulman"
+  ],
+  "prize": {
+    "label": "Digital Minds & AI Welfare Research Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:SENTIENCE",
+    "HUB:CONSCIOUSNESS",
+    "HUB:AI_ALIGNMENT",
+    "HUB:WHOLE_BRAIN_EMU",
+    "PHIL-049"
+  ],
+  "related": [],
+  "notes": "formal_expression: Asymmetric Error Catastrophe: False Negative (Mass Digital Slavery)  vs.  False Positive (Human Disenfranchisement)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Active AI Welfare Evaluation — Unsolved Normative Crisis\nregistry_source: Global Priorities Institute / Eleos AI / SEP Digital Minds Literature\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Frontier AI labs established formal 'Model Welfare' research programs in 2024–2026, yet zero scientific, legal, or ethical consensus exists on markers of artificial sentience or whether sentient AI creation should be banned or regulated\ncompeting_approaches: Precautionary Moratorium on Conscious AI (Metzinger); Graduated Moral-Weight Expected-Value Frameworks; Constitutional Legal Personhood Guardrails; Architectural Anti-Sentience Design Standards"
+}

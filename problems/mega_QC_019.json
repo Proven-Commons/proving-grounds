@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_019",
+  "title": "QMA vs. QCMA & Existence of Classical Witnesses for Quantum Ground-State Properties",
+  "statement": "Are quantum proof states genuinely more powerful than classical bit-string proofs when verified by a polynomial-time quantum computer (QMA ≠ QCMA)—and can even a standard classical oracle separate them?",
+  "field": "Quantum Complexity Theory",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2002,
+  "originators": [
+    "Dorit Aharonov & Tomer Naveh / Scott Aaronson & Greg Kuperberg"
+  ],
+  "prize": {
+    "label": "Quantum Complexity Theory Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-002",
+    "QC-011",
+    "QC-014",
+    "HUB:BQP_NP",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: QCMA ⊊? QMA   (Even ∃ Classical Oracle O: QCMA^O ≠ QMA^O remains famously OPEN!)\nstatus_2026: Completely Open\nai_verification_nov2026: No verified separation as of Nov 20, 2026; even a standard classical-oracle separation between QMA and QCMA remains open!\nregistry_source: Quantum Complexity Zoo / Aaronson Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: While quantum and distributional oracles separate QMA from QCMA, constructing a plain classical binary oracle separating quantum witnesses from classical witnesses remains astonishingly open—revealing how poorly we understand quantum proof power\ncompeting_approaches: Quantum-oracle separation (Aaronson-Kuperberg 2007); distributional/in-place oracle separations (Natarajan-Nirkhe 2023); topological/group non-membership witness constructions; geometric obstructions in Hilbert space"
+}

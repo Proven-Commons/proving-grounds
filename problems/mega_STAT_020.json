@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_020",
+  "title": "Recurrence, Transience & Localization Phase Transition of Edge-Reinforced Random Walks",
+  "statement": "For linearly Edge-Reinforced Random Walk (ERRW) on ℤ² is the walk recurrent for ALL initial weights a > 0, and on ℤ^d (d ≥ 3) is the phase transition between localized recurrence (small a) and delocalized transience (large a) strictly monotone with a unique critical point a_c?",
+  "field": "Self-Interacting Random Walks",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Persi Diaconis & Don Coppersmith / Franz Merkl & Silke Rolles / Christophe Sabot & Pierre Tarrès"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-019",
+    "STAT-021",
+    "STAT-006",
+    "STAT-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: ERRW(ℤ², a): Recurrent ∀a > 0 ?   ERRW(ℤ³, a): Unique critical transition a_c separating recurrence & transience ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — classic self-interacting walk frontier\nregistry_source: Reinforced Random Walks & Supersymmetric Sigma Model Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Sabot & Zeng proved 2D recurrence for all initial weights for VRJP/ERRW via H^{2|2} supersymmetric sigma models, while monotonicity of the phase transition in d ≥ 3 and recurrence of nonlinear/once-reinforced random walks remain open\ncompeting_approaches: Sabot–Tarrès magic formula linking ERRW to the Vertex-Reinforced Jump Process (VRJP) & H^{2|2} supersymmetric hyperbolic sigma model (Disertori–Spencer–Zirnbauer); Sabot–Zeng 2D recurrence (2019–2024 breakthroughs!)"
+}

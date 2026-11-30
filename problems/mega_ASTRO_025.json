@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_025",
+  "title": "Existence & Origin of Intermediate-Mass Black Holes (10^2–10^5 M_☉)",
+  "statement": "What is the cosmic abundance, mass spectrum, and formation channel of Intermediate-Mass Black Holes (10^2–10^5 M_☉)—the missing evolutionary link between stellar black holes and galactic supermassive black holes?",
+  "field": "Black Hole Demographics",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "John Bahcall, Jeremiah Ostriker, Jenny Greene & globular-cluster search teams"
+  ],
+  "prize": {
+    "label": "JWST / ESA LISA / Rubin LSST TDE Survey",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-021",
+    "ASTRO-029",
+    "GR-031",
+    "ASTRO-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: 10^2 M_☉ < M_{IMBH} < 10^5 M_☉   (e.g., GW190521 142 M_☉ remnant & ω Cen ~8,200 M_☉ candidate)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; HST/JWST fast-star proper motions (Omega Centauri 2024) and LISA/3G GW mergers are filling the gap\nregistry_source: Astro2020 Compact Objects / LISA IMBH Science Case\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Seven fast-moving stars in Omega Centauri provided the strongest dynamical case yet for an ~8,200 M_☉ IMBH (2024), while LVK detected ~150–250 M_☉ merger remnants; full occupation fractions in dwarf galaxies and globular clusters remain open\ncompeting_approaches: HST/JWST astrometry of hypervelocity bound stars in globular clusters (ω Centauri 2024 Nature claim); dwarf-galaxy optical/X-ray/radio AGN & tidal disruption events (TDEs); LISA & Einstein Telescope IMBH merger detections"
+}

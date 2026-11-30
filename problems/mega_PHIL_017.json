@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_017",
+  "title": "Social Ontology: Metaphysics of Collective Intentionality, Money & Institutional Facts",
+  "statement": "How do immaterial institutional realities—money, corporations, sovereign borders, gender/legal statuses, and DAOs—come into existence and exert causal power through collective acceptance without collapsing into individual psychology?",
+  "field": "Social Ontology & Philosophy of Social Science",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "John Searle / Margaret Gilbert / Michael Bratman / Brian Epstein"
+  ],
+  "prize": {
+    "label": "International Social Ontology Society Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-010",
+    "ECON-029",
+    "HUM-040",
+    "PHIL-010",
+    "PHIL-056"
+  ],
+  "related": [],
+  "notes": "formal_expression: Searle Formula: X Counts as Y in Context C  ==>  Grounding vs. Anchoring of Social Kinds (Epstein)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Not Applicable (Social Metaphysics)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / International Social Ontology Society\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Cryptocurrencies, smart-contract DAOs, and synthetic AI social actors have empirically stress-tested classical human-acceptance theories of social ontology, pushing hybrid game-theoretic and grounding-anchoring models\ncompeting_approaches: Searlean Status Functions & Collective Intentionality; Epstein's Grounding-Anchoring Framework; Game-Theoretic Correlated Equilibrium Institutions (Guala, Hindriks); Gilbertian Plural Subject Theory"
+}

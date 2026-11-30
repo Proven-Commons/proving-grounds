@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_099",
+  "title": "Erdős–Herzog–Piranian Lemniscate Length Conjecture (Erdős #114, $250 Prize)",
+  "statement": "Among all monic complex polynomials p(z) of degree n >= 1, is the arc length of the unit lemniscate L(p) = { z in C : |p(z)| = 1 } maximized uniquely (up to rigid motion) by p(z) = z^n - 1?",
+  "field": "Complex Analysis & Geometric Function Theory",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1958,
+  "originators": [
+    "Paul Erdős, Fritz Herzog & George Piranian ($250 Prize, Erdős #114)"
+  ],
+  "prize": {
+    "label": "Erdős Problems #114 ($250) / Left to Solve (Erdos114.erdos_114)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:KAKEYA",
+    "HUB:RIEMANN",
+    "HUB:NAVIER_STOKES"
+  ],
+  "related": [],
+  "notes": "formal_expression: max_{deg(p)=n, monic} length({ z in C : |p(z)| = 1 }) = length({ |z^n - 1| = 1 }) = 2n + O(1) ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Erdős Problems (Erdos114.erdos_114)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Resolved for n = 2 and for all sufficiently large n >= n_0, yet the exact global statement for every finite degree n >= 3 remains open for the $250 Erdős prize and is formalized in Lean 4 on Left to Solve.\ncompeting_approaches: Fryntov-Nazarov (2009) local extremality & sharp large-n asymptotics, Eremenko-Hayman upper bounds, Tao (2025) exact proof for all sufficiently large n >= n_0, remaining finite low-degree gap"
+}

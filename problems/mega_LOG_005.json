@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_005",
+  "title": "Woodin's Ω-Conjecture & Completeness of Second-Order Number Theory",
+  "statement": "Assuming a proper class of Woodin cardinals, is Ω-logic complete (does semantic validity in all generic multiverse models coincide with proof via universally Baire test sets), showing that no forcing-invariant logic can settle CH differently from Ultimate-L?",
+  "field": "Set Theory & Logic",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1999,
+  "originators": [
+    "W. Hugh Woodin"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-001",
+    "LOG-003",
+    "LOG-008",
+    "LOG-049"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀φ ∈ Π_2:  ZFC ⊨_Ω φ   <==>   ZFC ⊢_Ω φ   (under proper class of Woodin cardinals)\nstatus_2026: Completely Open\nai_verification_nov2026: None — open high-order set-theoretic conjecture\nregistry_source: Woodin Ω-Logic Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Ω-conjecture holds in all known inner models below a supercompact and follows from Ultimate-L, yet an unconditional proof from large cardinals alone remains completely open\ncompeting_approaches: Universally Baire sets & generic absoluteness; core model induction; inner model theory for Woodin cardinals; forcing-invariant proof systems"
+}

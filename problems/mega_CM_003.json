@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_003",
+  "title": "Ambient-Pressure Room-Temperature Superconductivity (T_c ≥ 295 K, 1 atm)",
+  "statement": "Does a chemically stable solid exist that exhibits zero electrical resistance and Meissner–Ochsenfeld flux expulsion at T ≥ 295 K and ambient pressure (1 atm)?",
+  "field": "Materials Science & Superconductivity",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1911,
+  "originators": [
+    "Heike Kamerlingh Onnes / Neil Ashcroft (Metallic Hydride Pre-Compression)"
+  ],
+  "prize": {
+    "label": "Holy Grail of Condensed Matter Physics & Energy Infrastructure",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-001",
+    "CM-048",
+    "CM-063",
+    "CM-065",
+    "HUB:COMMERCIAL_FUSION"
+  ],
+  "related": [],
+  "notes": "formal_expression: ρ(T) = 0,  B_{int} = 0  at  T ≥ 295 K,  P = 1 bar  (vs. LaH_{10} T_c ≈ 250 K at 170 GPa)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI resolution; generative crystal discovery (GNoME, MatterGen) screens ternary hydrides/borocarbides but no ambient 300 K candidate verified\nregistry_source: APS Condensed Matter Grand Challenges / DOE Basic Energy Sciences\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Compressed superhydrides reach ~250–260 K only above 150 GPa; 2023 LK-99 and N-doped LuH claims were definitively refuted; verified ambient-pressure record remains HgBa2Ca2Cu3O8+δ (~133 K) and strained bilayer nickelates (~45 K)\ncompeting_approaches: Chemical pre-compression in ternary/quaternary light-element cages (B-C-N-H clathrates); flat-band quantum-geometric superconductors; excitonic/plasmonic pairing heterostructures; AI inverse crystal generation"
+}

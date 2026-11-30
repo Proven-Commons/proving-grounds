@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_046",
+  "title": "Ocean Acidification, Deoxygenation & Compound Marine Heatwave Thresholds in Abyssal and Reef Ecosystems",
+  "statement": "Warming oceans have already lost ~2% of dissolved oxygen while expanding Oxygen Minimum Zones (OMZs) and dropping pH by 30%; how do compound triple-stressor events (extreme heatwaves + hypoxia + aragonite undersaturation) trigger sudden collapse of pelagic fisheries, pteropod food webs, and deep-sea ecosystems?",
+  "field": "Chemical Oceanography & Marine Earth Systems",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2003,
+  "originators": [
+    "Ken Caldeira / Victoria Fabry / Denise Breitburg / Ocean Biogeochemistry Community"
+  ],
+  "prize": {
+    "label": "UN Ocean Decade / GOA-ON / GO2NE",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-042",
+    "GEO-025",
+    "ENR-021",
+    "GEO-022",
+    "ENR-014"
+  ],
+  "related": [],
+  "notes": "formal_expression: Compound Stress: T_anom(MHW) + O2 < Metabolic P_crit(T) + Omega_arag < 1 -> Pelagic & Benthic Collapse\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Marine Biogeochemical Monitoring Frontier\nregistry_source: GOA-ON / IOC-UNESCO GO2NE / IPCC Ocean & Cryosphere\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Earth's fourth and most severe global coral bleaching event (2023-2026) impacted >75% of world reef area, while Earth System Models still severely under-predict observed tropical OMZ expansion and marine heatwave persistence\ncompeting_approaches: Global BGC-Argo O2/pH/T autonomous profiling arrays; coupled physical-biogeochemical-ecosystem metabolic index models (Deutsch); fourth global coral bleaching monitoring (2023-2026); paleoceanographic OAE analogues"
+}

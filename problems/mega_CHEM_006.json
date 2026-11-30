@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_006",
+  "title": "Strong Electron Correlation & Open-Shell Multireference Metalloenzyme Active Sites (FeMoco & OEC)",
+  "statement": "What exact spin-coupled multireference electronic states and protonation/hydride intermediates govern the Fe7MoS9C (FeMoco) cluster of nitrogenase and the Mn4CaO5 Oxygen-Evolving Complex (OEC) during turnover?",
+  "field": "Bioinorganic & Multireference Quantum Chemistry",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1992,
+  "originators": [
+    "Douglas Rees, Garnet Kin-Lic Chan, Frank Neese & Markus Reiher"
+  ],
+  "prize": {
+    "label": "Bioinorganic Catalysis & Quantum Simulation Benchmark",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-001",
+    "CHEM-003",
+    "CHEM-023",
+    "CHEM-004",
+    "HUB:FAULT_TOL_QC"
+  ],
+  "related": [],
+  "notes": "formal_expression: Fe_7MoS_9C (FeMoco) & Mn_4CaO_5 (OEC):  Exponentially many nearly-degenerate broken-symmetry spin states\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; DMRG, AFQMC, and XFEL serial crystallography jointly constrain electronic spin states\nregistry_source: PNAS / Nature Chemistry (FeMoco & Photosystem II Mn4CaO5 Electronic Structure Benchmark)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: XFEL movies resolved the critical S_3→S_4 oxygen-oxygen bond-forming transition in Photosystem II (Nature 2023) and DMRG benchmarked 113-orbital FeMoco models, yet exact dynamical proton-coupled electron-transfer transition states and precise N2-binding intermediates remain unsettled\ncompeting_approaches: Large-active-space DMRG & localized active-space methods (Chan, Li Manni); room-temperature XFEL femtosecond serial crystallography capturing S_0→S_4 Kok-cycle snapshots (Yano–Yachandra); X-ray emission spectroscopy (XES) & EPR/ENDOR"
+}

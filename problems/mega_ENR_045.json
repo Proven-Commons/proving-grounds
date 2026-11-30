@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_045",
+  "title": "Operationalizing Safe & Just Planetary Boundaries Within Doughnut Macroeconomic & Trade Systems",
+  "statement": "Humanity has transgressed 6 of 9 biophysical Planetary Boundaries (climate, biosphere, nitrogen/phosphorus, land, freshwater, novel entities) while billions still fall short of basic social foundations; can global industrial economies achieve absolute global material-and-carbon decoupling—or must GDP-growth macroeconomics itself be redesigned?",
+  "field": "Earth-System Sustainability & Ecological Macroeconomics",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 2009,
+  "originators": [
+    "Johan Rockström / Will Steffen / Kate Raworth / Earth Commission"
+  ],
+  "prize": {
+    "label": "Earth Commission / Stockholm Resilience Centre / UN SDGs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-003",
+    "ENR-014",
+    "ENR-013",
+    "ARC-002",
+    "HUB:MACRO_ECON"
+  ],
+  "related": [],
+  "notes": "formal_expression: Maximize Human Social Foundation Floor S_min Subject to All 9 Coupled Planetary Ceilings B_i <= B_i,safe\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Integrated Earth-Economic Systems Frontier\nregistry_source: Earth Commission / Stockholm Resilience Centre / UNEP GEO\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: High-income countries achieved territorial CO2 decoupling yet global raw material extraction still crossed 100 Gt/yr and rose with GDP—leaving the feasibility of universal global prosperity within all 9 safe-and-just boundaries the defining socio-ecological test of the 21st century\ncompeting_approaches: Green-growth absolute decoupling via clean tech & circular economy vs. post-growth/sufficiency macroeconomic stabilization; carbon border adjustment mechanisms (CBAM); binding natural-capital national accounting; Earth-system boundary downscaling to cities and firms"
+}

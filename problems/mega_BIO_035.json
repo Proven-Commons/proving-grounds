@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_035",
+  "title": "Biophysical Mechanics of Chromosome Segregation, Mitotic Spindle Self-Assembly & Aneuploidy Prevention",
+  "statement": "How does the dynamic microtubule spindle generate and sense piconewton tension across kinetochores to segregate 46 chromosomes with <10^-5 error—and why does female meiotic segregation fail exponentially with maternal age?",
+  "field": "Cell Biology & Molecular Biophysics",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1882,
+  "originators": [
+    "Walther Flemming / Tim Mitchison / Marc Kirschner / Angelika Amon"
+  ],
+  "prize": {
+    "label": "Human Frontier Science Program / Reproductive Biology Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-030",
+    "BIO-039",
+    "BIO-024",
+    "MED-062"
+  ],
+  "related": [],
+  "notes": "formal_expression: Active Motor Forces + Aurora B Tension Sensing ==> Faithful 46-Chromosome Partitioning (vs. Maternal Meiotic Error)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Active-gel physics models capture spindle shape; molecular error-correction mechanics preventing oocyte aneuploidy remain open\nregistry_source: Cell Biology & Reproductive Genetics Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: High-resolution imaging of human oocytes identified cohesion fatigue and acentrosomal spindle instability as prime drivers of maternal trisomy, yet safe molecular restoration of meiotic fidelity in aging oocytes remains unsolved\ncompeting_approaches: Laser-ablation & optical-tweezer piconewton kinetochore force spectroscopy; active-matter hydrodynamic spindle theory; live human oocyte cohesin-decay & shugoshin imaging"
+}

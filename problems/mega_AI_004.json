@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_004",
+  "title": "Whole-Brain Emulation (WBE) & High-Fidelity Biological Digital Twins",
+  "statement": "At what biophysical resolution (synaptic weights, ion channels, dendritic compartments, glial and neuromodulatory states) must a living mammalian or human brain be scanned and simulated to faithfully preserve memory, personality, and cognition?",
+  "field": "Computational Simulation & Neuroengineering",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "Anders Sandberg & Nick Bostrom / Connectomics & Human Brain Project Communities"
+  ],
+  "prize": {
+    "label": "NIH BRAIN CONNECTS / Allen Institute",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-003",
+    "AI-015",
+    "HW-007",
+    "HUB:CONSCIOUSNESS",
+    "HUB:WHOLE_CELL"
+  ],
+  "related": [],
+  "notes": "formal_expression: 86B Neurons × 10^{14} Synapses × Molecular State  ==>  10^{18}–10^{21} FLOP/s Real-Time Emulation?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Open bio-instrumentation & multiscale simulation challenge; 2024-2026 Drosophila connectome emulations confirmed feasibility at insect scale\nregistry_source: NIH BRAIN CONNECTS / Allen Institute / Carboncopies Roadmap\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Complete fruit-fly (139k neurons) whole-brain connectome models now reproduce naturalistic feeding and locomotion behaviors, yet scaling 600,000× to humans while capturing non-structural synaptic strength and neuromodulation remains decades away\ncompeting_approaches: FlyWire whole-fruit-fly connectome functional emulation (2024 milestone); expansion microscopy + synchrotron X-ray/EM mouse whole-brain scanning; functional surrogate digital twins calibrated on dense neural recordings"
+}

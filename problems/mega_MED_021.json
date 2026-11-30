@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_021",
+  "title": "Predictive Rational Design of Molecular Glues, PROTACs & Induced-Proximity Targeted Protein Degraders",
+  "statement": "Most molecular glues (lenalidomide) were discovered serendipitously and >90% of clinical PROTACs hijack just two of >600 human E3 ubiquitin ligases (CRBN and VHL)—can we rationally design tissue-selective molecular glues, RIPTACs, LYTACs, and phosphorylation/acetylation chimeras de novo?",
+  "field": "Chemical Biology & Medicinal Chemistry",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2001,
+  "originators": [
+    "Craig Crews & Raymond Deshaies / Benjamin Ebert / William Kaelin / Georg Winter / Stuart Schreiber"
+  ],
+  "prize": {
+    "label": "NIH / Induced-Proximity Biotech Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-017",
+    "MED-002",
+    "BIO-003",
+    "MED-024"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ligand G induces Cooperative Ternary Complex (E3 / Effector – G – Target) [α > 1] ==> Catalytic Degradation / Rewiring\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Ternary-complex structure models (AlphaFold 3/Boltz-2) aid PROTAC linkers; predicting de novo molecular-glue neosubstrates and expanding beyond CRBN/VHL to >600 human E3 ligases remains open\nregistry_source: Induced-Proximity Therapeutics Frontier / Chemical Biology\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Oral PROTACs (vepdegestrant Phase III breast cancer 2025!) proved clinical efficacy and TCIPs converted oncogenic BCL6 into a cell-death activator (Nature 2023–2025), yet predicting de novo molecular-glue ternary cooperativity from sequence/structure alone remains an unsolved frontier\ncompeting_approaches: Ternary-complex generative AI + cooperativity MD simulations; covalent chemoproteomic ligand discovery for tissue/tumor-specific E3 ligases (DCAF16, KLHDC2, RNF114); extracellular/membrane degraders (LYTACs/AbTACs); transcriptional & phosphorylation-inducing chimeras (TCIPs/PHICS)"
+}

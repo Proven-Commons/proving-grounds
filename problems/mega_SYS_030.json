@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_030",
+  "title": "Bio-Hybrid Robotics Integrating Living Muscle Actuators, Vascularization & Synthetic Control Substrates",
+  "statement": "How can engineered living skeletal muscle, motor neurons, and synthetic scaffolds be integrated with artificial vascular perfusion, immune protection, and onboard nutrient delivery to build self-healing, biodegradable bio-hybrid robots operating outside sterile incubators for months?",
+  "field": "Bio-Hybrid & Living Robotics",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2004,
+  "originators": [
+    "Rashid Bashir, Roger Kamm, Shoji Takeuchi, Michael Levin (Xenobots/Anthrobots)"
+  ],
+  "prize": {
+    "label": "NSF / Bio-Hybrid Robotics Research Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-008",
+    "SYS-016",
+    "HW-033",
+    "HUB:WHOLE_CELL"
+  ],
+  "related": [],
+  "notes": "formal_expression: Engineered Living Muscle + Perfused Artificial Vasculature + Optogenetic/Neural Control Operating in Ambient Air\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active bio-engineering frontier; lab muscle-powered bio-bots survive only days in sterile nutrient media and lack capillary vascularization for >1 mm scale-up\nregistry_source: Science Robotics / Bio-Hybrid Machines Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Bio-hybrid fingers and swimmers driven by lab-grown mammalian muscle and living neural rings achieved repeatable contractions (2024-2026), yet without capillary oxygen delivery, diffusion caps muscle thickness at <0.5 mm and exposure to non-sterile air kills actuators within hours\ncompeting_approaches: 3D-bioprinted vascularized muscle strips with optogenetic/neuromuscular-junction actuation; synthetic skin envelopes retaining moisture & preventing bacterial infection; living neural-organoid closed-loop controllers; Anthrobot/Xenobot morphogenetic swarm engineering"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_023",
+  "title": "Precision Epigenetic Editing for Durable Single-Dose Gene Silencing & Activation Without DNA Cuts",
+  "statement": "Can transient 'hit-and-run' delivery of CRISPRoff or compact zinc-finger epigenetic writers permanently silence disease genes (PCSK9, prion PRNP, HBV, oncogenic drivers) or safely reactivate silenced alleles (Angelman/Rett) across decades of cell divisions without ever cutting DNA?",
+  "field": "Epigenetic Engineering & Genomic Medicine",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2016,
+  "originators": [
+    "Luke Gilbert / Jonathan Weissman / Angelo Lombardo / Charles Gersbach"
+  ],
+  "prize": {
+    "label": "NIH SCGE / Innovative Genomics Institute",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-029",
+    "BIO-027",
+    "MED-016",
+    "MED-046",
+    "MED-052"
+  ],
+  "related": [],
+  "notes": "formal_expression: Transient dCas9/ZF-DNMT3A-KRAB Pulse --> Mitotically Heritable Epigenetic State (Zero DNA Breaks) × Multi-Decade Stability?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — CRISPRoff/CHARM hit-and-run silencers achieved >1-year durable in vivo PCSK9/prion silencing in mice (Nature/Science 2024); multi-decade durability, reversibility & non-liver delivery in humans remain unproven\nregistry_source: Nature / Science 2024 Epigenetic Editing Breakthroughs / NIH SCGE\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: In 2024, transient LNP-delivered epigenetic editors durably silenced PCSK9 in non-human primates and AAV-CHARM cut brain prion protein by >80% without DNA breaks—yet predicting locus-specific durability across human lifespans and zero off-target methylation drift remains open\ncompeting_approaches: CRISPRoff / Epi-silencers achieving >1-year PCSK9 cholesterol knockdown in mice & macaques (Nature 2024!); compact CHARM zinc-finger epigenetic prion silencers fitting inside one AAV (Weissman/Vallabh, Science June 2024!); bidirectional CRISPRon reversible reactivation"
+}

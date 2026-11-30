@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_037",
+  "title": "Epistemology of Scientific Black Boxes: Opacity & AI-Generated Scientific Understanding",
+  "statement": "When an opaque billion-parameter model predicts protein folding, weather, or quantum phases far more accurately than human equations without exposing intelligible laws, does humanity possess genuine scientific *understanding*—and what justifies trusting out-of-distribution AI science?",
+  "field": "Philosophy of Science & Philosophy of AI",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2020,
+  "originators": [
+    "Emily Sullivan / Henk de Regt / Paul Humphreys / Kathleen Creel"
+  ],
+  "prize": {
+    "label": "Contemporary Philosophy of Science & AI Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 6,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-021",
+    "PHIL-035",
+    "HUB:OOD_AGI",
+    "HUB:PROTEIN_DYNAMICS",
+    "HUB:AI_ALIGNMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: Predictive Accuracy(f_θ) ≫ Human Theory  ∧  Opaque(f_θ)  ==>  Knowledge Without Understanding?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active Interpretability & Philosophy-of-AI Debate — Unsolved\nregistry_source: Philosophy of Science / Nature Machine Intelligence Epistemology Debates\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: AlphaFold3, AI weather models, and automated theorem-provers have made epistemic opacity an everyday scientific reality; philosophers and ML researchers actively debate whether sparse-autoencoder circuit discovery delivers authentic causal explanation\ncompeting_approaches: Link-Uncertainty Framework (Sullivan); Intelligibility-First Scientific Understanding (de Regt); Mechanistic Interpretability & Symbolic Distillation into Equations; Epistemic Reliabilism for Computational Instruments (Humphreys)"
+}

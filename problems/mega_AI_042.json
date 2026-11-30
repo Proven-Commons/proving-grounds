@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_042",
+  "title": "Extreme Low-Bit Quantization (Sub-1-Bit / Ternary) & Sparse Activation Without Capability Degradation",
+  "statement": "What is the exact Shannon-theoretic minimum bits-per-parameter and active-parameter fraction required to preserve full frontier reasoning intelligence—enabling multiplier-free ternary or sub-1-bit models at 100× lower energy?",
+  "field": "Efficient AI & Model Compression",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2023,
+  "originators": [
+    "BitNet (1.58-bit) / Efficient Deep Learning & AI Hardware Co-Design Community"
+  ],
+  "prize": {
+    "label": "MLSys / TinyML Efficiency Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-023",
+    "HW-001",
+    "HW-004",
+    "HW-017"
+  ],
+  "related": [],
+  "notes": "formal_expression: Bits/Param b ≤ 1.58 (Ternary {-1,0,+1})  ∧  Active Sparsity < 1%  with  Zero Perplexity/Reasoning Drop\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active compression frontier; 1.58-bit native models rival FP16 at medium scale yet reasoning tail degradation persists at frontier scale\nregistry_source: BitNet / ICLR / MLSys Extreme Quantization Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: FP4/INT4 inference is standard across 2026 GPU clusters and native 1.58-bit models show compelling scaling on small-to-medium sizes, yet extreme sub-2-bit compression still induces subtle reasoning fragility and precision-outlier sensitivity at trillion-parameter scale\ncompeting_approaches: Native quantization-aware training (BitNet b1.58); ultra-fine-grained Mixture-of-Experts (MoE) routing; vector/codebook sub-bit quantization; hardware-co-designed addition-only LUT accelerators"
+}

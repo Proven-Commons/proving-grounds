@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_052",
+  "title": "Weihrauch Reducibility Classification of Classical Analysis & Game-Theoretic Theorems",
+  "statement": "What is the exact uniform computational content (Weihrauch degree) of cornerstone non-constructive theorems—such as Ramsey's theorem, the Hahn–Banach theorem, Brouwer/Kakutani fixed points, and Nash equilibrium—under single-use vs. compositional reductions?",
+  "field": "Computable Analysis & Uniform Reducibility",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1992,
+  "originators": [
+    "Klaus Weihrauch / Vasco Brattka / Guido Gherardi / Arno Pauly"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-025",
+    "LOG-026",
+    "LOG-038",
+    "CS-022"
+  ],
+  "related": [],
+  "notes": "formal_expression: f ≤_W g   (uniform computable single-oracle reduction);   Exact position of RT²_2, Hahn–Banach, Nash ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active computable analysis frontier\nregistry_source: Brattka–Gherardi–Pauly Weihrauch Lattice Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Weihrauch analysis cleanly separated theorems indistinguishable in classical reverse mathematics (e.g., IVT vs. Brouwer vs. WKL), while pinning down exact compositional closures and Ramsey/combinatorial degrees remains an active frontier\ncompeting_approaches: First-order parts & deterministic parts of Weihrauch degrees (Dzhafarov–Patey–Solomon–Westrick); computable metric spaces & TTE representation theory; links to TFNP/PPAD finite complexity"
+}

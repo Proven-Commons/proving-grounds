@@ -1,0 +1,52 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_schanuel_conjecture",
+  "title": "Schanuel's Conjecture",
+  "statement": "Given n complex numbers linearly independent over Q, the transcendence degree of the field they and their exponentials generate is at least n.",
+  "field": "Transcendental Number Theory",
+  "subfields": [
+    "Model Theory",
+    "Exponential Algebra"
+  ],
+  "tags": [
+    "transcendence",
+    "exponential",
+    "model-theory"
+  ],
+  "year_posed": 1960,
+  "originators": [
+    "Stephen Schanuel"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 88,
+    "centrality": 60,
+    "tractability": 17,
+    "css": 65.9,
+    "rank": 43,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/schanuel-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [
+    "mega:NT-068",
+    "lts:Schanuel.schanuel_conjecture"
+  ],
+  "notes": null
+}

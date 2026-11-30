@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_014",
+  "title": "Reinhardt's Conjecture on the Smoothed Octagon as Least-Dense Centrally Symmetric Disk Packing",
+  "statement": "Among ALL centrally symmetric convex planar bodies K ⊂ ℝ^2, is the maximum translational packing density δ(K) minimized precisely by Reinhardt's 'smoothed octagon' (an octagon with hyperbolic-arc rounded corners, δ = (8 - 4√2 - ln 2)/(2√2 - 1) ≈ 0.902414)?",
+  "field": "Discrete & Convex Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1934,
+  "originators": [
+    "Karl Reinhardt (independently Kurt Mahler 1947; modern program: Thomas Hales)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:SPHERE_PACK",
+    "XGEOM-012",
+    "XGEOM-013",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: inf_{K = -K ⊂ ℝ^2 convex} δ_{pack}(K)  =  (8 - 4√2 - ln 2) / (2√2 - 1) ≈ 0.90241418 ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No complete proof; Thomas Hales (2017–2025) reduced Reinhardt's conjecture to a Pontryagin optimal-control problem on SL_2(ℝ) and proved local optimality, while global optimality remains open\nregistry_source: Reinhardt 1934 / Hales Optimal-Control Program / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Fejes Tóth proved lattice packing equals general packing for centrally symmetric planar disks, and Tammela proved δ ≥ 0.89265; Thomas Hales reformulated Reinhardt's conjecture as an explicit optimal-control problem and proved the smoothed octagon is a strict LOCAL minimizer, while ruling out exotic global non-symmetric optimal-control trajectories remains open\ncompeting_approaches: Tammela (1970) lower bound 0.89265; Thomas Hales (2017–2025) Lie-group SL_2(ℝ) Pontryagin maximum principle reformulation (proved local minimality of smoothed octagon); Formal Lean 4 optimal-control verification"
+}

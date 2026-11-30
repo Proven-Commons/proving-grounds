@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_051",
+  "title": "Root Mechanisms & Permanent Remission of Obesity & Metabolic Set-Point Defense Beyond Chronic GLP-1 Agonism",
+  "statement": "Why does the human body defend an elevated obese weight set-point relentlessly—with fat cells retaining an 'obesogenic epigenetic memory' even after massive weight loss (Nature Nov 2024)—and how can we achieve permanent drug-free metabolic remission while preserving lean skeletal muscle?",
+  "field": "Endocrinology, Metabolism & Neurobiology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1994,
+  "originators": [
+    "Jeffrey Friedman (Leptin) / Jens Juul Holst / Svetlana Mojsov / Joel Habener / Daniel Drucker / Matthias Tschöp"
+  ],
+  "prize": {
+    "label": "NIH NIDDK / Lasker 2024 Metabolic Medicine Lineage",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-029",
+    "NEURO-057",
+    "MED-052",
+    "MED-056",
+    "MED-035"
+  ],
+  "related": [],
+  "notes": "formal_expression: Weight Loss ΔW --> Adipocyte Epigenetic Memory + Hypothalamic AgRP/Leptin Rebound ==> Rapid Relapse Off GLP-1\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — GLP-1/GIP/glucagon multi-agonists (semaglutide, tirzepatide, retatrutide) yield 15–25% weight loss; why stopping therapy triggers rapid weight regain via adipose epigenetic memory (Nature 2024) & hypothalamic set-point defense remains unsolved\nregistry_source: Lasker 2024 GLP-1 Follow-on / WHO Global Obesity Epidemic (>1B people)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Incretin drugs transformed obesity, cardiovascular, and renal medicine in 2024–2026, yet stopping them leads to regaining ~2/3 of lost weight within a year—and a Nov 2024 Nature study revealed persistent epigenetic transcriptional memory inside adipocytes priming rapid rebound, leaving permanent metabolic set-point reset open\ncompeting_approaches: Adipocyte epigenetic-memory erasure (Hinte-von Meyenn Nature Nov 2024!); triple GLP-1/GIP/glucagon & amylin agonists; muscle-sparing myostatin/activin-receptor blockade (bimagrumab/trevogrumab); hypothalamic leptin-resensitization & ultraprocessed food-environment causal dissection"
+}

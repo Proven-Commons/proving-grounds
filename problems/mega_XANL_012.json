@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XANL_012",
+  "title": "Calderón's Inverse Conductivity Problem for L^∞ Conductivities & Partial Boundary Data (d ≥ 3)",
+  "statement": "In dimension d ≥ 3, does the Dirichlet-to-Neumann voltage-to-current boundary map Λ_γ uniquely determine an arbitrary bounded measurable (L^∞) conductivity γ (or a smooth conductivity when measurements are restricted to an arbitrary small open subset Γ ⊂ ∂Ω)?",
+  "field": "Inverse Problems & Elliptic PDEs",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "Alberto P. Calderón"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Flagship Problem of Mathematical Inverse Problems)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XANL-013",
+    "XANL-019",
+    "XANL-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: div(γ ∇u) = 0 in Ω ⊂ ℝ^d (d ≥ 3):  Λ_{γ_1} = Λ_{γ_2} (on ∂Ω for γ ∈ L^∞, or on arbitrary Γ ⊂ ∂Ω)  ==>  γ_1 = γ_2 ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for L^∞ conductivities or general partial data in d ≥ 3; Astala–Päivärinta solved 2D L^∞ (2006) and Caro–Rogers solved 3D Lipschitz (2016), leaving 3D L^∞ and arbitrary open-subset partial data open\nregistry_source: Calderón 1980 / Uhlmann Inverse Problems Survey / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Astala & Päivärinta (2006, Annals) completely resolved L^∞ in 2D via quasiconformal maps, and Caro & Rogers (2016) proved Lipschitz conductivities in d ≥ 3; however, discontinuous L^∞ conductivities (crucial for sharp tissue/geological interfaces) and arbitrary small-patch partial boundary data in d ≥ 3 remain completely open\ncompeting_approaches: Sylvester–Uhlmann Complex Geometrical Optics (CGO) solutions; Haberman–Tataru & Caro–Rogers (2016) Bourgain-space Lipschitz proof; Kenig–Sjöstrand–Uhlmann Carleman weights for partial data; Ponce-Vanegas / Haberman low-regularity Sobolev reductions"
+}

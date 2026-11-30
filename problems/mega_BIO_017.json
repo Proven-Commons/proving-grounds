@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_017",
+  "title": "Convergent Evolution vs. Historical Contingency (Replaying the Tape of Life)",
+  "statement": "If Earth's evolutionary tape were replayed from identical initial conditions, how predictable are major phenotypes (eyes, intelligence, echolocation) vs. historically frozen accidents driven by epistasis and stochastic extinctions?",
+  "field": "Evolutionary Biology & Macroevolution",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1989,
+  "originators": [
+    "Stephen Jay Gould / Simon Conway Morris / Richard Lenski"
+  ],
+  "prize": {
+    "label": "NSF Long-Term Evolution Research",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-008",
+    "BIO-016",
+    "BIO-020",
+    "HUB:FERMI_PARADOX"
+  ],
+  "related": [],
+  "notes": "formal_expression: P(Phenotype Φ | Initial State S_0, Physics) : Deterministic Attractor vs. Chaotic Path Dependence\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Fitness-landscape ML predicts local single-protein paths; long-term macroevolutionary contingency remains empirical\nregistry_source: Lenski Long-Term Evolution Experiment / Macroevolution Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Ancestral sequence reconstruction proved ancient mutations become irreversibly entrenched via epistasis, while LTEE showed rare potentiating innovations (Cit+) emerge in only 1 of 12 populations—leaving macroscale predictability unquantified\ncompeting_approaches: Lenski 80,000+ generation E. coli LTEE parallel replicates; ancestral protein resurrection quantifying epistatic entrenchment (Thornton); adaptive-radiation island lizard convergence (Losos)"
+}

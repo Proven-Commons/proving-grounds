@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_026",
+  "title": "Solid-State LiDAR Cost, Eye-Safe Long-Range Aperture & Interference-Free All-Weather Photonic Sensing",
+  "statement": "Can chip-scale solid-state 1550 nm FMCW LiDAR (measuring both 3D range and instant Doppler velocity per pixel) achieve >300 m range, >120° glitch-free field of view, immunity to sunlight/fog/mutual interference, and <$100 automotive BOM cost?",
+  "field": "Photonic Sensing & Autonomous Perception Hardware",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2014,
+  "originators": [
+    "Optical Phased Array (OPA) & FMCW Silicon Photonics Community"
+  ],
+  "prize": {
+    "label": "Automotive Solid-State LiDAR Industry Race",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-016",
+    "HW-025",
+    "SYS-002",
+    "SYS-012"
+  ],
+  "related": [],
+  "notes": "formal_expression: Chip-Scale 1550 nm FMCW Optical Phased Array:  Range > 300 m, Δv < 0.1 m/s, FOV > 120°, Cost < $100\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active autonomous-sensing frontier; chip-scale FMCW OPAs suffer wide-angle side lobes, laser linewidth/chirp nonlinearity, and dense fog/rain scattering\nregistry_source: IEEE / Automotive & Robotics Photonic Sensing Roadmaps\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Mechanical/MEMS LiDAR prices dropped below $500 in 2025-2026 EVs, yet truly solid-state chip-scale FMCW OPAs still struggle with grating lobes, optical coupling loss, and laser phase noise—while heavy fog and snow still blind optical wavelengths\ncompeting_approaches: Silicon-photonic 2D optical phased arrays (OPAs) & focal-plane switch arrays; ultra-linear chirped integrated III-V-on-Si lasers; single-photon SPAD / SNSPD flash arrays; joint mmWave-radar + FMCW-LiDAR sensor fusion"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_012",
+  "title": "Abyssal Ocean Diapycnal Mixing, Internal Wave Breaking & Closing the Meridional Overturning Energy Budget",
+  "statement": "For deep cold polar water to upwell and close global ocean overturning (AMOC/SMOC), ~2 TW of mechanical mixing must stir the stratified abyss; how do internal tides breaking over rough seafloor canyons, boundary turbulence, and geothermal heat quantitatively close this overturning energy budget?",
+  "field": "Physical Oceanography",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1966,
+  "originators": [
+    "Walter Munk ('Abyssal Recipes') / Carl Wunsch / Raffaele Ferrari"
+  ],
+  "prize": {
+    "label": "NSF Ocean Sciences / UN Ocean Decade / SWOT",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-003",
+    "GEO-032",
+    "GEO-047",
+    "HUB:TURBULENCE",
+    "GEO-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: Munk Diapycnal Diffusivity kappa_v ~ 10^-4 m^2/s vs. Open-Ocean Interior ~ 10^-5 m^2/s (Missing Mixing Paradox)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Turbulent Ocean Physics Frontier\nregistry_source: WCRP CLIVAR / SCOR / UN Ocean Decade\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Abyssal canyon experiments (2023-2025) revealed intense localized upslope bottom-boundary mixing 1,000x above open-ocean values, yet global climate models still omit realistic seafloor canyon mixing—biasing ocean heat and carbon uptake projections\ncompeting_approaches: Boundary-layer abyssal canyon dye-release and microstructure experiments (BLT Recipes); SWOT satellite internal-wave altimetry; deep-Argo 6,000-m autonomous floats; topography-resolving internal-wave parameterizations"
+}

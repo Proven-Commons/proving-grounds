@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_010",
+  "title": "Real-Time Autonomous Subsurface & Underground Utility/Geotechnical Sensing Without Excavation",
+  "statement": "How can we achieve centimeter-accurate 3D real-time imaging of buried urban pipes, voids, sinkholes, bridge scour, and heterogeneous soils at 10-100 m depth through wet conductive clay and reinforced concrete?",
+  "field": "Civil & Geotechnical Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "Civil Infrastructure & Subsurface Engineering Community"
+  ],
+  "prize": {
+    "label": "UK Quantum Technology Hub / Smart Infrastructure Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-013",
+    "ENG-015",
+    "ENG-033",
+    "GEO-001",
+    "ARC-025"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ill-Posed Inverse Electromagnetic, Seismic & Gravimetric Scattering in Lossy Heterogeneous Media\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Inverse Sensing Frontier (AI multi-physics inversion active)\nregistry_source: ASCE Utility Engineering / UK National Quantum Hub\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Field-deployable quantum gravimeters imaged meter-scale buried tunnels outdoors, yet wet-clay GPR attenuation and ill-posed multi-path inversions still cause billions annually in utility strikes and tunneling collapses\ncompeting_approaches: Cold-atom quantum gravity gradiometers; cosmic-ray muon tomography; distributed fiber-optic acoustic sensing (DAS); AI multi-physics full-waveform inversion"
+}

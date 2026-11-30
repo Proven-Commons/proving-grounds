@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_013",
+  "title": "Ultra-Fast Automated Deep Hard-Rock Tunneling & Subterranean Megastructure Excavation",
+  "statement": "Tunneling still costs $100M-$1B+ per kilometer and crawls at ~10-20 m/day; how can continuous automated boring, zero-wear non-mechanical rock spalling, and real-time ground-support lining slash tunneling cost and time by 10x in faulted, water-bearing strata?",
+  "field": "Geotechnical & Underground Civil Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1851,
+  "originators": [
+    "Henri-Joseph Maus / James Robbins / Underground Construction Community"
+  ],
+  "prize": {
+    "label": "ITA Underground Infrastructure Innovation / Urban Transit Cost Reduction",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-010",
+    "ENR-008",
+    "ENG-015",
+    "ARC-025",
+    "ARC-030"
+  ],
+  "related": [],
+  "notes": "formal_expression: Advance Rate v_TBM << 1 mm/s vs. 10x Continuous Excavation + Zero-Ingress Fault-Zone Lining\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Geotechnical Robotics & Excavation Frontier\nregistry_source: ITA-AITES Tunneling Grand Challenges / NAE Urban Infrastructure\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Modern mega-TBMs completed Alpine base tunnels safely, yet cutter-disc abrasion in hard granite, unexpected high-pressure water inflows, and discontinuous ring-erection cycles keep urban transit tunnels prohibitively expensive\ncompeting_approaches: Continuous excavation-while-lining TBMs; plasma/millimeter-wave/waterjet thermal-assisted rock fracturing; autonomous muck haulage; forward-looking seismic-while-boring tomography"
+}

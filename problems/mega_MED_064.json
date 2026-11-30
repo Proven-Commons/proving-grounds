@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_064",
+  "title": "Continuous Non-Invasive Multi-Analyte Molecular Biosensing (True Optical Glucose & Real-Time Metabolome Wearables)",
+  "statement": "Despite billions invested over 40 years, why has no purely non-invasive optical smartwatch achieved clinical-grade blood glucose accuracy—and can electrochemical aptamer sensors continuously track real-time cortisol, troponin, cytokines, and drug levels in vivo for months without biofouling?",
+  "field": "Biomedical Engineering & Diagnostics",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Joseph Wang / John Rogers / Shana Kelley / Wei Gao / Photonics & Wearable Pioneers"
+  ],
+  "prize": {
+    "label": "NIH NIBIB / XPRIZE Tricorder Lineage / Global MedTech Race",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-053",
+    "MED-059",
+    "MED-043",
+    "HUB:POST_MOORE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Weak In-Tissue Analyte Optical Signature (SNR << Skin Scattering/Water) ==> Clinical MARD < 10% & Zero Biofouling\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Photonic/Raman ML reduces motion noise; defeating skin melanin/hydration/collagen scattering to reach clinical MARD < 10% non-invasive blood glucose & continuous sub-nanomolar hormone/cytokine sensing remains unsolved\nregistry_source: FDA Non-Invasive Glucose Safety Warning (2024) / Biomedical Diagnostics Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: In 2024 the FDA warned consumers that zero commercial non-invasive glucose smartwatches are clinically accurate, while multiplexed sweat/microneedle aptamer patches tracked CRP inflammation, hormones, and drugs over days—yet solving deep optical SNR and multi-month sensor drift/biofouling remains open\ncompeting_approaches: Silicon-photonics mid-IR / Raman depth-resolved dermal spectroscopy bypassing epidermal scatter; minimally invasive microneedle aptamer/CRISPR multiplexed interstitial biosensors (Wang/Kelley/Gao); anti-biofouling zwitterionic hydrogel coatings extending in vivo sensor life from days to months"
+}

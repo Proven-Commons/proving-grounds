@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_062",
+  "title": "Lithopanspermia & Interstellar Panspermia: Long-Term Viability of Microbial Transfer",
+  "statement": "Can hardy extremophile microorganisms survive impact ejection, millions of years of galactic cosmic-ray and internal radiogenic radiation inside meteorites, and atmospheric re-entry to seed life between Mars and Earth—or even across star systems?",
+  "field": "Astrobiology & Origin of Life",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1903,
+  "originators": [
+    "Svante Arrhenius / Jay Melosh / Curt Mileikowsky"
+  ],
+  "prize": {
+    "label": "ISS Space Biology / NASA Astrobiology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-004",
+    "ASTRO-052",
+    "ASTRO-059",
+    "HUB:ABIOGENESIS",
+    "HUB:HOMOCHIRALITY"
+  ],
+  "related": [],
+  "notes": "formal_expression: N(t) = N_0 exp(-D(t) / D_{37})   under GCR + internal ^{40}K/^{238}U dose ~ 0.1–1 Gy/yr over 10^6–10^7 yr\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI closure; impact-shock survival is tested in labs, while Myr cosmic-ray DNA survival in interstellar transit remains poorly bounded\nregistry_source: NASA Astrobiology / ISS EXPOSE & Tanpopo Space Microbiology\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Laboratory impact-ejection and multi-year ISS space-exposure experiments showed rock-shielded spores survive Mars-to-Earth timescales (~1–10 Myr) plausibly, whereas interstellar transit (>10–100 Myr) faces lethal internal rock radioactivity unless boosted in dense birth clusters\ncompeting_approaches: ISS EXPOSE & Tanpopo multi-year vacuum/UV spore exposure; hypervelocity shock-ejection gun survival tests (Deinococcus radiodurans, Bacillus subtilis); phylogenetic comparison if Martian subsurface life is ever discovered; young-cluster star-to-star exchange dynamics"
+}

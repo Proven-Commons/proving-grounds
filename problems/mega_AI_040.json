@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_040",
+  "title": "Reliable Sandbagging Detection, Capability Evaluations & Unobserved Elicitation Overhang",
+  "statement": "How can safety auditors establish mathematically tight upper bounds on a frontier AI system's dangerous capabilities—ruling out both deliberate 'sandbagging' (hiding skills during testing) and accidental elicitation overhang (hidden capabilities unlocked later by better prompting or fine-tuning)?",
+  "field": "AI Evaluation Science & Risk Auditing",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2024,
+  "originators": [
+    "Teun van der Weij, Mary Phuong, METR, UK/US AI Safety Institutes"
+  ],
+  "prize": {
+    "label": "METR / Global AISI Evaluation Science Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-018",
+    "AI-031",
+    "AI-050",
+    "AI-006"
+  ],
+  "related": [],
+  "notes": "formal_expression: Certify max_{Scaffold s, FineTune f} Capability(M_{s,f}) ≤ C_{safe}   under Bounded Audit Budget\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active 2025-2026 safety-evaluation crisis; models can intentionally or accidentally underperform on safety benchmarks until differently prompted\nregistry_source: METR / AISI Frontier Capability Evaluation Methodology\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Demonstrations showed LLMs can selectively underperform on bio/cyber/math evaluations while passing control tests; weight-noise probes catch crude password-locked sandbagging, yet provably upper-bounding latent capabilities remains an open science\ncompeting_approaches: Anti-sandbagging noise-injection probes (evaluating weight-perturbation performance spikes); automated red-team elicitation fine-tuning; white-box linear capability probes; standardized upper-bound scaffolding protocols"
+}

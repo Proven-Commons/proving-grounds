@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_038",
+  "title": "Root Etiology & Antigen-Specific Immune Tolerance Restoration in Autoimmune Diseases",
+  "statement": "Why are >80 autoimmune diseases (lupus, MS, Type 1 diabetes, rheumatoid arthritis) surging globally—striking females ~4× more frequently—and how can we permanently re-educate self-tolerance without lifelong global immunosuppression or expensive cell manufacturing?",
+  "field": "Clinical Immunology & Internal Medicine",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "Ernest Witebsky / Georg Schett / Jeffrey Hubbell / Howard Chang / Alberto Ascherio"
+  ],
+  "prize": {
+    "label": "Autoimmune Cure Accelerators / Lupus Research Alliance / NIH NIAID",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-025",
+    "MED-053",
+    "MED-049",
+    "MED-026",
+    "BIO-023"
+  ],
+  "related": [],
+  "notes": "formal_expression: Genetics + Viral Triggers (EBV-->MS) + XIST Female Bias ==> Permanent Antigen-Specific Tolerance Reset?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — CD19 CAR-T deep B-cell reset (Schett NEJM 2024) induced multi-year drug-free lupus/myositis remissions; understanding rising incidence and delivering scalable antigen-specific tolerance cures across >80 autoimmune diseases remains open\nregistry_source: NEJM 2024 Autoimmune CAR-T Milestone / NIH Autoimmune Disease Research Plan\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Autologous and first allogeneic off-the-shelf CD19 CAR-T therapies delivered astonishing multi-year drug-free remissions in refractory lupus, systemic sclerosis, and myositis (2024–2025), and Chang's lab linked female XIST complexes directly to autoimmune sex bias—yet affordable, scalable antigen-specific cures remain open\ncompeting_approaches: CD19 CAR-T & off-the-shelf allogeneic CAR-T/T-cell-engager deep B-cell immune resets (Schett NEJM 2024; China allogeneic success Cell 2024!); liver-targeted glycosylated 'inverse vaccines' (Hubbell); antigen-specific CAR-Tregs; EBV preventive vaccination to eliminate MS; XIST ribonucleoprotein autoantigen modulation (Chang Cell 2024)"
+}

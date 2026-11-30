@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_026",
+  "title": "Positive Geometry, Amplituhedron & Non-Supersymmetric Scattering Amplitudes",
+  "statement": "Can real-world non-supersymmetric scattering amplitudes (4D QCD, the Standard Model, and Quantum Gravity) be reformulated purely as canonical differential forms of positive geometries without invoking spacetime locality or unitarity?",
+  "field": "Scattering Amplitudes & Mathematical Physics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Nima Arkani-Hamed, Jaroslav Trnka & collaborators"
+  ],
+  "prize": {
+    "label": "ERC UNIVERSE+ / Breakthrough Physics Lineage",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-021",
+    "GR-015",
+    "GR-044",
+    "GR-054",
+    "HUB:HODGE"
+  ],
+  "related": [],
+  "notes": "formal_expression: 𝒜_n = Ω(Positive Geometry)  ==>  Locality & Unitarity emerge from geometric boundaries?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI completion; symbolic/ML tools aid multi-loop integrand discovery, but general non-SUSY geometry is open\nregistry_source: Positive Geometry & Scattering Amplitudes Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Surfaceology extended positive-geometry methods to all-loop non-supersymmetric Tr(φ^3) and pure Yang–Mills gluon integrands in 2024–2026, yet full non-perturbative QCD and gravity positive geometries remain open\ncompeting_approaches: Surfaceology & kinematic associahedra (Arkani-Hamed et al. 2023–2026); cosmological polytopes; elliptic/Calabi–Yau Feynman integrals; color-kinematics double copy"
+}

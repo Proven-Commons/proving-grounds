@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_008",
+  "title": "Laws of Phonological, Morphological & Syntactic Change: Why Do Languages Drift and Complexify?",
+  "statement": "Why does a specific sound shift (like the Great Vowel Shift) or morphological simplification trigger in one speech community at one exact century and not in a closely related sister dialect (Labov's Actuation Problem)—and does demographic scale reliably simplify grammar?",
+  "field": "Diachronic & Quantitative Linguistics",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1968,
+  "originators": [
+    "Uriel Weinreich, William Labov & Marvin Herzog (Actuation Problem) / Peter Trudgill / Gary Lupyan"
+  ],
+  "prize": {
+    "label": "Labov's Actuation Problem (Core Diachronic Linguistics)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-001",
+    "HUM-004",
+    "HUM-010",
+    "HUM-011",
+    "ECON-047"
+  ],
+  "related": [],
+  "notes": "formal_expression: Actuation Problem:  Given Identical Structural Preconditions S_t, Why Does Change ΔL Fire at Time t in Community A Only?\nstatus_2026: Completely Open\nai_verification_nov2026: Corpus & Neural Cultural-Evolution Models Active — Actuation Law Unsolved\nregistry_source: Language / Annual Review of Linguistics (Actuation Problem)\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Cross-linguistic databases (Grambank 2023–2025, 2,400+ languages) challenged simplistic population-size = simple-grammar correlations once phylogenetic relatedness was controlled, leaving the exact causal triggers of actuation and morphological complexification open\ncompeting_approaches: Trudgill-Lupyan Sociolinguistic Niche Hypothesis (large L2-learner populations simplify inflectional morphology); Usage-Based Frequency Erosion & Grammaticalization; Agent-Based Social-Network Propagation Models; Large Diachronic Corpus Statistical Physics"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_003",
+  "title": "Compact Room-Temperature All-Optical Logic & Scalable Photonic General Computing",
+  "statement": "Because photons barely interact with each other in vacuum or dielectrics, can we engineer sub-femtojoule, compact (<1 μm^2), cascadable room-temperature optical nonlinearities and optical RAM enabling general-purpose all-optical digital computing?",
+  "field": "Photonics & Optoelectronics",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "David A. B. Miller / Silicon Photonics & Nonlinear Optical Computing Community"
+  ],
+  "prize": {
+    "label": "Silicon Photonics & Optical Computing Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-001",
+    "HW-016",
+    "QC-016",
+    "HW-022"
+  ],
+  "related": [],
+  "notes": "formal_expression: Single/Few-Photon χ^{(3)} Nonlinearity at λ = 1.55 μm, 300 K, Area < 1 μm^2, Cascadable Fan-Out > 2\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active photonic frontier; linear optical interconnects & matrix multipliers thrive, yet cascadable sub-fJ digital all-optical gates remain unbuilt\nregistry_source: Optica / IEEE Photonic Computing Grand Challenges\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Photonic matrix-multiply accelerators and co-packaged optical I/O are entering commercial AI clusters, yet weak photon–photon interaction cross-sections and lack of dense fast optical memory still prevent standalone all-optical CPUs\ncompeting_approaches: Thin-film lithium niobate (TFLN) & barium titanate (BTO) high-speed electro-optic hybrids; room-temperature exciton-polariton optical transistors; nanocavity Kerr/phase-change photonic memory; analog photonic tensor cores"
+}

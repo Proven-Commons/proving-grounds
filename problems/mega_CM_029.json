@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_029",
+  "title": "Orbital Hall Effect, Orbitronics & Separation of Orbital from Spin Currents",
+  "statement": "How can orbital angular momentum currents be unambiguously distinguished from spin currents in light-element metals (Ti, Cr, CuO_x), and what governs orbital relaxation lengths and orbital-to-spin conversion at interfaces?",
+  "field": "Orbitronics & Quantum Transport",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2005,
+  "originators": [
+    "B. Andrei Bernevig, Taylor Hughes, Shoucheng Zhang, Dongwook Go & Yuriy Mokrousov"
+  ],
+  "prize": {
+    "label": "Orbitronics Emerging Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-022",
+    "CM-023",
+    "CM-025",
+    "CM-028"
+  ],
+  "related": [],
+  "notes": "formal_expression: J^{L_z}_y = σ_{OH} E_x   (arising without spin-orbit coupling λ_{SO} → 0, unlike Spin Hall Effect)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; first-principles Wannier-function transport computes orbital Berry curvature\nregistry_source: Nature Physics / Nature Nanotechnology Orbitronics Frontier (2023–2026)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: First direct optical observations of orbital Hall accumulation in Ti and Cr (2023–2024) validated orbitronics, yet fundamental ambiguity in defining non-conserved orbital current operators and disentangling orbital vs. spin torques persists\ncompeting_approaches: Magneto-optical Kerr microscopy of light-metal edge accumulation; orbital torque switching in Ni/Ti & Co/Cr bilayers; chiral-crystal orbital-monopole textures; rigorous non-conserved orbital current continuity theory"
+}

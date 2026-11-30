@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_015",
+  "title": "Evolutionary Origins of Multicellularity, Germline–Soma Division & Cheater Suppression",
+  "statement": "How did >25 independent origins of multicellularity suppress selfish single-cell cheaters, establish irreversible germline-soma differentiation, and explain why only ~5 lineages achieved complex tissue-level development?",
+  "field": "Evolutionary Biology & Experimental Evolution",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "Leo Buss / Richard Michod / William Ratcliff"
+  ],
+  "prize": {
+    "label": "NSF / Human Frontier Science Program",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-008",
+    "BIO-007",
+    "BIO-022",
+    "BIO-024",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Single-Cell Fitness Conflict --> Unicellular Bottleneck + Kin Alignment --> Organismal Individuality\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Evolutionary game theory and lab evolution track transitions; general law predicting complex organismal emergence remains open\nregistry_source: Major Evolutionary Transitions / Experimental Evolution Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Ratcliff's MuLTEE evolved macroscopic tough snowflake yeast with biophysical branch entanglement and division of labor, yet evolving true developmental body plans with immune policing from unicellular ancestors remains open\ncompeting_approaches: Long-term experimental evolution (Multicellularity Long-Term Evolution Experiment, MuLTEE); volvocine green algae comparative genomics; policing & unicellular-zygote bottleneck game theory"
+}

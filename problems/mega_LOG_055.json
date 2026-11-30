@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_055",
+  "title": "Physical Church–Turing Thesis & Hypercomputation Bounds in Relativistic Spacetimes",
+  "statement": "Is every physically realizable computational process in our universe bounded by Turing computability (and polynomial quantum BQP efficiency), or do Malament–Hogarth general-relativistic spacetimes, quantum gravity, or continuum analog dynamics permit hypercomputation?",
+  "field": "Computability & Foundations of Physics",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1936,
+  "originators": [
+    "Alan Turing / David Deutsch / John Earman & John Norton / Scott Aaronson"
+  ],
+  "prize": {
+    "label": "Foundations of Physics & Computation Grand Question",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-002",
+    "CS-003",
+    "HUB:QUANTUM_GRAVITY",
+    "HUB:BH_INFO",
+    "HUB:LANDAUER"
+  ],
+  "related": [],
+  "notes": "formal_expression: PhysicallyRealizable ⊆ TuringComputable  (Extended PCTT:  PhysicallyEfficient ⊆ BQP) ?\nstatus_2026: Completely Open\nai_verification_nov2026: None — open physical-foundational hypothesis\nregistry_source: Foundations of Computation & Relativistic Physics Canon\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Bekenstein bounds and blue-shift instabilities strongly disfavor physical hypercomputers in classical GR, yet a rigorous proof of the Physical (and Extended Quantum) Church–Turing Thesis requires a complete theory of quantum gravity\ncompeting_approaches: Strong Cosmic Censorship (blue-shift instability destroying Malament–Hogarth Cauchy horizons); Bekenstein–Holographic finite information bounds; Deutsch–Aaronson extended quantum Church–Turing analyses; closed timelike curve complexity (PSPACE)"
+}

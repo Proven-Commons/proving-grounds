@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_038",
+  "title": "Deterministic Near-Linear-Time Maximum Flow & Minimum-Cost Flow",
+  "statement": "Following the historic 2022 randomized m^{1+o(1)} minimum-cost flow breakthrough, can we achieve a DETERMINISTIC O(m · polylog n) algorithm for Maximum Flow and Min-Cost Flow, shave the m^{o(1)} subpolynomial factor down to polylog(n), and solve general non-bipartite matching in near-linear time?",
+  "field": "Graph & Combinatorial Optimization Algorithms",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1956,
+  "originators": [
+    "Lester Ford & Delbert Fulkerson / Li Chen, Rasmus Kyng, Yang P. Liu, Richard Peng, Maximilian Probst Gutenberg & Sushant Sachdeva"
+  ],
+  "prize": {
+    "label": "FOCS/STOC Best Paper Lineage (2022)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-036",
+    "CS-037",
+    "CS-042",
+    "CS-006"
+  ],
+  "related": [],
+  "notes": "formal_expression: Det-MaxFlow(m, n) ∈? O(m · polylog n);   General Non-Bipartite Matching ∈? O(m · polylog n)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active post-2022 max-flow breakthrough frontier (Chen–Kyng–Liu–Peng–Probst Gutenberg–Sachdeva 2022 randomized m^{1+o(1)})\nregistry_source: Graph Algorithms Frontier (STOC/FOCS)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Near-linear m^{1+o(1)} randomized (2022) and deterministic (2023–2024) min-cost flow algorithms revolutionized graph optimization, yet eliminating the m^{o(1)} factor to true O(m · polylog n) and achieving near-linear time for general non-bipartite maximum matching remain wide open\ncompeting_approaches: Van den Brand–Chen–Kyng–Liu–Peng–Probst Gutenberg–Sachdeva–Sidford deterministic dynamic low-stretch trees & m^{1+o(1)} deterministic min-cost flow (2023–2024 breakthroughs!); shaving 2^{O(√log n)} factors via deterministic expander hierarchies; combinatorial non-bipartite matching beyond Micali–Vazirani O(m√n)"
+}

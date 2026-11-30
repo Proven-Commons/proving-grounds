@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XANL_027",
+  "title": "Yau's Nodal Set Conjecture for Smooth (Non-Analytic) Riemannian Manifolds (Upper Bound)",
+  "statement": "On any closed smooth (C^∞, non-analytic) n-dimensional Riemannian manifold (M^n, g) with n ≥ 2, does the (n-1)-dimensional Hausdorff measure of the zero set Z_λ = {u_λ = 0} of a Laplace eigenfunction satisfy the sharp upper bound H^{n-1}(Z_λ) ≤ C √λ?",
+  "field": "Spectral Geometry & Elliptic PDEs",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Shing-Tung Yau"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Yau Problem #74)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XANL-013",
+    "XANL-016",
+    "XANL-019",
+    "XGEOM-010"
+  ],
+  "related": [],
+  "notes": "formal_expression: -Δ_g u_λ = λ u_λ on smooth (M^n, g)  ==>  H^{n-1}({x : u_λ(x) = 0}) ≤ C(M, g) √λ\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof of sharp linear √λ upper bound for smooth metrics; Alexander Logunov (2018, Annals) proved the full lower bound and polynomial upper bound\nregistry_source: Yau Problem List (#74) / Logunov–Malinnikova Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Donnelly–Fefferman solved real-analytic metrics (1988), and Logunov (2018) proved Yau's lower bound c√λ in all dimensions plus a polynomial upper bound λ^α; reducing α down to the sharp 1/2 for smooth C^∞ metrics remains open even in dimension 2\ncompeting_approaches: Donnelly–Fefferman (1988) sharp proof for real-analytic metrics; Logunov (2018) combinatorial cube-subdivision & doubling-index monotonicity (proved lower bound c√λ and polynomial upper bound λ^α); Logunov–Malinnikova–Nadirashvili–Nazarov (2021) 2D sharp λ^{3/4 - ε}"
+}

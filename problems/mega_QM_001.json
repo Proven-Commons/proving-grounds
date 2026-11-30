@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_001",
+  "title": "Quantum Measurement Problem & Wavefunction Collapse",
+  "statement": "How and why does linear, deterministic unitary Schrödinger evolution yield a single definite probabilistic measurement outcome (the Born rule) rather than persisting macroscopic superpositions?",
+  "field": "Foundations of Quantum Mechanics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1927,
+  "originators": [
+    "Niels Bohr, Erwin Schrödinger, John von Neumann, Albert Einstein"
+  ],
+  "prize": {
+    "label": "FQXi / Fundamental Physics Foundations",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-008",
+    "QM-009",
+    "QM-010",
+    "GR-001",
+    "HUB:CONSCIOUSNESS"
+  ],
+  "related": [],
+  "notes": "formal_expression: iℏ ∂|ψ⟩/∂t = H|ψ⟩ (unitary)  vs.  |ψ⟩ → |φ_k⟩ with P_k = |⟨φ_k|ψ⟩|^2\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof or resolution; foundational interpretive and experimental boundary remains wide open\nregistry_source: Solvay 1927 Canon / FQXi Foundations / Wikipedia Unsolved Physics\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Macroscopic quantum interferometry with >25 kDa macromolecules and levitated silica nanoparticles tightens collapse-rate bounds; extended Wigner's friend theorems sharpen metaphysical trade-offs\ncompeting_approaches: Everett Many-Worlds + decoherence; Bohmian pilot-wave mechanics; GRW/CSL & Diósi-Penrose objective collapse; QBism & Relational Quantum Mechanics (Rovelli)"
+}

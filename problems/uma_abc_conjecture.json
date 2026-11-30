@@ -1,0 +1,53 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_abc_conjecture",
+  "title": "The abc Conjecture",
+  "statement": "For coprime a + b = c, c is bounded in terms of the radical (product of distinct primes) of abc; rad(abc)^(1+ε) dominates c for all but finitely many triples.",
+  "field": "Number Theory",
+  "subfields": [
+    "Diophantine Analysis",
+    "Arithmetic Geometry"
+  ],
+  "tags": [
+    "diophantine",
+    "radical",
+    "Mochizuki",
+    "IUT"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Joseph Oesterlé",
+    "David Masser"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 93,
+    "centrality": 84,
+    "tractability": 13,
+    "css": 73.833,
+    "rank": 19,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/abc-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [
+    "lts:ABC.abc"
+  ],
+  "notes": "Source atlas status: disputed-claim."
+}

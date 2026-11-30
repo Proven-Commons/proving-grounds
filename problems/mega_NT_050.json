@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_050",
+  "title": "Grothendieck's Section Conjecture (Anabelian Geometry)",
+  "statement": "For a smooth projective hyperbolic curve X of genus g >= 2 over a number field K, does every conjugacy class of continuous splittings of π_1^ét(X) -> Gal(K̄/K) come from a unique K-rational point of X?",
+  "field": "Arithmetic Geometry",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1983,
+  "originators": [
+    "Alexander Grothendieck"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-044",
+    "NT-049",
+    "ALG-001",
+    "NT-007"
+  ],
+  "related": [],
+  "notes": "formal_expression: X(K)  --≃-->  Hom_{G_K}(G_K, π_1^{ét}(X)) / π_1^{ét}(X_{K̄})\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Grothendieck Letter to Faltings (1983); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Injectivity proved by Mordell-Weil; proved for curves without points via Brauer-Manin in select cases and for the real numbers R (Huisman, Mochizuki); surjectivity over Q and number fields remains completely open for even a single curve with rational points\ncompeting_approaches: Anabelian geometry (Mochizuki, Tamagawa, Stix); non-abelian Chabauty-Kim Selmer varieties; Brauer-Manin obstructions to sections; p-adic & real section tests"
+}

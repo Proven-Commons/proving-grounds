@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_001",
+  "title": "The Hard Problem of Consciousness (Explanatory Gap & Subjective Qualia)",
+  "statement": "Why and how does physical information processing in a biological brain give rise to subjective first-person phenomenal experience ('what it is like' to see red or feel pain), rather than unfolding completely 'in the dark'?",
+  "field": "Consciousness Studies & Philosophy of Mind",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "David Chalmers (roots in Thomas Nagel 1974, Joseph Levine, René Descartes)"
+  ],
+  "prize": {
+    "label": "Templeton World Charity Adversarial Collaborations",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 2,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-004",
+    "NEURO-003",
+    "HUB:MIND_BODY",
+    "HUB:QM_MEASUREMENT",
+    "HUB:DIGITAL_MINDS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Objective 3rd-Person Neural Dynamics f(x, t) =?=> Irreducible 1st-Person Phenomenal Qualia Q\nstatus_2026: Completely Open\nai_verification_nov2026: Philosophical / Non-Formalizable — Frontier AI systems pass behavioral self-report benchmarks without illuminating why subjective qualia accompany physical computation\nregistry_source: Chalmers Hard Problem / Templeton Accelerating Research on Consciousness\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: COGITATE adversarial trials (Nature 2025) empirically stressed both IIT and GNWT on posterior vs. prefrontal cortex, underscoring that even complete functional neural correlates leave the metaphysical explanatory gap unresolved\ncompeting_approaches: Physicalist Illusionism (Dennett, Frankish); Integrated Information Theory (Tononi, Φ); Global Neuronal Workspace (Dehaene); Higher-Order Thought; Russellian Panpsychism; Dual-Aspect Monism; Predictive Self-Modeling (Seth)"
+}

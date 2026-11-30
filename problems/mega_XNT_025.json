@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_025",
+  "title": "Pillai–Tijdeman Exponential Diophantine Conjecture",
+  "statement": "For fixed non-zero integers A, B, C, are there only finitely many integer solutions (x, y, m, n) with x, y ≥ 2, m, n ≥ 2, and mn ≥ 6 to A x^m - B y^n = C?",
+  "field": "Exponential Diophantine Equations",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Robert Tijdeman (extending S. S. Pillai)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-022",
+    "XNT-024",
+    "XNT-010",
+    "HUB:ABC"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀A,B,C ∈ ℤ\\{0}:  |{(x,y,m,n) : x,y ≥ 2, m,n ≥ 2, mn ≥ 6, A x^m - B y^n = C}| < ∞\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; effective four-variable finiteness remains unproved without abc\nregistry_source: Shorey–Tijdeman Canon / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Finiteness proved when exponents (m, n) are fixed (Schinzel–Tijdeman 1976) or bases (x, y) are fixed; simultaneous unboundedness of bases and exponents remains completely open unconditionally\ncompeting_approaches: Effective abc-conjecture bounds; Frey–Hellegouarch modular elliptic curves (Wiles–Ribet machinery); Runge's method & Baker's logarithmic forms"
+}

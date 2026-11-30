@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_021",
+  "title": "Human–Exoskeleton Physical Symbiosis: Preventing Metabolic Penalty, Shear Sores & Joint Misalignment",
+  "statement": "Rigid powered exoskeletons frequently misalign with complex moving biological joint axes, causing skin shear injury and higher net human metabolic energy cost; how can soft exosuits and neural-intent controllers achieve seamless multi-terrain metabolic assistance across arbitrary tasks?",
+  "field": "Wearable Ergonomics & Biomechanical Interface Design",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "Ralph Mosher (Hardiman) / Hugh Herr / Conor Walsh / Wearable Robotics Community"
+  ],
+  "prize": {
+    "label": "Cybathlon / ASTM F48 Exoskeleton Ergonomics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-001",
+    "ARC-026",
+    "ARC-022",
+    "HUB:OPTIMAL_CONTROL",
+    "HUB:NEURAL_CODE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Net Human Metabolic Cost ΔE_met < -25% Across Unstructured Tasks + Zero Skin Shear & Instant Intent Sync\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Biomechanical Human-Robot Symbiosis Frontier (AI gait adaptation active)\nregistry_source: IEEE Wearable Robotics / ASTM F48 Exoskeleton Standards\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Human-in-the-loop ankle and hip exosuits cut steady walking/running metabolic cost by 15-25%, yet transitions (stairs, twisting, lifting odd shapes, sitting) and long-shift sweat/chafing comfort still stall broad workplace and eldercare adoption\ncompeting_approaches: Soft cable-driven textile exosuits (Harvard/Wyss); human-in-the-loop Bayesian real-time metabolic optimization; non-invasive surface EMG & IMU neural-intent decoding; passive quasi-elastic spring-clutch industrial exoskeletons"
+}

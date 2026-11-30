@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_017",
+  "title": "Chiral-Induced Spin Selectivity (CISS) Microscopic Mechanism & Room-Temperature Spin Polarization",
+  "statement": "How do organic chiral molecules (DNA, peptides, helicenes) composed of light C, N, O, H atoms with tiny ~meV atomic spin-orbit coupling filter electron spins with >50–80% polarization at room temperature—exceeding naive theoretical predictions by orders of magnitude?",
+  "field": "Spin Chemistry & Molecular Spintronics",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1999,
+  "originators": [
+    "Ron Naaman, David H. Waldeck, Jonas Fransson & Binghai Yan"
+  ],
+  "prize": {
+    "label": "Molecular Spintronics & Origin-of-Homochirality Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-002",
+    "CHEM-061",
+    "CM-023",
+    "CM-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: P_{spin} = (I_↑ - I_↓)/(I_↑ + I_↓) > 60% at 300 K   despite organic λ_{SOC} ~ 1–10 meV ≪ k_B T (26 meV)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI proof claim; spin-polarized transport theories struggle to bridge a 100–1000× spin-orbit coupling gap\nregistry_source: Nature Reviews Chemistry (Naaman–Paltiel–Waldeck) / Physical Chemistry Mystery\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: CISS is reproducibly observed across photoemission, magnetic-substrate enantioseparation, and water-splitting catalysis, yet theorists still cannot agree whether the giant polarization comes from heavy-metal contact spinterfaces, vibronic chiral-phonon spin exchange, or many-body electron correlations\ncompeting_approaches: Electron–chiral-phonon / polaron exchange amplification (Fransson); orbital-polarization + heavy-metal electrode spin-orbit conversion (Yan–Liu 'spinterface'); non-unitary dephasing + Coulomb correlation models; single-molecule EPR/STM CISS benchmarks"
+}

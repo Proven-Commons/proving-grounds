@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_007",
+  "title": "Capacity Region of the General Two-User Gaussian Interference Channel",
+  "statement": "What is the exact capacity region of the two-user Gaussian interference channel Y_1 = X_1 + a X_2 + Z_1, Y_2 = b X_1 + X_2 + Z_2 across all weak-interference regimes (0 < |a|, |b| < 1)?",
+  "field": "Multi-User Wireless Information Theory",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1974,
+  "originators": [
+    "A. B. Carleial / T. S. Han & K. Kobayashi"
+  ],
+  "prize": {
+    "label": "IEEE Information Theory Society / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:P_VS_NP",
+    "HUB:OPTIMAL_CONTROL",
+    "HUB:CRYPTO_OWF"
+  ],
+  "related": [],
+  "notes": "formal_expression: Y_1 = X_1 + a X_2 + Z_1,  Y_2 = b X_1 + X_2 + Z_2  (Han-Kobayashi within 1 bit/s/Hz)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Open problems in information theory (itp-gaussian-interference-channel)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Known within 1 bit/s/Hz universally and exact for strong/very-weak sum-capacity corners, yet exact weak-interference capacity boundaries remain unresolved after 50+ years.\ncompeting_approaches: Han-Kobayashi common/private message splitting, genie-aided outer bounds (Etkin-Tse-Wang 1-bit theorem), non-Gaussian input optimality, interference alignment"
+}

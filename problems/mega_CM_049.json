@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_049",
+  "title": "First-Principles Phase, Short-Range Order & Property Prediction of High-Entropy Alloys (HEAs)",
+  "statement": "How can we predict exact phase stability, chemical short-range order (SRO), cryogenic fracture toughness, oxidation resistance, and multi-decade creep across the 10^10+ compositional space of multi-principal-element alloys?",
+  "field": "Materials Science & Metallurgy",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2004,
+  "originators": [
+    "Jien-Wei Yeh, Brian Cantor & Robert O. Ritchie"
+  ],
+  "prize": {
+    "label": "Materials Genome Initiative / ARPA-E ULTIMATE",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-052",
+    "CM-053",
+    "CM-054",
+    "CM-065",
+    "FLD-003"
+  ],
+  "related": [],
+  "notes": "formal_expression: ΔG_{mix} = ΔH_{mix}(SRO) - T ΔS_{conf+vib}  controlling dislocation core barriers in N ≥ 5 elements\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; universal ML interatomic potentials (MACE, MatterSim, SevenNet) accelerate phase screening 10^5×\nregistry_source: Materials Genome Initiative / Nature Reviews Materials (George–Raabe–Ritchie)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: CrCoNi medium-entropy alloy set record cryogenic fracture toughness (>500 MPa√m) and universal ML potentials unlocked rapid screening, yet quantifying exact SRO impact on yielding, radiation swelling, and rare grain-boundary embrittlement remains open\ncompeting_approaches: Universal equivariant ML interatomic potentials + Monte Carlo SRO sampling; CALPHAD + active-learning DFT; autonomous combinatorial thin-film & laser-additive alloy discovery"
+}

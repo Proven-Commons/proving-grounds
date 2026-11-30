@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_063",
+  "title": "Unimodular Gravity & Topological Sequestering of Vacuum Energy",
+  "statement": "Can restricting diffeomorphisms to volume-preserving unimodular gravity (√(-g) = 1) or Kaloper–Padilla global vacuum sequestering radiatively decouple quantum zero-point vacuum energy from spacetime curvature?",
+  "field": "Cosmological Constant & Modified Gravity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1919,
+  "originators": [
+    "Albert Einstein (1919), Steven Weinberg, Nemanja Kaloper & Antonio Padilla (2013)"
+  ],
+  "prize": {
+    "label": "Theoretical Cosmology Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-002",
+    "GR-001",
+    "GR-006",
+    "GR-032"
+  ],
+  "related": [],
+  "notes": "formal_expression: R_{μν} - (1/4) R g_{μν} = (8πG/c^4)(T_{μν} - (1/4) T g_{μν})   (Λ enters as integration constant, not loop counterterm)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; UV completion of vacuum-energy sequestering without violating causality or phase-transition history stays open\nregistry_source: Cosmological Constant Sequestering & Unimodular Gravity Literature\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Local formulations of Kaloper–Padilla sequestering cancel radiative vacuum-energy loops cleanly at low energies, yet UV-completing the mechanism within string theory or quantum gravity without fine-tuning initial fluxes remains open\ncompeting_approaches: Kaloper–Padilla local & global sequestering; unimodular quantum gravity path integrals (Percacci, Bufalo); radiative stability under electroweak & QCD phase transitions; observational energy-non-conservation diffusion tests"
+}

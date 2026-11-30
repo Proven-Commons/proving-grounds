@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_037",
+  "title": "Pediatric & Rare-Cancer Precision Oncology Without Long-Term Genotoxic Developmental Damage",
+  "statement": "Unlike adult cancers driven by decades of somatic mutations, pediatric solid tumors are driven by 'undruggable' chimeric fusion transcription factors and embryonic epigenetic arrest—how can we cure refractory childhood cancers while eliminating lifelong cardiac, cognitive, and fertility devastation from toxic chemotherapy?",
+  "field": "Pediatric Oncology & Developmental Therapeutics",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1970,
+  "originators": [
+    "Sidney Farber / Kimberly Stegmaier / Crystal Mackall / Stefan Pfister"
+  ],
+  "prize": {
+    "label": "Cancer Grand Challenges NexTGen & PROTECT ($50M+) / St. Jude",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-017",
+    "MED-021",
+    "MED-029",
+    "MED-030",
+    "MED-060"
+  ],
+  "related": [],
+  "notes": "formal_expression: Embryonic Fusion Oncoproteins (EWS-FLI1, PAX3-FOXO1, MYCN) ==> Precision Non-Genotoxic Curative Degradation?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Pediatric cancers are driven by fusion oncoproteins & epigenetic arrest rather than high mutational load; drugging developmental fusion drivers (EWS-FLI1, PAX3-FOXO1, MYCN) without lifelong chemo/radiation toxicity remains unsolved\nregistry_source: Cancer Grand Challenges NexTGen/PROTECT / Pediatric Cancer Moonshot\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: FDA approval of revumenib for KMT2A-rearranged leukemia and breakthrough GD2 CAR-T remissions in neuroblastoma and DIPG marked major advances, yet >80% of childhood cancer survivors still suffer severe chronic late effects from decades-old cytotoxic chemo/radiation regimens\ncompeting_approaches: Targeted protein degraders (PROTACs/molecular glues) against pediatric fusion transcription factors (Cancer Grand Challenges PROTECT 2024–2026!); GD2/B7-H3/GPC2 pediatric solid-tumor CAR-T (NexTGen); menin inhibitors for KMT2A-rearranged infant leukemia (revumenib FDA 2024!)"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_023",
+  "title": "Active Dendritic Nonlinearities & Single-Neuron Deep Multi-Layer Computation",
+  "statement": "Instead of acting as simple point-sum-and-threshold perceptrons, how do human cortical pyramidal neurons exploit local NMDA/Ca2+ dendritic spikes (including human-unique dCaAP XOR gates) to perform deep multi-layer nonlinear computation within a single cell?",
+  "field": "Cellular Biophysics & Computational Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1994,
+  "originators": [
+    "Wilfrid Rall / Bartlett Mel / Matthew Larkum / Idan Segev / Panayiota Poirazi"
+  ],
+  "prize": {
+    "label": "Human Brain Project / EBRAINS / NIH BRAIN",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-002",
+    "NEURO-019",
+    "NEURO-022",
+    "NEURO-026"
+  ],
+  "related": [],
+  "notes": "formal_expression: Single Layer 2/3 & Layer 5 Pyramidal Neuron (10^4 Synapses, Active Branches) ≈ 5–8 Layer Deep Neural Network\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Deep-learning surrogate models show one Layer-5 pyramidal neuron equals a 5–8 layer ANN; in vivo causal role of dendritic XOR/calcium spikes in human cognition remains open\nregistry_source: Cellular & Computational Neuroscience Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Voltage imaging and human cortical slice experiments confirmed distinct apical-vs-basal computational compartments driving conscious perception thresholds and rapid one-shot BTSP plasticity—yet integrating full dendritic biophysics into large-scale network theory remains open\ncompeting_approaches: Human neurosurgical-slice dendritic patch-clamp (Gidon-Larkum human dCaAP XOR discovery); in vivo two-photon glutamate-uncaging & voltage imaging across dendritic trees; apical-tuft feedback coincidence learning rules"
+}

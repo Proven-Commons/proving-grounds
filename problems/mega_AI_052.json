@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_052",
+  "title": "Active Experimental Design & Optimal Bayesian Exploration in High-Dimensional Scientific Spaces",
+  "statement": "How can AI agents choose the next optimal physical experiment (molecule, alloy, gene edit, fusion shot) maximizing expected information gain across combinatorial billion-dimensional design spaces under expensive batch-delayed wet-lab budgets?",
+  "field": "Bayesian Optimization & Active Learning",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1959,
+  "originators": [
+    "Herman Chernoff / Dennis Lindley / Modern Bayesian Experimental Design Community"
+  ],
+  "prize": {
+    "label": "Autonomous Lab & Bayesian Design Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-014",
+    "AI-035",
+    "SYS-044",
+    "HUB:DRUG_DESIGN"
+  ],
+  "related": [],
+  "notes": "formal_expression: ξ* = argmax_ξ E_{y|ξ} [ D_{KL}( p(θ | y, ξ) ‖ p(θ) ) ]  in High-Dimensional Non-Linear Combinatorial Spaces\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active algorithmic frontier; computing expected information gain in d > 1000 non-Gaussian spaces remains intractable\nregistry_source: NeurIPS / AISTATS Optimal Experimental Design Frontier\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: GFlowNets and deep adaptive Bayesian design dramatically accelerated protein and battery screening, yet exact mutual-information estimation breaks down under model misspecification and high-dimensional combinatorial coupling\ncompeting_approaches: Amortized deep adaptive design (DAD); generative flow networks (GFlowNets) for diverse multi-modal hypotheses; foundation-model prior-data fitted networks (PFNs); multi-fidelity batch Bayesian optimization"
+}

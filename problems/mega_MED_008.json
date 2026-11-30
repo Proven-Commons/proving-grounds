@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_008",
+  "title": "Reversal of Pathological Organ Fibrosis (Idiopathic Pulmonary, Hepatic Cirrhosis, Cardiac & Renal Fibrosis)",
+  "statement": "Progressive tissue fibrosis underlies ~45% of all deaths in industrialized nations (IPF, cirrhosis, heart failure, CKD)—why do activated myofibroblasts lock into self-sustaining stiff-matrix positive feedback loops, and how can we actively REVERSE established organ scarring?",
+  "field": "Internal Medicine & Matrix Biology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1979,
+  "originators": [
+    "Thomas Wynn / Neil Henderson / Jonathan Epstein / Dean Sheppard"
+  ],
+  "prize": {
+    "label": "NIH NHLBI / Pulmonary Fibrosis & Liver Fibrosis Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-031",
+    "MED-009",
+    "MED-013",
+    "MED-057",
+    "MED-056"
+  ],
+  "related": [],
+  "notes": "formal_expression: Stiff Crosslinked ECM (LOXL2/TGF-β) ⇄ Myofibroblast Mechanotransduction (YAP/TAZ) ==> Irreversible Organ Failure?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Single-cell spatial atlases pinpoint pro-fibrotic myofibroblast/macrophage niches; safely dissolving mature crosslinked collagen scars and restoring parenchymal function in humans remains unsolved\nregistry_source: NIH NHLBI / NIDDK Fibrosis Grand Challenges (~45% of Developed-World Mortality)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: AI-discovered antifibrotic rentosertib showed encouraging Phase IIa lung-function signals in IPF and resmetirom won first FDA approval for MASH liver fibrosis (2024), yet reliably reversing advanced end-stage cirrhosis, IPF, or cardiac scar tissue back to normal architecture remains unsolved\ncompeting_approaches: In vivo LNP-mRNA FAP-targeted anti-fibrotic CAR-T cells clearing cardiac/hepatic myofibroblasts (Epstein Science 2022–2025!); AI-designed TNIK inhibitors (rentosertib Phase IIa IPF 2024–2025!); integrin αvβ1/αvβ6 & LOXL2 crosslink-breaking biologics"
+}

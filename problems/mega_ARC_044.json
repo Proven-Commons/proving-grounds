@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_044",
+  "title": "Dynamic Building-to-Grid Thermal Mass Flexibility & Occupant Comfort Trade-Off Modeling",
+  "statement": "Buildings consume ~70% of electricity; by pre-cooling/pre-heating structural thermal mass and heat pumps during solar/wind surpluses, cities could act as giant zero-cost virtual batteries—how can autonomous building control shift gigawatts of peak load without irritating occupants or violating thermal comfort?",
+  "field": "Smart Building Architecture & Energy Ergonomics",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "DOE Grid-Interactive Efficient Buildings (GEB) / IEA Annex 67"
+  ],
+  "prize": {
+    "label": "DOE Grid-Interactive Efficient Buildings (GEB)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-002",
+    "ENR-015",
+    "ARC-019",
+    "ARC-006",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: Co-Optimize Building Thermal Capacitance C_th(dT/dt) with Real-Time Grid Prices Subject to Occupant PMV Comfort\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Cyber-Physical Building-Occupant Control Frontier\nregistry_source: DOE Grid-Interactive Efficient Buildings / IEA EBC\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Utility demand-response pilots shift megawatts via smart thermostats, yet manual overrides, uneven insulation across rental buildings, split landlord-tenant incentives, and opaque comfort preferences limit gigawatt-scale thermal-battery reliability\ncompeting_approaches: Model-predictive thermal-mass control (MPC) with personalized occupant feedback apps; phase-change-material drywall thermal batteries; transactive building-to-grid price protocols; heat-pump water-heater aggregation"
+}

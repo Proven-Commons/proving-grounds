@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_047",
+  "title": "Origin of High-Energy Astrophysical Neutrinos (IceCube PeV–EeV Flux & Obscured Sources)",
+  "statement": "What extragalactic accelerators dominate the diffuse TeV–PeV astrophysical neutrino background—and what created KM3NeT's record ~220 PeV ultra-high-energy neutrino—given that gamma-ray-bright blazars account for <20% of the diffuse flux?",
+  "field": "Neutrino & Multimessenger Astronomy",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "IceCube Collaboration (TXS 0506+056, NGC 1068) & KM3NeT (220 PeV Event 2025)"
+  ],
+  "prize": {
+    "label": "IceCube-Gen2 / KM3NeT / P-ONE",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-024",
+    "ASTRO-036",
+    "ASTRO-033",
+    "QM-035"
+  ],
+  "related": [],
+  "notes": "formal_expression: E^2 Φ_ν(E) ~ 10^{-8} GeV cm^{-2} s^{-1} sr^{-1};   KM3-230213A: E_ν ≈ 220 PeV (cosmogenic vs. transient?)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; KM3NeT's record 220 PeV neutrino (2025) and IceCube-Gen2 open the ultra-high-energy neutrino sky\nregistry_source: IceCube / KM3NeT / Astro2020 Multimessenger Astronomy\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: IceCube pinned down gamma-ray-quiet Seyfert galaxy NGC 1068 (4.2σ) and the Milky Way Galactic plane, while KM3NeT announced a stunning ~220 PeV neutrino (KM3-230213A, 2025) in slight tension with IceCube bounds—highlighting unknown EeV accelerators\ncompeting_approaches: IceCube-Gen2 (8 km^3 Antarctic ice + radio array); KM3NeT/ARCA Mediterranean detector; Baikal-GVD & P-ONE; gamma-obscured Seyfert AGN coronae (like NGC 1068); tidal disruption events (TDEs) & cosmogenic GZK neutrinos"
+}

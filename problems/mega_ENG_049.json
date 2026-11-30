@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_049",
+  "title": "Adaptive Origami & Deployable Tensegrity Space Structures with Sub-Millimeter Surface Accuracy",
+  "statement": "How can 30-to-100-meter space telescope mirrors, starshades, and solar sails fold tightly into a 5-m rocket fairing, deploy autonomously with zero snagging, and hold sub-micron optical or sub-millimeter RF figures under harsh orbital sun-shadow thermal gradients?",
+  "field": "Deployable Structures & Precision Space Mechanics",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1970,
+  "originators": [
+    "Koryo Miura / Buckminster Fuller / Sergio Pellegrino"
+  ],
+  "prize": {
+    "label": "NASA Habitable Worlds Observatory / Starshade Technology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-018",
+    "ENG-030",
+    "ENG-041",
+    "ARC-004",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: Thick-Panel Origami Folding Kinematics + Tensegrity Pre-Stress -> RMS Surface Error < lambda/20 under ΔT ~ 200 K\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Structural Kinematics Frontier\nregistry_source: NASA Space Telescopes / JPL Deployable Structures\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: JWST's 6.5-m segmented origami mirror deployed flawlessly via 344 single-point-failure mechanisms, yet scaling to 20-100 m gossamer starshades and RF reflectors without crippling actuator mass and thermal buckling remains open\ncompeting_approaches: Thick-panel rigid-foldable origami mechanisms; bistable carbon-fiber tape-spring booms; shape-memory polymer hinges; active wavefront/cable-tension adaptive tensegrity control"
+}

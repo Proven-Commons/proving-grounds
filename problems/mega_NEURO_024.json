@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_024",
+  "title": "Predictive Processing & Free Energy Principle: Exact Cortical Implementation of Prediction Errors",
+  "statement": "Does the neocortex literally implement hierarchical variational free-energy minimization via dedicated top-down prediction neurons and bottom-up prediction-error neurons—or is predictive coding an unfalsifiable umbrella metaphor missing key feedforward/reinforcement circuits?",
+  "field": "Theoretical & Systems Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1999,
+  "originators": [
+    "Rajesh Rao & Dana Ballard / Karl Friston / Andy Clark / Georg Keller"
+  ],
+  "prize": {
+    "label": "VERSES / Active Inference & Systems Neuroscience Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-022",
+    "NEURO-019",
+    "NEURO-036",
+    "NEURO-055",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: min_q F = E_q[ln q(s) − ln p(o, s)]  via Cortical Laminar Prediction (L5/6) & Error (L2/3) Microcircuits?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Active inference provides mathematical unifying formalism; empirical falsifiability and exact cellular separation of prediction vs. error neurons remain debated\nregistry_source: Predictive Processing & Active Inference Debate\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Mouse visual cortex experiments verified genetically distinct L2/3 visuomotor prediction-error neurons and internal-model mismatch signals, yet proving full Bayesian precision-weighted predictive coding universally across higher association cortex remains unresolved\ncompeting_approaches: Georg Keller visuomotor mismatch neurons in L2/3 V1; laminar electrophysiology separating feedback prediction from mismatch signaling; formal mathematical critiques of Free Energy Principle empirical testability (Bruineberg/Aguilera)"
+}

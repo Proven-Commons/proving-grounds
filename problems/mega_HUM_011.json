@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_011",
+  "title": "Origins of Creole Languages: Language Bioprogram, Relexification or Feature-Pool Ecology?",
+  "statement": "When displaced speakers of mutually unintelligible languages rapidly forge new native Creole languages (Haitian, Tok Pisin, Papiamentu), do their striking cross-oceanic structural similarities arise from children's innate Language Bioprogram, adult substrate relexification, or normal contact competition?",
+  "field": "Contact Linguistics & Creolistics",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Derek Bickerton / Salikoko Mufwene / Michel DeGraff / John McWhorter"
+  ],
+  "prize": {
+    "label": "Contact Linguistics Core Debate",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-001",
+    "HUM-003",
+    "HUM-008",
+    "HUM-014"
+  ],
+  "related": [],
+  "notes": "formal_expression: Pidgin Contact Ecology  ==>  Full Native Creole Grammar:   Exceptional Typological Class vs. Ordinary Contact Evolution?\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Historical Contact Linguistics & Acquisition)\nregistry_source: Journal of Pidgin and Creole Languages / Annual Review of Linguistics\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Large quantitative typological comparisons (APiCS, Blasi et al.) showed Creoles heavily inherit specific lexifier and substrate features rather than a single universal blueprint, yet fierce debate continues over whether Creoles form a distinct structural class\ncompeting_approaches: Bickerton Innate Language Bioprogram Hypothesis; Lefebvre Substrate Relexification; Mufwene & DeGraff Ecological Feature-Pool Uniformitarianism (rejecting 'Creole Exceptionalism'); Computational Phylogenetic Typology (Bakker vs. DeGraff-Blasi)"
+}

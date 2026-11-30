@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_027",
+  "title": "Trapped Surface Formation, Choptuik Critical Collapse & The Hoop Conjecture",
+  "statement": "Does black-hole horizon formation occur if and only if mass M is compacted within circumference C ≤ 4πGM/c^2 in every direction (Hoop Conjecture), and what analytical mechanism explains Choptuik's discrete self-similar critical collapse?",
+  "field": "Numerical & Mathematical General Relativity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Conjecture",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1972,
+  "originators": [
+    "Kip Thorne (Hoop 1972) & Matthew Choptuik (Critical Collapse 1993)"
+  ],
+  "prize": {
+    "label": "Numerical & Mathematical Relativity Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-019",
+    "GR-026",
+    "GR-030",
+    "ASTRO-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: M_{BH} ∝ (p - p_*)^γ  (γ ≈ 0.374, echoing Δ ≈ 3.44);   C ≤ 4πGM/c^2  (Hoop Conjecture)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; analytic origin of Choptuik's universal scaling γ ≈ 0.374 and full 3D Hoop Conjecture remain open\nregistry_source: Mathematical & Numerical Relativity Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: 3D non-spherical critical collapse simulations uncovered surprising bifurcations and non-universality for vacuum gravitational waves, while rigorous analytic proofs of Choptuik's echoing solution and the Hoop Conjecture stay open\ncompeting_approaches: Christodoulou–Klainerman–Rodnianski trapped-surface theorems; 3D adaptive-mesh numerical relativity without axisymmetry (Baumgarte–Hilditch); renormalization-group stability analysis of discretely self-similar solutions"
+}

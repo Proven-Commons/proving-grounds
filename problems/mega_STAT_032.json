@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_032",
+  "title": "Log-Brunn–Minkowski Conjecture & High-Dimensional Convex Measure Inequalities",
+  "statement": "For all origin-symmetric convex bodies K, L ⊂ ℝ^n (n ≥ 3) and λ ∈ (0,1), does the logarithmic Brunn–Minkowski volume inequality Vol((1−λ)·K +_0 λ·L) ≥ Vol(K)^{1−λ} Vol(L)^λ hold—unifying the B-conjecture, Saroglou's conjecture, and uniqueness of the L_0 Minkowski problem?",
+  "field": "Convex Geometry & High-Dimensional Probability",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "Károly Böröczky, Erwin Lutwak, Deane Yang & Gaoyong Zhang"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-033",
+    "STAT-034",
+    "HUB:SPHERE_PACK",
+    "LOG-032"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ origin-symmetric convex K, L ⊂ ℝ^n:   |K^{1−λ} L^λ|  ≥?  |K|^{1−λ} |L|^λ   (Proved n = 2; OPEN n ≥ 3!)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — flagship open conjecture of geometric probability & convex analysis\nregistry_source: Convex Geometry & Brunn–Minkowski Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved in 2D (Böröczky–Lutwak–Yang–Zhang), for unconditional bodies, and locally near ellipsoids and L_p balls (Kolesnikov–Milman, Ivaki–Milman 2022–2025), yet the general global conjecture in dimension n ≥ 3 remains open\ncompeting_approaches: Kolesnikov–Milman (2022) local-to-global spectral Bochner inequality (proved locally near L_p balls!); Chen–Huang–Li–Liu & Putterman local-implies-global framework; Eskenazis–Moschidis Gaussian variants"
+}

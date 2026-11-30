@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_062",
+  "title": "Deep-Biosphere Subsurface Life: Energetic Maintenance Floor & Million-Year Doubling Times",
+  "statement": "How do ~10^29 subsurface microbes buried kilometers beneath the seafloor and continental crust survive for tens of millions of years on ~10^-21 watts/cell—barely enough to repair spontaneous amino-acid racemization and DNA depurination?",
+  "field": "Geomicrobiology & Astrobiology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1992,
+  "originators": [
+    "Thomas Gold / Bo Barker Jørgensen / Karen Lloyd / Tullis Onstott"
+  ],
+  "prize": {
+    "label": "Deep Carbon Observatory / IODP / NASA Astrobiology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-001",
+    "BIO-045",
+    "BIO-059",
+    "BIO-070",
+    "HUB:FERMI_PARADOX"
+  ],
+  "related": [],
+  "notes": "formal_expression: Minimum Maintenance Power P_{min} ~ 10^{-21} W/cell  (10^6× below lab E. coli)  |  Doubling τ ~ 10^2–10^5 yr\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Deep ocean drilling & radiolysis models probe power limits; physiological mechanism of 1000-year cell survival remains empirical\nregistry_source: Deep Carbon Observatory / NASA Astrobiology\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: Revival of aerobic microbes from 101.5-Myr-old abyssal clay proved extreme persistence without spore formation, yet how cells regulate transcription, repair, and evolutionary stasis near the thermodynamic floor remains an enigma crucial to Mars/Europa life\ncompeting_approaches: IODP deep subseafloor core radiotracer & single-cell NanoSIMS; water-radiolysis H2 fueling models; experimental revival of 100-Myr-old South Pacific gyre sediments (Morono); thermodynamic maintenance-floor theory"
+}

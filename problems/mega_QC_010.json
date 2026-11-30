@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_010",
+  "title": "Unconditional Quantum Channel Capacity Additivity & Superactivation Classification",
+  "statement": "Given an arbitrary noisy quantum channel 𝒩, is there any computable finite-letter formula for its exact quantum capacity Q(𝒩)—given that two zero-capacity channels can astonishingly 'superactivate' into positive capacity when used jointly?",
+  "field": "Quantum Information Theory",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1997,
+  "originators": [
+    "Alexander Holevo, Seth Lloyd, Peter Shor, Graeme Smith, Jon Yard"
+  ],
+  "prize": {
+    "label": "Quantum Information Theory Core Open Problem",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-008",
+    "QC-018",
+    "QC-036",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: Q(𝒩) = lim_{n→∞} (1/n) I_c(𝒩^{⊗n});   Q(𝒩_1) = 0 ∧ Q(𝒩_2) = 0  yet  Q(𝒩_1 ⊗ 𝒩_2) > 0 !\nstatus_2026: Completely Open\nai_verification_nov2026: No verified Lean 4 or peer-reviewed proof as of Nov 20, 2026; even the 1-qubit depolarizing channel exact capacity remains unknown!\nregistry_source: OPLQIT (Open Problems in Quantum Information Theory)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: After nearly 30 years, the exact zero-capacity noise threshold and exact quantum capacity curve of the simplest single-qubit depolarizing channel remain stubbornly open due to unbounded non-additivity of coherent information\ncompeting_approaches: Semidefinite programming upper bounds (Rains / PPT / flag-state extensions); degenerate quantum repetition codes & spin-alignment conjectures (Leditzky-Leung-Smith); approximate degradable channel geometry"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_046",
+  "title": "First-Principles Multiscale Law of Dry Friction, Wear & Structural Superlubricity (Tribology)",
+  "statement": "How do atomic-scale lattice commensurability, electronic/phononic energy dissipation, and fractal multi-asperity rough-surface deformation quantitatively bridge to macroscopic Amontons–Coulomb friction and wear—and can structural superlubricity (μ < 0.001) scale to macro-machines?",
+  "field": "Tribology, Contact Mechanics & Adhesion",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1493,
+  "originators": [
+    "Leonardo da Vinci / Guillaume Amontons / Bo Persson"
+  ],
+  "prize": {
+    "label": "DOE / NSF Tribology & Materials",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:FRACTURE",
+    "HUB:FATIGUE_STRUCT",
+    "HUB:EARTHQUAKES",
+    "HUB:QUANTUM_CHEM"
+  ],
+  "related": [],
+  "notes": "formal_expression: F_friction = μ F_normal (Macroscopic Empirical)  <---?--->  Atomic Stick-Slip + Fractal Roughness A_real\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; ~20% of global energy is lost to friction and wear despite 530 years of empirical laws.\nregistry_source: Tribology & Materials Mechanics Open Problems\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Microscale graphene–hBN interfaces demonstrated structural superlubricity at μ < 10⁻⁴ in ambient air, yet scaling wear-free superlubricity to centimeter-scale engineering bearings remains unsolved.\ncompeting_approaches: Persson multiscale contact mechanics, incommensurate 2D graphene/MoS₂ heterostructure superlubricity, machine-learning interatomic potentials, in-situ TEM tribometry"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_031",
+  "title": "Landau Pole & Non-Perturbative Triviality of QED and the Higgs Sector",
+  "statement": "Does pure 4D Quantum Electrodynamics inevitably collapse into a non-interacting (trivial) theory in the continuum limit due to its ultraviolet Landau pole, or does strong-coupling chiral symmetry breaking intervene first?",
+  "field": "Quantum Electrodynamics & Renormalization",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1954,
+  "originators": [
+    "Lev Landau, Alexei Abrikosov, Isaak Khalatnikov & Kenneth Wilson"
+  ],
+  "prize": {
+    "label": "Mathematical QFT Foundations",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-021",
+    "QM-027",
+    "QM-037",
+    "QM-033"
+  ],
+  "related": [],
+  "notes": "formal_expression: α(μ) = α_0 / [1 - (α_0 / 3π) ln(μ^2/m_e^2)] → ∞  at  μ_Landau ~ 10^{286} GeV\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; non-perturbative proof of 4D QED triviality (unlike φ^4_4) remains incomplete\nregistry_source: Constructive QFT / Landau Pole Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Pure 4D φ^4 triviality is rigorously proved (2021) and lattice evidence strongly favors QED triviality via chiral-symmetry-breaking transition, yet a mathematically rigorous proof for 4D QED remains open\ncompeting_approaches: Lattice QED strong-coupling phase diagrams (Göckeler et al.); functional RG flows; embedding U(1)_Y inside asymptotically free GUTs or UV-complete quantum gravity"
+}

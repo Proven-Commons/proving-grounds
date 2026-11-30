@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_025",
+  "title": "Global Gauge-Invariant 3D & 4D Stochastic Yang–Mills Measure via Langevin Dynamics",
+  "statement": "Can Parisi–Wu stochastic quantization (gauge-covariant DeTurck–Langevin SPDE) be extended globally in time to construct the non-perturbative invariant Euclidean Yang–Mills probability measure in 3D and ultimately 4D with a positive mass gap?",
+  "field": "Stochastic Quantization & Gauge Theory",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Giorgio Parisi & Yong-Shi Wu / Martin Hairer, Ilya Chevyrev, Ajay Chandra & Hao Shen"
+  ],
+  "prize": {
+    "label": "Clay Millennium Adjacent (Yang–Mills Mass Gap)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 5,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-024",
+    "STAT-008",
+    "HUB:YANG_MILLS",
+    "HUB:QUANTUM_GRAVITY"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂_t A = −d_A^* F_A − d_A d_A^* A + ξ   ──[t→∞]──▶   Invariant Gauge-Equivariant YM Measure μ_{YM}^{3D,4D} ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active stochastic-quantization attack on Constructive Yang–Mills\nregistry_source: Stochastic Quantization / Yang–Mills Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Chandra–Chevyrev–Hairer–Shen constructed local-in-time 3D Yang–Mills stochastic quantization preserving gauge covariance (2022–2024); global-in-time existence in 3D, construction of the invariant measure, and tackling scaling-critical 4D remain open\ncompeting_approaches: Chandra–Chevyrev–Hairer–Shen (2022–2025) gauge-covariant 2D & local 3D Yang–Mills Langevin dynamics; Chatterjee's lattice Yang–Mills Wilson-loop equations; Shen–Zhu–Zhu abelian/non-abelian Higgs stochastic quantization"
+}

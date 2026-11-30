@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_011",
+  "title": "Definitive Experimental Proof & Braiding of Non-Abelian Anyons & Majorana Zero Modes",
+  "statement": "Can non-Abelian topological quasiparticles (Majorana zero modes or universal Fibonacci anyons) be unambiguously isolated, verified free of disorder artifacts, and physically braided in solid-state matter to realize topologically protected gates?",
+  "field": "Topological Condensed Matter",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1991,
+  "originators": [
+    "Gregory Moore, Nicholas Read & Alexei Kitaev (2001)"
+  ],
+  "prize": {
+    "label": "Topological Qubit Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-007",
+    "CM-015",
+    "CM-021",
+    "HUB:FAULT_TOL_QC"
+  ],
+  "related": [],
+  "notes": "formal_expression: U_{braid}(γ_i, γ_j) = exp(±(π/4) γ_i γ_j),   {γ_i, γ_j} = 2δ_{ij},   γ_i† = γ_i\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; ML-tuned gate protocols accelerate topological-gap searches in hybrid nanowires\nregistry_source: DOE Quantum Information Science / Microsoft Quantum & Academic Topological Roadmaps\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Programmable quantum processors simulated synthetic non-Abelian braiding, and 2025–2026 nanowire parity-readout experiments reported millisecond fermion-parity telegraphs, yet peer-reviewed community consensus on disorder-free solid-state Majorana braiding remains unattained\ncompeting_approaches: InAs/Al hybrid semiconductor-superconductor nanowires & Majorana tetrons; Kitaev chains in quantum-dot arrays; ν = 5/2 & 12/5 fractional quantum Hall Fabry–Pérot interferometers; iron-chalcogenide vortex cores; non-Abelian fractional Chern insulators"
+}

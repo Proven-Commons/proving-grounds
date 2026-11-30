@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_020",
+  "title": "Solid-State & Lithium–Sulfur/Air Batteries Reaching >500 Wh/kg with Zero Dendrite Failure Over 2,000 Cycles",
+  "statement": "Replacing flammable liquid electrolytes with ceramic/sulfide solid electrolytes and pure lithium-metal anodes promises >500 Wh/kg EVs and regional electric planes—why do lithium filaments still crack and short-circuit solid ceramic electrolytes during fast charging without massive external clamping pressures?",
+  "field": "Electrochemical Energy Storage & Batteries",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "John Goodenough / Stanley Whittingham / Solid-State Battery Community"
+  ],
+  "prize": {
+    "label": "DOE Battery500 Consortium / EU Battery 2030+",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-011",
+    "ENR-002",
+    "ENR-039",
+    "HUB:FRACTURE",
+    "HUB:QUANTUM_CHEM"
+  ],
+  "related": [],
+  "notes": "formal_expression: Pack Energy > 500 Wh/kg + Fast Charge (>4C) + Low Stack Pressure (<0.5 MPa) + Zero Li-Dendrite Shorting\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Solid-State Interfacial Electrochemistry Frontier\nregistry_source: DOE Battery500 / Battery 2030+ EU / Advanced Batteries\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Semi-solid and early sulfide prototype cells reached automotive testing (2024-2026), yet void formation during fast stripping, chemo-mechanical cracking at low clamping pressure, and toxic H2S moisture sensitivity still block mass-market parity with LFP\ncompeting_approaches: Sulfide/halide/garnet-LLZO hybrid composite solid electrolytes; anode-free lithium-metal interfacial buffers; shuttle-free solid-state Li-S batteries; closed-atmosphere dry-room roll-to-roll manufacturing"
+}

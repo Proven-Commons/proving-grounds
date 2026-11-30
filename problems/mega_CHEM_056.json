@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_056",
+  "title": "Interstellar Complex Organic Molecule (COM) Formation on Cold Dust Grains at 10 K",
+  "statement": "How do surprisingly large, diverse Complex Organic Molecules—including branched nitriles, polycyclic aromatic hydrocarbons (PAHs), and prebiotic amino/sugar precursors—synthesize rapidly in 10 K starless molecular clouds where thermal diffusion and activation barriers should freeze chemistry completely?",
+  "field": "Astrochemistry & Cryogenic Surface Kinetics",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "Eric Herbst, William Klemperer, Ewine van Dishoeck & Brett McGuire"
+  ],
+  "prize": {
+    "label": "JWST / ALMA Origins of Cosmic Complexity Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-057",
+    "CHEM-050",
+    "CHEM-002",
+    "HUB:ABIOGENESIS",
+    "HUB:FERMI_PARADOX"
+  ],
+  "related": [],
+  "notes": "formal_expression: k(10 K) = A exp(-E_a / k_B T) → 0  yet  ALMA/JWST detect abundant CH_3OCH_3, C_{16}H_{10}, NH_2CH_2CN at 10 K\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; JWST ice spectroscopy, ALMA rotational lines & 10-K ultrahigh-vacuum ice labs confront models\nregistry_source: JWST / ALMA Astrochemistry Frontier / Annual Review of Astronomy & Astrophysics (Öberg–Bergin)\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: ALMA and Green Bank Telescope discovered giant cyano-PAHs (like cyanopyrene, Science 2024) in cold TMC-1 and JWST directly observed complex icy organics (ethanol, acetic acid) in prestellar ices; yet exact 10-K binding-energy distributions, non-thermal desorption yields, and PAH bottom-up vs. top-down origins remain unresolved\ncompeting_approaches: Non-diffusive cosmic-ray & secondary-UV ice-mantle radical recombination (Garrod–Jin); deep quantum H/C-atom tunneling on amorphous solid water (Kästner); non-thermal reactive chemical desorption into gas phase; JWST MIRI/NIRSpec icy grain spectroscopy"
+}

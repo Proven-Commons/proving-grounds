@@ -1,0 +1,51 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_total_coloring_conjecture",
+  "title": "The Total Coloring Conjecture",
+  "statement": "The total chromatic number of any graph (coloring vertices and edges so that adjacent/incident elements differ) is at most the maximum degree plus two.",
+  "field": "Graph Theory",
+  "subfields": [
+    "Graph Coloring",
+    "Combinatorics"
+  ],
+  "tags": [
+    "total-coloring",
+    "chromatic",
+    "Vizing",
+    "Molloy-Reed"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "Mehdi Behzad",
+    "Vadim G. Vizing"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 76,
+    "centrality": 46,
+    "tractability": 42,
+    "css": 54.067,
+    "rank": 107,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/total-coloring-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": "Source atlas status: active-progress."
+}

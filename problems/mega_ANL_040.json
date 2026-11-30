@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_040",
+  "title": "Kadison's Similarity Problem for C*-Algebras",
+  "statement": "Is every bounded algebra homomorphism π: A → B(H) from a C*-algebra A into the bounded operators on a Hilbert space similar to a *-homomorphism (i.e., S π(·) S^{-1} is a *-homomorphism for some invertible S)?",
+  "field": "Operator Algebras & Functional Analysis",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1955,
+  "originators": [
+    "Richard V. Kadison"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-041",
+    "ANL-039",
+    "ANL-043",
+    "ANL-038"
+  ],
+  "related": [],
+  "notes": "formal_expression: π: A → B(H) bounded homomorphism  ==>  ∃ S ∈ GL(H) with S π(a*) S^{-1} = (S π(a) S^{-1})* ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; Pisier's similarity-degree invariants remain analytically open.\nregistry_source: Kadison (1955) On the Orthogonalization of Operator Representations\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Equivalent to the derivation problem for C*-algebras and proved for all nuclear C*-algebras, C(K), and completely bounded homomorphisms (Haagerup/Christensen/Pisier); general non-nuclear C*-algebras remain open after 70 years.\ncompeting_approaches: Haagerup (1983) proof for completely bounded & cyclic representations (length ≤ 3); Pisier similarity degree d(A) & counterexample to Halmos polynomially bounded problem; Kirchberg derivation-problem equivalence"
+}

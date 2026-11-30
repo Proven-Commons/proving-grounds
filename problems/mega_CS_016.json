@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_016",
+  "title": "Unique Games Conjecture (UGC) & Optimal Approximation Thresholds",
+  "statement": "Is it NP-hard to distinguish a 2-variable linear constraint system (Unique Game) that is (1−ε)-satisfiable from one that is at most δ-satisfiable—implying Goemans–Williamson SDP is universally optimal for Max-Cut, Vertex Cover, and every 2-CSP?",
+  "field": "Approximation Algorithms & PCPs",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2002,
+  "originators": [
+    "Subhash Khot"
+  ],
+  "prize": {
+    "label": "Nevanlinna Prize Lineage (Subhash Khot 2014)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-001",
+    "CS-025",
+    "CS-040",
+    "HUB:QUANTUM_PCP",
+    "STAT-031"
+  ],
+  "related": [],
+  "notes": "formal_expression: Gap-UG(1−ε, δ) ∈ NP-hard   ==>   Basic SDP Integrality Gap = Exact Inapproximability Threshold for all 2-CSPs\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — half-proved via 2-to-2 Games Theorem (2018); full completeness 1−ε remains open\nregistry_source: Approximation Hardness & PCP Canon (Khot / O'Donnell)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: The 2018 2-to-2 Games proof settled half of UGC (proving NP-hardness of Vertex Cover up to √2 − ε), yet lifting completeness from 1/2 to 1 − ε—or discovering a polynomial-time SoS refutation—remains one of TCS's defining open challenges\ncompeting_approaches: Khot–Minzer–Safra (2018) proof of the 2-to-2 Games Conjecture via Grassmann graph expansion (proving soundness with 1/2-completeness!); Sum-of-Squares SDP subexponential algorithms (Arora–Barak–Steurer); high-dimensional expanders & pseudorandomness"
+}

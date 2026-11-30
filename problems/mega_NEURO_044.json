@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_044",
+  "title": "Neural Architecture of Theory of Mind, Empathy & Inter-Brain Neural Synchrony",
+  "statement": "How do specialized medial prefrontal and temporoparietal junction (TPJ) circuits rapidly represent nested false beliefs ('Alice thinks Bob believes X') at the single-neuron level, and does inter-brain hyperscanning synchrony play a causal role in human cooperation?",
+  "field": "Social & Cognitive Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1978,
+  "originators": [
+    "David Premack & Guy Woodruff / Rebecca Saxe / Uri Hasson / Chris & Uta Frith"
+  ],
+  "prize": {
+    "label": "Simons Foundation / Social Neuroscience Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-039",
+    "NEURO-040",
+    "NEURO-056",
+    "HUB:AI_ALIGNMENT",
+    "HUB:SOCIAL_CHOICE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Nested Mental-State Representation P(Belief_{other}(World) ≠ World) + Inter-Brain Coupling (rTPJ / dmPFC)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Single-neuron human mentalizing cells discovered (Nature 2024); distinguishing true causal inter-brain coupling from shared stimulus correlation remains debated\nregistry_source: Social Neuroscience & Theory of Mind Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Nature 2024 reported the first single-neuron recordings in human dorsomedial PFC explicitly encoding others' true vs. false beliefs separately from self-beliefs, yet how recursive multi-order mentalizing integrates with emotional empathy and breaks down in social disorders remains open\ncompeting_approaches: Human neurosurgical single-neuron recording of false-belief neurons (Jamali-Williams, Nature 2024!); dual-brain wireless hyperscanning in rodents, bats & humans (Yartsev/Hasson); Bayesian inverse-planning models of social inference (Tenenbaum/Baker)"
+}

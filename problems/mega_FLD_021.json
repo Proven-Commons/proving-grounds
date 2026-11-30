@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_021",
+  "title": "Marangoni-Driven Interfacial Instabilities, Solutocapillary Bursting & Microfluidic Mixing Limits",
+  "statement": "How do coupled thermal and solutal Marangoni stresses interact with trace surface-active impurities, phase separation (ouzo effect), and evaporation to control coffee-ring deposition, self-propelling droplets, and low-Reynolds microfluidic mixing?",
+  "field": "Interfacial & Microscale Fluid Mechanics",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1855,
+  "originators": [
+    "James Thomson, Carlo Marangoni, J. R. A. Pearson & Howard A. Stone"
+  ],
+  "prize": {
+    "label": "Interfacial Transport & Microfluidics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-013",
+    "FLD-018",
+    "FLD-031",
+    "CHEM-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: μ (∂u_t / ∂n) = ∇_s σ(T, c_i)   (Trace nanomolar surfactant contamination alters interfacial mobility 100×)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; coupled Cahn–Hilliard–Navier–Stokes solvers model multicomponent evaporative flows\nregistry_source: Annual Review of Fluid Mechanics (Lohse–Zhang 2020) / Microfluidics Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Solutocapillary bursting and spontaneous emulsification in ternary droplets are qualitatively mapped, yet quantitative prediction in real contaminated liquids and metal-additive-manufacturing melt pools (where Marangoni flow governs porosity defects) remains open\ncompeting_approaches: Multi-component evaporative droplet phase-separation modeling; active Marangoni micro-swimmers; laser-induced thermocapillary micro-welding (metal 3D printing keyhole stability); surface-tension-driven chaotic micro-mixers"
+}

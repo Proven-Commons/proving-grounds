@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_009",
+  "title": "Erdős–Moser Exponential Diophantine Conjecture",
+  "statement": "Is 1^1 + 2^1 = 3^1 the ONLY positive integer solution to the power-sum Diophantine equation 1^k + 2^k + ... + (m - 1)^k = m^k?",
+  "field": "Exponential Diophantine Equations",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "Paul Erdős & Leo Moser"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 4,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 3,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-007",
+    "XNT-013",
+    "XNT-024",
+    "HUB:ABC"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∑_{j=1}^{m-1} j^k = m^k  (m, k ∈ ℤ+)  ==>  (m, k) = (3, 1)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; extreme computational lower bounds (m > 10^{10^9}) make counterexamples astronomically distant without yielding a proof\nregistry_source: Guy UPINT D7 / Moser 1953 / Gallot–Moree–Zudilin 2011\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Moser (1953) proved any further solution requires m > 10^{1,000,000}; Gallot, Moree & Zudilin (2011) pushed the bound past m > 10^{10^9} using primary-pseudoperfect-like harmonic constraints, yet general impossibility remains open\ncompeting_approaches: Moser's Bernoulli-sum prime-divisor congruence cascades; Butske–Jaje–Mayernik & Gallot–Moree–Zudilin continued-fraction convergent exclusions; Faulhaber polynomial p-adic bounds"
+}

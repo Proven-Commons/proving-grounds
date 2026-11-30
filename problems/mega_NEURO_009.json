@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_009",
+  "title": "Neural Mechanisms of Subjective Time Perception, Temporal Binding & Duration Distortion",
+  "statement": "Without a dedicated sensory organ for time, how do distributed neural circuits encode durations from microseconds to hours, maintain the ~2–3 second subjective 'present', and explain why novelty, fear, dopamine, and aging dramatically stretch or compress felt time?",
+  "field": "Systems & Cognitive Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1963,
+  "originators": [
+    "Michel Treisman / Dean Buonomano / Warren Meck / Virginie van Wassenhove"
+  ],
+  "prize": {
+    "label": "Timing Research Forum / NIH BRAIN",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-005",
+    "NEURO-028",
+    "NEURO-030",
+    "HUB:ARROW_OF_TIME"
+  ],
+  "related": [],
+  "notes": "formal_expression: Intrinsic Neural Population Trajectories x(t) + Hippocampal Time Cells + Striatal Dopamine ==> Felt Duration τ_subj\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Striatal/hippocampal 'time cells' & recurrent population trajectories model seconds-scale intervals; subjective 'specious present' flow remains open\nregistry_source: Time in the Brain / Cognitive Neuroscience Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Optogenetic manipulation of striatal dopamine neurons directly sped up or slowed down mice's subjective time judgments and human medial temporal 'time cells' were confirmed, yet how the brain creates the seamless feeling of temporal flow remains unsolved\ncompeting_approaches: Intrinsic state-dependent network trajectories (Buonomano); striatal beat-frequency pacemaker-accumulator (Meck); midbrain dopamine clock-speed modulation (Paton); Bayesian event-density / predictive-processing time estimation"
+}

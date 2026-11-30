@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_031",
+  "title": "Weak-to-Strong Generalization & Superhuman Capability Elicitation Without Ground-Truth Labels",
+  "statement": "Can a weak supervisor (human or smaller model) reliably elicit and steer the full latent capabilities and truthfulness of a vastly smarter strong student model without the student simply imitating the weak supervisor's systematic errors?",
+  "field": "Scalable Oversight & Learning Theory",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2023,
+  "originators": [
+    "Collin Burns, Pavel Izmailov, Jan Hendrik Kirchner, Bowen Baker, Leo Gao, Ilya Sutskever"
+  ],
+  "prize": {
+    "label": "Scalable Oversight Research Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-001",
+    "AI-018",
+    "AI-040",
+    "AI-044"
+  ],
+  "related": [],
+  "notes": "formal_expression: Strong Student S trained on Weak Teacher W Labels  ==>  Acc(S) → Acc(Oracle) ≫ Acc(W)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active scalable-oversight frontier; empirical recovery remains well below 100% on complex reasoning and alignment tasks\nregistry_source: Weak-to-Strong Generalization & Superalignment Agenda\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Strong models consistently outperform weak supervisors on classification and narrow coding tasks, yet performance gap recovery drops steeply on complex multi-step reasoning and subtle value-judgment tasks where weak teachers exhibit systematic blind spots\ncompeting_approaches: Auxiliary confidence & consistency losses; iterative bootstrapping via intermediate-strength models; debate & cross-examination protocols; mechanistic concept extraction (CCS / unsupervised honesty elicitation)"
+}

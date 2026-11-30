@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_016",
+  "title": "Origin of Cosmic & Intergalactic Magnetic Fields (Void Magnetogenesis)",
+  "statement": "How were microgauss magnetic fields in young high-redshift galaxies and ≥ 10^-16 G magnetic fields filling empty cosmic voids originally generated—by primordial inflationary/phase-transition magnetogenesis or astrophysical outflows and dynamos?",
+  "field": "Cosmic Magnetism & Plasma Astrophysics",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "Enrico Fermi, Ludwig Biermann, Eugene Parker & Andrii Neronov"
+  ],
+  "prize": {
+    "label": "Square Kilometre Array (SKA) / CTAO",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-036",
+    "ASTRO-042",
+    "QM-053",
+    "HUB:TURBULENCE",
+    "HUB:FUSION_PLASMA"
+  ],
+  "related": [],
+  "notes": "formal_expression: B_{void} ≳ 10^{-16} G  (from missing GeV TeV-blazar pair halos);   ∂B/∂t = ∇×(v×B) + η∇^2 B\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; SKA Faraday tomography and CTAO gamma-ray cascade halos will distinguish primordial vs. astrophysical seeding\nregistry_source: SKA Cosmic Magnetism Science Book / CTAO Extragalactic Program\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: ALMA detected ordered microgauss magnetic fields in galaxies at z > 5 (<1 Gyr old), challenging slow galactic dynamos, while CTAO and SKA are poised to separate primordial void fields from plasma-instability quenching of blazar cascades\ncompeting_approaches: SKA all-sky Rotation Measure grid & FRB Faraday dispersion; Cherenkov Telescope Array Observatory (CTAO) blazar pair-echo searches; primordial inflationary/electroweak magnetogenesis; plasma beam-instability suppression tests"
+}

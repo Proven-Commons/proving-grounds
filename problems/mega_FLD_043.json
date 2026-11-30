@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_043",
+  "title": "Magnetohydrodynamic (MHD) & Collisionless Kinetic Plasma Turbulence Energy Partition",
+  "statement": "How does turbulent energy in weakly collisional magnetized plasmas cascade anisotropically across ion and electron kinetic scales—and what exact law partitions dissipated heat between ions, electrons, and non-thermal tails across solar wind, accretion disks, and tokamaks?",
+  "field": "Plasma Turbulence & Space/Lab MHD",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "P. S. Iroshnikov, Robert H. Kraichnan, Peter Goldreich, S. Sridhar & Alexander Schekochihin"
+  ],
+  "prize": {
+    "label": "NASA Parker Solar Probe / MMS & DOE Fusion Exascale",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-001",
+    "FLD-002",
+    "FLD-044",
+    "FLD-049"
+  ],
+  "related": [],
+  "notes": "formal_expression: k_∥ ~ k_⊥^{2/3} (Goldreich–Sridhar critical balance)  ⇒  Kinetic Vlasov–Maxwell dissipation at ρ_i, d_i, ρ_e (Q_i / Q_e?)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; 6D gyrokinetic/PIC supercomputers & Parker Solar Probe/MMS in-situ data confront theory\nregistry_source: NASA Heliophysics Decadal Survey / Journal of Plasma Physics (Schekochihin 2022)\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Parker Solar Probe crossed the Alfvén surface and MMS directly measured electron-scale dissipation via field-particle correlations, revealing abundant kinetic current sheets and helicity barriers, yet full 6D macro-to-electron Vlasov simulations and universal Q_i/Q_e heating laws remain open\ncompeting_approaches: Dynamic alignment & tearing-mediated reconnection sub-inertial cascade (Boldyrev–Loureiro); Landau damping vs. stochastic/cyclotron ion heating; NASA Parker Solar Probe & MMS 4-spacecraft field-particle correlation"
+}

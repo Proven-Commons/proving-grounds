@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_017",
+  "title": "Nagata's Conjecture on Plane Curves Through General Points",
+  "statement": "For r ≥ 10 very general points p_1,...,p_r in ℙ² and positive integers m_1,...,m_r, must every plane algebraic curve of degree d having multiplicity at least m_i at each p_i satisfy d > (1/√r) ∑ m_i?",
+  "field": "Algebraic Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1959,
+  "originators": [
+    "Masayoshi Nagata"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-009",
+    "GEOM-029",
+    "GEOM-003"
+  ],
+  "related": [],
+  "notes": "formal_expression: deg(C) > (1/√r) ∑_{i=1}^r m_i   for r ≥ 10 general points in ℙ² ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; symplectic ball-packing equivalence connects to computational searches without resolving non-square r ≥ 10.\nregistry_source: Nagata (1959) Counterexample to Hilbert's 14th Problem\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Nagata proved the conjecture when r ≥ 16 is a perfect square (solving Hilbert's 14th problem); open for EVERY non-square r ≥ 10, including r = 10 itself!\ncompeting_approaches: Symplectic ball packings of ℂℙ² (Biran); Seshadri constants on blown-up ℙ²; Ciliberto-Miranda degenerations; SHGH conjecture"
+}

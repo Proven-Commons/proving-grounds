@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_050",
+  "title": "Dynamic Benchmark Saturation, Contamination-Proof Evaluation & Measuring Genuine Intelligence",
+  "statement": "When every static human exam or coding benchmark is saturated or leaked into web-scale pretraining within months, how can we build contamination-proof, construct-valid metrology that measures genuine real-world economic and scientific intelligence?",
+  "field": "AI Metrology & Psychometrics",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2022,
+  "originators": [
+    "Percy Liang (HELM) / Dan Hendrycks / AI Evaluation Community"
+  ],
+  "prize": {
+    "label": "Frontier AI Metrology & Live Evaluation Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-002",
+    "AI-008",
+    "AI-040",
+    "AI-017"
+  ],
+  "related": [],
+  "notes": "formal_expression: Metric M(Model)  preserving  Construct Validity & Zero Contamination under Web-Scale Training\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Acute 2025-2026 evaluation crisis: static benchmarks saturate in months due to test-set contamination and Goodhart overfitting\nregistry_source: HELM / Humanity's Last Exam / Dynamic AI Metrology Community\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Even PhD-level suites saw rapid saturation through 2025-2026, exposing stark divergences between benchmark leaderboards and messy real-world reliability; task-horizon scaling metrics offer promise yet lack comprehensive coverage\ncompeting_approaches: Continuously refreshed private live benchmarks (LiveBench, FrontierMath private holdouts); procedurally generated isomorphic tasks; real-world longitudinal economic-task evaluations (METR time-horizon metrics); psychometric Item Response Theory (IRT)"
+}

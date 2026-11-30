@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_003",
+  "title": "Free Will, Determinism, Indeterminism & Moral Responsibility",
+  "statement": "If every action is either necessitated by prior physical causes before our birth (determinism) or caused by uncaused quantum randomness (indeterminism), can human beings possess robust free will and basic desert moral responsibility?",
+  "field": "Metaphysics & Moral Philosophy",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": -300,
+  "originators": [
+    "Epicurus, Chrysippus, David Hume, Immanuel Kant, Harry Frankfurt, Galen Strawson"
+  ],
+  "prize": {
+    "label": "Eternal Core Problem of Metaphysics & Law",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 2,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-001",
+    "PHIL-045",
+    "PHIL-055",
+    "HUB:QM_MEASUREMENT",
+    "HUB:ARROW_OF_TIME"
+  ],
+  "related": [],
+  "notes": "formal_expression: Determinism (No Alternative Possibilities)  ∨  Randomness (No Agent Control)  ==>  Can Basic-Desert Free Will Exist?\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Foundational Metaphysics & Ethics)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers Survey\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: PhilPapers surveys show ~59% compatibilists, ~19% libertarians, and ~11% free-will skeptics; Sapolsky's biological determinism vs. Kevin Mitchell's emergent evolutionary agency keeps the neuroscience-metaphysics clash intense\ncompeting_approaches: Compatibilism (Frankfurt, Dennett, Fischer: reasons-responsiveness); Libertarian Agent-Causation / Event-Causal (Kane); Hard Incompatibilism / Free-Will Skepticism (Pereboom, Strawson, Sapolsky)"
+}

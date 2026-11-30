@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_017",
+  "title": "Written on the Wall II Conjecture 96 (Independence Number vs. Average Eccentricity)",
+  "statement": "For every simple connected graph G on at least two vertices, does the independence number alpha(G) satisfy the WOWII #96 metric lower bound relating alpha(G) to eccentricity and degree invariants?",
+  "field": "Graph Independence & Metric Invariants",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2005,
+  "originators": [
+    "Ermelinda DeLaViña (WOWII #96)"
+  ],
+  "prize": {
+    "label": "Written on the Wall II / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:HADWIGER",
+    "HUB:RAMSEY",
+    "HUB:CASCADING_NETS"
+  ],
+  "related": [],
+  "notes": "formal_expression: alpha(G) >= bound_96(ecc(G), deg(G))  for all simple connected G (|V| >= 2)\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Written on the Wall II (WrittenOnTheWallII.GraphConjecture96.conjecture96)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Open across general connected graphs despite holding on trees, bipartite graphs, and exhaustive small-order graph catalogs.\ncompeting_approaches: Greedy independent-set extraction along BFS layers, Caro-Wei probabilistic bounds, graph-search counterexample synthesis, Lean 4 formal verification"
+}

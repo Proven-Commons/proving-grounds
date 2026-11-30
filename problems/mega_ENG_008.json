@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_008",
+  "title": "First-Principles Tribology: Predicting Macroscopic Friction, Wear & Structural Superlubricity",
+  "statement": "Friction and wear dissipate ~23% of global energy; why can we still not compute the friction coefficient mu or wear rate between two arbitrary engineering surfaces from atomic physics, nor scale structural superlubricity (mu < 0.001) to macro machines?",
+  "field": "Mechanical Engineering & Surface Physics",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1493,
+  "originators": [
+    "Leonardo da Vinci / Guillaume Amontons / Modern Nanotribology"
+  ],
+  "prize": {
+    "label": "Global Friction & Energy-Loss Reduction Imperative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:FRACTURE",
+    "ENG-001",
+    "ENG-041",
+    "ENG-048",
+    "HUB:QUANTUM_CHEM"
+  ],
+  "related": [],
+  "notes": "formal_expression: F_f = mu * F_N (1699 Empirical Law) vs. Atomistic Phonon/Electronic Dissipation Across Fractal Rough Contacts\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — Multiscale Surface Physics Frontier (ML interatomic potentials active)\nregistry_source: STLE / ASME Tribology Grand Challenges\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Micro-scale structural superlubricity (mu < 10^-4) succeeded in pristine 2D material flakes, yet ambient humidity, oxidation, third-body wear debris, and multiscale surface roughness still defeat macro-scale predictive tribology\ncompeting_approaches: Incommensurate 2D van der Waals heterostructure superlubricity (graphene/hBN/MoS2); tribo-chemical antiwear films; Persson multiscale rough-surface contact theory; ML reactive force fields for third-body wear"
+}

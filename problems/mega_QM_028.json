@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_028",
+  "title": "Non-Invertible Generalized Symmetries & Categorical Anomaly Inflow in 4D QFT",
+  "statement": "What higher-categorical algebraic structure completely classifies all non-invertible, higher-form, and subsystem global symmetries and their 't Hooft anomalies in 3+1D QFTs, and how strongly do they constrain IR phases like QCD?",
+  "field": "Mathematical QFT & Topology",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2014,
+  "originators": [
+    "Davide Gaiotto, Anton Kapustin, Nathan Seiberg, Brian Willett"
+  ],
+  "prize": {
+    "label": "Simons Collaboration on Global Categorical Symmetries",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-002",
+    "QM-022",
+    "GR-007",
+    "HUB:LANGLANDS",
+    "HUB:SPC4"
+  ],
+  "related": [],
+  "notes": "formal_expression: 𝒟_a × 𝒟_b = ∑_c N^c_{ab} 𝒟_c  (non-invertible fusion of codimension-p topological defects in SymTFT)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI classification; higher-fusion category classification in 3+1D remains an active mathematical frontier\nregistry_source: Simons Collaboration on Global Categorical Symmetries\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Non-invertible chiral symmetries were uncovered in real 4D QED and axion-Maxwell theory, explaining pion decay via categorical anomalies; complete classification of fusion 3-categories for 4D QFT stays open\ncompeting_approaches: Symmetry Topological Field Theory (SymTFT) sandwich construction; fusion 2-categories & 3-categories; cobordism classification of anomalies; applications to pion decay, axions, and quantum gravity no-global-symmetry theorems"
+}

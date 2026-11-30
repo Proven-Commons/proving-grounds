@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_032",
+  "title": "Automated AI-Driven Formal RTL/Physical Chip Verification & Zero-Errata Silicon Tape-Out",
+  "statement": "As modern AI SoCs surpass 200 billion transistors with complex asynchronous multi-die cache coherence, can AI-guided formal model checking, SMT synthesis, and physical-layout optimization achieve zero-errata first-pass tape-out while cutting 3-year design cycles by 10×?",
+  "field": "Electronic Design Automation (EDA) & Hardware Verification",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1994,
+  "originators": [
+    "Pentium FDIV Bug Crisis / Randal Bryant / Edmund Clarke / Modern AI-EDA Community"
+  ],
+  "prize": {
+    "label": "DAC / DARPA IDEA & POSH Hardware Synthesis Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-005",
+    "AI-046",
+    "HW-018",
+    "HW-042"
+  ],
+  "related": [],
+  "notes": "formal_expression: Formal Equivalence & Liveness Proof(ISA Spec ⇔ 200B-Transistor RTL ⇔ Post-Route GDSII) in Days, Not Years\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active 2025-2026 AI-EDA frontier; verification consumes >60–70% of 2 nm chip development cost ($500M+) yet subtle silicon errata still reach production\nregistry_source: DAC / ICCAD Electronic Design Automation Grand Challenges\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: AI floorplanning and verification copilots shave weeks off physical timing closure and testbench writing, yet state-space explosion still defeats full-chip end-to-end formal verification of out-of-order multi-die coherency and power-management domains\ncompeting_approaches: LLM + formal theorem-prover (Lean/SystemVerilog SVA) invariant synthesis; compositional assume-guarantee model checking for NoC cache coherence; RL/GNN physical placement & routing (AlphaChip / Synopsys DSO.ai); hardware-in-the-loop emulation"
+}

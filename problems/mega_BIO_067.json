@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_067",
+  "title": "Origins & Ecological Drivers of Global Zoonotic Spillover & Wildlife Reservoir Tolerance (Bat Immunity)",
+  "statement": "How do bats harbor lethal RNA viruses (Ebola, Marburg, Nipah, SARS-like coronaviruses) with minimal immunopathology, and can we quantitatively predict when ecological stress and habitat loss will trigger human zoonotic spillover?",
+  "field": "Disease Ecology & Comparative Immunology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1992,
+  "originators": [
+    "Stephen Morse / Peter Daszak / Lin-Fa Wang / Raina Plowright"
+  ],
+  "prize": {
+    "label": "CEPI / WHO Hub for Pandemic & Epidemic Intelligence",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-009",
+    "BIO-025",
+    "MED-041",
+    "MED-045",
+    "BIO-058"
+  ],
+  "related": [],
+  "notes": "formal_expression: Reservoir Viral Shedding (Ecological Stress) × Human Interface × Receptor Compatibility ==> Spillover Risk\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Viral-binding AI (AlphaFold/EVE) predicts receptor affinity; forecasting ecological spillover cascades across land-use interfaces remains unsolved\nregistry_source: WHO Pandemic Preparedness / One Health Grand Challenges\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Plowright et al. proved winter nectar shortages predict Hendra virus bat spillover pulses years in advance, and H5N1 spillover into dairy cattle (2024–2025) underscored unresolved cross-species mammalian adaptation risk\ncompeting_approaches: Bat comparative immunogenomics (dampened NLRP3 inflammasome & STING/interferon tolerance); ecological food-shortage spillover forecasting (Plowright Hendra bat winter roosts); wastewater & wildlife metagenomic early warning"
+}

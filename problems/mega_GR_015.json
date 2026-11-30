@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_015",
+  "title": "Non-Perturbative Double Copy (BCJ Color–Kinematics Duality: Gravity = Gauge^2)",
+  "statement": "Does the perturbative 'Gravity = (Yang–Mills)^2' color-kinematics duality hold to all loop orders and non-perturbatively—mapping exact classical solutions like black holes, wormholes, and topological solitons directly from gauge theory?",
+  "field": "Scattering Amplitudes & Gravity Theory",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "Zvi Bern, John Joseph Carrasco & Henrik Johansson / Kawai–Lewellen–Tye (1985)"
+  ],
+  "prize": {
+    "label": "Amplitudes / LIGO–LISA Theory Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-026",
+    "GR-001",
+    "GR-031",
+    "GR-054"
+  ],
+  "related": [],
+  "notes": "formal_expression: 𝒜_{grav} = ∑_i n_i ñ_i / D_i   from   𝒜_{YM} = ∑_i c_i n_i / D_i  with  n_s + n_t + n_u = 0\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof; exact non-perturbative and classical curved-spacetime double-copy principle remains open\nregistry_source: Amplitudes & Gravitational-Wave Double Copy Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Double-copy amplitudes dramatically accelerated high-precision 4PM/5PM gravitational-wave templates for LIGO and LISA, while the exact underlying kinematic Lie algebra and full non-perturbative curved-space map remain open\ncompeting_approaches: Kinematic Hopf/Lie algebras; Kerr–Schild & Weyl classical double copy; post-Minkowskian binary black-hole gravitational-wave amplitudes (5PM+); curved-background AdS/plane-wave double copy"
+}

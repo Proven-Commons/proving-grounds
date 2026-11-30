@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_004",
+  "title": "Neuromorphic & Analog In-Memory Hardware Matching Biological Synaptic Efficiency",
+  "statement": "Can analog memristive and event-driven spiking neuromorphic processors overcome conductance drift, device-to-device variability, and ADC/DAC conversion overhead to match the human brain's ~10^16 ops/s inside 20 Watts on frontier AI workloads?",
+  "field": "Neuromorphic Engineering & Computer Architecture",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1989,
+  "originators": [
+    "Carver Mead / Kwabena Boahen / Neuromorphic Chip Community"
+  ],
+  "prize": {
+    "label": "DARPA / EU Neuromorphic Engineering Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-006",
+    "HW-017",
+    "AI-028",
+    "AI-042",
+    "HUB:NEURAL_CODE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Human Brain (~1 fJ/synaptic op, 20 W, 3D Co-Located Memory)  vs.  Digital GPU Von Neumann Memory Wall\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active hardware-AI frontier; memristor drift, analog noise & ADC/DAC energy overhead still keep digital GPUs dominant on frontier training\nregistry_source: IEEE Neuromorphic Computing Roadmap / Intel Loihi & IBM Analog AI\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Loihi 2 and NorthPole deliver massive efficiency wins on narrow edge/inference tasks, yet analog weight drift, low write endurance, ADC area/power dominance, and scarcity of backprop-competitive local learning rules block frontier-scale adoption\ncompeting_approaches: Digital spiking arrays (Intel Loihi 2, SpiNNaker 2); analog PCM/ReRAM/FeFET crossbars (IBM NorthPole/Analog AI); electrochemical organic synapses (ECRAM); 3D monolithic compute-in-memory with native local-learning rules"
+}

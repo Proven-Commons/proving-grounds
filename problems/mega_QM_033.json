@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_033",
+  "title": "Electroweak Vacuum Metastability & Gravitational False-Vacuum Decay Rates",
+  "statement": "Given measured Higgs (125.1 GeV) and top-quark (~172.6 GeV) masses, does the Standard Model Higgs quartic coupling turn negative around 10^10 GeV—making our universe metastable—and could primordial black holes seed catastrophic bubble nucleation?",
+  "field": "Higgs Physics & Quantum Tunneling",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1977,
+  "originators": [
+    "Sidney Coleman, Frank De Luccia, Giuseppe Degrassi et al."
+  ],
+  "prize": {
+    "label": "CERN HL-LHC / FCC-ee Precision Top/Higgs Program",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-004",
+    "QM-053",
+    "ASTRO-010",
+    "ASTRO-015",
+    "GR-006"
+  ],
+  "related": [],
+  "notes": "formal_expression: λ(μ > 10^{10} GeV) < 0;   Γ/V = A exp(-S_E[φ_{bounce}]/ℏ)  (Coleman–De Luccia tunneling)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; depends on sub-GeV top-quark mass measurement and unknown UV Planck-scale operators\nregistry_source: CERN LHC Higgs Precision / Cosmological Vacuum Decay Literature\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Current central values of m_t and m_H place the Standard Model squarely in the metastable band (lifetime >> 10^100 yr without seeds), but unknown Planck-scale operators or evaporating PBHs could drastically alter stability\ncompeting_approaches: Precision top-quark pole mass at HL-LHC and future e+e- Higgs factories; real-time quantum-simulator vacuum decay analogs (ultracold atoms); black-hole-seeded bounce calculations (Gregory–Moss)"
+}

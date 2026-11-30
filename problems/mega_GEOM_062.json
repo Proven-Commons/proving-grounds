@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_062",
+  "title": "Kannan–Lovász–Simonovits (KLS) Isoperimetric Conjecture",
+  "statement": "Does there exist a universal dimension-independent constant C > 0 such that the Cheeger isoperimetric constant of every isotropic log-concave probability measure μ in ℝ^n satisfies ψ_μ ≤ C (i.e., half-spaces are nearly optimal isoperimetric cuts)?",
+  "field": "High-Dimensional Convex Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Ravi Kannan, László Lovász & Miklós Simonovits"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Major 2021-2025 Breakthrough Momentum)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-057",
+    "GEOM-061",
+    "GEOM-003",
+    "HUB:PERCOLATION",
+    "HUB:CAUSAL_INFERENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: μ isotropic log-concave on ℝ^n  ==>  inf_A μ(∂A)/min(μ(A), 1-μ(A)) ≥ c_0 > 0 (indep. of n)?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; stochastic localization (Eldan, Chen, Klartag, Guan) drove historic 2021-2024 breakthroughs resolving Bourgain's slicing conjecture (Dec 2024) while leaving the O(1) KLS constant open.\nregistry_source: Kannan-Lovász-Simonovits (1995) Isoperimetric Problems for Convex Bodies\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: In Dec 2024, Klartag & Lehec (building on Guan) completely proved Bourgain's Slicing Conjecture (O(1) isotropic constant); for full KLS, the best bound is O(√log n) (Klartag 2023), leaving the dimension-free O(1) constant open!\ncompeting_approaches: Eldan stochastic localization; Yuansi Chen (2021) n^{o(1)} breakthrough; Klartag-Lehec (2022) & Klartag (2023) O(√log n); Guan (2024) & Klartag-Lehec (Dec 2024) resolution of Bourgain's slicing problem"
+}

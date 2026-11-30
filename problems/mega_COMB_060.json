@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_060",
+  "title": "Gal's γ-Vector Conjecture (Strengthening Charney–Davis) for Flag Homology Spheres",
+  "statement": "For EVERY flag (clique-complex) triangulation Δ of a (d - 1)-dimensional homology sphere, are all coefficients of its symmetric γ-polynomial γ(Δ, t) = ∑_{i=0}^{⌊d/2⌋} γ_i t^i nonnegative (generalizing the Charney–Davis conjecture (-1)^k h(Δ; -1) ≥ 0)?",
+  "field": "Topological & Geometric Combinatorics",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2005,
+  "originators": [
+    "Światosław R. Gal / Ruth Charney & Michael W. Davis (1995)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-033",
+    "GEOM-059",
+    "COMB-031",
+    "COMB-044"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δ flag homology (d-1)-sphere, h(Δ, t) = ∑_{i=0}^{⌊d/2⌋} γ_i t^i (1+t)^{d-2i}  ==>  γ_i(Δ) ≥ 0 ∀i ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No general proof; Adiprasito's Hodge-theoretic proof of the g-conjecture (2018) did not resolve the flag γ-nonnegativity inequalities in dim ≥ 5.\nregistry_source: Gal (2005) Real Root Conjecture Fails for Five- and Higher-Dimensional Spheres / Charney-Davis (1995)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all flag spheres of dimension ≤ 3 (Davis-Okun 2001 via L²-Betti numbers!), Coxeter complexes, and barycentric subdivisions; completely open for general flag homology spheres of dimension ≥ 5 (note Gal himself disproved real-rootedness in dim 5)!\ncompeting_approaches: Davis-Okun (2001) L²-cohomology proof of Charney-Davis in dim 3 (implying Gal for d ≤ 4); Postnikov-Reiner-Williams / Nevo-Petersen nested/Coxeter complexes; Chudnovsky-Nevo graph-theoretic reductions; Singer L²-Betti conjecture connection (implies Charney-Davis in all dims!)"
+}

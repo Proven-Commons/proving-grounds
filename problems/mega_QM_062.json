@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_062",
+  "title": "Koide Formula & Empirical Mass-Matrix Patterns: Coincidence or Hidden Symmetry?",
+  "statement": "Why do the measured pole masses of the electron, muon, and tau lepton satisfy Koide's algebraic relation Q = (m_e + m_μ + m_τ) / (√m_e + √m_μ + √m_τ)^2 = 0.666661(7)—matching exactly 2/3 to 10 parts per million?",
+  "field": "Flavor Physics & Phenomenology",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Yoshio Koide"
+  ],
+  "prize": {
+    "label": "Theoretical Flavor Physics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-036",
+    "QM-050",
+    "QM-035"
+  ],
+  "related": [],
+  "notes": "formal_expression: Q = (m_e + m_μ + m_τ) / (√m_e + √m_μ + √m_τ)^2 = 0.666661 ± 0.000007  ≈  2/3\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; remains unexplained why pole masses satisfy Q = 2/3 to ~10^-5 while running masses deviate\nregistry_source: PDG Charged Lepton Masses / Flavor Symmetry Literature\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Improved Belle II tau-mass precision (1776.91 ± 0.12 MeV) kept Koide's relation within 1σ of exact 2/3 at the pole masses, deepening the mystery of why QED radiative corrections do not spoil it\ncompeting_approaches: Flavon potential minimization with discrete S_3 / A_4 symmetries; radiative QED running puzzles (pole vs. MS-bar masses); composite preon / brane-intersection models; statistical look-elsewhere scrutiny"
+}

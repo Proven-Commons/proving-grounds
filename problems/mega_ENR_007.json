@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_007",
+  "title": "Ultra-Low-Energy Membrane Desalination & Zero-Liquid-Discharge Critical Mineral Brine Recovery",
+  "statement": "Reverse osmosis already runs near the thermodynamic minimum (~1.1 kWh/m³), yet discharges ecological-damaging hypersaline brine and cannot selectively isolate single ions (Li+, Mg2+, B); can sub-nanometer aquaporin-mimetic membranes solve freshwater AND critical-mineral scarcity via Zero-Liquid-Discharge brine mining?",
+  "field": "Water Engineering & Chemical Separations",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1960,
+  "originators": [
+    "Sidney Loeb & Srinivasa Sourirajan / Menachem Elimelech"
+  ],
+  "prize": {
+    "label": "NAWI Energy-Water Desalination Hub / DOE Critical Minerals",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-032",
+    "ENR-034",
+    "GEO-037",
+    "ENR-006",
+    "HUB:QUANTUM_CHEM"
+  ],
+  "related": [],
+  "notes": "formal_expression: Permeability-Selectivity Trade-Off: Sub-Angstrom Ion Discrimination (Li+ vs. Mg2+) Without Biofouling\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Sub-Nanometer Membrane Physics Frontier\nregistry_source: NAWI Energy-Water Desalination Hub / DOE Critical Minerals\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Separating Li+ from chemically similar Mg2+ at gigaliter industrial scale remains blocked by sub-nanometer membrane defect pinholes and biofouling, even as >4 billion people experience severe seasonal water scarcity\ncompeting_approaches: Graphene-oxide, MOF, and covalent-organic-framework sub-nm ion-selective membranes; biomimetic aquaporin channels; electrodialysis & capacitive deionization; direct lithium extraction (DLE) from geothermal and desalination brines"
+}

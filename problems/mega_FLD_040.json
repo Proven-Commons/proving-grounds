@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_040",
+  "title": "Shock-Wave Structure & Entropy Generation in Polyatomic, Multi-Component & Dusty Gases",
+  "statement": "Why do continuum Navier–Stokes shock-thickness predictions fail by >2× above Mach 2 even in simple argon, and what universal kinetic-continuum framework governs asymmetric bimodal shock fronts, bulk-viscosity sub-shocks in CO2, and dusty/two-phase shock dispersion?",
+  "field": "Compressible Gas Dynamics & Kinetic Theory",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1952,
+  "originators": [
+    "Harold Grad, Hans Mott-Smith, Tommaso Ruggeri & G. A. Bird"
+  ],
+  "prize": {
+    "label": "Kinetic Theory & Hyperbolic PDE Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-035",
+    "FLD-036",
+    "FLD-038",
+    "FLD-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: L_{shock} / λ_1  deviates >2× from Navier–Stokes at M > 2;  sub-shock formation in high bulk-viscosity polyatomics\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; DSMC, ES-BGK kinetic solvers & electron-beam shock-tube diagnostics benchmark profiles\nregistry_source: Shock Waves / Kinetic Theory & Extended Thermodynamics Canon\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: DSMC reproduces monatomic shock density profiles well, yet computationally tractable hyperbolic PDE models capturing heavy-light gas species separation, CO2 vibrational sub-shocks, and particle-laden dusty shock waves without full 6D kinetic cost remain open\ncompeting_approaches: Rational Extended Thermodynamics (Ruggeri–Sugiyama) for polyatomic bulk viscosity; multi-species Boltzmann-Enskog kinetic solvers; electron-beam fluorescence & femtosecond Rayleigh-scattering shock-front profiling"
+}

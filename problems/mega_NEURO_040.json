@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_040",
+  "title": "Neural Basis of Recursive Language, Compositional Syntax & Language-vs-Thought Dissociation",
+  "statement": "How does the left frontotemporal language network implement hierarchical recursive syntax, why is it anatomically dissociated from mathematical, logical, and social reasoning networks, and how much grammatical structure is biologically innate?",
+  "field": "Neurolinguistics & Cognitive Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "Noam Chomsky / Evelina Fedorenko / Stanislas Dehaene / Edward Chang"
+  ],
+  "prize": {
+    "label": "NIH NIDCD / Simons & MIT McGovern Language Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-002",
+    "NEURO-019",
+    "NEURO-063",
+    "BIO-021",
+    "HUB:ORIGIN_LANGUAGE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Finite Cortical Lexicon + Hierarchical Composition ==> Infinite Meaning (Anatomically Distinct From General Thought)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — LLMs predict left frontotemporal ECoG/fMRI variance strongly; how biological cortex builds recursive tree structures from ~1000× fewer tokens than LLMs remains open\nregistry_source: Neurolinguistics Frontier / Nature 2024 Fedorenko Language-Thought Review\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Fedorenko et al. (Nature 2024) synthesized overwhelming neuroimaging and aphasia evidence proving human language is a specialized tool for communication rather than the substrate of reasoning itself, while intracranial decoders reached >70 wpm speech decoding—yet the microcircuit implementation of compositional syntax remains open\ncompeting_approaches: Chomskyan Minimalist Merge vs. usage-based construction learning; LLM-to-brain alignment mapping predictive-coding syntax in intracranial ECoG (Fedorenko/Schrimpf/Chang); aphasia dissociation proofs (global aphasics retain intact logic & theory of mind)"
+}

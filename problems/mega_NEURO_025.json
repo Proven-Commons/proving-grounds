@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_025",
+  "title": "Role of Brain Oscillations (Theta, Gamma, Cross-Frequency Coupling): Causal Clock vs. Epiphenomenon?",
+  "statement": "Are mesoscopic brain rhythms (theta 4–8 Hz, alpha/beta 8–30 Hz, gamma 30–100 Hz) and traveling cortical waves causal computational clocks that route information and multiplex memory—or largely structural metabolic exhaust of excitation-inhibition balance?",
+  "field": "Neurophysiology & Systems Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1929,
+  "originators": [
+    "Hans Berger / György Buzsáki / Pascal Fries / Earl Miller / Nancy Kopell"
+  ],
+  "prize": {
+    "label": "NIH BRAIN / European Research Council Neurophysiology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-005",
+    "NEURO-022",
+    "NEURO-034",
+    "NEURO-027",
+    "MED-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: Cross-Frequency Phase-Amplitude Coupling (θ–γ) & Cortical Traveling Waves ==> Causal Routing vs. Exhaust?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Closed-loop phase-locked optogenetics & tACS test causal effects; separating genuine oscillatory routing from non-sinusoidal aperiodic/burst exhaust remains contested\nregistry_source: Systems Neurophysiology Core Debates\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: 2023–2025 studies showed cortical traveling waves robustly predict perception and 40-Hz sensory/optogenetic entrainment modulates microglia in AD models, yet causal proof that gamma phase alignment universally gates inter-areal spikes remains actively disputed\ncompeting_approaches: Communication-Through-Coherence (Fries) vs. Communication-Through-Resonance critiques (Schneider/Vinck); traveling-wave spatio-temporal computing (Muller/Sejnowski); closed-loop phase-specific optogenetic & human temporal-interference stimulation"
+}

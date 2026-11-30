@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_025",
+  "title": "Breaking Sabatier Linear Scaling Relations in Heterogeneous & Electrocatalysis",
+  "statement": "How can heterogeneous catalysts systematically decouple tightly correlated adsorption energies of reaction intermediates (e.g., *OOH vs. *OH, *N vs. *NHx, *CO vs. *CHO) to surpass the Sabatier volcano ceiling by orders of magnitude?",
+  "field": "Theoretical & Surface Catalysis",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2007,
+  "originators": [
+    "Paul Sabatier (1911), Jens K. Nørskov, Frank Abild-Pedersen & Marc Koper"
+  ],
+  "prize": {
+    "label": "DOE Catalysis Science Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-003",
+    "CHEM-020",
+    "CHEM-026",
+    "CHEM-027",
+    "CHEM-030"
+  ],
+  "related": [],
+  "notes": "formal_expression: ΔE_{*OOH} = ΔE_{*OH} + 3.2 eV  (Universal scaling wall imposing η_{min} ≈ 0.37 V on flat metal OER/ORR!)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; Open Catalyst active-learning models search multi-functional non-scaling active pockets\nregistry_source: Science (Seh–Kibsgaard–Dickens–Chorkendorff–Nørskov–Jaramillo 2017) / Catalysis Theory\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Confinement, electric-field local-pH engineering, and dynamic oscillating potential/strain 'catalytic resonance' demonstrated proof-of-principle volcano escapes in model systems, yet scalable, stable industrial catalysts routinely breaking Sabatier scaling for ORR, OER, N2RR, and CO2RR remain open\ncompeting_approaches: 3D enzyme-like nanoconfined active pockets & hydrogen-bond donor/acceptor secondary coordination spheres; dynamic 'catalytic resonance' oscillating strain/potential forcing (Dauenhauer); dual-site bifunctional single-atom alloys & magnetic spin-state switching"
+}

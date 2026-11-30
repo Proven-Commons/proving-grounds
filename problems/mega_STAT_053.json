@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_053",
+  "title": "Optimal Sequential Adaptive Experimental Design in Nonlinear High-Dimensional Models",
+  "statement": "In nonlinear high-dimensional inverse problems and closed-loop automated scientific laboratories, when does sequential adaptive experimental design provably yield exponential or polynomial sample-complexity savings over optimal non-adaptive design, and how can optimal multi-step lookahead policies be computed tractably?",
+  "field": "Experimental Design & Active Learning",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1959,
+  "originators": [
+    "Jack Kiefer / Herman Chernoff / Steve Hanneke / Kevin Jamieson"
+  ],
+  "prize": {
+    "label": "Automated Science & Statistics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-041",
+    "STAT-052",
+    "STAT-002",
+    "HUB:DRUG_DESIGN"
+  ],
+  "related": [],
+  "notes": "formal_expression: inf_{adaptive π} 𝔼[Loss(θ̂_T)]  vs.  inf_{passive design} 𝔼[Loss(θ̂_T)]   for nonlinear high-D models ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active statistics & automated-science frontier\nregistry_source: Sequential Experimental Design & Active Learning Canon\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Amortized deep Bayesian experimental design enabled real-time adaptive policies in biology and physics labs, yet exact non-asymptotic characterization of the adaptivity gap in nonlinear high-dimensional systems remains open\ncompeting_approaches: Chernoff optimal sequential hypothesis testing; expected information gain (EIG) & amortized Bayesian experimental design (Foster–Rainforth); active learning disagreement coefficients (Hanneke); closed-loop self-driving lab optimization"
+}

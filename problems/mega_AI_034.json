@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_034",
+  "title": "Neural PDE Surrogates with Provable Conservation Laws, Stability & Rare-Extreme Tail Accuracy",
+  "statement": "How can neural operators solving chaotic PDEs (Navier–Stokes, MHD, elastodynamics) guarantee exact discrete mass/momentum/energy conservation, infinite-horizon rollout stability, and faithful prediction of 1-in-1,000-year extreme events never seen in training?",
+  "field": "Physics-Informed Machine Learning",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2019,
+  "originators": [
+    "George Karniadakis (PINNs) / Anima Anandkumar (FNO) / SciML Community"
+  ],
+  "prize": {
+    "label": "DOE SciML & Neural PDE Grand Challenges",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-015",
+    "HUB:NAVIER_STOKES",
+    "HUB:TURBULENCE",
+    "HUB:FUSION_PLASMA",
+    "SYS-032"
+  ],
+  "related": [],
+  "notes": "formal_expression: Neural Operator G_θ: u_0 ↦ u(t)  with  ‖G_θ(u_0) - S(u_0)‖ ≤ ε, Exact Conservation, Stable t → ∞\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active SciML frontier; long-rollout blowup and gray-swan extreme-event underestimation remain unsolved\nregistry_source: DOE Scientific Machine Learning (SciML) & Neural Operator Benchmarks\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Pure PINNs struggle on stiff multiscale PDEs while neural operators excel on smooth regimes; hybrid numerical-ML closures show major speedups, yet rigorous a posteriori error certificates and catastrophic out-of-distribution tail prediction remain open\ncompeting_approaches: Structure-preserving symplectic/equivariant neural operators; hybrid differentiable numerical-core + neural subgrid closures; probabilistic score-based PDE rollouts; spectral stability projection layers"
+}

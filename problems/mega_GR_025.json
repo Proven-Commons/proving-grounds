@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_025",
+  "title": "Extremal Horizon Instability (Aretakis) & Near-Extremal Quantum Schwarzian Throat",
+  "statement": "How do classical Aretakis transverse-derivative blowups on extremal horizons interact with newly discovered strongly coupled quantum Schwarzian throat fluctuations that drive the semiclassical density of states to zero at T → 0?",
+  "field": "Black Hole Geometry & Quantum Gravity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2011,
+  "originators": [
+    "Stefanos Aretakis / Luca Iliesiu & Gustavo Turiaci (2020)"
+  ],
+  "prize": {
+    "label": "Mathematical & Quantum Black Hole Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-020",
+    "GR-022",
+    "GR-007",
+    "GR-050"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂_r^k ψ|_{H^+} ~ v^{k-1} → ∞ (Aretakis);   ρ(E) ∝ e^{S_0} sinh(2π √(C E)) → 0 as E → 0 (non-SUSY)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; nonlinear backreaction of quantum Schwarzian modes on astrophysical near-extremal Kerr remains open\nregistry_source: Mathematical Relativity & Quantum Black Hole Thermodynamics\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Breakthrough path-integral results showed non-supersymmetric near-extremal black holes lack a sharp mass gap and instead vanish continuously in density of states via quantum Schwarzian modes; full 4D rotating Kerr extension is actively underway\ncompeting_approaches: JT-gravity Schwarzian path integral inside near-extremal AdS_2×S^2 throats (Iliesiu–Turiaci–Heydeman–Witten); nonlinear Aretakis horizon hair; near-extremal Kerr observational signatures (NHEK)"
+}

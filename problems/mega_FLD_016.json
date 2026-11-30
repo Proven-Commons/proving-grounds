@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_016",
+  "title": "Cavitation Bubble Collapse, Shock Erosion & Single-Bubble Sonoluminescence Core Physics",
+  "statement": "What exact opaque plasma core state and non-equilibrium chemical reactions govern picosecond photon emission during single- and multi-bubble sonoluminescence, and how can cavitation-cloud shock-wave metal erosion be predicted quantitatively?",
+  "field": "Cavitation & Acoustic Fluid Physics",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1934,
+  "originators": [
+    "Lord Rayleigh (1917), H. Frenzel, H. Schultes, Seth Putterman & Detlef Lohse"
+  ],
+  "prize": {
+    "label": "Acoustics & Multiphase Cavitation Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-014",
+    "FLD-015",
+    "FLD-040",
+    "FLD-048"
+  ],
+  "related": [],
+  "notes": "formal_expression: R R̈ + (3/2) Ṙ^2 = (P_B - P_∞)/ρ  ⇒  T_{core} > 15,000–20,000 K,  Δt ~ 40–100 ps flash,  GPa micro-jets\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; coupled plasma-hydrodynamic & reactive MD models probe picosecond collapse cores\nregistry_source: Reviews of Modern Physics (Brenner–Hilgenfeldt–Lohse) / Cavitation Physics\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Thermal bremsstrahlung in noble-gas plasma explains single-bubble optical spectra in water, while sulfuric-acid bubbles showed ionized O2+/Ar+ line emission (>15,000 K); exact core opacity, peak multi-bubble temperatures, and predictive hydrodynamic propeller/turbine erosion laws remain open\ncompeting_approaches: Thermal bremsstrahlung in noble-gas weakly ionized plasma cores; ultrafast synchrotron X-ray imaging of asymmetric wall-jet collapse; sonochemistry & acoustic-cavitation drug delivery; compressible multiphase RANS/LES erosion models"
+}

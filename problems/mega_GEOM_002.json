@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_002",
+  "title": "Smooth 4-Dimensional Poincaré Conjecture (SPC4)",
+  "statement": "Does the 4-dimensional sphere S^4 admit any exotic smooth structure—that is, a smooth 4-manifold homeomorphic but not diffeomorphic to the standard S^4?",
+  "field": "Differential & 4-Manifold Topology",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1961,
+  "originators": [
+    "Stephen Smale / John Milnor / Michael Freedman"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Last Unresolved Generalized Poincaré Dimension)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-034",
+    "GEOM-035",
+    "GEOM-038",
+    "GEOM-047",
+    "HUB:YANG_MILLS"
+  ],
+  "related": [],
+  "notes": "formal_expression: M^4 ≈_top S^4  ==>  M^4 ≅_diff S^4 ?\nstatus_2026: Completely Open\nai_verification_nov2026: No credible AI proof claim; reinforcement-learning handle-calculus searches (2024-2026) trivialized select candidate homotopy 4-spheres without settling existence of exotic S^4.\nregistry_source: Kirby Problem List (Problem 4.1) / Last Unresolved Poincaré Dimension\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Only remaining dimension of generalized Poincaré conjecture (topological 4D proved by Freedman 1982; smooth 3D by Perelman 2003); infinite uncountable exotic R^4 exist, leaving S^4 uniquely resistant.\ncompeting_approaches: Gluck twists & Cappell-Shaneson homotopy spheres; Khovanov & Rasmussen s-invariants for slice knots; Seiberg-Witten & Donaldson gauge invariants; Gay-Kirby trisections; cork twisting"
+}

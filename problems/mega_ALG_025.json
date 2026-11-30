@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_025",
+  "title": "Whitehead's Asphericity Conjecture",
+  "statement": "Is every connected subcomplex of a 2-dimensional aspherical CW-complex (π_2(X) = 0) necessarily aspherical itself?",
+  "field": "Combinatorial Group Theory & Algebraic Topology",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1941,
+  "originators": [
+    "J. H. C. Whitehead"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-026",
+    "ALG-023",
+    "ALG-024",
+    "ALG-038"
+  ],
+  "related": [],
+  "notes": "formal_expression: X a 2D CW-complex with π_2(X) = 0,  Y ⊆ X connected subcomplex  ==>  π_2(Y) = 0 ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Whitehead Conjecture (1941); Kourovka Notebook; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Bestvina & Brady (1997) proved a shocking dichotomy: either Whitehead's Asphericity Conjecture is FALSE or the Eilenberg-Ganea Conjecture is FALSE (for finite complexes); Howie reduced minimal counterexamples to two rigid cases, yet the conjecture remains unresolved after 85 years\ncompeting_approaches: Bestvina-Brady counterexample dichotomy (Whitehead vs. Eilenberg-Ganea); identities among group relations & Peiffer diagrams; Cockcroft property & Rosebrock-Pride diagrams; L^2-cohomology"
+}

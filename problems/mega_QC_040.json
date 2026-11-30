@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_040",
+  "title": "Quantum Blind & Delegated Cloud Computation with Practical Low Communication Overhead",
+  "statement": "How can a purely classical client delegate a large fault-tolerant quantum algorithm (e.g., proprietary drug simulation) to an untrusted remote quantum cloud server—hiding both inputs and circuit—with practical low latency and minimal qubit overhead?",
+  "field": "Quantum Cloud Security & Cryptography",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2009,
+  "originators": [
+    "Anne Broadbent, Joseph Fitzsimons, Elham Kashefi / Urmila Mahadev (QFHE)"
+  ],
+  "prize": {
+    "label": "Quantum Cloud Security Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-011",
+    "QC-008",
+    "AI-038",
+    "HUB:CRYPTO_OWF"
+  ],
+  "related": [],
+  "notes": "formal_expression: Client(Classical) ↔ Untrusted Server(QPU):  Hide(Input, Circuit, Output) ∧ Verify Correctness at Overhead < 5×\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Theoretically possible via Universal Blind QC & QFHE, yet communication/quantum-memory overheads are ~10^4× too large for real quantum clouds\nregistry_source: Cloud Quantum Computing Privacy & Verifiability Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: A landmark 2024 photonic-ion experiment demonstrated verified blind cloud computation for tiny circuits, yet purely classical-client QFHE still imposes massive homomorphic-key-switching qubit overheads infeasible on early fault-tolerant machines\ncompeting_approaches: Quantum Fully Homomorphic Encryption (Mahadev QFHE using LWE); photonic measurement-based Universal Blind Quantum Computing (UBQC); verified blind photonic server demos (Oxford/Vienna 2024); hybrid trusted-enclave + cryptographic protocols"
+}

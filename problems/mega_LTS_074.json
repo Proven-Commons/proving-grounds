@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_074",
+  "title": "Graph Burning Number Conjecture (b(G) <= ceil(sqrt(n)))",
+  "statement": "Can every connected graph G on n vertices be burned in at most ceil(sqrt(n)) rounds (where each round existing fires spread to all neighbors and one new vertex is ignited)?",
+  "field": "Graph Contagion & Information Spreading",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2016,
+  "originators": [
+    "Anthony Bonato, Jeannette Janssen & Elham Roshanbin"
+  ],
+  "prize": {
+    "label": "Left to Solve / Papers (BurningNumberConjecture)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:CASCADING_NETS",
+    "HUB:HADWIGER",
+    "HUB:PERCOLATION"
+  ],
+  "related": [],
+  "notes": "formal_expression: b(G) <= ceil(sqrt(n))  for every connected graph G on n vertices  (known: <= sqrt(4n/3)+1)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Papers (BurningNumberConjecture.burning_number_conjecture)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Norin & Turcotte (2022–2024) proved the conjecture asymptotically up to (1+o(1))sqrt(n), yet closing the exact ceil(sqrt(n)) bound for all finite n remains open.\ncompeting_approaches: Spanning-tree reduction (suffices to prove for trees), Norin-Turcotte asymptotic proof b(G) <= (1+o(1))sqrt(n), structural caterpillar/spider decompositions"
+}

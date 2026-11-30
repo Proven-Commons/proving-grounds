@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_008",
+  "title": "Higher-Genus Willmore Conjecture for Embedded Surfaces in ℝ^3 (g ≥ 2)",
+  "statement": "Among all smoothly embedded closed surfaces Σ_g ⊂ ℝ^3 of genus g ≥ 2, is the Willmore bending energy W(Σ) = ∫_Σ H^2 dA uniquely minimized (up to Möbius transformations) by the stereographic projection of Lawson's minimal surface ξ_{g,1} ⊂ S^3?",
+  "field": "Geometric Analysis & Conformal Differential Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "Thomas J. Willmore (generalized by Kusner 1989; post-Marques–Neves 2012)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XGEOM-010",
+    "XGEOM-009",
+    "XGEOM-034"
+  ],
+  "related": [],
+  "notes": "formal_expression: inf_{Σ_g ↪ ℝ^3} ∫_{Σ_g} H^2 dA  =  Area(ξ_{g,1} ⊂ S^3)   (for all g ≥ 2;  g = 1 solved = 2π^2)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for genus g ≥ 2; Marques–Neves (2012, Annals) proved g = 1 (Clifford torus = 2π^2), while Kusner's conjecture that Lawson's minimal surface ξ_{g,1} minimizes Willmore energy for all g ≥ 2 remains open\nregistry_source: Willmore 1965 / Kusner 1989 / Marques–Neves Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Marques & Neves (2012) solved the iconic g = 1 Clifford torus case via min-max sweepouts, and Simon / Bauer–Kuwert proved smooth minimizers EXIST for every g ≥ 2 with W < 8π; identifying the exact minimizer as Lawson's ξ_{g,1} (even for genus g = 2, where Area(ξ_{2,1}) ≈ 21.91) remains completely open\ncompeting_approaches: Almgren–Pitts min-max theory (solved g = 1 via 5-parameter canonical family); Simon–Bauer–Kuwert existence of smooth genus-g minimizers; Hsu–Kusner–Sullivan numerical bounds & Kapouleas–Wiygul index of Lawson surfaces"
+}

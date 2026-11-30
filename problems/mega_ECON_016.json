@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_016",
+  "title": "Natural-Capital Accounting, Planetary Boundaries & Green Growth vs. Degrowth Decoupling Limits",
+  "statement": "Can global GDP continue compounding indefinitely via rapid absolute decoupling of carbon, material throughput, and biodiversity loss (Green Growth), or do thermodynamic and ecological boundaries enforce hard limits requiring post-growth steady-state welfare metrics?",
+  "field": "Ecological & Environmental Economics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1972,
+  "originators": [
+    "Partha Dasgupta (Dasgupta Review 2021) / Herman Daly / William Nordhaus / Johan Rockström"
+  ],
+  "prize": {
+    "label": "Dasgupta Review & UN Natural Capital Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-003",
+    "PHIL-051",
+    "HUB:CLIMATE_ECS",
+    "HUB:CARBON_CAPTURE",
+    "HUB:TIPPING_POINTS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Absolute Decoupling:  d(GDP)/dt > 0  ∧  d(CO_2, Material, Biodiversity Loss)/dt ≪ 0   Globally & Fast Enough?\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Earth-Observation Ecological Valuation Active — Macroeconomic Coupling Unresolved\nregistry_source: Dasgupta Review (UK Treasury) / UN SEEA / Stockholm Resilience Centre\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Over 30 advanced economies achieved consumption-based CO_2 decoupling from GDP, yet global material extraction and biodiversity depletion still climb tightly with world GDP, leaving global absolute ecological decoupling unproven at 2050 speed\ncompeting_approaches: Dasgupta Inclusive Wealth & Natural Capital Balance Sheets (UN SEEA); Carbon Pricing & Clean-Tech Learning Curves (Solar/Battery Wright's Law); Planetary-Boundary Ecological Economics (Raworth Doughnut); Circular Material Flow Accounting"
+}

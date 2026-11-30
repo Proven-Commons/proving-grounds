@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_016",
+  "title": "Physics of Deep-Focus Earthquakes (300–700 km) Under Extreme Confining Pressure",
+  "statement": "At 300-700 km depth, confining pressures (>10-23 GPa) should make rock flow plastically rather than fracture—yet massive M8+ deep-focus earthquakes rupture explosively at supersonic speeds; which physical mechanism (transformational faulting of metastable olivine, thermal runaway shear, or dehydration embrittlement) causes them?",
+  "field": "Seismology & High-Pressure Rock Mechanics",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1922,
+  "originators": [
+    "Herbert Hall Turner / Kiyoo Wadati / Harry Green / Cliff Frohlich"
+  ],
+  "prize": {
+    "label": "COMPRES / IRIS Deep Seismology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-001",
+    "HUB:FRACTURE",
+    "GEO-005",
+    "GEO-031"
+  ],
+  "related": [],
+  "notes": "formal_expression: P = 10-23 GPa: Frictional Slip Threshold tau_f = mu P >> Rock Shear Strength -> Brittle Rupture Paradox\nstatus_2026: Completely Open\nai_verification_nov2026: None — High-Pressure Mineral Fracture Frontier\nregistry_source: SCEC / IRIS / COMPRES High-Pressure Mineral Physics\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: Acoustic emissions during high-pressure olivine phase transitions were recorded in millimeter lab presses, yet the 2013 M8.3 Sea of Okhotsk and 2018 M8.2 Fiji deep quakes ruptured far wider than cold metastable olivine wedges can easily explain\ncompeting_approaches: Transformational faulting (olivine -> wadsleyite/ringwoodite anticracks); runaway adiabatic shear heating melting; synchrotron deformation-DIA multi-anvil acoustic-emission presses; supershear deep-slab seismic inversions"
+}

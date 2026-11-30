@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_009",
+  "title": "Ultra-Wide-Bandgap (Diamond / β-Ga2O3 / AlN) High-Voltage Power Electronics Mastery",
+  "statement": "How can we achieve simultaneously shallow n-type and p-type doping, large-diameter low-defect single-crystal wafers, and high thermal dissipation in ultra-wide-bandgap semiconductors (diamond 5.5 eV, AlN 6.2 eV, β-Ga2O3 4.9 eV) for near-lossless megawatt power conversion?",
+  "field": "Power Electronics & Semiconductor Materials",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1990,
+  "originators": [
+    "B. Jayant Baliga / Ultra-Wide-Bandgap Power Semiconductor Community"
+  ],
+  "prize": {
+    "label": "DOE ARPA-E / UWBG Power Electronics Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-005",
+    "HW-023",
+    "SYS-007",
+    "HUB:GRID_STORAGE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Baliga FOM ∝ ε μ E_c^3  (Diamond > 10,000× Si, Blocked by Deep Dopant Activation & Wafer Defects)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active power-materials frontier; diamond promises >10,000× silicon Baliga merit yet lacks shallow n-type dopants and affordable 200 mm wafers\nregistry_source: DOE Ultra-Wide-Bandgap (UWBG) Power Electronics Roadmap\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: SiC and GaN now dominate EV inverters and fast chargers, while β-Ga2O3 still lacks native p-type doping and thermal conductivity (~15 W/mK), and single-crystal diamond power transistors remain small-area lab devices due to deep phosphorus donors\ncompeting_approaches: Heteroepitaxial wafer-scale single-crystal diamond (step-flow CVD); β-Ga2O3 bonded to diamond/SiC heat spreaders with p-type heterojunction oxides (NiO); polarization-doped AlGaN/AlN; vertical GaN-on-GaN switches"
+}

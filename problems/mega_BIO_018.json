@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_018",
+  "title": "Origin & Evolutionary Stability of Eusociality (Kin Selection vs. Multilevel Selection)",
+  "statement": "Why has extreme eusociality with sterile worker castes evolved only ~20 times across all animals (ants, termites, naked mole-rats, snapping shrimp), and what exact ecological vs. genetic thresholds trigger irreversible superorganismality?",
+  "field": "Behavioral Ecology & Sociobiology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "W. D. Hamilton / E. O. Wilson / Martin Nowak"
+  ],
+  "prize": {
+    "label": "Core Behavioral Ecology Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-008",
+    "BIO-015",
+    "BIO-049",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Hamilton's Rule: rB > C  vs.  Ecological Fortress Defense & Monogamy Window Thresholds\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Hybrid Computational-Empirical — Game-theoretic inclusive fitness & Price-equation equivalence established mathematically; ecological rarity of sterile castes remains open\nregistry_source: Evolutionary Biology Debates / Sociobiology Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Comparative genomics confirmed strict ancestral monogamy preceded every eusocial origin in Hymenoptera and termites, yet predicting why ecologically similar mammals or beetles fail to cross the sterile-caste threshold remains unsolved\ncompeting_approaches: Lifetime monogamy hypothesis (Boomsma); inclusive fitness & social policing; multilevel group selection (Nowak-Tarnita-Wilson); comparative social-insect neurogenomics"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XANL_022",
+  "title": "Global Regularity of Large-Data 3D Vlasov–Poisson–Landau Kinetic Equations",
+  "statement": "Do smooth, large-amplitude initial plasma distributions f_0(x, v) ≥ 0 for the full spatially inhomogeneous 3D Vlasov–Poisson–Landau kinetic equation remain smooth for all time without concentration singularities?",
+  "field": "Kinetic Theory & Integro-Differential PDEs",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1936,
+  "originators": [
+    "Lev Landau & Anatoly Vlasov (modern PDE program: Villani, Guo, Guillen–Silvestre)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Hilbert 6th Problem Kinetic Pillar)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:FUSION_PLASMA",
+    "HUB:NAVIER_STOKES",
+    "XANL-028",
+    "XANL-021"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂_t f + v·∇_x f + E(t,x)·∇_v f = Q_Landau(f, f),  E = -∇_x Δ^{-1}(∫f dv - 1)  on ℝ^3_x × ℝ^3_v\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof for the full spatially inhomogeneous 3D system; Guillen–Silvestre (Nov 2023) proved global regularity for the spatially HOMOGENEOUS Coulomb Landau equation via Fisher-information monotonicity\nregistry_source: Villani–Guo Kinetic Canon / Guillen–Silvestre 2023 Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Guillen & Silvestre (Nov 2023) solved the 87-year-old spatially homogeneous Coulomb Landau regularity problem by proving Fisher information decreases monotonically; extending this breakthrough to spatially INHOMOGENEOUS 3D Landau and Vlasov–Poisson–Landau with self-consistent electric fields remains completely open\ncompeting_approaches: Guillen–Silvestre (2023) Fisher-information monotonicity (solved space-homogeneous Coulomb Landau); Imbert–Silvestre Harnack/Schauder conditional regularity; Yan Guo near-Maxwellian global stability"
+}

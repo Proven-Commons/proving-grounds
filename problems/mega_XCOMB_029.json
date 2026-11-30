@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_029",
+  "title": "Ringel's Earth–Moon Coloring Problem (Chromatic Number of Thickness-2 Graphs)",
+  "statement": "What is the EXACT maximum chromatic number χ_2 ∈ {9, 10, 11, 12} of a thickness-2 graph (the union of TWO planar graphs on the same vertex set — Ringel's 'Earth–Moon' map coloring problem)?",
+  "field": "Topological Graph Theory & Map Coloring",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1959,
+  "originators": [
+    "Gerhard Ringel"
+  ],
+  "prize": {
+    "label": "Academic Prestige (67-Year Biplanar Coloring Classic)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XCOMB-006",
+    "XCOMB-007",
+    "XCOMB-027",
+    "HUB:HADWIGER"
+  ],
+  "related": [],
+  "notes": "formal_expression: χ_2 = max{χ(G_1 ∪ G_2) : G_1, G_2 planar on same vertex set}  ∈  {9, 10, 11, 12}\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; after 67 years the exact maximum chromatic number of thickness-2 graphs (maps simultaneously drawn on Earth and Moon) remains trapped in {9, 10, 11, 12}\nregistry_source: Ringel 1959 / Gethner–Sulanke–Hutchinson Survey / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Euler's formula immediately gives χ_2 ≤ 12, and Thom Sulanke (1974) found an explicit 11-vertex thickness-2 graph with χ = 9 (beating Ringel's original conjecture of 8!); for over 50 years since 1974, NOBODY has found a 10-chromatic thickness-2 graph OR proved χ_2 ≤ 11!\ncompeting_approaches: Heawood-style Euler-formula degeneracy upper bound (gives ≤ 12 trivially since average degree < 12); Sulanke (1974) 11-vertex K_6 + C_5 join lower bound (gives ≥ 9!); Hutchinson–Jackson–Ringeisen & Gethner–Sullivan-Goddard–Sulanke biplanar critical-graph searches"
+}

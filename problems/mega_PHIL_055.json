@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_055",
+  "title": "Philosophy of Punishment: Retributivism, Deterrence & Restorative Justice Without Libertarian Free Will",
+  "statement": "What morally justifies the state deliberately inflicting suffering on offenders—proportional retributive desert (which falters if libertarian free will is illusory), consequentialist deterrence (which risks punishing the innocent or disproportionate sentences), or public-health quarantine models?",
+  "field": "Legal & Moral Philosophy",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1764,
+  "originators": [
+    "Cesare Beccaria / Immanuel Kant / H. L. A. Hart / Gregg Caruso & Derk Pereboom"
+  ],
+  "prize": {
+    "label": "Core Philosophy of Criminal Law",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 5,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-003",
+    "PHIL-045",
+    "HUM-041",
+    "ECON-051"
+  ],
+  "related": [],
+  "notes": "formal_expression: Retributive Desert (Requires Free Will?)  vs.  Deterrence (Risk of Scapegoating)  vs.  Quarantine Incapacitation\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Philosophy of Criminal Law)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / Jurisprudence\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Behavioral genetics, neuroimaging mitigation defenses, and algorithmic recidivism-scoring controversies have intensified scrutiny of retributive desert while exposing civil-liberties dangers in preventive incapacitation\ncompeting_approaches: Mixed Hybrid Theories (H. L. A. Hart); Public-Health Quarantine Model (Pereboom, Caruso); Expressive Communicative Punishment (Duff); Restorative & Rehabilitative Justice; Neo-Retributivism (Michael Moore)"
+}

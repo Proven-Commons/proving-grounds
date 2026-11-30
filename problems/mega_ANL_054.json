@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_054",
+  "title": "Existence of Periodic Billiard Orbits in Arbitrary Obtuse Triangles",
+  "statement": "Does EVERY triangle in the Euclidean plane—including every irrational obtuse triangle with largest angle arbitrarily close to 180°—admit at least one closed periodic billiard trajectory that avoids the vertices?",
+  "field": "Polygonal Billiards & Dynamical Systems",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1775,
+  "originators": [
+    "Giovanni Fagnano / Masur / Richard Schwartz"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 3,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-052",
+    "ANL-053",
+    "GEOM-068",
+    "ANL-064"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ triangle T ⊂ ℝ² (max angle θ < π):  ∃ periodic non-vertex billiard orbit in T ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No proof for all obtuse triangles; computer-assisted unfolding & neural search extend periodic-orbit certificates past 112.4° without covering all angles up to 180°.\nregistry_source: Masur-Tabachnikov Rational Billiards / Schwartz (2009) Obtuse Billiards\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Solved for all acute, right, rational-angle, and obtuse triangles up to ~112.4°; remarkably, whether an arbitrary flat obtuse triangle (say with obtuse angle 135° and irrational ratios) MUST have a periodic billiard path remains open after 250 years!\ncompeting_approaches: Fagnano (1775) orthic triangle for all acute triangles; Masur (1986) proof for all rational-angle polygons via Teichmüller dynamics; Schwartz (2009) computer-assisted proof up to 100° (extended by Tokarsky/Hooper/Schwartz toward ~112.4°); unfolding word combinatorics"
+}

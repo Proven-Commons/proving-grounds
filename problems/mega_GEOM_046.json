@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_046",
+  "title": "Fox's Trapezoidal Conjecture for Alexander Polynomials of Alternating Knots",
+  "statement": "For every alternating knot K ⊂ S³, do the absolute values of the coefficients of its Alexander polynomial Δ_K(t) form a trapezoidal sequence (strictly increasing, then constant on a plateau, then strictly decreasing)?",
+  "field": "Knot Theory & Algebraic Combinatorics",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1962,
+  "originators": [
+    "Ralph Fox"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 3,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-039",
+    "GEOM-041",
+    "COMB-043",
+    "COMB-060"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δ_K(t) = ∑ (-1)^i a_i t^i (K alternating)  ==>  a_0 < a_1 < ... < a_m = ... = a_{n-m} > ... > a_n ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; computational checks verify alternating knots up to 19+ crossings while general proof eludes algebraic and Floer methods.\nregistry_source: Fox (1962) Some Problems in Knot Theory\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for 2-bridge knots, genus ≤ 2 alternating knots, and certain arborescent families; log-concavity (stronger Stoimenow version) fails in rare cases, while Fox's trapezoidal conjecture remains open in general.\ncompeting_approaches: Hartley (2-bridge knots), Murasugi (algebraic alternating knots), Ozsváth-Szabó (genus ≤ 2), Hirasawa-Murasugi; Lorentzian polynomials & Huh-style Hodge theory for spanning trees of planar graphs"
+}

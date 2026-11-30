@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_004",
+  "title": "Real-Time Low-Latency Fault-Tolerant Decoding & Universal Logic on Good qLDPC Codes",
+  "statement": "How can we perform fast, parallel, fault-tolerant universal logical gates and sub-microsecond real-time syndrome decoding on high-rate quantum LDPC codes to slash physical-to-logical qubit overhead by 10–50× over surface codes?",
+  "field": "Quantum Error Correction",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2021,
+  "originators": [
+    "Pavel Panteleev & Gleb Kalachev / Anthony Leverrier & Gilles Zémor / Sergey Bravyi et al."
+  ],
+  "prize": {
+    "label": "IBM / Google / QuEra / Academic QEC Race",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-001",
+    "QC-002",
+    "QC-013",
+    "QC-034",
+    "HW-011"
+  ],
+  "related": [],
+  "notes": "formal_expression: Good qLDPC [[n, k=Θ(n), d=Θ(n)]]  +  Sub-μs Hardware Decoder + Parallel Non-Clifford Logic\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active QEC engineering frontier; good qLDPC memories exist mathematically, yet fast addressable logical gates & sub-μs decoders remain open\nregistry_source: IEEE / IBM Gross Code / QuEra qLDPC Fault-Tolerance Roadmaps\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Bivariate bicycle and hypergraph-product codes cut quantum memory overhead ~10×, yet individually addressing packed logical qubits without sequential time-overhead blowup and executing sub-microsecond decoding without backlog remain active bottlenecks\ncompeting_approaches: Bivariate Bicycle (Gross) codes on near-planar superconducting chips; transversal gates in reconfigurable neutral-atom shuttling arrays; qLDPC lattice surgery & homomorphic measurements; ASIC/FPGA BP-OSD & neural syndrome decoders"
+}

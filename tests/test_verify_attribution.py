@@ -263,6 +263,16 @@ class CommitmentTests(unittest.TestCase):
 
 class RevealTests(unittest.TestCase):
     SRC = "theorem t : True := trivial"
+    PROBLEM = {
+        "schema": va.PROBLEM_SCHEMA, "id": "p1", "title": "t", "statement": "s",
+        "field": "f", "scores": {"note": "n"},
+        "verification": {"contract": "lean-proof", "mode": "named-theorem",
+                         "statement_decl": None, "type_sha256": None},
+        "status": "open",
+        "source": {"repo": "o/r", "path": "problems/p1.json", "commit": "0" * 40,
+                   "license": "MIT", "url": "https://example.invalid/p1",
+                   "authors": ["a"], "retrieved": "2026-11-01"},
+    }
 
     def setUp(self):
         self.h = va.commitment_hash("p1", "alice", NONCE, self.SRC)
@@ -274,7 +284,7 @@ class RevealTests(unittest.TestCase):
     def reveal(self, gh, author="alice"):
         return va.verify_reveal(
             gh, repo="o/r", issue=1, pr_author=author, problem_id="p1",
-            nonce=NONCE, source=self.SRC, kernel_expr_sha256=KH_A,
+            nonce=NONCE, source=self.SRC, kernel_expr_sha256=KH_A, problem=self.PROBLEM,
         )
 
     def test_accepts_unedited_comment_across_pages(self):
@@ -316,7 +326,8 @@ class RevealTests(unittest.TestCase):
         gh = self.gh([comment(1, "alice", va.commitment_token("p1", h), "2026-11-01T00:00:00Z")])
         with self.assertRaisesRegex(E, "#eval"):
             va.verify_reveal(gh, repo="o/r", issue=1, pr_author="alice", problem_id="p1",
-                             nonce=NONCE, source=src, kernel_expr_sha256=KH_A)
+                             nonce=NONCE, source=src, kernel_expr_sha256=KH_A,
+                             problem=self.PROBLEM)
 
     def test_rejects_partial_token(self):
         gh = self.gh([comment(1, "alice", self.token + "ff", "2026-11-01T00:00:00Z")])

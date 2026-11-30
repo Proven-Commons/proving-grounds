@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_044",
+  "title": "Optimal Sensor Placement & Active Information Gathering in Chaotic High-Dimensional Spatiotemporal Fields",
+  "statement": "Given a limited fleet of mobile sensors (drones, weather balloons, satellites, ocean floats) monitoring a chaotic spatiotemporal field (wildfire spread, hurricane intensification, methane/chemical plumes), what real-time active trajectory policy maximally reduces global forecast uncertainty?",
+  "field": "Estimation, Filtering & Active Sensing",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1972,
+  "originators": [
+    "Data Assimilation, Optimal Experimental Design & Mobile Sensor Network Communities"
+  ],
+  "prize": {
+    "label": "NOAA / NASA Targeted Observation & Active Sensing Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-015",
+    "AI-052",
+    "SYS-032",
+    "SYS-042",
+    "HUB:CLIMATE_ECS"
+  ],
+  "related": [],
+  "notes": "formal_expression: argmax_{Trajectories u_{1:M}} I( Field State X_{t+H} ; Measurements Y(u_{1:M}) )  for Chaotic PDEs (NP-Hard Submodular+)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active nonlinear-estimation frontier; exact Bayesian filtering (Kushner-Stratonovich) is infinite-dimensional, and selecting moving sensor trajectories in chaotic plumes/storms is NP-hard\nregistry_source: IEEE / SIAM Data Assimilation & Active Sensing Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Differentiable ML weather emulators (2025-2026) finally allow fast sensitivity gradients pinpointing where extra atmospheric observations help most, yet coordinating autonomous sensor fleets under real-time communication loss and strongly non-Gaussian wildfire/plume dynamics stays open\ncompeting_approaches: Ensemble Kalman / particle-flow data assimilation coupled with ergodic search & submodular optimization; differentiable AI weather models enabling instant adjoint sensitivity targeting of high-value observations; multi-robot informative path planning"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_043",
+  "title": "Cabling Conjecture (González-Acuña & Short)",
+  "statement": "If Dehn surgery on a nontrivial knot K ⊂ S³ yields a reducible 3-manifold (a nontrivial connected sum), must K be a cable knot and the surgery slope be its cabling slope?",
+  "field": "3-Manifold Topology",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Francisco González-Acuña & Hamish Short"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-042",
+    "GEOM-044",
+    "GEOM-045",
+    "GEOM-038"
+  ],
+  "related": [],
+  "notes": "formal_expression: S³_r(K) reducible  ==>  K is a (p, q)-cable and r = pq ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; combinatorial planar-graph and Heegaard Floer obstructions remain human research.\nregistry_source: Kirby Problem List (Problem 1.79)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for alternating, arborescent, symmetric, low-bridge, and many hyperbolic knots, with slope proven integral (Gordon-Luecke); asymmetric hyperbolic knots remain open.\ncompeting_approaches: Gordon-Luecke integer-slope theorem (r ∈ ℤ); Scharlemann proof for satellite knots (up to winding constraints); Hoffman, Matignon-Sayari & Heegaard Floer d-invariant constraints; strongly invertible & symmetric knot proofs"
+}

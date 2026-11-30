@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_014",
+  "title": "Neural Basis of Affective Valence (Pleasure vs. Suffering Qualia) & Emotional Feelings",
+  "statement": "Why do certain neural firing patterns feel intrinsically aversive (agony, grief) while others feel intrinsically rewarding (joy, relief)—and are emotions evolutionarily hardwired subcortical modules or cortically constructed interoceptive predictions?",
+  "field": "Affective Neuroscience & Consciousness",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1884,
+  "originators": [
+    "William James / Jaak Panksepp / Antonio Damasio / Lisa Feldman Barrett / Joseph LeDoux"
+  ],
+  "prize": {
+    "label": "NIH BRAIN Affective Circuits / Wellbeing & Suffering Science",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-001",
+    "NEURO-003",
+    "NEURO-050",
+    "NEURO-055",
+    "MED-050"
+  ],
+  "related": [],
+  "notes": "formal_expression: Subcortical Hedonic Hotspots (NAc/VP/PAG) + Interoceptive Insula Predictions ==> Felt Positive/Negative Valence\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Circuit optogenetics separates wanting (dopamine) from liking (opioid hedonic hotspots); why valence feels intrinsically good or unbearable remains unsolved\nregistry_source: Affective Neuroscience / Theories of Emotion Debate\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Intracranial human recordings mapped distributed fronto-limbic-insular mood decoders enabling closed-loop depression DBS, yet fierce debate persists between subcortical primary-affect theories and cortical constructionist frameworks\ncompeting_approaches: Basic Emotion / Subcortical Affective Circuits (Panksepp); Theory of Constructed Emotion / Interoceptive Active Inference (Barrett, Seth); Higher-Order Cognitive Emotional Theory (LeDoux); Berridge wanting-vs-liking hedonic hotspots"
+}

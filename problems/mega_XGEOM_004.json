@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_004",
+  "title": "Generalized Property R (Property 2R) Conjecture for 2-Component Links",
+  "statement": "If 0-framed Dehn surgery on an n-component link L ⊂ S^3 (starting at n = 2) yields #_n (S^1 × S^2), must L be related to the n-component unlink by a sequence of handle slides?",
+  "field": "3- and 4-Dimensional Handlebody Topology",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Martin Scharlemann & Abigail Thompson (post-Gabai 1987 Property R)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Kirby List #1.82)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:SPC4",
+    "XGEOM-001",
+    "XGEOM-007"
+  ],
+  "related": [],
+  "notes": "formal_expression: S^3_{0,...,0}(L) ≅ #_n (S^1 × S^2)  ==>  L is handleslide-equivalent to the n-component unlink (open for n ≥ 2)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; Gompf–Scharlemann–Thompson (2010) identified explicit candidate counterexamples tied directly to potential exotic 4-spheres (SPC4)\nregistry_source: Kirby Problem List (#1.82) / Gompf–Scharlemann–Thompson 2010\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Gabai solved n = 1 in 1987; for n = 2, Gompf, Scharlemann & Thompson (2010) built an explicit infinite family of links L_{n,k} whose 0-surgery is #_2(S^1 × S^2) that appear NOT to slide to the unlink — any counterexample either yields an exotic 4-sphere or refutes Generalized Property R\ncompeting_approaches: Gabai (1987) taut-foliation proof for n = 1 (Property R); Scharlemann–Thompson thin position for 2-component links; Gompf–Scharlemann–Thompson square-knot-family candidates; Piccirillo trace-embedding tests"
+}

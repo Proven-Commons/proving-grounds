@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_037",
+  "title": "Grid-Interactive Ultra-Low-GWP Refrigerants & Solid-State Caloric Cooling Beyond Vapor Compression",
+  "statement": "Space cooling and refrigeration already use ~20% of global building electricity—set to triple by 2050—while leaked HFC refrigerants pack 2,000x CO2 warming and HFO replacements break down into persistent PFAS (TFA); can elastocaloric, magnetocaloric, or electrocaloric solid-state heat pumps beat 180-year-old vapor compression?",
+  "field": "Thermal Energy Engineering & Sustainable Cooling",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2016,
+  "originators": [
+    "Kigali Amendment / Global Cooling Prize / Solid-State Caloric Community"
+  ],
+  "prize": {
+    "label": "Global Cooling Prize / Kigali Amendment Implementation",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-013",
+    "ARC-006",
+    "ENR-006",
+    "ENG-001",
+    "ENR-028"
+  ],
+  "related": [],
+  "notes": "formal_expression: Zero-GWP Zero-PFAS Solid-State Caloric Heat Pump: COP > 6, ΔT_span > 35 K, Fatigue Life > 10^8 Cycles\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Solid-State Thermodynamics & Materials Frontier\nregistry_source: Kigali Cooling Efficiency Program / DOE Building Technologies / Global Cooling Prize\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Elastocaloric cooling prototypes crossed 30-50 K spans in 2024-2025, yet alloy cyclic fatigue fracture, slow thermal heat-exchange frequency, and high material cost keep solid-state cooling far behind mature vapor-compression units\ncompeting_approaches: Fatigue-resistant NiTi-Cu shape-memory elastocaloric cooling alloys; rare-earth-free magnetocaloric regenerators; electrocaloric polymer stacks; natural refrigerant (CO2/propane/ammonia) safe ultra-high-COP hybrid desiccant ACs"
+}

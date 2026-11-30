@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_031",
+  "title": "Zero-Standby-Power Normally-Off Computing & Ambient Energy-Harvesting Perpetual Edge IoT Systems",
+  "statement": "Can trillion-node planetary sensor fabrics operate perpetually without batteries—combining zero-leakage normally-off non-volatile flip-flops, sub-threshold AI inference, and high-efficiency ambient RF/thermal/vibrational harvesters surviving intermittent power loss?",
+  "field": "Ultra-Low-Power & Edge Electronics",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "Anantha Chandrakasan, Dennis Sylvester, David Blaauw, Prabal Dutta"
+  ],
+  "prize": {
+    "label": "Battery-Free IoT & TinyML Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-006",
+    "HW-012",
+    "HW-039",
+    "HW-033"
+  ],
+  "related": [],
+  "notes": "formal_expression: P_{standby} → 0 W,  P_{active} < 10 μW  ∧  Instant-On Intermittent Checkpointing on Microwatt Ambient Scavenging\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active edge-IoT frontier; trillions of sensors cannot use disposable batteries, demanding zero-leakage instant-on non-volatile processors running on microwatt ambient energy\nregistry_source: IEEE ISSCC Ultra-Low-Power & Battery-Free Computing Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Millimeter-scale battery-free sensor nodes run simple wake-up classifiers on indoor light or RF backscatter, yet complex edge AI inference and secure post-quantum cryptography remain ~100× over the microwatt ambient energy budget\ncompeting_approaches: Non-volatile MRAM/FeFET normally-off logic flip-flops; sub-threshold & near-threshold CMOS; intermittent-computing compilers; multi-modal ambient RF + indoor photovoltaic + piezoelectric harvesters; backscatter zero-power wireless comms"
+}

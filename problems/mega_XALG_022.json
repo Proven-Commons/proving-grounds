@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XALG_022",
+  "title": "Lyubeznik's Conjecture on Finiteness of Associated Primes of Local Cohomology Modules",
+  "statement": "If R is ANY regular Noetherian ring (specifically a RAMIFIED mixed-characteristic regular local ring) and I ⊂ R is any ideal, does EVERY local cohomology module H_I^j(R) have only FINITELY MANY associated prime ideals?",
+  "field": "Commutative Algebra & D-Module Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1993,
+  "originators": [
+    "Gennady Lyubeznik (building on Craig Huneke 1992)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XALG-020",
+    "XALG-021",
+    "XNT-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: R regular Noetherian (including ramified mixed char), I ⊂ R  ==>  |Ass_R(H_I^j(R))| < ∞ ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for ramified mixed-characteristic regular rings; solved in char p (Huneke–Sharp 1993), char 0 (Lyubeznik 1993), and unramified mixed characteristic (Lyubeznik 2000), while ramified mixed characteristic remains open\nregistry_source: Huneke 1992 / Lyubeznik 1993 / Commutative Algebra Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Singh (2000) and Katzman (2002) proved non-regular hypersurface rings CAN have infinitely many associated primes, whereas Lyubeznik's conjecture holds for all equicharacteristic and unramified regular rings; ramified mixed-characteristic regular rings remain completely open\ncompeting_approaches: Huneke–Sharp Frobenius F-finite proof (char p); Lyubeznik D-module holonomicity (char 0 & unramified mixed char); Núñez-Betancourt–Witt–Bhatt prismatic / perfectoid mixed-characteristic techniques"
+}

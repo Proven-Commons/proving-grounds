@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_039",
+  "title": "Polynomial-Time Algorithms for Parity Games, Mean-Payoff & Simple Stochastic Games",
+  "statement": "Do two-player zero-sum Parity Games (equivalent to μ-calculus model checking), Mean-Payoff Games, and Condon's Simple Stochastic Games—all lying in UP ∩ coUP—admit genuine deterministic polynomial-time algorithms?",
+  "field": "Algorithmic Game Theory & Verification",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1991,
+  "originators": [
+    "E. Allen Emerson & Charanjit Jutla / Anne Condon / Cristian Calude, Sanjay Jain, Bakhadyr Khoussainov, Wei Li & Frank Stephan"
+  ],
+  "prize": {
+    "label": "STOC Best Paper Lineage (Calude et al. 2017)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-037",
+    "CS-058",
+    "CS-022",
+    "LOG-043"
+  ],
+  "related": [],
+  "notes": "formal_expression: ParityGames ≤ MeanPayoff ≤ Discounted ≤ SimpleStochasticGames ∈ UP ∩ coUP:   ∈? P  (Parity: n^{O(log d)} [Calude et al. 2017])\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — iconic NP ∩ coNP algorithmic frontier since Calude et al. (2017) quasipolynomial breakthrough\nregistry_source: Model Checking & Infinite-Duration Games Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Parity Games fell into quasipolynomial time in 2017, yet universal-tree lower bounds proved the separating-automaton paradigm CANNOT reach polynomial time—leaving true polynomial-time algorithms for Parity, Mean-Payoff, and Simple Stochastic Games wide open\ncompeting_approaches: Calude–Jain–Khoussainov–Li–Stephan (2017) quasipolynomial automaton algorithm & Jurdziński–Lazić succinct progress measures; Czerwiński–Daviaud–Fijalkow–Jurdziński–Lazić–Parys universal-tree lower bounds (proving ALL separating-automata algorithms need quasipolynomial size!); strategy iteration & LP pivoting"
+}

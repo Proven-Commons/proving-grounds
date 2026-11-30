@@ -1,0 +1,51 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_cherlin_zilber_conjecture",
+  "title": "The Cherlin–Zilber Algebraicity Conjecture",
+  "statement": "Every simple group of finite Morley rank is an algebraic group over an algebraically closed field.",
+  "field": "Mathematical Logic",
+  "subfields": [
+    "Model Theory",
+    "Groups of Finite Morley Rank"
+  ],
+  "tags": [
+    "Morley-rank",
+    "algebraic-groups",
+    "classification",
+    "model-theory"
+  ],
+  "year_posed": 1979,
+  "originators": [
+    "Gregory Cherlin",
+    "Boris Zilber"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 84,
+    "centrality": 50,
+    "tractability": 26,
+    "css": 59.133,
+    "rank": 76,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/cherlin-zilber-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": "Source atlas status: active-progress."
+}

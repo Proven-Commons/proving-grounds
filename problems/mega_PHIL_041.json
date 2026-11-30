@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_041",
+  "title": "Population Ethics: Parfit's Repugnant Conclusion & Arrhenius Impossibility Theorems",
+  "statement": "Every formal population axiology violates at least one compelling moral intuition: Total Utilitarianism implies a gigantic world of lives barely worth living beats a billion blissful lives (Repugnant Conclusion), while Average Utilitarianism implies adding happy lives can make the world worse!",
+  "field": "Population Ethics & Formal Axiology",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1984,
+  "originators": [
+    "Derek Parfit / Gustaf Arrhenius (Impossibility Theorems)"
+  ],
+  "prize": {
+    "label": "Global Priorities Institute (Oxford) Core Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-004",
+    "PHIL-042",
+    "PHIL-043",
+    "PHIL-005",
+    "ECON-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: Arrhenius Theorem: No Population Ordering Satisfies Simultaneously Non-Repugnance, Non-Sadism, Mere Addition & Quality\nstatus_2026: Completely Open\nai_verification_nov2026: Formal Impossibility Theorems Machine-Checkable — Normative Choice Open\nregistry_source: Global Priorities Institute (Oxford) / SEP Population Ethics\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Arrhenius's 2020s monograph proved sweeping Arrow-like impossibility theorems across finite and variable populations; directly governs climate social discount rates, fertility policy, existential risk valuation, and future digital-mind ethics\ncompeting_approaches: Totalism biting the bullet (Zuber et al. 2021); Critical-Level Utilitarianism (Blackorby-Bossert-Donaldson); Person-Affecting / Asymmetry Views; Incomplete / Imprecise Axiology (Chang, Greaves, Thornley)"
+}

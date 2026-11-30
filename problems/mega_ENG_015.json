@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_015",
+  "title": "Predictive Continuum Mechanics of Unsaturated, Liquefying & Partially Frozen Granular Soils",
+  "statement": "Can a unified constitutive law predict abrupt phase-like transitions in natural soils—such as earthquake liquefaction, rainfall-triggered mudslides, and thawing permafrost collapse—directly from grain-scale force chains and three-phase pore-water/air/ice mechanics?",
+  "field": "Geotechnical & Granular Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1925,
+  "originators": [
+    "Karl Terzaghi / Andrew Schofield / Modern Geomechanics Community"
+  ],
+  "prize": {
+    "label": "ISSMGE Geomechanics & Landslide Safety Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-038",
+    "ENG-005",
+    "GEO-014",
+    "GEO-042",
+    "HUB:GLASS_TRANSITION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Effective Stress sigma' = sigma - u_a I + chi(S_r)(u_a - u_w) I  (Breaks Down in Rapid Liquefaction & Shear Bands)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — Multiphase Continuum Mechanics Frontier\nregistry_source: ISSMGE / ASCE Geo-Institute Grand Challenges\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Engineers still rely on dozens of incompatible empirical soil models tuned per site, and sudden catastrophic tailings-dam static liquefaction and debris-flow runouts remain notoriously hard to forecast quantitatively\ncompeting_approaches: Coupled DEM-CFD micro-to-macro multiscale homogenization; Material Point Method (MPM) for large-deformation landslides; data-driven thermodynamic constitutive models; capillary-ice cohesion physics"
+}

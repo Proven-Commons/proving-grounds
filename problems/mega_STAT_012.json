@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_012",
+  "title": "Supercritical Liouville Quantum Gravity Metric & Higher-Dimensional Random Geometry",
+  "statement": "Can the Liouville Quantum Gravity random metric in the supercritical matter-central-charge regime c ∈ (1, 25) be uniquely characterized geometrically (including Hausdorff dimension and geodesics), and can a non-trivial continuum random geometry scaling limit be constructed for 3D and 4D random triangulations?",
+  "field": "Random Geometry & Mathematical Physics",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Alexander Polyakov / Bertrand Duplantier & Scott Sheffield / Ewain Gwynne & Jason Miller"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-013",
+    "STAT-029",
+    "HUB:QUANTUM_GRAVITY",
+    "HUB:HOLOGRAPHY"
+  ],
+  "related": [],
+  "notes": "formal_expression: e^{γ h(z)} |dz|² for γ ∈ ℂ, |γ| = 2 (c_M ∈ (1,25));   3D/4D Causal/Euclidean Dynamical Triangulations scaling limit ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active random-geometry frontier\nregistry_source: Random Conformal Geometry & LQG Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Subcritical LQG (γ ∈ (0,2)) metric uniqueness was triumphantly completed (2020–2021) and supercritical LQG metrics were constructed via Liouville first-passage percolation, yet supercritical geodesic/dimension geometry and any 3D continuum random manifold limit remain wide open\ncompeting_approaches: Ding–Gwynne supercritical LQG metric construction (2020–2024); Ding–Dubédat–Dunlap–Falconet & Gwynne–Miller axiomatic subcritical LQG uniqueness; mating of trees (Duplantier–Miller–Sheffield); causal dynamical triangulations (CDT) in 3D/4D"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_051",
+  "title": "Atomic-Scale Tribology: Origin of Macroscopic Friction, Superlubricity & Wear Laws",
+  "statement": "How do atomic-scale stick-slip instabilities, third-body tribofilms, and multiscale rough-surface asperities conspire to produce simple macroscopic Amontons–Coulomb friction and Archard wear laws—and can structural superlubricity scale to macro-machines?",
+  "field": "Surface Mechanics & Tribology",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1699,
+  "originators": [
+    "Guillaume Amontons, Charles-Augustin de Coulomb, Frank Bowden & David Tabor"
+  ],
+  "prize": {
+    "label": "Global Tribology Energy-Efficiency Challenge (~20% World Energy)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-041",
+    "FLD-003",
+    "CHEM-046",
+    "HUB:EARTHQUAKES",
+    "HUB:FATIGUE_STRUCT"
+  ],
+  "related": [],
+  "notes": "formal_expression: F_f = μ F_N  (macroscopic)  vs.  F_f ~ A^{1/2} or 0 (incommensurate structural superlubricity)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; large-scale ML reactive MD bridges single-asperity to multi-asperity rough contact\nregistry_source: Tribology Grand Challenges / Friction (20% Global Energy Loss)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Microscale structural superlubricity (μ < 10^-4) was achieved in graphite/hBN heterojunctions at ambient humidity, yet scaling superlubricity to centimeter load-bearing steel bearings and predicting first-principles wear rates remain unsolved\ncompeting_approaches: Incommensurate 2D graphite/MoS2/hBN structural superlubricity; Persson multiscale contact mechanics; reactive ML force fields for mechanochemical wear & tribofilms; dynamic slip-pulse rupture analogies to earthquakes"
+}

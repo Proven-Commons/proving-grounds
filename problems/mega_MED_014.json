@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_014",
+  "title": "Validated Causal Surrogate Biomarkers of Human Biological Aging for Clinical Longevity Trials",
+  "statement": "Because human lifespan trials take decades, what rigorously validated multi-omic biological-aging biomarkers—distinguishing true causal damage from compensatory adaptation—will reliably predict hard clinical morbidity/mortality reduction after short 1–3 year interventions?",
+  "field": "Geroscience, Biostatistics & Regulatory Science",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Steve Horvath / Morgan Levine / Vadim Gladyshev / Tony Wyss-Coray / Nir Barzilai"
+  ],
+  "prize": {
+    "label": "Biomarkers of Aging Challenge / XPRIZE Healthspan / TAME Trial",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-002",
+    "MED-003",
+    "MED-060",
+    "HUB:CAUSAL_INFERENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Intervention I --> Δ(Biomarker Clock) in 1 yr  ==[Causal Surrogate]==>  Verified Δ(All-Cause Mortality & Healthspan)?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Proteomic organ-specific aging clocks (Nature 2023–2025) & causal methylation clocks (DamAge/AdaptAge) predict organ disease; FDA-accepted causal surrogate validation remains unachieved\nregistry_source: Biomarkers of Aging Consortium / FDA Geroscience Qualification Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Plasma proteomic organ clocks and causal epigenetic frameworks dramatically outperformed first-generation chronological clocks, yet regulatory bodies (FDA/EMA) still lack interventional proof that reversing a clock value causally extends human lifespan\ncompeting_approaches: Organ-specific plasma proteomic aging clocks (Wyss-Coray Nature 2023–2025 showing brain/immune organ age predicts mortality); Mendelian-randomization causal epigenetic clocks (Gladyshev DamAge/AdaptAge); longitudinal multi-cohort Biomarkers of Aging Consortium harmonization"
+}

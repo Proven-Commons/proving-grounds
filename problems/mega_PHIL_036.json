@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_036",
+  "title": "Philosophy of Probability: Objective Single-Case Chance & Quantum Born Rule Justification",
+  "statement": "What ontological thing in the physical world IS a single-case objective probability (e.g., 50% decay chance of one atom)—since finite frequencies fail, infinite ensembles are fictitious, propensities are mysterious, and Lewis's Humean chances hit the Big Bad Bug?",
+  "field": "Philosophy of Probability & Physics",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "Andrey Kolmogorov / Karl Popper / David Lewis (Principal Principle) / David Deutsch"
+  ],
+  "prize": {
+    "label": "Core Philosophy of Probability",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:QM_MEASUREMENT",
+    "HUB:ARROW_OF_TIME",
+    "PHIL-011",
+    "PHIL-020",
+    "PHIL-030"
+  ],
+  "related": [],
+  "notes": "formal_expression: Principal Principle: Cr(A | ch(A)=x ∧ E) = x   ==>   What Grounds Objective ch(A) & Quantum |ψ|^2?\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Foundations of Probability)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / Philosophy of Physics\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Everettian Born-rule derivations (Deutsch-Wallace, Zurek envariance, Sebens-Carroll) remain sharply accused of hidden circularity, while deterministic classical statistical mechanics still lacks consensus on how objective probabilities arise\ncompeting_approaches: Best-System Humean Chance (Lewis, Loewer, Hoefer); Single-Case Propensity Theory (Popper, Suárez); Decision-Theoretic Born Rule in Everett QM (Deutsch, Wallace); Self-Locating Quantum Probability (Sebens-Carroll); Objective Bayesianism"
+}

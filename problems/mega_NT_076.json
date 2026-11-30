@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_076",
+  "title": "Erdős-Turán Conjecture on Arithmetic Progressions",
+  "statement": "Must every set A of positive integers whose sum of reciprocals diverges contain arbitrarily long arithmetic progressions?",
+  "field": "Additive Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1936,
+  "originators": [
+    "Paul Erdős & Pál Turán"
+  ],
+  "prize": {
+    "label": "Paul Erdős Prize ($5,000)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-003",
+    "NT-077",
+    "HUB:RAMSEY",
+    "HUB:KAKEYA"
+  ],
+  "related": [],
+  "notes": "formal_expression: A ⊆ ℤ_{>0},  ∑_{a ∈ A} 1/a = ∞  ==>  ∀k ≥ 3, A contains a k-term arithmetic progression\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Erdős Problems DB (#3, $5,000 prize); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Kelley-Meka (2023) achieved the landmark exp(-c(log N)^(1/12)) density bound for 3-AP-free sets (coming tantalizingly close to 1/log N needed for k = 3); Green-Tao proved the prime case; full conjecture for k = 3 (let alone k >= 4) remains open\ncompeting_approaches: Kelley-Meka (2023) & Bloom-Sisask Fourier-analytic density bounds for 3-APs; Gowers higher-order uniformity norms; Green-Tao transference principle"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_006",
+  "title": "Human–Robot Shared Autonomy, Intent Inference & Calibrated Cognitive Trust",
+  "statement": "How can autonomous physical and cognitive machines defeat Bainbridge's 'Ironies of Automation' (vigilance atrophy, over-trust complacency, sudden takeover panic) via fluid continuous shared control and calibrated real-time mutual intent legibility?",
+  "field": "Human-Robot Interaction & Cybernetics",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1983,
+  "originators": [
+    "Lisanne Bainbridge ('Ironies of Automation') / Anca Dragan / Thomas Sheridan"
+  ],
+  "prize": {
+    "label": "Human-Centered AI & Robotics Grand Challenges",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-002",
+    "SYS-038",
+    "AI-001",
+    "HUB:ERGONOMICS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Joint Human-Robot Policy (π_H, π_R) optimizing Joint Safety + Calibrated Trust + Zero Handoff Shock\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active human-factors frontier; Level-2/3 vehicle takeover crashes & surgical mode-confusion prove binary human-machine handoffs systematically fail\nregistry_source: HRI / Human-Centered Autonomy Grand Challenges\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: High-profile ADAS handoff collisions and aviation automation-surprise incidents demonstrate that asking passive human monitors to rescue failing AI in 1.5 seconds is fundamentally broken; seamless continuous co-agency across work and mobility remains unsolved\ncompeting_approaches: Legible motion & Bayesian Theory-of-Mind intent inference (Dragan); Cooperative Inverse RL assistance games; continuous haptic/EMG/eye-gaze neuro-adaptive shared control; cognitive-load-aware interface telemetry"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_030",
+  "title": "Exact Satisfiability & Coloring Thresholds for Random 3-SAT and Random 3-Coloring",
+  "statement": "What is the exact sharp satisfiability threshold α_s(3) ≈ 4.2667 for random 3-SAT, and the exact 3-colorability threshold d_3 ≈ 4.69 for sparse Erdős–Rényi random graphs G(n, d/n), confirming cavity-method 1-RSB predictions down to k = 3?",
+  "field": "Random Graphs & Phase Transitions",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1992,
+  "originators": [
+    "David Mitchell, Bart Selman & Hector Levesque / Marc Mézard, Giorgio Parisi & Riccardo Zecchina / Amin Coja-Oghlan"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-015",
+    "STAT-031",
+    "STAT-037",
+    "CS-001",
+    "HUB:HADWIGER"
+  ],
+  "related": [],
+  "notes": "formal_expression: lim_{n→∞} ℙ(Φ_3(n, αn) is SAT) = 𝟙_{α < α_s(3)}   (Ding–Sly–Sun 2015 proved k ≥ k_0 only; k = 3 OPEN!)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — iconic open threshold problem linking probability and CS\nregistry_source: Random CSP Phase Transitions Canon (Ding–Sly–Sun / Coja-Oghlan)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Ding–Sly–Sun solved the k-SAT threshold for sufficiently large k, and sharp condensation thresholds were verified for many random CSPs, yet for the iconic k = 3 SAT and 3-coloring cases we still cannot even prove that the threshold sequence converges!\ncompeting_approaches: Ding–Sly–Sun (2015) cluster-size second-moment method (requires huge k ≥ k_0); Coja-Oghlan–Panagiotou Bethe/cavity interpolation bounds; Friedgut's sharp threshold theorem (existence of non-uniform threshold known, convergence of α_s(3, n) still open!)"
+}

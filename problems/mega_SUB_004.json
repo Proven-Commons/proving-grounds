@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_004",
+  "title": "Phase Transitions, Quorum Sensing & Collective Intelligence Scaling in Eusocial Swarms",
+  "statement": "What universal local interaction rules and critical density thresholds govern when thousands of noisy agents (ants, honeybees, starling murmurations, robotic swarms) transition from incoherent drift to globally optimal collective cognition without central control?",
+  "field": "Swarm Intelligence & Collective Dynamics",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1959,
+  "originators": [
+    "Pierre-Paul Grassé / Deborah Gordon / Iain Couzin"
+  ],
+  "prize": {
+    "label": "DARPA OFFSET / NSF",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:SAFE_AUTONOMY",
+    "HUB:CASCADING_NETS",
+    "HUB:PERCOLATION",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Collective Decision Threshold: Φ_swarm(N, ρ, η) -> Critical Consensus Phase Transition\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; active statistical physics and multi-agent robotics frontier.\nregistry_source: Collective Behavior & Swarm Robotics Open Problems\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Scale-free correlation lengths observed in starling flocks and quorum house-hunting in Temnothorax ants, yet general mathematical design laws guaranteeing robust swarm optimality under adversarial noise remain open.\ncompeting_approaches: Active Vicsek/spin-wave hydrodynamic models, stigmergic pheromone-field PDEs, information-transfer causality metrics, kilobot/drone swarm experiments"
+}

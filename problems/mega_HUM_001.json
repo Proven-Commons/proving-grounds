@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_001",
+  "title": "Evolutionary Origin of Human Language (Glottogony)",
+  "statement": "When, why, and through what intermediate stages did Homo sapiens (or archaic hominins such as Neanderthals and Denisovans) transition from closed primate vocalizations to open-ended, displaced, recursive human language—leaving virtually no fossil record?",
+  "field": "Evolutionary Linguistics & Paleoanthropology",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1866,
+  "originators": [
+    "Société de Linguistique de Paris (1866 Ban) / Morten Christiansen & Simon Kirby (2003)"
+  ],
+  "prize": {
+    "label": "EVOLANG Core Mystery ('The Hardest Problem in Science')",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-003",
+    "HUM-004",
+    "HUM-013",
+    "HUM-025",
+    "HUB:NEURAL_CODE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Closed Primate Call Repertoire (~30 Signals)  ==[Missing Fossil Bridge]==>  Recursive Infinite Human Grammar\nstatus_2026: Completely Open\nai_verification_nov2026: AI Emergent-Communication Simulations Active — Paleobiological Origin Unsolved\nregistry_source: EVOLANG International Conference / Wikipedia Unsolved Problems in Linguistics\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Neanderthal ear-bone acoustic reconstructions and shared derived FOXP2 alleles suggest sophisticated vocal communication >500 kya, while iterated-learning experiments show compositional grammar emerges culturally—yet exact timing and initial selective trigger remain lost in deep time\ncompeting_approaches: Saltational Merge Mutation Hypothesis (Berwick-Chomsky); Gradual Gestural-to-Vocal Coevolution (Corballis, Tomasello); Iterated Cultural Learning Bottlenecks Generating Compositionality (Simon Kirby); Paleogenomics (FOXP2, NOVA1, ear-bone acoustics)"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_057",
+  "title": "Calabi–Yau & G2 Moduli Stabilization and the Tadpole Problem",
+  "statement": "Can all hundreds of geometric shape and size moduli of 6D Calabi–Yau or 7D G2 compactifications be stabilized by fluxes without exceeding the topological D3-brane tadpole cancellation bound (Tadpole Conjecture)?",
+  "field": "String Compactification & Algebraic Geometry",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2001,
+  "originators": [
+    "Steven Giddings, Shamit Kachru, Joseph Polchinski / Iosif Bena, Mariana Graña & Thomas Van Riet"
+  ],
+  "prize": {
+    "label": "Simons Collaboration on Special Holonomy / String Phenomenology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-005",
+    "GR-006",
+    "QM-036",
+    "HUB:HODGE"
+  ],
+  "related": [],
+  "notes": "formal_expression: N_{flux} = (1/2) ∫ H_3 ∧ F_3 ≤ Q_3^{tadpole}  vs.  Tadpole Conjecture: N_{flux} > α h^{2,1} (α ≈ 1/3) ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof; machine learning accelerates Calabi–Yau Ricci-flat metrics, but the Tadpole Conjecture stays unproved\nregistry_source: String Compactification & Swampland Tadpole Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Neural networks now compute numerical Ricci-flat Calabi–Yau metrics and Yukawa couplings on thousands of manifolds, yet proving whether the Tadpole Conjecture forbids generic large-moduli flux stabilization remains open\ncompeting_approaches: Explicit high-h^{2,1} Type IIB / F-theory orientifold searches; numerical neural-network Calabi–Yau Ricci-flat metrics (Ashmore–He–Ovrut, Douglas et al.); M-theory G2 holonomy compactifications"
+}

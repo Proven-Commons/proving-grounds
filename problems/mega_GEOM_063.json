@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_063",
+  "title": "Low-Dimensional Borsuk's Partition Conjecture (4 ≤ d ≤ 63)",
+  "statement": "What is the exact smallest dimension d_0 ∈ [4, 64] in which there exists a bounded subset of ℝ^{d_0} of diameter 1 that cannot be partitioned into d_0 + 1 subsets of strictly smaller diameter?",
+  "field": "Discrete & Combinatorial Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1933,
+  "originators": [
+    "Karol Borsuk"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 3,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-058",
+    "GEOM-070",
+    "COMB-050",
+    "GEOM-055"
+  ],
+  "related": [],
+  "notes": "formal_expression: min { d ∈ ℤ+ : ∃ S ⊂ ℝ^d, diam(S)=1, S ≠ ⋃_{i=1}^{d+1} S_i with diam(S_i) < 1 } ∈ [4, 64]?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No proof; SAT and strongly-regular-graph searches probe counterexamples below d=64 without breaking Bondarenko-Jenrich's d=64 record.\nregistry_source: Borsuk (1933) / Brass-Moser-Pach Discrete Geometry Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: True for d=1,2,3 (Perkal, Eggleston, Grünbaum) and false for all d ≥ 64 (Jenrich-Brouwer 2014); exact truth value for EVERY dimension 4 ≤ d ≤ 63 (notably d = 4!) remains completely open.\ncompeting_approaches: Kahn-Kalai (1993) asymptotic disproof via Frankl-Wilson intersection theorem; Bondarenko (2013) d=65 & Jenrich (2014) d=64 two-distance sets from G_2(4) graph; smooth/centrally-symmetric positive cases"
+}

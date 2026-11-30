@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_036",
+  "title": "Quantum Communication Complexity Separations & Optimal Entanglement-Assisted Zero-Error Capacity",
+  "statement": "Can quantum communication ever provide a super-polynomial speedup over classical randomized communication for a TOTAL Boolean function f: {0,1}^n × {0,1}^n → {0,1} (the Quantum Log-Rank Conjecture)—and is entanglement-assisted zero-error channel capacity even computable?",
+  "field": "Quantum Information & Communication Complexity",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1993,
+  "originators": [
+    "Andrew Yao / Harry Buhrman / Ran Raz / Ronald de Wolf / Toby Cubitt"
+  ],
+  "prize": {
+    "label": "Theoretical CS & Quantum Information Core Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-010",
+    "QC-018",
+    "HUB:BQP_NP",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: Q(f) ≥? poly(log R(f)) for Total Boolean f  (Exponential Separation Known Only for Partial Promise Functions!)\nstatus_2026: Completely Open\nai_verification_nov2026: No verified resolution as of Nov 20, 2026; whether quantum communication gives an exponential speedup for ANY total Boolean function remains open!\nregistry_source: OPLQIT & Communication Complexity Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: For partial promise problems (like Raz's vector-in-subspace), quantum communication beats classical exponentially, yet for total Boolean functions the largest known quantum advantage remains merely polynomial (quadratic/quartic)\ncompeting_approaches: Quantum log-rank conjecture & approximate rank bounds (disproved classically via Chattopadhyay-Mande-Sherif 2019, still open in power/quantum forms); non-local games & Lovász theta generalizations; operator-space factorizations"
+}

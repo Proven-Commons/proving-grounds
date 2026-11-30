@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_047",
+  "title": "Closed-Cycle Supercritical CO2 (sCO2) Turbomachinery Seal Leakage, Rotor Dynamics & Near-Critical Flow",
+  "statement": "Supercritical CO2 Brayton turbines shrink power-plant footprints 10x and push thermal efficiency past 50% for nuclear, geothermal, and solar-thermal plants; how do we prevent near-critical compressor condensation, extreme high-pressure shaft seal leakage, and violent rotordynamic instability?",
+  "field": "Turbomachinery & Thermal Power Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1968,
+  "originators": [
+    "Ernst Feher / Gianfranco Angelino / Modern sCO2 Power Cycle Community"
+  ],
+  "prize": {
+    "label": "DOE Supercritical Transformational Electric Power (STEP)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-008",
+    "ENR-033",
+    "ENG-022",
+    "ENG-041",
+    "HUB:TURBULENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Near Critical Point (31 C, 7.38 MPa): Sharp ∂rho/∂P Spikes + 25 MPa Dry-Gas Shaft Seal Dynamics\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Turbomachinery Physics Frontier\nregistry_source: DOE STEP sCO2 / ASME Turbomachinery\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: The 10-MWe DOE STEP sCO2 pilot reached initial operation (2024-2025), yet scaling up to 100-500 MWe utility-grade turbines with zero seal failure, low-cost heat exchangers, and reliable transient trip control remains unsolved\ncompeting_approaches: High-pressure dry gas seals and hermetically canned magnetic-bearing turbogenerators; real-gas non-ideal CFD compressor blades; diffusion-bonded printed-circuit heat exchangers (PCHEs); oxidation-resistant nickel alloys"
+}

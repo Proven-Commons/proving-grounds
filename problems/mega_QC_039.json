@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_039",
+  "title": "Measurement-Induced Entanglement Phase Transitions (MIPT) & Scalable Experimental Post-Selection Barrier",
+  "statement": "When unitary entangling dynamics compete against local projective measurements at rate p, what exact conformal field theory governs the volume-law to area-law entanglement transition—and can active feedback/decoding observe MIPT at 100+ qubits without exponential post-selection?",
+  "field": "Quantum Many-Body Dynamics & Information",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2018,
+  "originators": [
+    "Yaodong Li, Xiao Chen, Matthew Fisher, Brian Skinner, Adam Nahum"
+  ],
+  "prize": {
+    "label": "Quantum Many-Body Dynamics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-024",
+    "QC-035",
+    "HUB:PERCOLATION",
+    "HUB:QM_MEASUREMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: Unitary Scrambling (Volume Law S ~ L)  vs.  Projective Measurement Rate p > p_c (Area Law S ~ O(1))\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active many-body frontier; observing MIPT experimentally requires exponentially rare trajectory post-selection O(2^{N T}) unless bypassed by active decoders\nregistry_source: Quantum Many-Body Information Dynamics Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Small-scale quantum processors observed signatures of MIPT on 14–70 qubits using restricted Clifford/spacetime-dual tricks, yet scaling observation to generic non-Clifford circuits without exponential post-selection overhead stays fundamentally unsolved\ncompeting_approaches: Cross-entropy classical-shadow witnesses (Garratt-Altman); active feedback-conditioned steering transitions; Clifford & Haar random-circuit CFT scaling; trapped-ion & superconducting medium-scale probe experiments"
+}

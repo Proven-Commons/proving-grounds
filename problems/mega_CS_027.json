@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_027",
+  "title": "Post-Quantum Indistinguishability Obfuscation (iO) from Standard Lattice Assumptions",
+  "statement": "Can provably secure, post-quantum Indistinguishability Obfuscation (iO)—the 'master primitive' implying functional encryption, witness encryption, and PPAD hardness—be constructed solely from standard post-quantum Learning With Errors (LWE) without quantum-broken bilinear pairings?",
+  "field": "Advanced Cryptography",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2001,
+  "originators": [
+    "Boaz Barak et al. / Sanjam Garg et al. / Aayush Jain, Huijia Lin & Amit Sahai"
+  ],
+  "prize": {
+    "label": "STOC/CRYPTO Master-Primitive Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-026",
+    "CS-002",
+    "CS-029",
+    "CS-032",
+    "CS-033"
+  ],
+  "related": [],
+  "notes": "formal_expression: LWE  ──▶?  Post-Quantum iO(C)   (Jain–Lin–Sahai 2021 uses SXDH on bilinear groups + LWE + LPN + PRG in NC⁰!)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — flagship cryptographic construction frontier following Jain–Lin–Sahai (2021)\nregistry_source: Theoretical Cryptography / CRYPTO–STOC Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Jain–Lin–Sahai achieved classical iO from well-founded assumptions (2021), but it relies critically on bilinear pairings broken by Shor's algorithm; candidate post-quantum constructions rely on unproven 'evasive LWE' (which faced counterexamples in 2024!), leaving clean LWE-based post-quantum iO open\ncompeting_approaches: Jain–Lin–Sahai (2021) breakthrough from four well-founded classical assumptions; Brakerski–Döttling–Garg–Malavolta & Wee–Wichs / Gay–Pass evasive-LWE and split-FHE approaches to post-quantum iO; eliminating non-falsifiable evasive-LWE assumptions"
+}

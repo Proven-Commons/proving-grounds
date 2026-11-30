@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_009",
+  "title": "Uncountable Linear Order Basis Conjecture & Aronszajn Trees",
+  "statement": "Under the Proper Forcing Axiom (PFA), does every uncountable linear order embed one of Moore's five canonical basis types, and can every ZFC-provable Ramsey-type basis for Countryman lines and Aronszajn trees be completely classified?",
+  "field": "Combinatorial Set Theory",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "James Baumgartner / Justin Tatch Moore / Stevo Todorčević"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-001",
+    "LOG-007",
+    "LOG-010",
+    "HUB:RAMSEY"
+  ],
+  "related": [],
+  "notes": "formal_expression: PFA ⊢ Five-Element Basis {ω_1, ω_1^*, X, C, C^*};   Does MM or Martin's Axiom + ¬CH suffice without large cardinals?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — open combinatorial set theory problem\nregistry_source: Forcing Axioms & Linear Orders Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Moore (2006) proved the five-element basis theorem from PFA; removing the large-cardinal consistency strength of PFA (or resolving whether Martin's Axiom alone implies a finite basis) remains open\ncompeting_approaches: Todorčević walks on ordinals; Moore's L-space & Countryman line constructions; club-guessing & coherent sequences under forcing axioms"
+}

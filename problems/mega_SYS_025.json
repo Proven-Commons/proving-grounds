@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_025",
+  "title": "Multi-Robot Heterogeneous Task Allocation, Manipulation & Cooperative Construction in Unstructured Sites",
+  "statement": "How can heterogeneous teams of drones, heavy earthmovers, crane manipulators, and dexterous humanoids dynamically allocate interdependent tasks, share physical heavy loads through closed kinematic chains, and adapt to weather and human coworkers on messy construction or planetary sites?",
+  "field": "Multi-Robot Systems & Field Automation",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2004,
+  "originators": [
+    "Vijay Kumar, Daniela Rus, Gaurav Sukhatme, Construction & Space Robotics Communities"
+  ],
+  "prize": {
+    "label": "Autonomous Construction & Space Assembly Grand Challenges",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-005",
+    "SYS-020",
+    "SYS-033",
+    "HUB:GREEN_CONCRETE",
+    "HUB:REGEN_CITIES"
+  ],
+  "related": [],
+  "notes": "formal_expression: NP-Hard Multi-Robot Scheduling + Coupled Closed-Chain Physical Force Control across Heterogeneous Agents\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active field-robotics frontier; heterogeneous aerial + legged + excavator + manipulator teams still fail seamless tight physical force-sharing coordination on dynamic job sites\nregistry_source: IEEE RAS Multi-Robot & Autonomous Construction Roadmaps\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Warehouse fleets run thousands of homogeneous AGVs smoothly on flat QR-coded floors, yet coordinating mixed-modality outdoor robots sharing heavy physical loads on muddy, evolving construction sites or lunar craters remains an open systems challenge\ncompeting_approaches: Temporal-logic (STL/LTL) multi-robot task allocation with decentralized auction/consensus; LLM/VLM hierarchical fleet orchestrators + distributed impedance force sharing; real-time shared 3D BIM digital twins"
+}

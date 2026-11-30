@@ -1,0 +1,53 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_sarnak_mobius_conjecture",
+  "title": "Sarnak's Möbius Disjointness Conjecture",
+  "statement": "The Möbius function is asymptotically orthogonal to every observable arising from a topological dynamical system of zero entropy.",
+  "field": "Dynamical Systems",
+  "subfields": [
+    "Ergodic Theory",
+    "Analytic Number Theory"
+  ],
+  "tags": [
+    "Mobius",
+    "zero-entropy",
+    "disjointness",
+    "Chowla"
+  ],
+  "year_posed": 2010,
+  "originators": [
+    "Peter Sarnak"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 84,
+    "centrality": 58,
+    "tractability": 35,
+    "css": 58.567,
+    "rank": 78,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/sarnak-mobius-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [
+    "mega:NT-024",
+    "mega:ANL-062"
+  ],
+  "notes": "Source atlas status: active-progress."
+}

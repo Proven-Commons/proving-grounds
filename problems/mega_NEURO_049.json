@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_049",
+  "title": "Neural Foundations of Musical Aesthetics, Rhythm Entrainment & Chills (Frisson)",
+  "statement": "Why do virtually all human cultures produce metric music—and how do abstract acoustic pitch-rhythm predictions recruit ancient mesolimbic dopaminergic reward circuits to produce intense chills (frisson) and social bonding absent any direct biological survival payoff?",
+  "field": "Auditory & Affective Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1871,
+  "originators": [
+    "Charles Darwin / Robert Zatorre / Aniruddh Patel / Isabelle Peretz / Samuel Mehr"
+  ],
+  "prize": {
+    "label": "NIH Sound Health Initiative / ERC Music Cognition",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-014",
+    "NEURO-024",
+    "NEURO-053",
+    "NEURO-040"
+  ],
+  "related": [],
+  "notes": "formal_expression: Auditory Predictive Surprise (Entropy × Resolution) × Motor Beat Entrainment ==> Striatal Dopamine & Frisson\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Intracranial auditory-motor beat entrainment & striatal dopamine release are mapped; why abstract non-survival acoustic patterns trigger profound weeping and chills remains enigmatic\nregistry_source: Auditory Neuroscience & Evolution of Music Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Intracranial human recordings directly reconstructed recognizable Pink Floyd audio from auditory cortex (2023) and confirmed specialized music-selective cortical populations distinct from speech—yet why music evokes deeper autonomic emotion than almost any other non-biological stimulus remains open\ncompeting_approaches: Predictive-coding auditory-striatal reward models (Zatorre/Salimpoor/Koelsch); vocal-learning beat-entrainment hypothesis (Patel—explaining why parrots/humans dance while macaques barely do); evolutionary credible-coalition signaling vs. auditory cheesecake debates (Mehr/Pinker)"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_002",
+  "title": "Borodin–Kostochka Conjecture on Δ-Coloring Graphs Without Δ-Cliques",
+  "statement": "Does EVERY graph G with maximum degree Δ(G) ≥ 9 and clique number ω(G) ≤ Δ(G) - 1 admit a proper vertex coloring using at most Δ(G) - 1 colors (sharpening Brooks's Theorem by 1)?",
+  "field": "Graph Coloring",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1977,
+  "originators": [
+    "Oleg V. Borodin & Alexandr V. Kostochka"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XCOMB-001",
+    "XCOMB-003",
+    "XCOMB-007",
+    "HUB:HADWIGER"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δ(G) ≥ 9  ∧  ω(G) ≤ Δ(G) - 1  ==>  χ(G) ≤ Δ(G) - 1\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for intermediate degrees 9 ≤ Δ < 10^{14}; Reed (1999) proved Δ ≥ 10^{14} via probabilistic coloring, leaving 9 ≤ Δ < 10^{14} completely open\nregistry_source: Borodin–Kostochka 1977 / Cranston–Rabern Survey / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all Δ ≥ 10^{14} (Reed 1999), claw-free graphs (Cranston–Rabern), and graphs with no K_4-minor or bounded odd holes; closing the vast intermediate degree gap 9 ≤ Δ < 10^{14} (even Δ = 9!) remains completely open\ncompeting_approaches: Reed (1999) probabilistic Talagrand-inequality proof (solved Δ ≥ 10^{14}); Cranston–Rabern (2013–2018) Mozhan-partition & Kempe-chain coloring (solved claw-free, K_{1,3}-free, d_0-choosable classes); Kostochka–Rabern–Stiebitz critical-graph structure"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_026",
+  "title": "Aging-in-Place Universal Residential Design & Fall-Prevention Built Environments for Super-Aged Societies",
+  "statement": "With >2 billion people over age 60 by 2050 and falls representing a leading cause of elder mortality, how can non-stigmatizing universal homes, impact-absorbing compliant flooring, privacy-preserving ambient radar, and walkable intergenerational neighborhoods enable independent dignified aging-in-place?",
+  "field": "Gerontechnology, Accessible Architecture & Ergonomics",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Ronald Mace (Universal Design) / Gerontological Architecture Community"
+  ],
+  "prize": {
+    "label": "WHO Age-Friendly Environments / Universal Design Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-001",
+    "ARC-011",
+    "ARC-021",
+    "ARC-002",
+    "HUB:AGING"
+  ],
+  "related": [],
+  "notes": "formal_expression: Zero-Step Universal Geometry + Compliant Fall-Mitigating Surfaces + Non-Invasive Ambient Safety Without Institutional Stigma\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Inclusive Design & Sensor Ergonomics Frontier\nregistry_source: WHO Age-Friendly Cities / AARP / Center for Universal Design\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Less than 5% of existing housing in the US, Europe, and East Asia meets basic single-floor step-free livability, while hospital-like grab-bar aesthetics deter proactive retrofit adoption until after catastrophic hip fractures occur\ncompeting_approaches: Dual-stiffness compliant flooring (firm for walking/wheelchairs, soft on hip impact); millimeter-wave privacy-preserving fall/gait radar; modular adaptable bathroom/kitchen cabinetry; dementia-village intergenerational urban design"
+}

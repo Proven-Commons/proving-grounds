@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_014",
+  "title": "Boolean Formula Lower Bounds & the Karchmer–Wigderson Composition Conjecture",
+  "statement": "Does the circuit depth of composed Boolean functions f ∘ g essentially equal Depth(f) + Depth(g) (the Karchmer–Wigderson relation composition conjecture, which implies NC¹ ⊊ P), and can we beat Håstad's 28-year-old n^{3−o(1)} explicit De Morgan formula lower bound?",
+  "field": "Circuit & Communication Complexity",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "Mauricio Karchmer, Ran Raz & Avi Wigderson / Johan Håstad"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-005",
+    "CS-010",
+    "CS-011",
+    "CS-023",
+    "CS-024"
+  ],
+  "related": [],
+  "notes": "formal_expression: D_{KW}(f ∘ g) ≈? D_{KW}(f) + D_{KW}(g)   ==>   NC¹ ≠ P;   FormulaSize(f_explicit) = ω(n³) ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — central attack vector toward separating NC¹ from NC² and P\nregistry_source: Formula & Depth Complexity Canon (Wigderson / Meir)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Håstad's 1998 n^{3−o(1)} formula bound has resisted breaking n³ for nearly three decades, while KW composition has been proved for the universal relation and special inner functions—leaving general Boolean function composition (and NC¹ ≠ NC²) open\ncompeting_approaches: Shrinkage exponents & Tal's n^{3−o(1)} Andreev refinement; Dinur–Meir / Gavinsky–Meir–Weinstein–Wigderson information-theoretic proofs of universal-relation KW composition; de Rezende–Meir–Nordström–Pitassi–Robere lifting"
+}

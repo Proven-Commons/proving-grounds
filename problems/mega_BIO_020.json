@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_020",
+  "title": "Selectivity & Post-Extinction Recovery Dynamics of Earth's Big Five Mass Extinctions",
+  "statement": "Why did catastrophic perturbations (End-Permian Siberian Traps, End-Cretaceous Chicxulub) eliminate ecologically dominant clades while sparing seemingly fragile lineages, and what governs 5–10 Myr recovery lag times?",
+  "field": "Paleobiology & Macroecology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "David Raup & Jack Sepkoski / Douglas Erwin / Michael Benton"
+  ],
+  "prize": {
+    "label": "NSF Sedimentary Geology & Paleobiology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-010",
+    "BIO-017",
+    "BIO-058",
+    "HUB:TIPPING_POINTS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Global Climate/Anoxia Shock ΔE --> Non-Random Clade Survivorship S(trait) + Recovery Lag τ_R\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Earth-system paleoclimate models and fossil-database ML uncover extinction traits; predictive survivability laws remain incomplete\nregistry_source: Paleobiology & Biodiversity Crisis Frontier\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Coupled Earth-system models linked End-Permian extinction to mega-El Niño climate volatility plus ocean acidification, yet generalizing deep-time survivorship rules to forecast 21st-century sixth-extinction collapse remains open\ncompeting_approaches: High-resolution geochemical mercury/anoxia isotopes; Paleobiology Database trait-based extinction ML; coupled climate-carbon-foodweb collapse simulations"
+}

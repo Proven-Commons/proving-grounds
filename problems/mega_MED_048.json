@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_048",
+  "title": "Mechanism & Permanent Reversal of Severe Food Allergies, Anaphylaxis & the Atopic March",
+  "statement": "Why have life-threatening IgE-mediated food allergies (peanut, tree nut, shellfish) tripled in industrialized nations over 40 years, how do rare lifelong Type-2 memory B-cells (MBC2s) sustain anaphylactic memory, and how can we permanently cure established food allergy without ongoing daily dosing?",
+  "field": "Allergy, Immunology & Preventive Medicine",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1989,
+  "originators": [
+    "David Strachan (Hygiene Hypothesis) / Gideon Lack / Kari Nadeau / Ruslan Medzhitov"
+  ],
+  "prize": {
+    "label": "FARE / NIH Consortium for Food Allergy Research (CoFAR)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-038",
+    "BIO-025",
+    "BIO-055",
+    "MED-065"
+  ],
+  "related": [],
+  "notes": "formal_expression: Barrier Epithelial Disruption + Microbiome Shift --> Lifelong IgE-Poised MBC2 Reservoir ==> Permanent Remission?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Anti-IgE omalizumab won 2024 FDA multi-food allergy protection approval and Type-2 memory B-cells (MBC2s, Science Translational Medicine 2024) were identified; permanent curative erasure of anaphylactic IgE memory remains unsolved\nregistry_source: NIH NIAID Food Allergy Research / FARE\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Omalizumab became the first FDA-approved drug protecting against accidental multi-food anaphylaxis (2024) and two landmark 2024 papers pinpointed the exact lifelong MBC2 memory cell sustaining peanut allergy—yet achieving permanent drug-free sustained unresponsiveness in >80% of adults remains unsolved\ncompeting_approaches: Epithelial Barrier Hypothesis (Akdis: detergents, microplastics, skin damage); selective depletion/reprogramming of newly identified IgE-poised MBC2 memory B-cells (2024); anti-IgE biologics (omalizumab FDA Feb 2024) + oral/epicutaneous immunotherapy; tolerogenic nanoparticle allergy vaccines"
+}

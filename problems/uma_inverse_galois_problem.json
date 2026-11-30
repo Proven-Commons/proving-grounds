@@ -1,0 +1,54 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_inverse_galois_problem",
+  "title": "The Inverse Galois Problem",
+  "statement": "Is every finite group the Galois group of some Galois extension of the rational numbers?",
+  "field": "Algebra",
+  "subfields": [
+    "Galois Theory",
+    "Arithmetic Geometry",
+    "Group Theory"
+  ],
+  "tags": [
+    "Galois-groups",
+    "rigidity",
+    "Hilbert-irreducibility"
+  ],
+  "year_posed": 1892,
+  "originators": [
+    "David Hilbert",
+    "Emmy Noether (rationality approach)"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 88,
+    "centrality": 60,
+    "tractability": 22,
+    "css": 69.933,
+    "rank": 26,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/inverse-galois-problem",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [
+    "mega:ALG-001",
+    "lts:InverseGalois.inverse_galois_problem"
+  ],
+  "notes": "Source atlas status: active-progress."
+}

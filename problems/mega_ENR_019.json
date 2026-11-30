@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_019",
+  "title": "Ultra-Low-Cost Green Hydrogen Electrolysis Without Platinum-Group Metals (<$1/kg H2)",
+  "statement": "PEM water electrolyzers rely on iridium—one of the rarest elements on Earth (global mining output ~7 tons/yr)—while alkaline electrolyzers struggle with rapid renewable intermittency; can earth-abundant anion-exchange-membrane (AEM) or solid-oxide electrolyzers deliver <$1/kg green H2 over 80,000-hour lifetimes?",
+  "field": "Hydrogen Electrochemistry & Clean Industrial Feedstocks",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2018,
+  "originators": [
+    "DOE Hydrogen Shot / Electrocatalysis & Membrane Community"
+  ],
+  "prize": {
+    "label": "DOE Hydrogen Shot ($1/kg in 1 Decade)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-009",
+    "ENR-016",
+    "ENR-004",
+    "GEO-045",
+    "ENG-021"
+  ],
+  "related": [],
+  "notes": "formal_expression: 2 H2O -> 2 H2 + O2 at <45 kWh/kg, Zero Ir/Pt Loading, >80,000 hr Durability & Capex < $200/kW\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Electrocatalysis Frontier (AI catalyst screening active)\nregistry_source: DOE Hydrogen Shot ('1-1-1') / IEA Global Hydrogen Review\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Delivered green H2 costs still hover around $4-7/kg in 2025-2026 (delaying dozens of megaprojects), while iridium supply bottlenecks for PEM and hydroxide-degradation instability in AEM polymers remain unresolved\ncompeting_approaches: PFAS-free durable Anion Exchange Membranes (AEM) with Ni-Fe catalysts; ultra-low-iridium nanostructured PEM anodes (10x reduction); high-efficiency Solid Oxide Electrolysis Cells (SOEC) using waste heat; direct seawater electrolysis"
+}

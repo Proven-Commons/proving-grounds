@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_068",
+  "title": "Dürer's Polyhedron Unfolding Conjecture (Shephard's Conjecture)",
+  "statement": "Can every 3-dimensional convex polyhedron be cut solely along a spanning tree of its edges and unfolded flat into the plane as a single simple polygon without any overlapping faces?",
+  "field": "Polyhedral & Computational Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "Albrecht Dürer (1525 motif) / Geoffrey C. Shephard (1975)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-059",
+    "GEOM-060",
+    "GEOM-064",
+    "COMB-022"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ convex 3-polytope P, ∃ edge spanning tree T such that unfolding(P \\ T) ↪ ℝ² is injective?\nstatus_2026: Completely Open\nai_verification_nov2026: No proof; computational unfolding heuristics test millions of random convex polyhedra without finding a counterexample, while non-convex counterexamples exist.\nregistry_source: Demaine-O'Rourke Geometric Folding Algorithms (2007) / Open Problems Project #9\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all convex polyhedra up to 10 vertices, prisms, prismoids, and after affine stretching (Ghomi); source/star unfoldings work when cutting across faces, yet edge-only unfolding stays wide open after 50 years.\ncompeting_approaches: Ghomi (2014) proof up to affine transformation; O'Rourke / Demaine special families (prismoids, domes, nested bands); Alexandrov gluing & geodesic source unfolding (allows cutting across faces)"
+}

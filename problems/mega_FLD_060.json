@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_060",
+  "title": "Non-Reciprocal Phase Transitions, Exceptional Points & Chiral Pattern Formation in Driven Matter",
+  "statement": "How does breaking Newton's third action-reaction symmetry in multi-species driven fluids, colloids, and neural/ecological mixtures generate universal non-reciprocal phase transitions—replacing static broken symmetries with spontaneous traveling waves, chiral time-crystalline chase-and-run states, and critical exceptional points?",
+  "field": "Non-Equilibrium Collective Phenomena",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2020,
+  "originators": [
+    "Michel Fruchart, Ryo Hanai, Peter B. Littlewood & Vincenzo Vitelli"
+  ],
+  "prize": {
+    "label": "Non-Reciprocal Statistical Physics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-031",
+    "FLD-051",
+    "FLD-054",
+    "CM-018",
+    "CM-050"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂φ_a/∂t = -δF/δφ_a + ∑_b α_{ab} φ_b  (α_{ab} = -α_{ba})  ⇒  Critical Exceptional Point (CEP) & traveling phases\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; non-reciprocal Cahn–Hilliard / Field-Theory RG analyzes fluctuation-induced transitions\nregistry_source: Nature (Fruchart–Hanai–Littlewood–Vitelli 2021) / Non-Reciprocal Matter Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: 2023–2025 field-theoretic RG analyses revealed novel fluctuation-induced first-order transitions and giant critical fluctuations near non-reciprocal exceptional points, while experimental catalytic colloids demonstrated chase-and-run clusters; a full classification of non-reciprocal universality classes in 2D/3D remains open\ncompeting_approaches: Non-reciprocal Cahn–Hilliard & active Ising field theories; renormalization-group analysis of fluctuation-driven instability at critical exceptional points (Zelle–Diehl 2024); catalytic Janus colloids, dusty plasmas, and programmable robotic swarms"
+}

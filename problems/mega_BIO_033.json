@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_033",
+  "title": "The Glycome Code: Predictive Biosynthesis & Functional Decoding of Complex Glycosylation",
+  "statement": "Unlike DNA and proteins, branched glycans are synthesized without a direct genetic template by competing Golgi enzymes—how can we predict exact cell-surface glycan structures, glycoRNA roles, and lectin recognition codes?",
+  "field": "Glycobiology & Systems Biochemistry",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1993,
+  "originators": [
+    "Ajit Varki / Carolyn Bertozzi / Pauline Rudd"
+  ],
+  "prize": {
+    "label": "NIH Common Fund Glycoscience / Nobel 2022 Bioorthogonal Chemistry",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-003",
+    "BIO-025",
+    "MED-026",
+    "MED-038"
+  ],
+  "related": [],
+  "notes": "formal_expression: Golgi Enzyme Flux + Sugar-Nucleotide Pools ==> Non-Template Branched Glycan Graph G --> Immune/Cell Signaling\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Graph neural networks begin parsing glycan-lectin affinity; non-template Golgi branching rules remain empirically unmapped\nregistry_source: National Academies Transforming Glycoscience / Nobel 2022 Lineage\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Discovery of cell-surface glycoRNAs (2021–2025) interacting with neutrophil Siglec receptors overturned dogma that RNAs stay strictly intracellular, yet de novo automated single-molecule glycan sequencing remains unsolved\ncompeting_approaches: Bioorthogonal click-chemistry glycan labeling (Bertozzi); single-cell spatial glycomics & nanopore glycan sequencing; graph neural networks for glycan-protein docking; glycoRNA biology"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_050",
+  "title": "Exact Classification of Ancient & Modern Diophantine Irrationality Measures (ζ(3), π, e, Catalan G)",
+  "statement": "Are Euler's constant γ, Catalan's constant G = ∑(-1)ⁿ/(2n+1)², ζ(5), π + e, and π · e irrational and transcendental—and what are the exact irrationality exponents μ(π) and μ(ζ(3)) (conjectured equal to 2)?",
+  "field": "Transcendental & Diophantine Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": -450,
+  "originators": [
+    "Hippasus / Johann Lambert / Roger Apéry / Catalán"
+  ],
+  "prize": {
+    "label": "ProofAtlas / Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RIEMANN",
+    "HUB:ABC",
+    "HUB:BSD",
+    "HUB:LANGLANDS"
+  ],
+  "related": [],
+  "notes": "formal_expression: γ, G, ζ(5), π+e, π·e ∉ ℚ ?   |   μ(π) = 2 ?  (Current Record: μ(π) ≤ 7.10320533...)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claim; even whether π+e, π·e, γ (Euler–Mascheroni), or Catalan's G are irrational remains completely open.\nregistry_source: Transcendental Number Theory Canon / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Calegari–Dimitrov–Tang (2024) achieved a landmark breakthrough proving irrationality of L(2, χ_{-3}) via holonomic functions, yet γ, G, ζ(5), and π+e remain completely unresolved.\ncompeting_approaches: Padé approximants & hypergeometric linear forms (Rivoal–Zudilin), Calegari–Dimitrov–Tang arithmetic holonomy bounds (2024), periods & Kontsevich–Zagier motivic conjectures"
+}

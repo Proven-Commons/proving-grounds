@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_066",
+  "title": "Brocard's Problem (n! + 1 = m^2)",
+  "statement": "Are (n, m) = (4, 5), (5, 11), and (7, 71) the only positive integer solutions to the factorial Diophantine equation n! + 1 = m^2?",
+  "field": "Diophantine Equations",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1876,
+  "originators": [
+    "Henri Brocard & Srinivasa Ramanujan (1913)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 3,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 3,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-007",
+    "NT-063",
+    "NT-065",
+    "NT-062"
+  ],
+  "related": [],
+  "notes": "formal_expression: n! + 1 = m^2 (n, m ∈ ℤ_{>0})  ==>  n ∈ {4, 5, 7} ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Brocard-Ramanujan Problem (Guy D25); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Verified no additional solutions exist for n <= 10^9 (Berndt-Galway; extended computationally beyond 10^9); Overholt (1993) showed weak abc implies at most finitely many solutions; unconditionally even finiteness is open\ncompeting_approaches: Overholt's conditional finiteness from weak abc conjecture; p-adic modular sieving; Baker-style bounds on factorial-square gaps"
+}

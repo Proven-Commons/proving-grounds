@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_048",
+  "title": "OEIS A001146 Conjecture: Exact Characterization of Integers Satisfying (n^4 - 1) | (2^n - 1)",
+  "statement": "Are the double-exponential Fermat-power numbers 2^{2^k} (k >= 2) the only integers n > 1 (or exact intersection of A247219 and A247165) satisfying (n^4 - 1) | (2^n - 1)?",
+  "field": "Divisibility of Mersenne-Like Exponentials",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "M. F. Hasler (OEIS A001146 / A247219)"
+  ],
+  "prize": {
+    "label": "OEIS A001146 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:ABC",
+    "HUB:RIEMANN",
+    "HUB:COLLATZ"
+  ],
+  "related": [],
+  "notes": "formal_expression: For n > 1:  (n^4 - 1) | (2^n - 1)  <==>  n = 2^{2^k} ?\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: OEIS (OeisA1146.conjecture)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Formalized in Lean 4 on Left to Solve; elementary order bounds eliminate small cases yet composite factor conspiracies remain difficult to rule out globally.\ncompeting_approaches: Multiplicative order mod prime factors of n^4 - 1, Zsigmondy primitive prime divisors, lifting-the-exponent lemma (LTE)"
+}

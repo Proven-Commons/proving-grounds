@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_028",
+  "title": "Origins of Writing Systems: Accounting Tokens, Ritual Symbols & Thresholds of Full Glottography",
+  "statement": "Why was full spoken-language writing (glottography) independently invented so rarely in human history (~4 times: Mesopotamia, Egypt, China, Mesoamerica—possibly Rongorongo/Indus), and what exact cognitive or administrative leap transformed clay accounting tokens and ritual emblems into phonetic rebus script?",
+  "field": "Grammatology, Archaeology & Cognitive Semiotics",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1952,
+  "originators": [
+    "Ignace Gelb / Denise Schmandt-Besserat / Stephen Houston / Silvia Ferrara / Olivier Morin"
+  ],
+  "prize": {
+    "label": "ERC INSCRIBE / Comparative Grammatology Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-016",
+    "HUM-017",
+    "HUM-018",
+    "HUM-020",
+    "HUM-022"
+  ],
+  "related": [],
+  "notes": "formal_expression: Iconic/Numerical Notation (Common Worldwide)  ==[Rare Rebus Leap]==>  Full Phonetic Glottography (Only ~4–5 Origins)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Computational Sign-Evolution & Compression Analysis Active — Cognitive Trigger Open\nregistry_source: Cambridge Archaeological Journal / Behavioral and Brain Sciences (Morin 2023)\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: 2024 cylinder-seal discoveries at Uruk and pre-contact Rongorongo radiocarbon dating revived fierce debate between bureaucratic-accounting origins (Mesopotamia) and royal/divinatory origins (Egypt, China, Maya), with no single universal law explaining why writing emerged where it did\ncompeting_approaches: Schmandt-Besserat Clay-Token Accounting Theory (Mesopotamia); Ceremonial/Divinatory Origin Models (Shang Oracle Bones, Egyptian Royal Tags, Maya Dynastic Stelae); Morin (2023) Puzzle of Ideography vs. Phonetic Standardization; ERC INSCRIBE Comparative Grammatology"
+}

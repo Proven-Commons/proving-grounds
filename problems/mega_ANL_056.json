@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_056",
+  "title": "Global Arnold Diffusion in Generic Nearly-Integrable Hamiltonian Systems (n ≥ 3 DOF)",
+  "statement": "For a generic real-analytic (or smooth) small perturbation H(I, θ) = H_0(I) + ε H_1(I, θ) of a steep integrable Hamiltonian system with n ≥ 3 degrees of freedom, do there ALWAYS exist drifting orbits whose action variables I(t) traverse O(1) macroscopic distances regardless of how small ε > 0 is?",
+  "field": "Hamiltonian Dynamical Systems & KAM Theory",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "Vladimir I. Arnold"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-055",
+    "ANL-057",
+    "GEOM-030",
+    "GEOM-031"
+  ],
+  "related": [],
+  "notes": "formal_expression: H = H_0(I) + ε H_1(I, θ) generic on T*𝕋^n (n ≥ 3)  ==>  ∃ orbit with |I(T) - I(0)| = Ω(1) ∀ ε > 0?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; Mather variational and scattering-map techniques achieved 2.5-DOF breakthroughs while general real-analytic n ≥ 3 DOF remains open.\nregistry_source: Arnold (1964) Instability of Dynamical Systems with Several Degrees of Freedom\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for generic smooth C^r (r < ∞) convex 2.5-DOF (3-dim energy surface) systems (Bernard-Kaloshin-Zhang, Kaloshin-Zhang 2020) and selected a priori unstable models; general REAL-ANALYTIC Hamiltonians and arbitrary n ≥ 3 DOF (including Solar System long-time escape) stay open!\ncompeting_approaches: Mather variational Aubry-Mather theory; Bernard-Kaloshin-Zhang (2016) & Cheng-Xue proofs for generic C^r convex 2.5-DOF systems; Delshams-de la Llave-Seara scattering maps; Marco-Gelfreich-Turaev real-analytic splitting estimates"
+}

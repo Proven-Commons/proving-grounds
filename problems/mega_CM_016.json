@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_016",
+  "title": "Classification of Interacting Symmetry-Protected & Intrinsic Topological Phases in 3D+",
+  "statement": "What complete mathematical invariant classifies all interacting gapped and gapless topological phases of matter—including fractons, subsystem-symmetry phases, and crystalline interacting phases—in 3+1 dimensions and higher?",
+  "field": "Mathematical Condensed Matter & Topology",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2009,
+  "originators": [
+    "Alexei Kitaev, Xiao-Gang Wen, Michael Levin & Zheng-Cheng Gu"
+  ],
+  "prize": {
+    "label": "Simons Ultra-Quantum Matter / Mathematical Physics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-012",
+    "CM-017",
+    "HUB:YANG_MILLS",
+    "HUB:QUANTUM_PCP"
+  ],
+  "related": [],
+  "notes": "formal_expression: SPT/SET Classification:  Cobordism Ω^d_{spin/pin}(BG),  Fusion 2-Categories  vs.  Non-TQFT Fractons\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; higher-category theory and cobordism computations remain human-led formal work\nregistry_source: Simons Ultra-Quantum Matter / Mathematical Physics Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: 2+1D bosonic/fermionic topological orders are classified by modular tensor categories, and 3+1D TQFT phases saw major fusion-2-category progress, but UV-sensitive fracton phases and interacting gapless topological phases defy any unified framework\ncompeting_approaches: Higher fusion categories & braided fusion 2-categories; generalized global symmetries (non-invertible & higher-form); foliated field theories for fracton order; cobordism & anomaly inflow"
+}

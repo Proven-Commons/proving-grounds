@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_043",
+  "title": "Constitutional Interpretation & Epistemic Legitimacy: Originalism vs. Living Constitutionalism",
+  "statement": "How should unelected courts apply centuries-old terse constitutional texts to unforeseen modern realities (digital surveillance, genetic privacy, frontier AI, climate emergency)—by original public meaning (risking dead-hand rigidity and historical cherry-picking) or evolving living constitutionalism (risking unconstrained judicial rule)?",
+  "field": "Constitutional Law & Legal Theory",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "Robert Bork / Antonin Scalia / Ronald Dworkin / Jack Balkin / David Strauss / Lawrence Solum"
+  ],
+  "prize": {
+    "label": "Core Constitutional Jurisprudence Debate",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 3,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-040",
+    "PHIL-053",
+    "HUM-009",
+    "HUM-045"
+  ],
+  "related": [],
+  "notes": "formal_expression: Fixed Historical Text T(1787) + Novel Technology X(2026)  ==>  Original Public Meaning vs. Evolving Moral-Common-Law Construction\nstatus_2026: Completely Open\nai_verification_nov2026: Corpus-Linguistics Historical-Meaning Tools Active — Normative Theory Deadlocked\nregistry_source: Harvard Law Review / Yale Law Journal / SEP Constitutionalism\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Digital corpus linguistics enabled empirical measurement of 18th-century phrase usage, yet critics point out historical corpora still leave broad evaluative clauses ('unreasonable searches', 'equal protection') deeply underdetermined\ncompeting_approaches: Public-Meaning Originalism & Interpretation-Construction Distinction (Solum, Barnett); Living Originalism (Balkin); Common-Law Constitutionalism (Strauss); Corpus-Linguistics Empirical Semantics; Democratic Minimalism / Judicial Restraint"
+}

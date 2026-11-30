@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_043",
+  "title": "Objective Measurement of Subjective Welfare & Interpersonal Utility Comparisons",
+  "statement": "Can we meaningfully and objectively measure and compare one person's (or species') intensity of suffering and joy against another's on a common cardinal zero-anchored scale for public policy, healthcare, and AI welfare?",
+  "field": "Welfare Economics, Philosophy & Decision Theory",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1932,
+  "originators": [
+    "Lionel Robbins / Jeremy Bentham / Amartya Sen / John Harsanyi"
+  ],
+  "prize": {
+    "label": "Wellbeing Research Centre / Rethink Priorities",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-041",
+    "PHIL-049",
+    "ECON-002",
+    "ECON-004",
+    "HUB:SENTIENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Compare ΔU_i(x) vs. ΔU_j(y) Across Distinct Minds & Species on a Ratio Scale Without Arbitrary Unit Anchors\nstatus_2026: Completely Open\nai_verification_nov2026: No Verified Objective Cross-Mind Utility Metric (Nov 2026)\nregistry_source: Stanford Encyclopedia of Philosophy / Oxford Wellbeing Research Centre\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: GDP poorly tracks flourishing while self-report WELLBYs suffer scale-recalibration bias and hedonic adaptation; zero-point anchoring ('life neutral vs. negative') and cross-species/digital-mind welfare comparisons remain completely unstandardized\ncompeting_approaches: WELLBY / QALY / DALY psychometric scales; Sen-Nussbaum Capabilities Approach; Harsanyi Veil-of-Ignorance Extended Sympathy; Affective Neuroscience Biomarkers; Cross-Species Welfare-Range Proxies (Rethink Priorities)"
+}

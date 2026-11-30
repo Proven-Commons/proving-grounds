@@ -1,0 +1,51 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_hadwiger_nelson_problem",
+  "title": "The Hadwiger–Nelson Problem",
+  "statement": "How many colors are needed to color the plane so that no two points at distance 1 share a color? Known to be 5, 6, or 7.",
+  "field": "Combinatorial Geometry",
+  "subfields": [
+    "Graph Coloring",
+    "Euclidean Ramsey Theory"
+  ],
+  "tags": [
+    "chromatic-number",
+    "plane",
+    "de-Grey",
+    "unit-distance"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "Edward Nelson",
+    "Hugo Hadwiger"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 78,
+    "centrality": 52,
+    "tractability": 45,
+    "css": 57.367,
+    "rank": 85,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/hadwiger-nelson-problem",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": "Source atlas status: active-progress."
+}

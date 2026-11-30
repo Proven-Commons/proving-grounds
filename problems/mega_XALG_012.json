@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XALG_012",
+  "title": "Waring's Problem for Matrices and Finite Simple Groups (Sharp Word Width)",
+  "statement": "For every non-trivial group word w (not a power of a proper power), what is the exact sharp Waring width min{k : w(G)^k = G} across ALL finite simple groups (including small orders) and matrix rings M_n(𝔽_q) over small finite fields?",
+  "field": "Group Theory & Word Maps",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2001,
+  "originators": [
+    "Michael Larsen & Aner Shalev"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XALG-006",
+    "XALG-007",
+    "XALG-026",
+    "XNT-024"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ non-trivial word w, ∀ finite simple G:  min{k : w(G)^k = G} = ?;   M_n(𝔽_q) word width = ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for universal small-group thresholds and sharp matrix Waring widths over small fields; Larsen–Shalev–Tiep proved w(G)^2 = G asymptotically\nregistry_source: Larsen–Shalev–Tiep Canon / Kourovka Notebook\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Larsen–Shalev–Tiep (2011) proved w(G)^2 = G for all sufficiently large finite simple groups and Liebeck–O'Brien–Shalev–Tiep (2010) proved Ore's commutator conjecture w(G) = G; exact small-order thresholds, single-word surjectivity criteria, and matrix Waring numbers over small fields remain open\ncompeting_approaches: Larsen–Shalev–Tiep character-theoretic & Deligne–Lusztig character bounds; Breuillard–Green–Guralnick–Tao approximate subgroups; Bandman–Kunyavskii matrix word maps"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_028",
+  "title": "The RNA Folding Problem: Accurate De Novo 3D Structure & Dynamic Riboswitch Prediction",
+  "statement": "Can computational physics or deep learning predict atomic-resolution 3D structures, Mg2+-ion coordination shells, and alternative functional conformations of arbitrary non-coding RNAs and riboswitches with protein-like accuracy?",
+  "field": "Structural RNA Biology & Biophysics",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1972,
+  "originators": [
+    "Ignacio Tinoco / Rhiju Das / Eric Westhof"
+  ],
+  "prize": {
+    "label": "CASP RNA / RNA-Puzzles / Ribonanza Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-003",
+    "BIO-001",
+    "BIO-032",
+    "MED-019"
+  ],
+  "related": [],
+  "notes": "formal_expression: RNA Sequence (A,U,G,C) + [Mg^{2+}] --> Atomic 3D Conformational Ensemble (< 2 Å RMSD)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — AlphaFold 3 & RoseTTAFoldNA improved RNA benchmarks, yet CASP15/16 showed large errors on orphan, non-canonical, and ligand-bound RNAs\nregistry_source: CASP RNA Category / RNA-Puzzles Blind Benchmarks\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Unlike >200,000 protein PDB structures, fewer than ~2,000 unique RNA-only 3D structures exist; CASP16 (2024–2025) confirmed hybrid physics-guided human groups still rival or outperform pure deep learning on novel orphan RNA folds\ncompeting_approaches: Geometric deep learning (AlphaFold 3, RhoFold+, Boltz-2); physics-based Mg2+ electrostatics & tertiary-motif energy functions; high-throughput cryo-EM & chemical probing (DMS/SHAPE-MaP) data generation"
+}

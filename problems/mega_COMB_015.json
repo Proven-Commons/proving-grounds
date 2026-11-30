@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_015",
+  "title": "Lovász Conjecture on Hamiltonian Paths in Vertex-Transitive Graphs",
+  "statement": "Does EVERY finite connected vertex-transitive graph contain a Hamiltonian path—and a Hamiltonian cycle except for the five known exceptions (K₂, Petersen, Coxeter, and the two truncated Petersen/Coxeter graphs)?",
+  "field": "Algebraic & Hamiltonian Graph Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1969,
+  "originators": [
+    "László Lovász"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-014",
+    "COMB-050",
+    "COMB-051",
+    "COMB-013"
+  ],
+  "related": [],
+  "notes": "formal_expression: G finite connected vertex-transitive  ==>  G has a Hamiltonian path (and cycle outside 5 graphs)?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No proof; exhaustive censuses of vertex-transitive graphs up to order 47 (Holt-Royle 2020) confirmed zero new non-Hamiltonian-cycle exceptions beyond the classic 5.\nregistry_source: Lovász (1969) Combinatorial Structures and Their Applications\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Verified for ALL vertex-transitive graphs of order ≤ 47 (over 100 million graphs, Holt-Royle 2020) and for numerous group-order classes (p, p², p³, 2p, pq, abelian Cayley); general Cayley and non-Cayley vertex-transitive graphs remain open after 57 years.\ncompeting_approaches: Witte Morris & Kutnar-Marušič proofs for Cayley graphs of p-groups, abelian, dihedral, and order p^k, 2p, 3p, pq; Draganić-Montgomery-Munhá Correia-Pokrovskiy-Sudakov (2024) Hamiltonicity in expanding/dense Cayley graphs; Babai-Pak random Cayley graphs"
+}

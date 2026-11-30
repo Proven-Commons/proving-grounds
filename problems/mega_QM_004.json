@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_004",
+  "title": "Electroweak Hierarchy & Naturalness Problem",
+  "statement": "Why is the Higgs boson mass (125.1 GeV) 17 orders of magnitude lighter than the Planck scale (10^19 GeV) despite quadratic quantum radiative corrections destabilizing elementary scalars?",
+  "field": "Particle Physics Beyond the Standard Model",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Kenneth Wilson, Steven Weinberg, Leonard Susskind, Gerard 't Hooft"
+  ],
+  "prize": {
+    "label": "CERN HL-LHC / Proposed FCC ($17B+)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-051",
+    "QM-057",
+    "GR-056",
+    "ASTRO-002",
+    "GR-006"
+  ],
+  "related": [],
+  "notes": "formal_expression: m_H^2 ≈ m_{H,0}^2 + δm_H^2,   δm_H^2 ~ Λ_{UV}^2/(16π^2)  vs.  m_H = 125.1 GeV ≪ M_Pl\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI solution; experimental energy-frontier puzzle beyond LHC Run 3 bounds\nregistry_source: CERN European Strategy for Particle Physics / Snowmass Energy Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: LHC Run 3 excluded minimal natural SUSY top squarks and gluinos into the multi-TeV regime, forcing reassessment of Wilsonian naturalness and motivating HL-LHC, FCC-hh, and muon collider designs\ncompeting_approaches: Weak-scale Supersymmetry (strained by LHC); Composite Higgs / partial compositeness; Large & Warped Extra Dimensions (ADD/RS); Cosmological Relaxion; Nnaturalness; Anthropic Landscape"
+}

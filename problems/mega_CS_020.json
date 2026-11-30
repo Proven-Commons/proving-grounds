@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_020",
+  "title": "Automatability Boundaries of Resolution, Algebraic & Frege Proof Systems",
+  "statement": "Given Atserias & Müller's landmark 2019 theorem that Resolution is NOT automatable unless P = NP, which weaker or specialized proof systems (e.g., Tree-Like Resolution, bounded-depth/width CDCL variants, Nullstellensatz, Sum-of-Squares) admit polynomial or quasipolynomial automatability?",
+  "field": "Proof Complexity & SAT Solving",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Maria Luisa Bonet, Toniann Pitassi & Ran Raz / Albert Atserias & Moritz Müller"
+  ],
+  "prize": {
+    "label": "Gödel Prize Lineage (Atserias–Müller)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-019",
+    "CS-001",
+    "CS-058",
+    "LOG-034"
+  ],
+  "related": [],
+  "notes": "formal_expression: Find proof π of τ in time poly(|τ|, minProofSize_P(τ)):   Which proof systems P are automatable (or weakly automatable)?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active proof-complexity frontier following Atserias–Müller (2019)\nregistry_source: Proof Complexity & Automated Reasoning Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Non-automatability under P ≠ NP was extended from Resolution to Cutting Planes, Polynomial Calculus, and Res(k) (2020–2024), while automatability of Tree-Like Resolution (quasipolynomial known, polynomial open!) and practical CDCL heuristics remain open\ncompeting_approaches: Atserias–Müller (2019) NP-hardness of automating Resolution via relativized reflection; Göös–Koroth–Mertz–Pitassi (2020–2024) non-automatability of Cutting Planes, Nullstellensatz & Polynomial Calculus; CDCL proof search vs. theoretical Resolution"
+}

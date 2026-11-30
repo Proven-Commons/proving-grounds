@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_051",
+  "title": "Intergenerational Justice, Climate Discounting & Democratic Representation of the Unborn",
+  "statement": "What pure rate of time preference (δ = 0% impartial vs. market-revealed δ ≈ 1.5–3%) is ethically valid across centuries, and how can short-term electoral democracies structurally represent unborn generations who hold zero current votes?",
+  "field": "Political Philosophy & Environmental Ethics",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "John Rawls ('Just Savings Principle') / Frank Ramsey (1928) / Nicholas Stern / William Nordhaus"
+  ],
+  "prize": {
+    "label": "UN Pact for the Future / IPCC Ethics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-042",
+    "ECON-003",
+    "ECON-016",
+    "HUB:CLIMATE_ECS",
+    "HUB:TIPPING_POINTS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ramsey Rule r = δ + η·g:   Ethical Choice of Pure Time Discount δ ∈ [0%, 3%] Shifts Trillions in Climate Policy\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Not Applicable (Normative Economics & Political Theory)\nregistry_source: IPCC Working Group III / SEP Intergenerational Justice\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: The Stern vs. Nordhaus discounting chasm persists in integrated assessment models and existential-risk budgeting; institutional innovations like Wales's Future Generations Commissioner remain weak against electoral short-termism\ncompeting_approaches: Zero Pure Time Discounting (Ramsey, Stern, Broome); Descriptive Market-Opportunity-Cost Discounting (Nordhaus); Declining Hyperbolic Gamma Discounting (Weitzman); Constitutional Future-Generations Commissioners (Wales, UN Pact for the Future)"
+}

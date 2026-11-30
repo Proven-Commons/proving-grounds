@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_056",
+  "title": "Existence of Large or Warped Extra Spatial Dimensions (ADD, Randall–Sundrum & Sub-Micron Tests)",
+  "statement": "Do compactified large (micron-scale ADD / 'Dark Dimension') or strongly warped (Randall–Sundrum AdS_5) extra spatial dimensions exist, modifying Newton's 1/r^2 law at short distances or producing TeV Kaluza–Klein gravitons?",
+  "field": "Higher Dimensions & Precision Gravity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Nima Arkani-Hamed, Savas Dimopoulos, Gia Dvali (ADD) & Lisa Randall, Raman Sundrum (RS)"
+  ],
+  "prize": {
+    "label": "Eöt-Wash / Tabletop Short-Range Gravity / CERN LHC",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-004",
+    "GR-006",
+    "GR-030",
+    "GR-061",
+    "QM-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: V(r) = -(G m_1 m_2 / r) [1 + α e^{-r/λ}]   (Eöt-Wash excludes α=1 down to λ ≈ 38 μm)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI discovery; micron-scale torsion/optomechanical tests and collider Kaluza–Klein graviton searches constrain extra dimensions\nregistry_source: PDG Extra Dimensions Review / Eöt-Wash Short-Range Gravity Group\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Swampland arguments revived intense interest in a single mesoscopic 'Dark Dimension' around 1–10 microns; next-generation levitated-bead and Casimir-shielded torsion experiments are pushing directly into the 1–30 μm frontier\ncompeting_approaches: Eöt-Wash sub-50 μm torsion pendulums; optically levitated nanosphere & microcantilever force sensors (1–20 μm target for the Swampland 'Dark Dimension' ~1–10 μm!); HL-LHC KK graviton & radion searches; neutron-star cooling"
+}

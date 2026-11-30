@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_050",
+  "title": "Eisenbud-Green-Harris Conjecture on Hilbert Functions",
+  "statement": "Does every homogeneous ideal I in k[x_1, ..., x_n] containing a regular sequence of degrees d_1, ..., d_n share the same Hilbert function as some ideal containing the pure-power complete intersection (x_1^{d_1}, ..., x_n^{d_n})?",
+  "field": "Commutative Algebra",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1993,
+  "originators": [
+    "David Eisenbud, Mark Green & Joe Harris"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-049",
+    "ALG-048",
+    "ALG-051",
+    "ALG-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: I ⊇ (f_1,...,f_n) reg. seq. of degrees d_i  ==>  ∃J ⊇ (x_1^{d_1},...,x_n^{d_n}) with H_I = H_J\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Eisenbud-Green-Harris Conjecture (1993); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved when d_1 = ... = d_n = 2 for n <= 5, when the regular sequence consists of monomials (Clements-Lindström), and when degrees grow fast (d_j >= ∑_{i<j}(d_i - 1)); wide open for general quadrics (n >= 6) and arbitrary complete intersections\ncompeting_approaches: Clements-Lindström / Macaulay lex-plus-powers theorem; Cayley-Bacharach theorem generalizations for points in P^n; Chong / Caviglia-De Stefani linkage & liaison reductions"
+}

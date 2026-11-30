@@ -1,0 +1,51 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_schinzel_hypothesis_h",
+  "title": "Schinzel's Hypothesis H",
+  "statement": "A finite set of irreducible integer polynomials with no fixed prime divisor takes simultaneous prime values infinitely often; a broad generalization of the twin-prime and Bunyakovsky conjectures.",
+  "field": "Number Theory",
+  "subfields": [
+    "Prime-Producing Polynomials",
+    "Sieve Theory"
+  ],
+  "tags": [
+    "primes",
+    "polynomials",
+    "Dickson",
+    "Bateman-Horn"
+  ],
+  "year_posed": 1958,
+  "originators": [
+    "Andrzej Schinzel",
+    "Wacław Sierpiński"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 88,
+    "centrality": 62,
+    "tractability": 16,
+    "css": 66.733,
+    "rank": 39,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/schinzel-hypothesis-h",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": null
+}

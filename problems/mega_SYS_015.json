@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_015",
+  "title": "Closed-Loop Real-Time Suppression of Tokamak Plasma Instabilities, ELMs & Disruptions",
+  "statement": "Can real-time sub-millisecond predictive feedback control (magnetic coils, RF heating, pellet injection) achieve >99.99% avoidance or harmless mitigation of Edge-Localized Modes (ELMs), tearing instabilities, and catastrophic plasma disruptions in burning commercial tokamaks?",
+  "field": "Plasma & Fusion Feedback Control",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "ITER / JET / DIII-D / EPFL-DeepMind & Fusion Control Community"
+  ],
+  "prize": {
+    "label": "ITER / Commercial Fusion Race ($8B+ Private Capital)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-001",
+    "SYS-032",
+    "AI-034",
+    "HUB:FUSION_PLASMA",
+    "HUB:COMMERCIAL_FUSION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Zero Unmitigated Disruptions (< 10^{-4} / shot) + Zero Runaway-Electron Wall Melting under Burning-Plasma Q > 10\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active fusion-engineering frontier; unmitigated major disruptions in ITER/commercial tokamaks dump gigajoules of runaway electrons that melt reactor walls\nregistry_source: ITER Physics Basis / DOE Fusion Control Grand Challenges\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: AI controllers successfully anticipated and avoided tearing instabilities 300 ms ahead on DIII-D (Nature 2024) and shaped complex plasmas on TCV, yet zero-shot transfer to unseen burning alpha-heated Q > 10 regimes (where disruptions cannot be practiced!) remains unresolved\ncompeting_approaches: Deep RL magnetic shaping & tearing-mode avoidance (EPFL/DeepMind, Princeton DIII-D 2024 Nature milestone); shattered pellet injection (SPI) mitigation; real-time hybrid MHD-neural observer control; stellarator quasi-symmetric passive stability"
+}

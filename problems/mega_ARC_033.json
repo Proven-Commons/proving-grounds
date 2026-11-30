@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_033",
+  "title": "Visual Ergonomics, Typography Legibility & Cognitive Load Across Dynamic Multi-Modal Displays",
+  "statement": "How do optical contrast polarity, variable font micro-geometry, dynamic motion, and spatial HUD layering interact with aging eyes, dyslexia, low vision, and split attention in safety-critical cockpits, cars, and digital reading?",
+  "field": "Communication Design, Typography & Visual Ergonomics",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "Miles Tinker / Gordon Legge / Edward Tufte / Visual Ergonomics Community"
+  ],
+  "prize": {
+    "label": "W3C WCAG 3.0 / Virtual Readability Lab",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-005",
+    "ARC-010",
+    "ARC-027",
+    "ARC-011",
+    "ARC-039"
+  ],
+  "related": [],
+  "notes": "formal_expression: Optimize Reading Speed, Error Rate & Visual Fatigue Across Age, Acuity, Ambient Glare & Split-Attention HUDs\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — Psychophysics & Visual Design Frontier\nregistry_source: ISO 9241 Visual Ergonomics / W3C WCAG 3.0 / Readability Consortium\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Touchscreen-only automotive dashboards demonstrably increased eyes-off-road crash risk (triggering 2026 Euro NCAP physical-button rules), while individualized typographic ergonomics still lacks unified predictive perceptual models\ncompeting_approaches: Perceptual contrast algorithms (APCA / WCAG 3.0); individually personalized variable-axis typography (Readability Consortium); minimalist automotive physical-vs-touchscreen safety mandates; transparent automotive/XR HUD decluttering"
+}

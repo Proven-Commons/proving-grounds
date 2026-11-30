@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_025",
+  "title": "Reverse Mathematics Exact First-Order Strength of Ramsey's Theorem for Pairs (RT²₂)",
+  "statement": "What is the exact first-order arithmetic theory axiomatized by Ramsey's Theorem for pairs (RT²₂) over RCA₀—in particular, is RT²₂ conservative over IΣ₂ (or BΣ₂) for all first-order sentences, and does SRT²₂ strictly imply RT²₂?",
+  "field": "Reverse Mathematics & Computability",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "David Seetapun & Theodore Slaman / Denis Hirschfeldt / Ludovic Patey"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-026",
+    "LOG-023",
+    "LOG-027",
+    "HUB:RAMSEY"
+  ],
+  "related": [],
+  "notes": "formal_expression: FirstOrder(RCA₀ + RT²₂) =? IΣ₂  (or BΣ₂ + ?);   RCA₀ + SRT²₂ ⊢? RT²₂\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active reverse mathematics research frontier\nregistry_source: Reverse Mathematics Zoo (Montalbán / Hirschfeldt)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Chong–Slaman–Yang separated RT²₂ from IΣ₂ in ω-models and Patey–Yokoyama proved Π⁰₃ conservation over RCA₀, yet whether RT²₂ proves any Π⁰₄ statement beyond BΣ₂ (and exact SRT²₂ vs. COH relations in ω-models) remains open\ncompeting_approaches: Patey–Yokoyama (2018) Π⁰₃-conservation over RCA₀ via non-standard models and indicator arguments; Chong–Slaman–Yang non-standard models separating SRT²₂ from RT²₂; Kołodziejczyk–Yokoyama BΣ₂ conservation"
+}

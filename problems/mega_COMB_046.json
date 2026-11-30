@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_046",
+  "title": "Lonely Runner Conjecture (Wills–Cusick)",
+  "statement": "If n runners start together on a unit-circumference circular track and run forever at pairwise distinct constant speeds, must EVERY runner at some time t > 0 be simultaneously at circular distance at least 1/n from all other n - 1 runners?",
+  "field": "Combinatorial Diophantine Approximation & View-Obstruction",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "Jörg M. Wills (1967) & Thomas W. Cusick (1973)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-010",
+    "COMB-047",
+    "ANL-051",
+    "HUB:COLLATZ"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ distinct v_1,...,v_{n-1} ∈ ℤ_+,  ∃ t ∈ ℝ such that ‖t v_i‖_{ℝ/ℤ} ≥ 1/n  ∀i = 1,...,n-1 ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No general-n proof; Tao (2018) proved finite-checkability for each fixed n, Rosenfeld & Trakulthongchai verified up to n = 10 runners (k ≤ 9), and Sungkawichai & Trakulthongchai (arXiv:2604.23906v2, Apr/Sept 2026) gave a computer-assisted proof for n = 11, 12, 13 runners (k ∈ {10,11,12}), leaving n ≥ 14 and all general n open\nregistry_source: Wills (1967) / Tao (2018) / Sungkawichai-Trakulthongchai (arXiv:2604.23906v2, 2026)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for n ≤ 7 (Barajas-Serra 2008), n ≤ 10 (Rosenfeld & Trakulthongchai 2025), and n = 11, 12, 13 (Sungkawichai & Trakulthongchai, arXiv:2604.23906v2, Sept 2026), while n ≥ 14 and general n remain open with best universal gap barely above 1/(2n) (Tao 2018)\ncompeting_approaches: Barajas-Serra (n=7, 2008); Tao (2018) finite-speed-ceiling reduction & logarithmic improvement 1/(2n) + c(log n)/(n² (log log n)²); Rosenfeld & Trakulthongchai (n ≤ 10) and Sungkawichai-Trakulthongchai (arXiv:2604.23906v2, 2026) sieving + polynomial method for n = 11, 12, 13; chromatic-number / nowhere-zero-flow connections"
+}

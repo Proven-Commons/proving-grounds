@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_046",
+  "title": "Non-Isometric Holographic Error-Correcting Codes & State-Dependent Interior Operators",
+  "statement": "How do non-isometric holographic codes map exponentially more effective-field-theory black-hole interior states into a smaller physical Hilbert space (dim = e^{A/4G}) while preserving apparent interior locality for computationally bounded observers?",
+  "field": "Quantum Error Correction & Black Holes",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2014,
+  "originators": [
+    "Ahmed Almheiri, Xi Dong, Daniel Harlow, Chris Akers, Netta Engelhardt & Geoff Penington"
+  ],
+  "prize": {
+    "label": "Simons It from Qubit / Quantum Information Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-002",
+    "GR-024",
+    "GR-044",
+    "HUB:FAULT_TOL_QC",
+    "HUB:CRYPTO_OWF"
+  ],
+  "related": [],
+  "notes": "formal_expression: V: ℋ_{EFT} → ℋ_{phys}  with  dim(ℋ_{EFT}) ≫ dim(ℋ_{phys}) = e^{S_{BH}}  (non-isometric Haar compression)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; reconciling exact non-isometric interior compression with observer experience and computational hardness stays active\nregistry_source: Holographic Quantum Error Correction / Akers–Engelhardt–Harlow–Penington–Vardhan\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Non-isometric code models demonstrated how semi-classical bulk EFT can look unitary to sub-exponential observers despite enormous null-state kernels; extending to realistic Lorentzian black hole evaporation remains open\ncompeting_approaches: Pythons Lunch computational complexity obstruction (Brown–Gharibyan–Penington–Susskind); pseudorandom quantum states & cryptographic decoding hardness (Kim–Tang–Preskill); state-dependent Papadodimas–Raju operators"
+}

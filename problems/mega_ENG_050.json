@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_050",
+  "title": "Coastal Storm-Surge Barrier & Dynamic Living-Shoreline Hydromechanics Under Multi-Meter Sea-Level Rise",
+  "statement": "Hundreds of millions of people live in low-lying coastal megacities facing compounding sea-level rise, land subsidence, and stronger storm surges; how do we engineer adaptive hybrid gray-green barriers that withstand multi-meter rise without choking estuarine ecology or bankrupting cities?",
+  "field": "Coastal & Hydraulic Civil Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1953,
+  "originators": [
+    "Dutch Delta Works Engineers / Coastal Resilience Community"
+  ],
+  "prize": {
+    "label": "Dutch Delta Programme / C40 Coastal Adaptation",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-003",
+    "GEO-018",
+    "ENG-033",
+    "ENG-038",
+    "ARC-009"
+  ],
+  "related": [],
+  "notes": "formal_expression: Compound Surge + Wave Overtopping + Groundwater Salinization + Tidal Prism Closure Economics\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Coastal Hydrodynamics & Adaptive Engineering Frontier\nregistry_source: PIANC / Dutch Delta Programme / USACE Coastal Resilience\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Venice's MOSE and Dutch barriers hold back today's surges, yet porous limestone geology (Miami), rapid delta subsidence (Jakarta), estuarine ecosystem hypoxia, and multi-meter Antarctic ice-sheet tail risks overwhelm static concrete seawalls\ncompeting_approaches: Dynamic sand-motor beach nourishment; modular movable surge gates; restored oyster-reef & mangrove wave-attenuating living shorelines; managed coastal retreat & amphibious architecture"
+}

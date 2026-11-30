@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_012",
+  "title": "Microscopic Origin of the Hofmeister Specific-Ion Series & Ion-Specific Interfacial Forces",
+  "statement": "What exact quantitative balance of quantum dispersion forces, ion polarizability, local hydration-shell stripping, and direct ion–macromolecule binding generates the universal Hofmeister ordering (and its mysterious reversals on hydrophobic vs. charged surfaces) across biology, colloids, and electrochemistry?",
+  "field": "Physical & Colloidal Chemistry",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1888,
+  "originators": [
+    "Franz Hofmeister, Barry Ninham, Pavel Jungwirth & Paul Cremer"
+  ],
+  "prize": {
+    "label": "138-Year Physical Chemistry Classic Problem",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-014",
+    "CHEM-015",
+    "CHEM-016",
+    "FLD-018",
+    "HUB:PROTEIN_DYNAMICS"
+  ],
+  "related": [],
+  "notes": "formal_expression: SO_4^{2-} > HPO_4^{2-} > F^- > Cl^- > Br^- > NO_3^- > I^- > ClO_4^- > SCN^-   (Universal series + surface reversals)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; polarizable ab initio MD & vibrational sum-frequency spectroscopy probe ion-water shells\nregistry_source: Chemical Reviews (Gregory–Webber–Wanless 2022) / Classic Physical Chemistry Mystery\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Modern spectroscopy debunked the old 'long-range bulk water structure maker/breaker' picture, shifting focus to direct ion-solute & first-hydration-shell dispersion/charge-transfer interactions, yet a parameter-free predictive analytical equation replacing DLVO for arbitrary electrolytes remains open\ncompeting_approaches: Collins Law of Matching Water Affinities; Ninham non-electrostatic quantum dispersion potentials; electronic-continuum-correction (ECC) polarizable MD (Jungwirth); interface-specific heterodyne SFG spectroscopy"
+}

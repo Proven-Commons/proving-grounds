@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_087",
+  "title": "Equational Theories Project Problem 8.1: Finite Magma Implication Eq677 => Eq255",
+  "statement": "Does Magma Equation 677 imply Equation 255 in every *finite* magma (one of the final remaining finite-model holdouts of the 22-million-implication Equational Theories Project)?",
+  "field": "Universal Algebra & Finite Magmas",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2024,
+  "originators": [
+    "Terence Tao & Equational Theories Project"
+  ],
+  "prize": {
+    "label": "Tao Equational Theories Project / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:P_VS_NP",
+    "HUB:BUSY_BEAVER",
+    "HUB:LANGLANDS"
+  ],
+  "related": [],
+  "notes": "formal_expression: For all finite magmas (M, *):  (M |= Eq677)  ==>  (M |= Eq255) ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Other (EquationalTheories_677_255.Finite.Equation677_implies_Equation255)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: While over 99.99% of all 22M infinite-magma implications were resolved in 2024–2025, finite-magma counterexamples (like Eq677 -/-> Eq255) remain active Lean 4 holdouts.\ncompeting_approaches: Finite model finders (Mace4/Vampire/SAT), translation-invariant group/quasigroup constructions, automated first-order theorem proving (Prover9/E/Lean 4)"
+}

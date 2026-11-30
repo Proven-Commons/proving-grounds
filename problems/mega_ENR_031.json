@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_031",
+  "title": "High-Capacity Continental HVDC Supergrids & Underground Superconducting Power Transmission",
+  "statement": "Connecting sunlit deserts, windy plains, and asynchronous time zones via multi-gigawatt continental HVDC lines slashes needed battery storage 50%—yet permitting takes 10-15 years, multi-terminal HVDC circuit breakers cost a fortune, and HTS cryogenic underground cables remain expensive; how do we build gigawatt intercontinental supergrids rapidly?",
+  "field": "Power Transmission & Energy Infrastructure",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "Gregor Czisch / Alexander MacDonald / Supergrid & HTS Cable Community"
+  ],
+  "prize": {
+    "label": "DOE Grid Deployment / EU Projects of Common Interest",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-015",
+    "ENR-002",
+    "HUB:SUPERCONDUCTIVITY",
+    "ENR-041",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Multi-Terminal Meshed HVDC Fault Isolation (<5 ms) + Low-Loss Underground HTS (<$2M/km/GW)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Power-Grid Hardware & Cryogenic Engineering Frontier\nregistry_source: IEA Grids & Secure Energy Transitions / DOE National Transmission Study\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Over 2,000 GW of clean energy projects sat stalled in grid interconnection queues worldwide in 2024-2026; China built >35 UHVDC lines while Western democracies struggle with inter-jurisdictional permitting, transformer shortages, and subsea cable sabotage\ncompeting_approaches: Hybrid solid-state multi-terminal HVDC breakers; buried HVDC along existing highway/rail rights-of-way (SOO Green); MgB2 & REBCO liquid-nitrogen/LH2 dual-use superconducting cables; dynamic line-rating reconductoring"
+}

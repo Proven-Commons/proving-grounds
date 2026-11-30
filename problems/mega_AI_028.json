@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_028",
+  "title": "Biologically Plausible Local Credit Assignment Matching Backpropagation at Scale",
+  "statement": "Since biological brains lack symmetric weight transport and global backward error locking, is there a strictly local, asynchronous, memory-efficient learning algorithm that matches or exceeds backpropagation on billion-parameter modern deep learning benchmarks?",
+  "field": "Neuro-AI & Learning Algorithms",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1989,
+  "originators": [
+    "Francis Crick / Geoffrey Hinton (Forward-Forward) / Timothy Lillicrap / Blake Richards"
+  ],
+  "prize": {
+    "label": "Neuromorphic & Neuro-AI Research Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-021",
+    "HW-004",
+    "HUB:NEURAL_CODE",
+    "HUB:CONSCIOUSNESS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δw_{ij} = F(pre_i, post_j, local_modulator)  matching  ∂ℒ/∂w_{ij} (Exact Backprop) at Scale N > 10^9\nstatus_2026: Completely Open\nai_verification_nov2026: Open 37-year Neuro-AI puzzle; no strictly local learning rule matches backprop on ImageNet/LLM scale\nregistry_source: Computational Neuroscience & Neuromorphic Learning Frontier\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Predictive coding and equilibrium propagation match backprop on small vision tasks and offer huge promise for analog/photonic chips, yet all local rules suffer severe accuracy or compute-overhead degradation at frontier transformer scale\ncompeting_approaches: Predictive coding networks; Equilibrium Propagation (Scellier-Bengio); Forward-Forward algorithm (Hinton); burst-dependent dendritic credit assignment; direct feedback alignment & eligibility traces"
+}

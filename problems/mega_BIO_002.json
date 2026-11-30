@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_002",
+  "title": "Fundamental Evolutionary & Mechanistic Cause of Biological Aging (Senescence)",
+  "statement": "Is aging an inevitable thermodynamic accumulation of stochastic damage, a developmental hyperfunction continuation, or an erasable epigenetic information loss—and why do Hydra, naked mole-rats, and Greenland sharks show negligible senescence?",
+  "field": "Evolutionary & Molecular Biology of Aging",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1952,
+  "originators": [
+    "Peter Medawar / George C. Williams / Thomas Kirkwood / Leonard Hayflick"
+  ],
+  "prize": {
+    "label": "XPRIZE Healthspan ($101M) / Altos Labs / Hevolution Foundation",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-003",
+    "MED-014",
+    "BIO-023",
+    "BIO-019",
+    "BIO-036"
+  ],
+  "related": [],
+  "notes": "formal_expression: μ(t) = α e^{βt} (Gompertz mortality)  vs.  dμ/dt ≈ 0 in negligibly senescent clades\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — AI multi-omic aging clocks correlate with mortality; causal upstream root mechanism requires interventional validation\nregistry_source: Science 125 Unsolved Questions / NIA Aging Biology Priorities\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Causal epigenetic clocks separated damaging vs. adaptive methylation changes and partial OSK reprogramming rejuvenated aged mouse tissues, yet whether a single primary upstream driver governs organismal aging remains contested\ncompeting_approaches: Hallmarks of Aging damage models; Epigenetic Information Theory of Aging (Sinclair); mTOR hyperfunction theory (Blagosklonny); Antagonistic Pleiotropy & Disposable Soma; Gladyshev deleteriome"
+}

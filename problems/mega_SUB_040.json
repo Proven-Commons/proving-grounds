@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_040",
+  "title": "Certified Adversarial Robustness & Non-Vacuous Out-of-Distribution Generalization Bounds",
+  "statement": "Why do frontier vision and language models remain vulnerable to imperceptible perturbations and universal adversarial suffixes—and is there a fundamental computational or sample-complexity gap separating standard accuracy from certified adversarial robustness?",
+  "field": "Trustworthy ML & Statistical Learning Theory",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Christian Szegedy / Aleksander Madry / Shai Ben-David"
+  ],
+  "prize": {
+    "label": "NIST / DARPA GARD / UK AISI",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:AI_ALIGNMENT",
+    "HUB:OOD_AGI",
+    "HUB:CRYPTO_OWF",
+    "SUB-031"
+  ],
+  "related": [],
+  "notes": "formal_expression: min_θ E_{(x,y)}[ max_{||δ|| ≤ ε} L(f_θ(x+δ), y) ]   (Certified Margin vs. Adaptive Attackers)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; robustness-accuracy trade-off and adaptive jailbreak vulnerability remain unsolved across frontier LLMs.\nregistry_source: NeurIPS / ICML / NIST Adversarial ML Grand Challenges\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Empirical defenses and safety fine-tuning remain routinely bypassed by adaptive multi-turn and gradient/search jailbreaks, while certified l_p bounds still degrade clean accuracy heavily on high-dim tasks.\ncompeting_approaches: Randomized smoothing certificates, Lipschitz-constrained architectures, mechanistic circuit-breaker defenses, distributionally robust optimization (DRO)"
+}

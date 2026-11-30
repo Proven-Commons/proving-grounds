@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_035",
+  "title": "Climate-Resilient Crop Breeding for Simultaneous Heat, Drought, Salinity & Emerging Pathogen Shocks",
+  "statement": "Standard breeding optimizes crops for single stresses, yet climate extremes hit breadbaskets with simultaneous 42 °C heat domes, flash droughts, saline groundwater, and shifting fungal blights—causing catastrophic 'multi-breadbasket synchronous failures'; how can polygenic gene editing and wild-relative mining stack compound resilience without yield penalties?",
+  "field": "Climate-Adaptive Agriculture & Crop Genetics",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2007,
+  "originators": [
+    "CGIAR / Pamela Ronald / Global Crop Diversity Trust"
+  ],
+  "prize": {
+    "label": "CGIAR Excellence in Breeding / World Food Prize",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-011",
+    "ENR-018",
+    "GEO-037",
+    "GEO-043",
+    "HUB:GENOTYPE_PHENO"
+  ],
+  "related": [],
+  "notes": "formal_expression: Polygenic G x E x M Optimization Under Compound (Heat + Drought + Salinity + Pathogen) Non-Additive Stress\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Genomic Selection & Phenotyping Frontier (AI crop breeding active)\nregistry_source: CGIAR / FAO Climate-Smart Agriculture / IPCC Food Security\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Submergence-tolerant rice and drought-tolerant maize helped millions of farmers, yet heat sterility during flowering above 35-40 °C and simultaneous compound stress interactions remain poorly predictable from single-stress greenhouse trials\ncompeting_approaches: Multiplex CRISPR prime-editing of wild crop relatives (de novo domestication); AI genomic-prediction + drone hyperspectral field phenotyping; heat-tolerant pollen/grain-filling alleles; diversified orphan-crop portfolios (millet, sorghum, fonio)"
+}

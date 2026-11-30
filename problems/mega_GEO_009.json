@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_009",
+  "title": "Precise Timing, VEI-7+ Super-Eruption Triggering & Magma-Chamber Transcrustal Dynamics",
+  "statement": "How does a mostly solid, sluggish 'crystal magma mush' remobilize within months to trigger civilization-disrupting VEI-7/8 super-eruptions (~1-in-6 chance per century globally), and how can we distinguish imminent eruption from benign caldera unrest?",
+  "field": "Volcanology & Igneous Petrology",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "Modern Volcanology & Transcrustal Magma-Mush Community"
+  ],
+  "prize": {
+    "label": "USGS Volcano Hazards / Global Volcano Model",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-001",
+    "GEO-006",
+    "GEO-030",
+    "GEO-002",
+    "ENR-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: Transcrustal Crystal Mush + Volatile Exsolution + Crustal Overpressure -> Eruption vs. Stalled Intrusion\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Geophysical Monitoring Frontier (AI tremor/InSAR classifiers active)\nregistry_source: USGS Volcano Hazards / Global Volcano Model / IAVCEI\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Days-ahead eruption forecasts succeed at intensely wired volcanoes (Reykjanes, Kīlauea), yet ~60% of potentially active volcanoes worldwide lack ground instrumentation and forecasting explosive size/duration remains unsolved\ncompeting_approaches: Satellite InSAR millimeter ground-deformation + AI seismic tremor classifiers; muon radiography of magma conduits; volcanic SO2/CO2 gas-ratio drones; crystal-diffusion geospeedometry"
+}

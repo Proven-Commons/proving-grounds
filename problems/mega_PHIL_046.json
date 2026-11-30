@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_046",
+  "title": "Moral Uncertainty & Intertheoretic Value Comparisons Across Rival Ethical Frameworks",
+  "statement": "When a human or AI decision-maker is uncertain between rival ethical theories (Utilitarianism, Kantian Deontology, Virtue Ethics) that use totally incompatible value scales—or reject numerical trade-offs altogether—how should it rationally act under moral uncertainty?",
+  "field": "Meta-Ethics & Formal Decision Theory",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "Ted Lockhart / Andrew Sepielli / William MacAskill, Krister Bykvist & Toby Ord ('Moral Uncertainty', 2020)"
+  ],
+  "prize": {
+    "label": "Global Priorities Institute / AI Pluralism Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-004",
+    "PHIL-044",
+    "ECON-002",
+    "HUB:AI_ALIGNMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: Maximize ∑_T P(T)·V_T(a)  ==>  Intertheoretic Unit Normalization & Deontic-Absolutism Fanaticism Paradox\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active AI Alignment Formalization — Unsolved Intertheoretic Normalization\nregistry_source: Global Priorities Institute (Oxford) / SEP Moral Uncertainty\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Moral-parliament and Nash-bargaining approaches have been proposed as blueprints for pluralistic AI alignment, yet normalizing cardinal choiceworthiness across non-consequentialist theories remains formally unresolved\ncompeting_approaches: Variance-Voting & Maximizing Expected Choiceworthiness (MacAskill-Bykvist-Ord); Moral Parliament & Nash Bargaining Across Theories (Newberry-Ord); Borda/Social-Choice Aggregation of Theories; Rejection of Second-Order Moral Uncertainty (Weatherson)"
+}

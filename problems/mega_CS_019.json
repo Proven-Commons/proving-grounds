@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_019",
+  "title": "Superpolynomial Proof Complexity Lower Bounds for Frege & Extended Frege Systems",
+  "statement": "Can we prove superpolynomial (or even super-quadratic!) proof-size lower bounds for ANY family of tautologies in standard propositional Frege or Extended Frege proof systems?",
+  "field": "Proof Complexity",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1979,
+  "originators": [
+    "Stephen Cook & Robert Reckhow / Jan Krajíček / Pavel Pudlák / Toniann Pitassi"
+  ],
+  "prize": {
+    "label": "Theoretical CS & Logic Core Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-007",
+    "CS-010",
+    "CS-020",
+    "LOG-039",
+    "LOG-040"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ tautology family {τ_n}:   FregeSize(τ_n) = n^{ω(1)} ?   (Best known unrestricted Frege lower bound: Ω(n²)!)\nstatus_2026: Completely Open\nai_verification_nov2026: None — central prerequisite to proving NP ≠ coNP\nregistry_source: Cook–Reckhow Proof Complexity Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Exponential lower bounds are well established for Resolution, Cutting Planes, Polynomial Calculus, and AC⁰-Frege, yet for unrestricted Frege (mirroring NC¹ circuits) and Extended Frege (mirroring P/poly circuits) nothing super-quadratic has ever been proved\ncompeting_approaches: Bounded-depth Frege (AC⁰-Frege) exponential lower bounds (Ajtai, Pitassi–Beame–Impagliazzo, Håstad); Cutting Planes & Sum-of-Squares lower bounds via feasible interpolation & lifting; proof-complexity generators (Alekhnovich–Ben-Sasson–Razborov–Wigderson)"
+}

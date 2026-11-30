@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_030",
+  "title": "Brennan's Conjecture on Integrability of Conformal Map Derivatives",
+  "statement": "For every conformal map φ: Ω → 𝔻 from a simply connected domain Ω ⊊ ℂ onto the unit disk, does the integral ∫_Ω |φ'(z)|^p dA(z) converge for all exponents 4/3 < p < 4 (equivalently, integral means spectrum B(-2) = 1)?",
+  "field": "Complex Analysis & Conformal Geometry",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1978,
+  "originators": [
+    "James E. Brennan"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-033",
+    "ANL-036",
+    "HUB:PERCOLATION",
+    "ANL-028"
+  ],
+  "related": [],
+  "notes": "formal_expression: φ: Ω → 𝔻 conformal  ==>  ∫_Ω |φ'(z)|^p dA(z) < ∞  ∀ p ∈ (4/3, 4) ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; integral-means spectrum estimates remain human analytic/SLE research.\nregistry_source: Brennan (1978) / Pommerenke Boundary Behaviour of Conformal Maps\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Known for 4/3 < p < 3.752... (Hedenmalm-Shimorin) and sharp at p = 4 (achieved by the slit plane ℂ \\ (-∞, 0]); closing the gap from ~3.752 to 4 remains open after nearly 50 years.\ncompeting_approaches: Brennan (1978) proved p < 3 + δ; Bertilsson (1999) reached p ≤ 3.422; Hedenmalm-Shimorin (2005) pushed to p ≤ 3.752; Makarov/Binder-Duplantier multifractal & Schramm-Loewner Evolution (SLE) connections"
+}

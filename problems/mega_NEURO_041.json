@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_041",
+  "title": "Adult Human Hippocampal Neurogenesis: Existence, Magnitude & Functional Role Debate",
+  "statement": "Does the adult human dentate gyrus continue generating thousands of functional new neurons throughout old age (supporting pattern separation and mood resilience), or does human neurogenesis effectively cease in childhood?",
+  "field": "Cellular & Clinical Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Peter Eriksson & Fred Gage / Arturo Alvarez-Buylla / María Llorens-Martín / Jonas Frisén"
+  ],
+  "prize": {
+    "label": "NIH NIA / Brain Tissue Biobank Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-018",
+    "NEURO-042",
+    "MED-001",
+    "MED-003"
+  ],
+  "related": [],
+  "notes": "formal_expression: Adult Human Dentate Gyrus New Neurons/Day: ~700/day (Spalding/Llorens-Martín) vs. ~0 (Sorrells/Alvarez-Buylla)?\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Empirical / Non-Formalizable — Single-nucleus RNA-seq & postmortem immunohistochemistry yield flatly contradictory human counts; live non-invasive human neurogenesis imaging does not yet exist\nregistry_source: Nature / Science / Cell Stem Cell Controversy (2018–2026)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: In 2025, Frisén's group reported identifying proliferating neural progenitors in adult human hippocampi via single-nucleus transcriptomics and ML classifiers, yet rival labs still dispute marker specificity and functional integration rates—making live in vivo human verification decisive\ncompeting_approaches: Ultra-short postmortem fixation DCX immunohistochemistry (Llorens-Martín); single-nucleus multi-omic neural-progenitor profiling across lifespan (Science 2025 Frisén lab human progenitor evidence!); 14C bomb-pulse birthdating; PET/MRS live biomarkers"
+}

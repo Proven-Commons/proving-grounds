@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_019",
+  "title": "The Equity Premium Puzzle & Risk-Free Rate Puzzle (Mehra–Prescott Anomaly)",
+  "statement": "Why have historical equities outperformed risk-free government bonds by ~6–7% annually over a century—a spread so huge that standard consumption-CAPM models require absurdly high risk aversion (γ ≈ 30–50 instead of 1–3) to explain it?",
+  "field": "Asset Pricing & Financial Economics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Rajnish Mehra & Edward C. Prescott / Philippe Weil / Robert Barro / Narayana Kocherlakota"
+  ],
+  "prize": {
+    "label": "40-Year Flagship Asset Pricing Puzzle",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-020",
+    "ECON-021",
+    "ECON-025",
+    "ECON-046"
+  ],
+  "related": [],
+  "notes": "formal_expression: E[R_e - R_f] = γ · Cov(R_e, Δln C)   ==>   Observed 6% Spread Needs Implausible γ > 30 Under Smooth Consumption\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No Single Consensus Structural Explanation Across 40+ Years of Data\nregistry_source: Journal of Monetary Economics / NBER Asset Pricing\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Multiple partial resolutions (rare disasters, recursive preferences, behavioral myopic loss aversion, intermediary asset pricing) each fit parts of the puzzle, yet no single unified micro-founded model cleanly accounts for equity premia, volatility, and safe-asset rates across countries\ncompeting_approaches: Barro-Rietz Rare Disasters (low-probability wars/depressions); Bansal-Yaron Long-Run Consumption Risks + Epstein-Zin Recursive Preferences; Campbell-Cochrane Habit Formation; Benartzi-Thaler Myopic Loss Aversion; Incomplete Markets & Borrowing Constraints"
+}

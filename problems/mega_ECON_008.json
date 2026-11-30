@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_008",
+  "title": "Microfoundations of Inflation Expectations, Nonlinear Phillips Curves & Regime Shifts",
+  "statement": "Why did the inflation–unemployment Phillips Curve appear nearly flat for two decades, suddenly steepen violently during 2021–2023 supply-demand shocks, and then disinflate with minimal unemployment surge—how do households and firms actually form and de-anchor inflation expectations?",
+  "field": "Monetary Economics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1958,
+  "originators": [
+    "A. W. Phillips / Milton Friedman & Edmund Phelps / Olivier Blanchard / Ricardo Reis"
+  ],
+  "prize": {
+    "label": "Central Bank Monetary Theory Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-001",
+    "ECON-007",
+    "ECON-013",
+    "ECON-046"
+  ],
+  "related": [],
+  "notes": "formal_expression: π_t = E_t[π_{t+1}] + κ(u_t)·(u* - u_t) + ε_supply   ==>   State-Dependent Nonlinear Slope κ(u_t) & Anchoring\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: ML Nowcasting Active — Structural Inflation Theory Unresolved\nregistry_source: Federal Reserve / ECB / BIS Monetary Economics Open Problems\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: The 2021–2024 global inflation wave and immaculate-disinflation surprise falsified naive linear rational-expectations Phillips curves, driving intense work on state-dependent pricing, labor-market tightness thresholds, and consumer memory of inflation\ncompeting_approaches: Nonlinear Vacancy-to-Unemployment (V/U) Beverage-Curve Phillips Models (Benigno-Eggertsson); Rational Inattention & Sticky Information (Sims, Mankiw-Reis); Household Survey Behavioral Expectations (Weber, Coibion-Gorodnichenko); State-Dependent Menu-Cost Pricing"
+}

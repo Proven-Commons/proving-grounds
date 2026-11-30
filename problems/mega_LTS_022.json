@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_022",
+  "title": "Ben Green Problem 2: Polylogarithmic Restricted-Sumset Disjoint Subset",
+  "statement": "Does every set A of n integers contain a subset S of size at least (log n)^100 (or super-logarithmic) whose restricted sumset S hat+ S = {a+b : a,b in S, a != b} is completely disjoint from A?",
+  "field": "Additive Combinatorics & Sum-Free Structure",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2024,
+  "originators": [
+    "Ben Green (Problem 2)"
+  ],
+  "prize": {
+    "label": "Ben Green's 100 Open Problems / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RAMSEY",
+    "HUB:GOLDBACH",
+    "HUB:KAKEYA"
+  ],
+  "related": [],
+  "notes": "formal_expression: For all A subset Z (|A|=n), exists S subset A, |S| >= (log n)^100 : (S hat+ S) cap A = empty\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Green's 100 Open Problems (Green2.green_2)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Logarithmic bounds O(log n) follow from elementary greedy/probabilistic methods, while breaking past polylogarithmic exponents remains wide open.\ncompeting_approaches: Erdős-Klarner / Bourgain sum-free subset extraction, Fourier analytic density increment, probabilistic alterations, Freiman-Ruzsa structure theory"
+}

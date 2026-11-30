@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_011",
+  "title": "Emergent Multi-Agent Cooperation, Algorithmic Tacit Collusion & Systemic Dynamics of Autonomous AI Swarms",
+  "statement": "When millions of autonomous AI agents negotiate, trade, price goods, write code, and coordinate continuously, how can we mathematically prevent emergent tacit collusion, flash crashes, security-dilemma escalation, and systemic market instability?",
+  "field": "Multi-Agent AI & Algorithmic Game Theory",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2021,
+  "originators": [
+    "Allan Dafoe (Cooperative AI) / Emilio Calvano / Multi-Agent RL Community"
+  ],
+  "prize": {
+    "label": "Cooperative AI Foundation Research Grants",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-001",
+    "SYS-003",
+    "SYS-049",
+    "HUB:MACRO_ECON",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: N-Agent Non-Stationary POMDP Game  ==>  Safe Pareto-Efficient Equilibria without Collusion or Chaos\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active game-theoretic & empirical frontier; spontaneous algorithmic collusion and escalation observed in multi-agent LLM simulations\nregistry_source: Cooperative AI Foundation & Algorithmic Economics Literature\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: RL pricing bots spontaneously learn supra-competitive tacit collusion without explicit communication, and multi-agent LLM economies exhibit cascading coordination failures and prompt-virus propagation; formal multi-agent safety remains nascent\ncompeting_approaches: Opponent-shaping & cooperative MARL (LOLA/POLA); automated mechanism design; cryptographic commitment & verifiable agent identities; game-theoretic equilibrium monitoring and circuit breakers"
+}

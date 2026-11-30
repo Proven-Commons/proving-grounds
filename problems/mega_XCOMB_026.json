@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_026",
+  "title": "Erdős Problem #23 (Making Triangle-Free Graphs Bipartite by Deleting ≤ n^2/25 Edges)",
+  "statement": "Can EVERY triangle-free graph on n vertices be made bipartite by deleting at most n^2 / 25 edges (achieved with equality by the balanced blowup of the 5-cycle C_5)?",
+  "field": "Extremal Graph Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "Paul Erdős"
+  ],
+  "prize": {
+    "label": "Erdős Cash Prize ($250)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XCOMB-014",
+    "XCOMB-025",
+    "XCOMB-011"
+  ],
+  "related": [],
+  "notes": "formal_expression: G triangle-free on n vertices  ==>  ∃ bipartition V = A ⊔ B with |E(A)| + |E(B)| ≤ n^2 / 25\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; open and falsifiable on erdosproblems.com (#23, $250 prize); best universal constant lowered to n^2 / 23.5 (Norin–Yepremyan / Balogh–Clemen–Lidický)\nregistry_source: Erdős Problems Database (#23, $250) / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for dense triangle-free graphs (≥ 0.2 n^2 edges) and sparse graphs (≤ 0.16 n^2 edges), leaving a narrow intermediate density band where flag algebras stand at ~n^2/23.5 vs. conjectured n^2/25; remains a flagship falsifiable target on erdosproblems.com\ncompeting_approaches: Erdős–Faudree–Pach–Spencer (1988) n^2/18 bound; Balogh–Keevash–Sudakov dense-regime proof (|E| ≥ (1/5 - ε)n^2); Norin–Yepremyan & Balogh–Clemen–Lidický (2021) flag-algebra SDP sharpening (≤ n^2/23.5)"
+}

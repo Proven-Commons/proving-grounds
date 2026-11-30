@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_006",
+  "title": "Vassiliev Finite-Type Invariant Completeness Conjecture for Knots",
+  "statement": "Do Vassiliev finite-type invariants (equivalently, the universal Kontsevich integral Z(K) taking values in Jacobi chord diagrams) distinguish ALL distinct oriented knots in S^3?",
+  "field": "Quantum Topology & Knot Invariants",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1990,
+  "originators": [
+    "Victor A. Vassiliev (refined by Dror Bar-Natan & Maxim Kontsevich)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Kirby List #1.100)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XGEOM-002",
+    "XGEOM-005",
+    "XALG-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: K_1, K_2 oriented knots in S^3,  Z(K_1) = Z(K_2)  ==>  K_1 ≃ K_2 ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; Vassiliev invariants distinguish all pure braids (Kohno–Bar-Natan) and string-link homotopy, yet whether they distinguish ALL oriented knots (or even detect knot orientation!) remains open\nregistry_source: Kirby Problem List (#1.100) / Bar-Natan 1995 / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved complete for pure braids (Bar-Natan / Kohno) and proved to detect non-invertible knots (Kuperberg 1996); Kosanović & Teichner (2022–2024) linked Vassiliev invariants tightly to the Goodwillie–Weiss embedding calculus Taylor tower, yet separating arbitrary mutant/satellite pairs remains completely open\ncompeting_approaches: Kontsevich integral & Lie-algebra weight systems; Habiro clasper calculus (Goussarov–Habiro C_n-equivalence); Kosanović–Teichner embedding-calculus Goodwillie–Weiss tower"
+}

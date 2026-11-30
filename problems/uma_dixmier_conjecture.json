@@ -1,0 +1,50 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_dixmier_conjecture",
+  "title": "The Dixmier Conjecture",
+  "statement": "Every algebra endomorphism of the first Weyl algebra A_1 (over a field of characteristic zero) is an automorphism; stably equivalent to the Jacobian conjecture.",
+  "field": "Algebra",
+  "subfields": [
+    "Weyl Algebras",
+    "Noncommutative Algebra"
+  ],
+  "tags": [
+    "Weyl-algebra",
+    "endomorphisms",
+    "Jacobian",
+    "Tsuchimoto"
+  ],
+  "year_posed": 1968,
+  "originators": [
+    "Jacques Dixmier"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 86,
+    "centrality": 52,
+    "tractability": 18,
+    "css": 62.067,
+    "rank": 56,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/dixmier-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": null
+}

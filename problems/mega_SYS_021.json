@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_021",
+  "title": "Global Koopman Operator Finite-Dimensional Lifting & Data-Driven Nonlinear System Identification",
+  "statement": "For which nonlinear controlled dynamical systems with multiple attractors or continuous chaotic spectra does a finite-dimensional, globally valid linear Koopman invariant subspace (or bilinear lifted model) exist—allowing linear control theory to conquer nonlinear physics?",
+  "field": "Dynamical Systems & Operator-Theoretic Control",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1931,
+  "originators": [
+    "Bernard Koopman / Igor Mezić / J. Nathan Kutz / Steven Brunton"
+  ],
+  "prize": {
+    "label": "SIAM / IEEE Data-Driven Control Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-001",
+    "SYS-017",
+    "SYS-032",
+    "QC-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: 𝒦^t g(x) = g(F^t(x)):  Find Minimal Finite Invariant Subspace Ψ(x) s.t. Ψ(x_{k+1}) = A Ψ(x_k) + B(Ψ) u_k\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Open operator-theory problem; continuous chaotic spectra cannot be embedded into exact finite-dimensional invariant Koopman subspaces\nregistry_source: SIAM Dynamical Systems & Data-Driven Control Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Residual DMD (Colbrook et al.) solved spurious-eigenvalue pollution and accurately computes continuous spectra of chaotic fluid systems, yet proving exact finite-dimensional control-affine Koopman closures across global multi-basin phase spaces remains open\ncompeting_approaches: Extended Dynamic Mode Decomposition (EDMD) & deep autoencoded Koopman coordinates; measure-preserving ResDMD handling continuous spectra (Colbrook-Townsend 2024); SINDy sparse symbolic equation discovery; bilinear Koopman MPC"
+}

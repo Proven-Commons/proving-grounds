@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_064",
+  "title": "Quantitative Upper and Lower Bounds for the Density Hales–Jewett Theorem (k ≥ 3)",
+  "statement": "What is the sharp asymptotic decay rate of c_{n, k}—the maximum density of a subset of [k]^n containing no combinatorial line—for k ≥ 3 (closing the astronomical gap between Polymath-Behrend lower bounds exp(-c (log n)^{1/2}) and wowzer/tower-type upper bounds)?",
+  "field": "Extremal & Ramsey Combinatorics",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1991,
+  "originators": [
+    "Hillel Furstenberg & Yitzhak Katznelson (1991) / Polymath1 (2012)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Polymath1 Legacy)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-039",
+    "COMB-037",
+    "COMB-038",
+    "COMB-048"
+  ],
+  "related": [],
+  "notes": "formal_expression: c_{n, k} = max { |A|/k^n : A ⊂ [k]^n has no combinatorial line }  ==>  true decay rate for k ≥ 3 ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No primitive-recursive improvement past wowzer for k ≥ 4; Polymath1's elementary proof gave tower-type bounds for k = 3 while the true density decay rate for c_{n,3} stays unknown.\nregistry_source: Polymath1 (2012, Annals of Math) / Gowers DHJ Quantitative Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Polymath1 (2012) achieved the first quantitative upper bound for DHJ_k (iterated-log / wowzer type), while lower bounds are only exp(-c √(log n)) (for k = 3 via Moser-Polymath constructions); even achieving a polynomial-in-1/log n upper bound for DHJ_3 remains completely open!\ncompeting_approaches: Furstenberg-Katznelson (1991) infinitary ergodic proof (zero quantitative bound); Polymath1 (2012, Annals of Math) elementary density-increment proof giving ~1/log* n for k=3 and wowzer for k ≥ 4; Dodos-Kanellopoulos-Tyros; Kelley-Meka-inspired physical-space attacks for k = 3"
+}

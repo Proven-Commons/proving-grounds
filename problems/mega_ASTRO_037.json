@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_037",
+  "title": "Central Engine & Coherent Emission Mechanism of Fast Radio Bursts (FRBs)",
+  "statement": "What exact coherent plasma emission mechanism produces millisecond extragalactic radio flashes (T_B ~ 10^35 K), why do some sources repeat periodically (e.g., 16-day / 157-day cycles) while others seem one-off, and how do FRBs occur in ancient globular clusters?",
+  "field": "Time-Domain Radio Astrophysics",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2007,
+  "originators": [
+    "Duncan Lorimer et al. / CHIME-FRB, ASKAP & FAST Collaborations"
+  ],
+  "prize": {
+    "label": "CHIME Outriggers / DSA-2000 / SKA / FAST",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-027",
+    "ASTRO-028",
+    "ASTRO-030",
+    "ASTRO-044"
+  ],
+  "related": [],
+  "notes": "formal_expression: T_B ~ 10^{35} K;   L_{FRB} ~ 10^{42} erg/s in Δt ~ 0.1–10 ms   (magnetosphere vs. synchrotron maser shock)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; CHIME Outriggers and DSA-2000 will localize thousands of FRBs to exact host environments\nregistry_source: CHIME-FRB / Astro2020 Time-Domain Frontiers / SKA Science\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Galactic magnetar SGR 1935+2154 proved magnetars produce FRB-like bursts, yet the shocking localization of repeating FRBs in an M81 ancient globular cluster and quiescent elliptical galaxies forces multiple progenitor channels beyond core-collapse young magnetars\ncompeting_approaches: CHIME Outriggers VLBI sub-arcsecond localization; DSA-2000 & SKA real-time arrays; magnetar magnetospheric curvature/reconnection vs. relativistic blast-wave synchrotron maser shocks; accretion-induced collapse in globular clusters"
+}

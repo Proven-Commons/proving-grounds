@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_028",
+  "title": "Ben Green Problem 22: Quantitative Bounds for Monochromatic {x+y, xy} (Hindman/Moreira)",
+  "statement": "In any r-coloring of {1,...,N}, what is the sharp threshold N_0(r) guaranteeing integers x, y >= 3 such that x + y and x * y receive the same color (and extending to {x, y, x+y, xy})?",
+  "field": "Polynomial & Additive-Multiplicative Ramsey Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2024,
+  "originators": [
+    "Ben Green / Joel Moreira (Problem 22)"
+  ],
+  "prize": {
+    "label": "Ben Green's 100 Open Problems / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RAMSEY",
+    "HUB:GOLDBACH",
+    "HUB:CONTINUUM_HYP"
+  ],
+  "related": [],
+  "notes": "formal_expression: r-coloring of [N] (N >= N_0(r)) => monochromatic {x+y, xy};  is N_0(r) tower-free?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Green's 100 Open Problems (Green22.green_22)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Moreira (2017) proved finiteness of N_0(r) with astronomical bounds, while the full 4-element {x,y,x+y,xy} Hindman conjecture remains open for r >= 3 colors.\ncompeting_approaches: Moreira's van der Waerden reduction, Bowen-Sabok 2-coloring breakthroughs for {x,y,x+y,xy}, ultrafilter algebra in beta N, polynomial Szemerédi methods"
+}

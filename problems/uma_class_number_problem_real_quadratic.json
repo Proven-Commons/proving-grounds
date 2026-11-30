@@ -1,0 +1,54 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_class_number_problem_real_quadratic",
+  "title": "Gauss's Class Number Problem for Real Quadratic Fields",
+  "statement": "Are there infinitely many real quadratic number fields Q(sqrt(d)) (with d > 0 squarefree) whose ideal class number h(d) equals 1 (equivalently, whose ring of integers is a unique factorization domain)?",
+  "field": "Number Theory",
+  "subfields": [
+    "Algebraic Number Theory",
+    "Quadratic Forms",
+    "L-functions"
+  ],
+  "tags": [
+    "class-number",
+    "real-quadratic-fields",
+    "Gauss",
+    "algebraic-number-theory",
+    "Dirichlet-class-number-formula"
+  ],
+  "year_posed": 1801,
+  "originators": [
+    "Carl Friedrich Gauss"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 91,
+    "centrality": 78,
+    "tractability": 14,
+    "css": 83.4,
+    "rank": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/class-number-problem-real-quadratic",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [
+    "mega:NT-052"
+  ],
+  "notes": null
+}

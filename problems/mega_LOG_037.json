@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_037",
+  "title": "Unified Dependent Linear & Quantum Type Theory Coherence",
+  "statement": "Can we design a canonical, sound, complete dependent linear type theory that unifies classical dependent verification, linear no-cloning quantum resource tracking, measurement effects, and scalable compilation to fault-tolerant quantum hardware?",
+  "field": "Type Theory, Linear Logic & Quantum PL",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Jean-Yves Girard / Peter Selinger / Bob Coecke / Mitchell Riley / Urs Schreiber"
+  ],
+  "prize": {
+    "label": "Academic / Quantum PL Standards",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-035",
+    "LOG-047",
+    "CS-058",
+    "HUB:FAULT_TOL_QC"
+  ],
+  "related": [],
+  "notes": "formal_expression: Linear-Dependent Curry–Howard–Lambek:  Syntax(QTT/LNL)  ≃  Symmetric Monoidal Fibrations + Quantum Channels ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active programming-language & categorical-logic design frontier\nregistry_source: POPL / LICS / QPL Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Quantitative Type Theory and Proto-Quipper-D achieved major milestones for linear dependent circuit generation, yet seamless integration of dynamic mid-circuit quantum measurement, classical control dependencies, and formal soundness remains open\ncompeting_approaches: Quantitative Type Theory (Atkey/McBride, Idris 2); Benton's Linear/Non-Linear (LNL) adjunctions; Proto-Quipper & Qwire; Fu–Kishida–Selinger linear dependent quantum circuits; ZX-calculus certified rewriting"
+}

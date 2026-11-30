@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_054",
+  "title": "Celestial CFT, BMS Asymptotic Symmetries & The Infrared Triangle",
+  "statement": "Does the exact triangular equivalence among asymptotic BMS/w_{1+∞} symmetries, Weinberg soft-graviton theorems, and gravitational memory define a self-contained 2D Celestial Conformal Field Theory on the night sky?",
+  "field": "Asymptotic Symmetries & Flat-Space Holography",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Hermann Bondi, M. van der Burg, Rainer Sachs (1962) / Andrew Strominger (2013)"
+  ],
+  "prize": {
+    "label": "Simons Collaboration on Celestial Holography",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-003",
+    "GR-028",
+    "GR-015",
+    "QM-026",
+    "GR-049"
+  ],
+  "related": [],
+  "notes": "formal_expression: Soft Graviton Theorems  ↔  BMS / w_{1+∞} Symmetries  ↔  Gravitational Memory  (4D Flat ↔ 2D CCFT)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI completion; constructing an intrinsic non-perturbative 2D Celestial CFT independent of 4D bulk scattering stays open\nregistry_source: Simons Collaboration on Celestial Holography\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Discovery of infinite-dimensional w_{1+∞} symmetry algebras in self-dual gravity and explicit top-down celestial duals in twisted/Burns holography surged in 2023–2026, while a full non-perturbative unitary 4D Einstein CCFT remains open\ncompeting_approaches: Mellin-transformed celestial scattering amplitudes; twistor-space & self-dual gravity w_{1+∞} chiral algebras; Carrollian boundary field theory on null infinity ℐ^±; celestial OPE bootstrap"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_020",
+  "title": "Excess Asset-Price Volatility, Fat Tails & Microstructural Origin of Market Liquidity Crises",
+  "statement": "Why do financial asset prices fluctuate far more violently than underlying dividend fundamentals (Shiller), exhibit universal inverse-cubic fat tails (P(|r|>x) ~ x^{-3}) and clustered volatility across eras, and follow the universal square-root market-impact law Δp ~ √Q?",
+  "field": "Market Microstructure & Econophysics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Robert Shiller (Excess Volatility) / Benoit Mandelbrot / Jean-Philippe Bouchaud / Xavier Gabaix"
+  ],
+  "prize": {
+    "label": "Econophysics & Market Microstructure Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-018",
+    "ECON-019",
+    "ECON-021",
+    "ECON-024",
+    "HUB:PERCOLATION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Universal Stylized Facts:  Tail P(|r|>x) ~ x^{-3},   Price Impact Δp(Q) ∝ σ·√(Q/V)   (Inelastic Market Hypothesis)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Order-Book ML Models Predict Short-Term Impact — Universal Micro-Law Open\nregistry_source: Journal of Finance / Quantitative Finance / Capital Fund Management Econophysics\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Empirical verification of the universal square-root impact law and Gabaix-Koijen's Inelastic Markets Hypothesis revolutionized asset pricing, yet deriving exact fat-tail exponents and endogenous liquidity evaporation from strategic agent interaction remains open\ncompeting_approaches: Gabaix-Koijen Inelastic Markets Hypothesis (flows move prices 5× more than fundamentals); Bouchaud-Farmer Latent Order-Book & Self-Exciting Hawkes Processes; Mandelbrot Multifractal Models; Behavioral Extrapolative Bubbles"
+}

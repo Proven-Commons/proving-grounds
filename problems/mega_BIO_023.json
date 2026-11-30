@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_023",
+  "title": "Transgenerational Epigenetic Inheritance Mechanisms & Scope in Mammals",
+  "statement": "How much acquired environmental information (nutrition, stress, toxicants) survives two waves of mammalian germline epigenetic reprogramming across ≥ 3 generations, and via what exact molecular carriers?",
+  "field": "Epigenetics & Reproductive Biology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1999,
+  "originators": [
+    "Conrad Waddington (1942) / Emma Whitelaw / Oded Rechavi / Eric Miska"
+  ],
+  "prize": {
+    "label": "NIH Roadmap Epigenomics / Human Epigenome Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-002",
+    "BIO-004",
+    "BIO-029",
+    "MED-038"
+  ],
+  "related": [],
+  "notes": "formal_expression: Germline Erasure (~95% DNA Demethylation) vs. Persistent sncRNA / Histone / Escapee Methylation\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Single-cell multi-omic methylomes track germline erasure; separating true F3+ mammalian germline signals from confounders requires controlled assays\nregistry_source: Epigenomics Grand Challenges / Annual Review of Genetics\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Mechanisms are proven in C. elegans and plants, and engineered CpG methylation in mice persisted for 4 generations (Takahashi-Belmonte 2023), yet the natural magnitude and clinical relevance in humans remain fiercely contested\ncompeting_approaches: Epididymal sperm tsRNA/miRNA cargo signaling; methylation-resistant retrotransposon escape loci; retained sperm H3K4me3/H3K27me3 histones; strict IVF-controlled critiques excluding behavioral/microbiome confounds"
+}

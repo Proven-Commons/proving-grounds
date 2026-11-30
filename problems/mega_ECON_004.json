@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_004",
+  "title": "Dynamics of Extreme Wealth Inequality, AI Labor Displacement & Optimal Distributive Equilibrium",
+  "statement": "Why do wealth distributions spontaneously converge to heavy Pareto power-law tails (r > g), and if AI and robotics automate a large share of cognitive and physical tasks, what institutional equilibrium preserves broad prosperity, human agency, and innovation incentives?",
+  "field": "Political Economy, Labor Economics & Econophysics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1896,
+  "originators": [
+    "Vilfredo Pareto / Thomas Piketty / Anthony Atkinson / Daron Acemoglu"
+  ],
+  "prize": {
+    "label": "Global Economic Policy & Future of Work Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-001",
+    "ECON-005",
+    "ECON-015",
+    "PHIL-052",
+    "HUB:OOD_AGI"
+  ],
+  "related": [],
+  "notes": "formal_expression: Wealth Tail P(W > w) ~ w^{-α} (α ≈ 1.5);   Post-AI Labor Share s_L → ?  under Capital-Labor Substitution σ > 1\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: AI Labor-Market Telemetry Active — Long-Run Equilibrium Unresolved\nregistry_source: World Inequality Lab / NBER Labor & AI Economics\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Econophysics demonstrates multiplicative exchange inexorably generates extreme Pareto concentration absent redistribution; empirical evidence from 2024–2026 generative-AI deployment shows diverging productivity boosts vs. entry-level white-collar compression\ncompeting_approaches: Task-Complementarity & Pro-Worker AI Steering (Acemoglu, Autor); Universal Basic Income / Sovereign AI Equity Funds (UBC); Georgist Land-Value & Progressive Capital Taxation; Kinetic Wealth-Exchange Econophysics"
+}

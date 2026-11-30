@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_049",
+  "title": "Eliminating Chronic Rejection & Inducing Drug-Free Tolerance in Allogeneic Solid Organ Transplants",
+  "statement": "Even with modern calcineurin inhibitors, ~50% of transplanted hearts, lungs, and kidneys fail within 10–15 years from chronic antibody-mediated rejection—while lifelong immunosuppression causes kidney failure, cancer, and lethal infections; how can we induce safe, universal drug-free allograft tolerance?",
+  "field": "Transplant Immunology & Surgery",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1953,
+  "originators": [
+    "Peter Medawar / Thomas Starzl / Megan Sykes / David Sachs / Suzanne Ildstad"
+  ],
+  "prize": {
+    "label": "NIH Immune Tolerance Network (ITN) / ARPA-H",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-006",
+    "MED-038",
+    "MED-053",
+    "MED-004",
+    "BIO-025"
+  ],
+  "related": [],
+  "notes": "formal_expression: Allogeneic Organ Graft --> Mixed Chimerism / CAR-Treg Tolerance ==> Zero Rejection + Zero Lifelong Immunosuppression\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Combined donor hematopoietic-chimerism & HLA-matched kidney protocols freed small patient cohorts from immunosuppressants; achieving universal drug-free tolerance for deceased-donor hearts, lungs & kidneys remains unsolved\nregistry_source: NIH Immune Tolerance Network / American Society of Transplantation\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Engineered CAR-Tregs entered human kidney/liver transplant trials and hypoimmune CRISPR-edited islets avoided rejection in primates/early humans without immunosuppression (2024–2025)—yet routine safe tolerance for deceased-donor solid organs without toxic myeloablation remains unsolved\ncompeting_approaches: Combined bone-marrow + kidney transient/durable mixed chimerism (Freedom-1 Phase III trials!); HLA-A2-specific engineered regulatory T-cells (CAR-Tregs in human liver/kidney trials 2024–2026!); CRISPR hypoimmune stealth donor cells (CD47 overexpression / B2M-CIITA knockout)"
+}

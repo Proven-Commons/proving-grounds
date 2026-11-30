@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_021",
+  "title": "Graham's Rearrangement Conjecture for Finite Cyclic Groups ℤ_p",
+  "statement": "Can EVERY non-empty subset A ⊆ ℤ_p \\ {0} of the cyclic group of prime order p be ordered as (a_1, a_2, ..., a_k) so that all k partial sums a_1, a_1 + a_2, ..., a_1 + ... + a_k are pairwise distinct modulo p?",
+  "field": "Additive Combinatorics & Zero-Sum Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "Ronald L. Graham"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XCOMB-023",
+    "XCOMB-022",
+    "XCOMB-020"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ prime p, ∀A ⊆ ℤ_p \\ {0}, ∃ ordering (a_1,...,a_k) of A:  ∑_{i=1}^j a_i  all distinct in ℤ_p\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof for arbitrary subset sizes |A| ≤ p - 1; Bedert & Kravitz (2024) smashed the previous log p barrier up to |A| ≤ exp(c (log p)^{1/4}) via rectification and Freiman's theorem\nregistry_source: Graham 1971 / Costa–Morini–Pasotti–Pellegrini / Bedert–Kravitz 2024\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for |A| ≤ 12 (Costa et al.), |A| ≥ p - 3, and in a landmark 2024 leap by Bedert & Kravitz for ALL subsets of size up to exp(c (log p)^{1/4}) (plus Bucić–Kwan–Pokrovskiy–Sudakov random-orderings for dense subsets); intermediate sizes p^ε ≤ |A| ≤ p/2 remain open\ncompeting_approaches: Alon Combinatorial Nullstellensatz (works for tiny |A|); Kravitz (2024) & Bedert–Kravitz (2024) Freiman-rectification + greedy partial-sum switching (reached |A| ≤ exp(c (log p)^{1/4})); Hicks–Ollis–Schmitt large-subset proofs (|A| ≥ p - 3)"
+}

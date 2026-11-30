@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_039",
+  "title": "Winning the Antimicrobial Resistance (AMR) Evolutionary Arms Race Against Gram-Negative ESKAPE Pathogens",
+  "statement": "How can we build evolution-resistant antibacterial modalities—and reform broken antibiotic reimbursement markets—to defeat multidrug-resistant Gram-negative ESKAPE pathogens projected to cause >8–10 million annual deaths by 2050 and jeopardize modern surgery and chemotherapy?",
+  "field": "Infectious Disease, Microbiology & Health Economics",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1945,
+  "originators": [
+    "Alexander Fleming (Nobel Warning) / WHO Global AMR Crisis / James Collins / Kim Lewis"
+  ],
+  "prize": {
+    "label": "CARB-X / GARDP / Wellcome / UK Antibiotic Subscription Model",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-063",
+    "BIO-055",
+    "MED-002",
+    "MED-044",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Bacterial Resistance Evolution (Hours–Months) ≫ Novel Antibiotic Discovery & Approval (10–15 yr) + Market Failure\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Hybrid Computational-Empirical — Generative AI discovers novel antibiotic scaffolds (Halicin, Abaucin, AI antimicrobial peptides); overcoming Gram-negative dual-membrane efflux & broken commercial market economics remains a global crisis\nregistry_source: UN 2024 High-Level Declaration on AMR / WHO Priority Pathogens / Lancet GRAM\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Zosurabalpin (carbapenem-resistant Acinetobacter) and lolamicin (sparing gut commensals) broke decades of Gram-negative chemistry drought, and AI mined >800k candidate antimicrobial peptides from global microbiomes (Cell 2024)—yet bankruptcies of antibiotic biotechs and rising pan-resistant infections keep the crisis acute\ncompeting_approaches: Novel-target Gram-negative macrocycles (zosurabalpin targeting LPS transport LptB2FGC, Nature 2024!); microbiome-sparing narrow-spectrum drugs (lolamicin Nature 2024); generative-AI antibiotics & programmable CRISPR-phage cocktails; subscription delinked pull-incentives (UK NHS / PASTEUR Act)"
+}

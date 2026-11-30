@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_030",
+  "title": "Autonomous Planetary-Scale Atmospheric & Marine Ecosystem Monitoring for Verified Carbon/Biodiversity MRV",
+  "statement": "Multi-billion-dollar climate treaties, carbon offsets, and biodiversity pledges collapse when self-reported inventories hide phantom credits and 50% land-flux errors; how can fused space lidar, hyperspectral methane/CO2 satellites, eDNA drones, and acoustic AI deliver tamper-proof, meter-scale planetary MRV?",
+  "field": "Earth Observation, Environmental Sensing & Carbon Accounting",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2018,
+  "originators": [
+    "Global Carbon Project / Spaceborne Carbon & Biodiversity MRV Community"
+  ],
+  "prize": {
+    "label": "WMO Global Greenhouse Gas Watch / XPRIZE Rainforest",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-038",
+    "ENR-014",
+    "ENR-025",
+    "ENR-021",
+    "GEO-041"
+  ],
+  "related": [],
+  "notes": "formal_expression: Bottom-Up Self-Reported Inventories != Top-Down Atmospheric Fluxes -> Continuous Verifiable Planetary Digital MRV\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Multimodal Satellite-Sensor Inversion Frontier (AI geospatial foundation models active)\nregistry_source: WMO Global Greenhouse Gas Watch / CEOS / Integrity Council (ICVCM)\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Major investigative audits exposed >70% phantom credits in legacy REDD+ forest offsets; ESA's BIOMASS radar (launched 2025) and MethaneSAT began closing top-down global flux gaps, yet cloud-penetrating species-level biodiversity MRV remains nascent\ncompeting_approaches: ESA BIOMASS P-band radar + NASA NISAR/GEDI 3D forest-biomass tomography; MethaneSAT/CO2M/Carbon Mapper point-source constellations; autonomous eDNA water/air samplers; cryptographic open-ledger flux attribution"
+}

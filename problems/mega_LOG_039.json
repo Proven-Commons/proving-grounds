@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_039",
+  "title": "Collapse of Bounded Arithmetic (S¹₂ vs. T¹₂) & Polynomial Hierarchy Mirrors",
+  "statement": "Does Buss's hierarchy of bounded arithmetic theories S¹₂ ⊆ T¹₂ ⊆ S²₂ ⊆ … strictly ascend (equivalent to whether the Polynomial Hierarchy collapses via Krajíček–Pudlák–Takeuti), and can bounded arithmetic prove P ≠ NP?",
+  "field": "Bounded Arithmetic & Proof Complexity",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Samuel Buss / Jan Krajíček, Pavel Pudlák & Gaisi Takeuti"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-001",
+    "CS-007",
+    "CS-019",
+    "CS-022"
+  ],
+  "related": [],
+  "notes": "formal_expression: S¹₂ =? T¹₂  (and  T^i_2 =? S^{i+1}_2  ==>  PH collapses to Σ^p_{i+2})\nstatus_2026: Completely Open\nai_verification_nov2026: None — intimately tied to PH collapse and P vs. NP\nregistry_source: Bounded Arithmetic Open Problems (Buss / Krajíček)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Pich, Santhanam, and collaborators established striking links showing that proving circuit lower bounds inside weak bounded arithmetic theories is tightly entangled with meta-complexity and unprovability of P ≠ NP; every separation in Buss's hierarchy remains open\ncompeting_approaches: Witnessing theorems (Buss, KPT, PLS/TFNP reductions); forcing with random variables (Krajíček); independence of circuit lower bounds from PV₁ / APC₁ (Pich–Santhanam 2021–2025)"
+}

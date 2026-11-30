@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_061",
+  "title": "Non-Perturbative Electroweak Sphaleron Transitions & Baryon-Number Violation",
+  "statement": "Can high-energy particle collisions above the ~9 TeV electroweak sphaleron barrier ever trigger unsuppressed B+L-violating multi-boson transitions (producing 9 quarks + 3 leptons), or does exponential tunneling suppression persist at all energies?",
+  "field": "Non-Perturbative Electroweak Physics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Gerard 't Hooft, Frans Klinkhamer & Nicholas Manton"
+  ],
+  "prize": {
+    "label": "Future Circular Collider (FCC-hh) / Theoretical Physics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-005",
+    "QM-025",
+    "QM-030",
+    "ASTRO-036"
+  ],
+  "related": [],
+  "notes": "formal_expression: ΔB = ΔL = ±3;   E_{sph} ≈ 9 TeV;   σ_{B+L}(E) ~ exp[-(4π/α_W) F(E/E_{sph})]  (F → 0 ?)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; exact exponential suppression factor at multi-TeV scattering energies remains analytically unresolved\nregistry_source: Electroweak Topology / Future 100 TeV Collider Physics Case\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: Whether the holy-grail exponent F(E/E_sph) vanishes at high energy remains theoretically disputed after 35+ years; LHC excluded unsuppressed sphaleron production near 9 TeV, pushing tests toward 100 TeV colliders\ncompeting_approaches: Semiclassical Holy-Grail function F(E/E_sph) calculations; real-time classical-statistical lattice simulations; CMS/ATLAS high-multiplicity black-hole/sphaleron searches; FCC-hh (100 TeV) and UHECR air-shower searches"
+}

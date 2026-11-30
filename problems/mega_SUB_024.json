@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_024",
+  "title": "Transgenerational Epigenetic Inheritance Mechanism & Persistence Horizon in Mammals",
+  "statement": "Given two waves of near-complete DNA methylation erasure during mammalian gametogenesis and early embryogenesis, how—and for how many generations—can paternal/maternal environmental trauma or metabolic state transmit across germline barriers via sperm small RNAs or chromatin marks?",
+  "field": "Epigenetics & Non-Mendelian Inheritance",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1999,
+  "originators": [
+    "Emma Whitelaw / Isabelle Mansuy / Eric Miska"
+  ],
+  "prize": {
+    "label": "NIH Roadmap Epigenomics / Wellcome",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:GENOTYPE_PHENO",
+    "HUB:AGING",
+    "SUB-001",
+    "SUB-023"
+  ],
+  "related": [],
+  "notes": "formal_expression: Germline Erasure Barrier: Methylation Demethylation (~95%) vs. Escapee Loci / tRNA-Derived sRNAs\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI proof claim; proven robustly in C. elegans/plants, fiercely contested mechanistically in mammals.\nregistry_source: Epigenetics & Developmental Biology Open Problems\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Takahashi et al. (2023) engineered stable transgenerational CpG-island methylation inheritance in mice over 4 generations, yet natural environmental-stress transmission mechanisms in humans remain hotly debated.\ncompeting_approaches: Single-cell multi-omic germ-cell sequencing, zygotic microinjection of synthetic sperm tsRNAs, longitudinal multi-generation cohorts controlling genetic confounders"
+}

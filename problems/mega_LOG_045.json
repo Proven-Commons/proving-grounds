@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_045",
+  "title": "Tarski's High School Algebra Extensions & Exponential-Logarithmic Identities",
+  "statement": "Given Wilkie's (1980) proof that the 11 high-school identities do not axiomatize all valid identities of (ℕ⁺, +, ·, x^y) and Gurevič's proof that no finite axiomatization exists, is the equational theory of (ℝ⁺, +, ·, x^y, 1) finitely axiomatizable and decidable?",
+  "field": "Equational Logic & Algebra",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1960,
+  "originators": [
+    "Alfred Tarski / Alex Wilkie / Roberto Di Cosmo / Stanley Burris"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-014",
+    "LOG-015",
+    "LOG-050",
+    "CS-013"
+  ],
+  "related": [],
+  "notes": "formal_expression: EqTh(ℝ⁺, +, ·, x^y, 1)  finitely axiomatizable & decidable ?   (Open vs. ℕ⁺ non-finite [Gurevič 1990])\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — open equational-logic & symbolic-algebra problem\nregistry_source: Tarski Equational Logic Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Over ℕ⁺ the equational theory is decidable (Macintyre 1981) but not finitely axiomatizable (Gurevič 1990); over ℝ⁺ decidability of general exponential-algebraic zero-equivalence (Richardson's constant problem) remains open without Schanuel's conjecture\ncompeting_approaches: Macintyre's Schanuel-based decidability of exponential identities; Richardson's zero-testing problem for elementary functions; Berarducci–D'Aquino exponential fields; symbolic CAS normalization"
+}

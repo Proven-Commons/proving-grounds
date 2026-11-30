@@ -1,0 +1,58 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_045",
+  "title": "Tate Conjecture on Algebraic Cycles",
+  "statement": "For every smooth projective variety X over a finitely generated field k, is the ℓ-adic cycle class map CH^r(X) ⊗ Q_ℓ -> H^{2r}_ét(X_{k̄}, Q_ℓ(r))^{Gal(k̄/k)} surjective?",
+  "field": "Arithmetic Geometry",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1963,
+  "originators": [
+    "John Tate"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:HODGE",
+    "ALG-061",
+    "NT-031",
+    "NT-046"
+  ],
+  "related": [
+    "mega:GEOM-005"
+  ],
+  "notes": "formal_expression: CH^r(X) ⊗ ℚ_ℓ  ↠  H^{2r}_ét(X_{k̄}, ℚ_ℓ(r))^{Gal(k̄/k)}\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Tate Conjecture (Woods Hole 1964); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for divisors on abelian varieties (Tate, Zarhin, Faltings) and K3 surfaces over finite & finitely generated fields (Nygaard, Maulik, Charles, Madapusi Pera, Kim-Madapusi Pera); wide open for codimension >= 2 cycles and general surfaces\ncompeting_approaches: Faltings' theorem for abelian varieties (divisors); Madapusi Pera / Maulik / Charles for K3 surfaces; motivic Galois groups & Standard Conjectures"
+}

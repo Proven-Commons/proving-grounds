@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_050",
+  "title": "Programmable Active Metamaterials & Odd-Elastic Autonomous Self-Healing Solids",
+  "statement": "What general non-equilibrium design laws govern solid metamaterials with non-symmetric odd elasticity that autonomously sense loads, execute mechanical computation, harvest work cycles, and repeatedly self-heal under structural stress?",
+  "field": "Metamaterials & Active Solids",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2019,
+  "originators": [
+    "Vincenzo Vitelli, Colin Scheibner, Martin van Hecke & Nancy Sottos"
+  ],
+  "prize": {
+    "label": "NSF / ERC Programmable Active Matter Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-060",
+    "FLD-003",
+    "FLD-031",
+    "FLD-060",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: σ_{ij} = C_{ijkl} ε_{kl},   C_{ijkl} ≠ C_{klij}  (Odd elastic modulus K^o enabling non-zero work ∮ σ:dε ≠ 0)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; differentiable physics & RL inverse-design active-unit-cell robotic metamaterials\nregistry_source: Nature Physics (Scheibner et al. Odd Elasticity) / NSF Programmable Materials\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Robotic odd-elastic lattices demonstrated non-reciprocal wave amplification and work extraction, and vascular polymers showed multi-cycle healing, yet scalable load-bearing autonomous solids rivaling living bone remodeling remain far off\ncompeting_approaches: Piezoelectric/microcontroller odd-elastic lattices; dynamic-covalent & vascular microfluidic self-healing composites; mechanical neural networks; topological edge-wave waveguides in active solids"
+}

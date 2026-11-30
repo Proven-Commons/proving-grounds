@@ -1,0 +1,52 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_lonely_runner_conjecture",
+  "title": "The Lonely Runner Conjecture",
+  "statement": "For k runners on a unit circular track with distinct constant speeds, each runner is at some moment at distance >= 1/(k) from all others.",
+  "field": "Number Theory / Combinatorics",
+  "subfields": [
+    "Diophantine Approximation",
+    "Geometry of Numbers"
+  ],
+  "tags": [
+    "diophantine",
+    "view-obstruction",
+    "covering"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "Jörg M. Wills",
+    "T. W. Cusick (independent)"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 79,
+    "centrality": 46,
+    "tractability": 40,
+    "css": 55.333,
+    "rank": 101,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/lonely-runner-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [
+    "lts:LonelyRunnerConjecture.lonely_runner_conjecture"
+  ],
+  "notes": "Source atlas status: active-progress."
+}

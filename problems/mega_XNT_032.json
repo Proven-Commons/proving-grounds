@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_032",
+  "title": "Irrationality and Transcendence of Khinchin's Continued Fraction Constant K_0",
+  "statement": "Is Khinchin's universal geometric-mean constant K_0 = ∏_{k=1}^∞ (1 + 1/(k(k+2)))^{log_2 k} ≈ 2.685452001... irrational (and transcendental)?",
+  "field": "Diophantine Approximation & Transcendence",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1934,
+  "originators": [
+    "Aleksandr Yakovlevich Khinchin"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 2,
+    "civilizational_impact": 3,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-031",
+    "XNT-033",
+    "HUB:RIEMANN"
+  ],
+  "related": [],
+  "notes": "formal_expression: K_0 = ∏_{k=1}^∞ (1 + 1/(k(k+2)))^{log_2 k} ∉ ℚ ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; neither rationality nor irrationality of K_0 is established\nregistry_source: Khinchin 1934 / Finch Mathematical Constants\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Computed to >100,000 digits via ζ(2n)-series expansions (Bailey–Borwein–Crandall 1997); K_0 is not even known to be a Kontsevich–Zagier period, blocking standard transcendence toolkits\ncompeting_approaches: Bailey–Borwein–Crandall zeta-series acceleration for K_0; Gauss–Kuzmin transfer operator spectral determinants; periods of exponential motives"
+}

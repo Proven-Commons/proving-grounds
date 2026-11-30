@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XALG_017",
+  "title": "Existence of a Finitely Presented Group of Intermediate Word Growth",
+  "statement": "Does there exist a FINITELY PRESENTED group whose Cayley-graph ball growth γ_G(n) is strictly superpolynomial yet strictly subexponential (intermediate growth)?",
+  "field": "Geometric Group Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1984,
+  "originators": [
+    "Rostislav Grigorchuk (Kourovka #11.46)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XALG-004",
+    "XALG-016",
+    "XALG-002",
+    "XALG-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃G = ⟨X | R⟩ (|X|, |R| < ∞):  ∀d, n^d ≺ γ_G(n) ≺ e^{ε n}  ∀ε > 0 ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; every known group of intermediate growth (Grigorchuk, Gupta–Sidki, Nekrashevych, Erschler) is infinitely presented\nregistry_source: Kourovka Notebook (#11.46) / Grigorchuk 1984 / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Grigorchuk proved his 1984 group is NOT finitely presented, and Bartholdi–Erschler proved every known branch/automata intermediate-growth group requires infinitely many relators; it remains completely open whether finite presentability enforces a strict polynomial-vs-exponential Tits-like growth dichotomy\ncompeting_approaches: Grigorchuk L-presentations & finite-index HNN embeddings (embedding into finitely presented groups always introduces exponential growth!); Bartholdi–Erschler & Nekrashevych self-similar automata; Gromov hyperbolic/solvable dichotomy"
+}

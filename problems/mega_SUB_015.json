@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_015",
+  "title": "Common Mycorrhizal Network (CMN) Resource-Allocation Game Theory & Forest Signaling",
+  "statement": "Do underground arbuscular and ectomycorrhizal fungal networks actively allocate carbon and stress signals to benefit stressed kin trees, or do fungi purely maximize their own evolutionary fitness as selfish biological market brokers?",
+  "field": "Mycology & Underground Ecology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1997,
+  "originators": [
+    "Suzanne Simard / Toby Kiers / Justine Karst"
+  ],
+  "prize": {
+    "label": "SPUN / NSF Ecology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:CLIMATE_ECS",
+    "HUB:TIPPING_POINTS",
+    "HUB:COLLECTIVE_ACTION",
+    "SUB-003"
+  ],
+  "related": [],
+  "notes": "formal_expression: Mycorrhizal Market Exchange: ΔC_plant <-> ΔP/N_fungus  (Fungal Fitness vs. Kin-Selection Forest Utility)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI proof claim; active empirical debate over 'Wood Wide Web' altruism vs. fungal-driven biological markets.\nregistry_source: Ecology & Mycology Open Problems\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Karst et al. (2023) challenged overstated 'mother tree' altruism claims while Kiers' microfluidic studies showed fungi strategically hoard and trade phosphorus across price gradients—leaving whole-forest net effects unresolved.\ncompeting_approaches: Isotope-labeled (¹³C/¹⁵N) quantum-dot nutrient tracking, microfluidic fungal-chip imaging, evolutionary game theory, field exclusion experiments"
+}

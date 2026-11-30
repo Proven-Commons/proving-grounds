@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_047",
+  "title": "Sarason's Toeplitz Product Conjecture on Hardy Spaces",
+  "statement": "What is the exact function-theoretic necessary and sufficient condition on outer functions f, g ∈ H²(𝔻) for the densely defined Toeplitz product T_f T_{ḡ} to be a bounded operator on the Hardy space H²(𝔻) (beyond the disproved Muckenhoupt B₂ condition)?",
+  "field": "Operator Theory & Complex Function Spaces",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1994,
+  "originators": [
+    "Donald Sarason"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-038",
+    "ANL-030",
+    "ANL-029",
+    "ANL-034"
+  ],
+  "related": [],
+  "notes": "formal_expression: Exact characterization of (f, g) ∈ H² × H² such that ‖T_f T_{ḡ}‖_{H²→H²} < ∞ ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; Nazarov's counterexample to the exact necessary-and-sufficient form left the sharp BMO/Berezin characterization open.\nregistry_source: Sarason (1994) Products of Toeplitz Operators / Treil-Volberg-Nazarov Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Zheng (1997) proved the (2+ε)-Berezin condition is sufficient, while Nazarov disproved the sharp p=2 sufficiency; finding the exact sharp characterization (and its Bergman-space and Hankel analogues) remains a landmark open problem in operator theory.\ncompeting_approaches: Nazarov (1997) Bellman-function counterexample showing sup_z (|f|²)^~(z)(|g|²)^~(z) < ∞ is NOT sufficient; Zheng-Stroethoff L^{2+ε} sufficiency (proved!); Cruz-Uribe / Pott-Reguera / Aleman-Pott-Reguera matrix-weight & dyadic-shift models"
+}

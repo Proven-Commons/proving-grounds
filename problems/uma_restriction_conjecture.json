@@ -1,0 +1,50 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_restriction_conjecture",
+  "title": "The Restriction Conjecture",
+  "statement": "The Fourier transform of an L^p function can be meaningfully restricted to the sphere (or paraboloid) for an optimal range of p; intimately tied to the Kakeya and Bochner–Riesz conjectures.",
+  "field": "Harmonic Analysis",
+  "subfields": [
+    "Fourier Analysis",
+    "Geometric Measure Theory"
+  ],
+  "tags": [
+    "Fourier",
+    "restriction",
+    "Kakeya",
+    "polynomial-method"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "Elias M. Stein"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 89,
+    "centrality": 68,
+    "tractability": 22,
+    "css": 67.733,
+    "rank": 32,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/restriction-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": "Source atlas status: active-progress."
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_054",
+  "title": "OEIS A237348 Conjecture: Prime-Index Nested-Prime Additive Representation of All Integers",
+  "statement": "Can every sufficiently large integer n be written as k + m where both p_k + 4 and the super-prime shift p_{p_m} + 4 are prime (with explicit threshold bounds N(1..10))?",
+  "field": "Nested Prime Indices & Additive Partitions",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2014,
+  "originators": [
+    "Zhi-Wei Sun (OEIS A237348)"
+  ],
+  "prize": {
+    "label": "OEIS A237348 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:GOLDBACH",
+    "HUB:TWIN_PRIME",
+    "HUB:RIEMANN"
+  ],
+  "related": [],
+  "notes": "formal_expression: For all n >= N_0, exists k, m >= 1 with k + m = n and both p_k + 4, p_{p_m} + 4 prime\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: OEIS (OeisA237348.conjecture_2)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Combines prime-shift density (p_k + 4) with super-prime sparsity (p_{p_m}), formalized directly in Lean 4 on Left to Solve.\ncompeting_approaches: Prime-indexed primes (Broughan-Barnett / Bayless-Klyve-Oliveira e Silva), sparse thin-set circle method, twin/cousin prime shifts"
+}

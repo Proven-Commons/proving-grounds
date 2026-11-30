@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_022",
+  "title": "Closed-Loop Thermal Management of Extreme Heat Fluxes (>10 kW/cm²) in Hypersonics, Fusion & Electronics",
+  "statement": "Boiling liquid films catastrophically vapor-lock above the Critical Heat Flux (~100-1,000 W/cm²); how can we continuously extract >10 kW/cm² from fusion divertors, hypersonic leading edges, and 3D-stacked AI chips without burnout?",
+  "field": "Thermal & Heat-Transfer Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "Warren Rohsenow / Critical Heat Flux & Thermal Management Community"
+  ],
+  "prize": {
+    "label": "DARPA Thermal Management / ITER Divertor Engineering",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-004",
+    "ENR-001",
+    "HUB:POST_MOORE",
+    "ENR-041",
+    "ENG-032"
+  ],
+  "related": [],
+  "notes": "formal_expression: q'' > q''_CHF (Leidenfrost Vapor Blanket Instability)  ==>  Sustained >10-50 MW/m^2 Steady Heat Removal\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Multiphase Heat-Transfer Frontier\nregistry_source: ASME Heat Transfer / DARPA ICECool / ITER Divertor\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Embedded microfluidic chip cooling and tungsten monoblock fusion divertors passed ~1-2 kW/cm² milestones, yet preventing dryout instabilities, pumping-power explosions, and thermal-fatigue cracking above 10 kW/cm² remains unsolved\ncompeting_approaches: 3D-printed hierarchical capillary microchannel two-phase evaporators; liquid-metal lithium/GaInSn MHD loops; diamond/cubic-BN ultra-high-k heat spreaders; ultrasonic vapor-bubble detachment"
+}

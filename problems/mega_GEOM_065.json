@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_065",
+  "title": "Bellman's Lost in a Forest Problem",
+  "statement": "Given a known convex region F ⊂ ℝ² (such as a unit-width strip, unit disk, or equilateral triangle) and a hiker placed at an unknown interior point facing an unknown direction, what is the shortest curve guaranteed to intersect ∂F?",
+  "field": "Plane Geometry & Geometric Optimization",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1955,
+  "originators": [
+    "Richard Bellman"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 3,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-064",
+    "GEOM-056",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: inf { L(γ) : ∀ rigid motion g, g(γ) ∩ ∂F ≠ ∅ when g(γ(0)) ∈ F }\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No proof; evolutionary curve optimization explores candidate escape paths for disks and polygons without resolving general convex forests.\nregistry_source: Bellman (1956) Minimization Problem / Finch Mathematical Constants\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Solved for the infinite strip of width 1 (Zalgaller/Isbell) and half-plane, yet STILL OPEN for the unit disk, square, and general convex polygons (even the circular forest worst-case path is unproven!).\ncompeting_approaches: Zalgaller (1961) & Isbell (1957) exact solution for infinite strip of width 1 (length ≈ 2.278); Besicovitch & Finch-Wetzel bounds for unit disk and polygons; minimax optimal control"
+}

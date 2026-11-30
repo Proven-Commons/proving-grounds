@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_018",
+  "title": "Marine Ice-Sheet Instability (MISI) & Marine Ice-Cliff Instability (MICI) Mechanics in West Antarctica",
+  "statement": "Can rapid brittle collapse of tall exposed Antarctic ice cliffs (>90 m above sea level, MICI) trigger >2 meters of sea-level rise by 2100—or do viscous slumping and floating ice-mélange buttressing restrain West Antarctic retreat to slower multi-century timescales?",
+  "field": "Glaciology & Cryosphere Physics",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1974,
+  "originators": [
+    "John Mercer / Johannes Weertman / Rob DeConto & David Pollard"
+  ],
+  "prize": {
+    "label": "International Thwaites Glacier Collaboration (ITGC)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-003",
+    "GEO-019",
+    "ENG-050",
+    "HUB:FRACTURE",
+    "GEO-012"
+  ],
+  "related": [],
+  "notes": "formal_expression: Retrograde Bed Slope Grounding-Line Retreat (MISI) + Exposed Cliff Tensile Fracture Stress > 1 MPa (MICI)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Ice-Fracture & Ocean-Cavity Physics Frontier\nregistry_source: ITGC (Thwaites Glacier) / SCAR / IPCC Sea-Level Projections\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: 2024 field and modeling studies tempered extreme near-term MICI collapses at Thwaites while simultaneously discovering kilometers-wide warm tidal seawater intrusion beneath grounding zones—leaving 2100-2300 sea-level tail risk deeply uncertain\ncompeting_approaches: Autonomous under-ice-shelf submarine surveying (Icefin/Ran); discrete-element visco-elastic ice-cliff fracture modeling (Morlighem 2024); radar grounding-zone tidal seawater-intrusion mapping; Last Interglacial sea-level paleorecords"
+}

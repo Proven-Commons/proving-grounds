@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_040",
+  "title": "Kashaev–Murakami–Murakami Volume Conjecture",
+  "statement": "For every hyperbolic knot K ⊂ S³, does the exponential growth rate of its N-colored Jones polynomial evaluated at the root of unity q = e^{2πi/N} converge to the hyperbolic volume of the knot complement S³ \\ K?",
+  "field": "Quantum & Hyperbolic Topology",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1997,
+  "originators": [
+    "Rinat Kashaev / Hitoshi Murakami & Jun Murakami"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-039",
+    "GEOM-041",
+    "HUB:QUANTUM_GRAVITY",
+    "HUB:HOLOGRAPHY"
+  ],
+  "related": [],
+  "notes": "formal_expression: lim_{N→∞} (2π / N) log |J_N(K; e^{2πi/N})| = Vol(S³ \\ K) ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; saddle-point asymptotics of multi-dimensional quantum dilogarithm integrals remain human analytic work.\nregistry_source: Kashaev (1997) / Murakami-Murakami (2001) Quantum-Hyperbolic Bridge\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for the figure-eight knot, 5_2, 6_1, 6_2, 6_3, 7_2, twist knots, Whitehead doubles, and infinite torus-link families (Ohtsuki et al. 2016-2024); general hyperbolic knots stay open.\ncompeting_approaches: Quantum dilogarithm & Teichmüller TQFT; complex Chern-Simons saddle-point perturbation theory (Gukov, Garoufalidis); Ohtsuki & Yokota analytic proofs for small knots; state-integral models"
+}

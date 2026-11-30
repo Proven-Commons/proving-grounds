@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_011",
+  "title": "Classical Nucleation Theory (CNT) 10^6× Rate Discrepancy & Non-Classical Pre-Nucleation Clusters",
+  "statement": "Why do Classical Nucleation Theory (CNT) predictions of crystal, droplet, and bubble nucleation rates err by 10^4–10^10× compared to experiment—and what general predictive kinetic framework unifies two-step amorphous-dense-liquid precursors, pre-nucleation ion clusters, and heterogeneous surface nucleation?",
+  "field": "Physical Chemistry & Phase Transitions",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1926,
+  "originators": [
+    "Max Volmer, Richard Becker, Werner Döring, Daan Frenkel & Helmut Cölfen"
+  ],
+  "prize": {
+    "label": "Phase-Transition & Crystallization Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-010",
+    "CHEM-032",
+    "CHEM-033",
+    "CM-040",
+    "HUB:ALZHEIMERS"
+  ],
+  "related": [],
+  "notes": "formal_expression: J_{CNT} = A exp(-16π γ^3 / (3 k_B T Δμ^2))   errs by 10^4–10^{10}×  (Tolman curvature + multi-step pathway failure)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; enhanced-sampling MD (forward flux, metadynamics) & liquid-cell TEM observe clusters\nregistry_source: Science (De Yoreo et al. Non-Classical Crystallization) / Chemical Physics Canon\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: In-situ liquid-cell TEM directly filmed dynamic amorphous/pre-nucleation cluster pathways in CaCO3, gold, and proteins, yet predicting absolute nucleation rates within 1 order of magnitude from first principles for real industrial crystallizers, cloud ice nuclei, and amyloid fibrils remains unsolved\ncompeting_approaches: Two-step nucleation (dense amorphous liquid precursor followed by structural ordering); liquid-phase in-situ cryo-TEM & atomic-resolution real-time imaging of single-cluster birth; enhanced-sampling rare-event ML collective-variable discovery"
+}

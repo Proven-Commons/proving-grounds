@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_024",
+  "title": "External-World Skepticism, Brain-in-a-Vat & Epistemic Closure Paradoxes",
+  "statement": "If knowing you have hands entails knowing you are not a handless Brain-in-a-Vat (or simulated digital mind), yet sensory evidence cannot distinguish reality from perfect simulation, how is ordinary external-world knowledge defensible?",
+  "field": "Epistemology",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1641,
+  "originators": [
+    "René Descartes / G. E. Moore / Hilary Putnam / Fred Dretske / David Chalmers"
+  ],
+  "prize": {
+    "label": "Core Cartesian Skeptical Paradox",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 2,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:SIMULATION_HYP",
+    "PHIL-019",
+    "PHIL-022",
+    "PHIL-023",
+    "PHIL-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: K(Hands) ∧ K(Hands → ¬BIV) → K(¬BIV);   ¬K(¬BIV)  ⊢  ¬K(Hands)  (Skeptical Closure Syllogism)\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Foundational Epistemology)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Chalmers' structuralist argument that a Simulation Hypothesis is a metaphysical hypothesis rather than a skeptical disaster reshaped the debate, yet Cartesian radical deception and epistemic closure tensions remain unsolved\ncompeting_approaches: Semantic Externalism (Putnam); Structural Simulation Realism (Chalmers: 'Reality+'—simulated objects are still real!); Epistemic Contextualism (DeRose, Cohen); Dogmatism (Pryor); Denying Closure (Dretske, Nozick)"
+}

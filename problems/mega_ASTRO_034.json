@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_034",
+  "title": "Origin & Energetics of the Fermi and eROSITA Galactic Bubbles",
+  "statement": "Were the twin 50,000-light-year gamma-ray Fermi Bubbles and nested X-ray eROSITA Bubbles inflated by a past relativistic Seyfert/jet outburst of Sagittarius A* (~2–5 Myr ago) or by sustained Galactic-center starburst supernovae?",
+  "field": "Galactic High-Energy Astrophysics",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2010,
+  "originators": [
+    "Meng Su, Tracy Slatyer & Douglas Finkbeiner (Fermi 2010) / Peter Predehl (eROSITA 2020)"
+  ],
+  "prize": {
+    "label": "eROSITA / XRISM / Fermi-LAT / SWGO",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-024",
+    "ASTRO-033",
+    "ASTRO-030",
+    "ASTRO-047"
+  ],
+  "related": [],
+  "notes": "formal_expression: E_{bubbles} ~ 10^{55}–10^{56} erg;   sharp γ-ray edges (1–100 GeV) + 14 kpc X-ray shock shells\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; requires high-resolution X-ray microcalorimeter kinematics (XRISM) and PeV cosmic-ray mapping\nregistry_source: Fermi-LAT & eROSITA Galactic Center Outflow Surveys\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: eROSITA's discovery of giant enclosing X-ray shells and MeerKAT's discovery of vertical magnetic chimneys strongly support an energetic central-engine burst ~3–20 Myr ago, yet separating an Sgr A* jet from a nuclear starburst and leptonic vs. hadronic gamma rays stays open\ncompeting_approaches: XRISM & NewAthena X-ray velocity/temperature spectroscopy across the bubble rims; MeerKAT/SKA radio chimneys connecting Sgr A* to the bubbles; hadronic (p-p) vs. leptonic (inverse Compton) emission modeling with IceCube & HAWC/SWGO"
+}

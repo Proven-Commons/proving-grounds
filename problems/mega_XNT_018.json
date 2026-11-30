@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_018",
+  "title": "Andrica's Prime Gap Conjecture",
+  "statement": "Does the difference between the square roots of consecutive primes stay strictly below 1 for every n ≥ 1?",
+  "field": "Analytic Number Theory & Prime Gaps",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Dorin Andrica"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 3,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-019",
+    "XNT-020",
+    "XNT-041",
+    "HUB:RIEMANN"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀n ≥ 1:  √p_{n+1} - √p_n < 1\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; stronger than Legendre's conjecture in asymptotic gap sharpness yet weaker than Cramér's model\nregistry_source: Guy UPINT A8 / Prime Gap Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Verified up to p_n < 1.836 × 10^{19} via maximal prime gap records; best unconditional prime-gap exponent remains p_{n+1} - p_n ≪ p_n^{0.525} (Baker–Harman–Pintz), still strictly above √p_n\ncompeting_approaches: Short-interval prime-counting zero-density estimates; Guth–Maynard (2024) large-value Dirichlet polynomial methods; Baker–Harman–Pintz sieve"
+}

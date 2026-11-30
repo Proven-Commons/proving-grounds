@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_026",
+  "title": "Quantum & Superfluid Turbulence: Kelvin-Wave Cascade & Quantized Vortex Reconnection in He-II and BECs",
+  "statement": "How does energy cascade from macroscopic classical Kolmogorov eddies across the inter-vortex spacing into quantized Kelvin waves and phonon radiation at T → 0, and how does mutual friction couple superfluid and normal-fluid turbulence in He-II and neutron stars?",
+  "field": "Quantum Fluids & Cryogenics",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1955,
+  "originators": [
+    "Richard P. Feynman, W. F. Vinen, Carlo Barenghi & Victor L'vov"
+  ],
+  "prize": {
+    "label": "Quantum Turbulence International Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-001",
+    "FLD-010",
+    "FLD-027",
+    "HUB:EULER_BLOWUP"
+  ],
+  "related": [],
+  "notes": "formal_expression: κ = ∮ v_s · dl = h / m  (Quantized circulation);   Kelvin wave E_K(k) ~ k^{-α} (L'vov–Nazarenko 17/5 vs. Kozik–Svistunov 7/5)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; Gross–Pitaevskii & vortex-filament simulations model counterflow & Kelvin cascades\nregistry_source: PNAS / Reviews of Modern Physics (Barenghi–Skrbek–Sreenivasan) / Quantum Turbulence\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Ultracold BEC experiments directly measured direct/inverse turbulent cascades and quantized vortex reconnections, yet resolving the long-standing theoretical controversy over the exact Kelvin-wave cascade exponent (17/5 vs. 7/5) and T → 0 bottleneck dissipation in He-4/He-3 remains open\ncompeting_approaches: Metastable He2* excimer molecular-tracer imaging in liquid helium; optical-box ultracold atomic BEC turbulence experiments; Gross–Pitaevskii + Navier–Stokes two-fluid coupled DNS; neutron-star pulsar glitch modeling"
+}

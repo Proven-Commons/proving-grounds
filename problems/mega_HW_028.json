@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_028",
+  "title": "Full-Stack Wafer-Scale Integration Yield, Defect-Tolerant Routing & Gigawatt Rack Power Delivery",
+  "statement": "How can full 300 mm monolithic or chiplet-on-wafer superchips deliver >50,000 Amps of low-voltage vertical power (<0.7 V), survive massive thermal-expansion shear, and dynamically route around manufacturing defects with >99% effective silicon utilization?",
+  "field": "Wafer-Scale Systems & Supercomputing Hardware",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "Gene Amdahl (Trilogy) / Cerebras / Tesla Dojo / TSMC CoWoS-L & SoW Teams"
+  ],
+  "prize": {
+    "label": "Hyperscale AI Hardware & System-on-Wafer Race",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-005",
+    "HW-016",
+    "HW-042",
+    "AI-049"
+  ],
+  "related": [],
+  "notes": "formal_expression: 300 mm Wafer System:  P > 50 kW (I > 70 kA at 0.7 V)  ∧  Zero-Loss Defect Redundancy  ∧  Zero CTE Warpage\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active 2025-2026 hyperscale AI hardware frontier; wafer-scale chips hit >20–50 kW per single 300 mm wafer, straining vertical power delivery & thermal expansion\nregistry_source: HotChips / IEEE Wafer-Scale & Multi-Reticle AI Hardware Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Cerebras WSE-3 proved monolithic 4-trillion-transistor wafer-scale silicon works commercially for AI, while TSMC SoW and multi-reticle 100 kW+ liquid-cooled racks entered deployment—yet vertical power IR-drop, CTE stress, and wafer-scale testability remain brutal engineering barriers\ncompeting_approaches: TSMC System-on-Wafer (CoW-SoW) & glass-core ultra-flat substrates; high-voltage 48 V-to-0.7 V vertical backside power converters; fine-grained spare-core software/hardware fabric rerouting; integrated microfluidic cold-plate manifolds"
+}

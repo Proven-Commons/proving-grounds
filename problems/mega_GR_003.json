@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_003",
+  "title": "Quantum Holography Beyond AdS (dS/CFT & Celestial Flat-Space Holography)",
+  "statement": "Can the AdS/CFT holographic correspondence be extended rigorously to realistic positive-cosmological-constant (de Sitter) or asymptotically flat spacetimes describing our expanding universe?",
+  "field": "Holographic Principle & Quantum Gravity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1993,
+  "originators": [
+    "Gerard 't Hooft, Leonard Susskind, Juan Maldacena (1997) & Andrew Strominger"
+  ],
+  "prize": {
+    "label": "Simons Collaboration on Celestial Holography",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 5,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-001",
+    "GR-002",
+    "GR-048",
+    "GR-054",
+    "ASTRO-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: Z_{bulk Gravity}(dS_4 / Flat_4) = Z_{boundary}(Celestial CFT / Carrollian CFT / Static-Patch Algebra)?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI construction; an explicit microscopic holographic dual for 4D de Sitter or asymptotically flat gravity remains undiscovered\nregistry_source: Simons Collaboration on Celestial Holography / Quantum Gravity Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Crossed-product von Neumann algebras gave rigorous finite generalized entropy in de Sitter static patches, and celestial amplitudes linked soft gravitons to w_{1+∞} symmetries, yet a complete 4D microscopic dual stays elusive\ncompeting_approaches: Celestial Holography (Strominger et al.); Carrollian null-infinity CFT; Static-patch dS holography & Witten Type II_1 von Neumann algebras; DSSYK / double-scaled SYK dS_2 models; Timelike entanglement entropy"
+}

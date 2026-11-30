@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_041",
+  "title": "Coastal Blue-Carbon & Continental Shelf Sediment Organic Carbon Burial Stability",
+  "statement": "Mangroves, saltmarshes, seagrasses, and muddy continental shelves bury huge organic carbon stocks—yet calcifying organisms release CO2, methane/N2O fluxes offset gains, and bottom-trawling or warming destabilize century-old sediments; how much verifiable, permanent net carbon storage do coastal blue-carbon systems truly provide?",
+  "field": "Marine Geochemistry & Coastal Biogeochemistry",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2009,
+  "originators": [
+    "Carlos Duarte / Catherine Lovelock / Blue Carbon Initiative"
+  ],
+  "prize": {
+    "label": "International Blue Carbon Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-025",
+    "ENR-021",
+    "ENR-030",
+    "ENG-050",
+    "GEO-046"
+  ],
+  "related": [],
+  "notes": "formal_expression: Net Blue-Carbon Sink = Burial_OC - (Calcification_CO2 + CH4/N2O_eq + Lateral Export + Trawl Resuspension)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Coastal Biogeochemistry Frontier\nregistry_source: Blue Carbon Initiative / IPCC Wetlands / UN Ocean Decade\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Major 2023-2025 audits revealed huge overcounting risks in voluntary blue-carbon credits due to unmeasured lateral tide exports, carbonate precipitation CO2 release, and methane emissions from restored wetlands\ncompeting_approaches: eDNA and lipid-biomarker carbon provenance tracing (separating allochthonous vs. in-situ carbon); eddy-covariance coastal GHG towers; benthic remineralization kinetics under bottom-trawling and heatwaves"
+}

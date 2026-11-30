@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_028",
+  "title": "Ultra-Low-Noise, High-Efficiency Urban eVTOL / Distributed Electric Propulsion Aerodynamics",
+  "statement": "Multi-rotor tilt-wing eVTOL aircraft suffer complex rotor-rotor and rotor-wing wake interactions during hover-to-cruise transition; how can we cut acoustic annoyance by 15-20 dB below helicopters while guaranteeing safe autorotation/failure recovery over dense cities?",
+  "field": "Aerospace & Rotorcraft Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2014,
+  "originators": [
+    "NASA Distributed Electric Propulsion / Urban Air Mobility Community"
+  ],
+  "prize": {
+    "label": "NASA Advanced Air Mobility National Campaign",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-006",
+    "ENG-011",
+    "ENG-019",
+    "ARC-031",
+    "HUB:SAFE_AUTONOMY"
+  ],
+  "related": [],
+  "notes": "formal_expression: Multi-Rotor Interactant Vortex Wake + Broadband Trailing-Edge Noise -> Urban Acoustic Footprint < 60 dBA\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Rotorcraft Aeroacoustics Frontier\nregistry_source: NASA Advanced Air Mobility / FAA / EASA\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Leading eVTOL prototypes achieved piloted transition flights and low cruise noise, yet severe hover downwash, urban canyon gust upset, battery thermal runaway certification, and high-density vertiport airspace integration remain open\ncompeting_approaches: Low-tip-speed variable-pitch proprotors; phase-synchronized multi-rotor destructive acoustic interference; bio-inspired serrated blades; high-fidelity GPU Lattice-Boltzmann aeroacoustics"
+}

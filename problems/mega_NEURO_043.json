@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_043",
+  "title": "Wiring Precision of 10^14 Synapses From ~20,000 Genes (The Genomic Bottleneck & Axon Guidance)",
+  "statement": "A human genome (~3 Gb, ~20,000 genes) contains orders of magnitude too little information to explicitly address ~10^14 synaptic connections—what exact generative developmental compression rules, combinatorial surface barcodes (Dscam/protocadherins), and spontaneous activity waves wire a functional brain?",
+  "field": "Developmental Neurobiology & Connectomics",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1963,
+  "originators": [
+    "Roger Sperry (Chemoaffinity) / Anthony Zador (Genomic Bottleneck) / Liqun Luo / Larry Zipursky"
+  ],
+  "prize": {
+    "label": "NIH BRAIN / Cold Spring Harbor NeuroAI",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-004",
+    "BIO-022",
+    "BIO-049",
+    "NEURO-020",
+    "NEURO-019"
+  ],
+  "related": [],
+  "notes": "formal_expression: Information(Genome) ~ 10^8 bits  ≪  Information(Human Connectome, 10^{14} Synapses) ~ 10^{15} bits\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Combinatorial cell-surface codes & neural-network compression theories explain part of wiring; full generative developmental rules for human cortical wiring remain uncracked\nregistry_source: Genomic Bottleneck (Zador) / Developmental Connectomics Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Single-cell barcoding decoded combinatorial cell-adhesion receptor grammars wiring Drosophila visual columns (2024–2025), and genomic-bottleneck algorithms inspired fast-adapting neural nets—yet scaling developmental generative wiring rules to mammalian neocortex remains unsolved\ncompeting_approaches: Combinatorial cell-surface recognition codes (protocadherins, teneurins, DIP/Dpr families); Zador's Genomic Bottleneck algorithmic compression for AI weight initialization; spatial transcriptomics of developing axon-guidance morphogen gradients"
+}

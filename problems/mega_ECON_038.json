@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_038",
+  "title": "Reputation Systems, Sybil Resistance & Decentralized Trust Without Central Identity Authorities",
+  "statement": "In an internet flooded by cheap, human-indistinguishable AI personas, how can decentralized markets, civic voting, and peer platforms prove unique human identity ('proof of personhood') and sustain unmanipulable reputation without Orwellian biometric surveillance or identity monopolies?",
+  "field": "Mechanism Design & Digital Sociology",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2002,
+  "originators": [
+    "John Douceur ('The Sybil Attack') / Paul Resnick / Eric Friedman / Glen Weyl & Vitalik Buterin"
+  ],
+  "prize": {
+    "label": "Digital Trust & Privacy-Preserving Identity Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-002",
+    "ECON-022",
+    "ECON-045",
+    "HUB:CRYPTO_OWF"
+  ],
+  "related": [],
+  "notes": "formal_expression: Zero-Cost Identity Creation (AI Sybils)  +  Privacy Requirement  ==>  Trilemma of Sybil-Resistance, Privacy & Decentralization\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Generative AI Bots Severely Degraded CAPTCHAs & Social Proof — Unsolved\nregistry_source: ACM EC / IEEE S&P / Proof-of-Personhood & Digital Trust Literature\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Multimodal AI agents rendered legacy behavioral CAPTCHAs and fake-review detectors obsolete in 2024–2026, elevating privacy-preserving, coercion-resistant unique-human verification into a top civilizational governance challenge\ncompeting_approaches: Zero-Knowledge Government eID Proofs; Biometric Proof-of-Personhood Orbs (privacy/centralization trade-offs); Social-Graph Web-of-Trust & Soulbound Tokens; Cryptographic Content Provenance (C2PA) + Hardware Attestation"
+}

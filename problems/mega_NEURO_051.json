@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_051",
+  "title": "Developmental Origin & Circuit Function of Cerebral Hemispheric Lateralization & Handedness",
+  "statement": "Why do ~90% of humans across every culture exhibit strong right-handedness and left-hemisphere language dominance (far exceeding any other ape), what early embryonic symmetry-breaking pathway sets brain asymmetry, and what adaptive advantage sustains ~10% left-handedness?",
+  "field": "Developmental & Comparative Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1861,
+  "originators": [
+    "Paul Broca / Marian Annett / Clyde Francks / Sebastian Ocklenburg"
+  ],
+  "prize": {
+    "label": "Max Planck Institute for Psycholinguistics / UK Biobank",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-011",
+    "NEURO-040",
+    "BIO-021",
+    "BIO-022"
+  ],
+  "related": [],
+  "notes": "formal_expression: Microtubule Cytoskeleton Chirality (TUBB4B) + Developmental Noise --> ~90% Right / ~10% Left Population Asymmetry\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Large UK Biobank exome studies (Nature Comms 2024 TUBB4B) identified microtubule cytoskeleton variants; why ~90% of humans are right-handed remains unexplained\nregistry_source: Human Neurogenetics & Brain Asymmetry Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Discovery that rare protein-coding mutations in TUBB4B (a tubulin cytoskeletal component) are 2.7× enriched in left-handers connected macroscopic brain asymmetry directly to intracellular chiral physics—yet explaining >95% of variance and the evolutionary balance of left-handedness remains open\ncompeting_approaches: Rare-variant exome-wide human studies linking handedness to cellular microtubule chirality (TUBB4B, Nature Comms 2024!); fetal spinal-cord gene-expression asymmetry before motor-cortex connection; evolutionary frequency-dependent combat/cooperation game theory"
+}

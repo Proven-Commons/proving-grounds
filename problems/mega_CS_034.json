@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_034",
+  "title": "Dynamic Optimality Conjecture (Splay Trees & Online Self-Adjusting BSTs)",
+  "statement": "Does there exist ANY online binary search tree algorithm (such as Sleator–Tarjan Splay Trees or Greedy BST) whose total rotation/search cost on EVERY sufficiently long lookup sequence X is within a constant factor O(1) of the best omniscient offline BST?",
+  "field": "Data Structures & Online Algorithms",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Daniel Sleator & Robert Tarjan"
+  ],
+  "prize": {
+    "label": "Turing Award Lineage (Robert Tarjan)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-035",
+    "CS-041",
+    "CS-036",
+    "CS-043"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ access sequence X:   Cost_{Splay / GreedyBST}(X) ≤? c · OPT_{offline BST}(X) + O(n)   (Best known: O(log log n) Tango Trees!)\nstatus_2026: Completely Open\nai_verification_nov2026: None — 41-year-old crown jewel of data structures; highlighted in 2025 after Krapivin overturned Yao's 40-year hash-table conjecture while Dynamic Optimality stood firm\nregistry_source: Algorithms & Data Structures Open Problems Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Even after Martín Farach-Colton, Andrew Krapivin & William Kuszmaul stunned algorithms in January 2025 by overturning Andrew Yao's 40-year open-addressing hash-table conjecture (proving O(log²(1/δ)) worst-case & O(1) amortized!), Sleator–Tarjan's Dynamic Optimality remains unbroken at O(log log n) competitiveness\ncompeting_approaches: Demaine–Harmon–Iacono–Pătraşcu Tango Trees (O(log log n)-competitive); geometric 2D arborally-satisfied point-set reformulation of Greedy BST (Iacono, Demaine, Chalermsook–Goswami–Kozma–Mehlhorn–Saranurak); Wilber & Independent Rectangle lower bounds"
+}

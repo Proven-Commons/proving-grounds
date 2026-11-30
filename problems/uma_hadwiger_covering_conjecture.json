@@ -1,0 +1,53 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_hadwiger_covering_conjecture",
+  "title": "The Hadwiger Covering Conjecture",
+  "statement": "Every convex body in n-dimensional space can be covered by at most 2^n smaller homothetic copies of itself, with equality only for parallelepipeds.",
+  "field": "Discrete Geometry",
+  "subfields": [
+    "Convex Geometry",
+    "Combinatorial Geometry"
+  ],
+  "tags": [
+    "covering",
+    "convex-bodies",
+    "homothets",
+    "illumination"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "Hugo Hadwiger",
+    "Friedrich Levi",
+    "Israel Gohberg",
+    "Alexander Markus"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 83,
+    "centrality": 48,
+    "tractability": 26,
+    "css": 59.6,
+    "rank": 74,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/hadwiger-covering-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": null
+}

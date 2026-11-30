@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_007",
+  "title": "Complete Functional Spinal Cord Regeneration & Long-Distance CNS Axon Regrowth After Trauma",
+  "statement": "Why do adult mammalian central nervous system axons fail to regenerate across spinal cord lesions—unlike peripheral nerves or salamander cords—and how can intrinsic neuronal growth programs, scar remodeling, and guidance cues restore full voluntary motor, sensory, and autonomic function?",
+  "field": "Regenerative Neurology & Neuroengineering",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1928,
+  "originators": [
+    "Santiago Ramón y Cajal ('Adult CNS Pathways Are Fixed and Immutable') / Grégoire Courtine / Michael Sofroniew / Zhigang He"
+  ],
+  "prize": {
+    "label": "Christopher & Dana Reeve Foundation / Wings for Life / NIH NINDS",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-031",
+    "BIO-022",
+    "NEURO-062",
+    "MED-011"
+  ],
+  "related": [],
+  "notes": "formal_expression: Intrinsic Growth State (PTEN/mTOR/KLF) + Astrocyte/CSPG Scar Remodeling + Target Axon Guidance ==> Functional Circuit Restoration\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Brain-spine digital bridges restored walking in chronic paraplegics (Courtine Nature 2023–2025); biological long-distance axon regeneration reconnecting native human spinal synapses remains unsolved\nregistry_source: NIH NINDS Spinal Cord Injury Frontier / Wings for Life\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Courtine & Sofroniew proved regenerating axons must be actively guided back to their natural synaptic target zones to restore rodent walking, while human wireless brain-spine interfaces restored assisted stepping—yet true biological anatomical cure of complete chronic human spinal paralysis remains unachieved\ncompeting_approaches: Tripartite biological regeneration: intrinsic growth reactivation + supportive lesion bridge + targeted chemoattractant guidance to natural targets (Courtine/Sofroniew Science 2023!); wireless brain-spine electrical stimulation interfaces; neural stem-cell relay grafts"
+}

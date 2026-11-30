@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_032",
+  "title": "Mechanisms of Active Forgetting, Memory Reconsolidation & Intentional Erasure vs. Retrieval Failure",
+  "statement": "Is everyday forgetting (and infantile amnesia or early dementia amnesia) caused by active Rac1/microglial molecular erasure of synaptic engrams—or do 'silent engrams' persist indefinitely as inaccessible retrieval failures that could theoretically be restored?",
+  "field": "Neurobiology of Memory & Clinical Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "Karim Nader / Ronald Davis / Yi Zhong / Tomás Ryan / Paul Frankland"
+  ],
+  "prize": {
+    "label": "NIH NIMH / Memory & Trauma Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-018",
+    "NEURO-026",
+    "NEURO-064",
+    "MED-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: Forgetting = Active Synaptic Pruning / Rac1 Decay  vs.  Dormant 'Silent Engram' Retrieval Blockade\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Optogenetic retrieval of 'forgotten' silent engrams challenges permanence assumptions; clinically reliable human trauma reconsolidation erasure remains inconsistent\nregistry_source: Memory Biology & Translational PTSD Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: 2023–2025 studies reactivated 'lost' infantile-amnesia memories in adult mice via direct engram stimulation, proving memories can endure invisibly—yet human clinical reconsolidation protocols for PTSD show mixed replication, leaving retrieval vs. erasure boundaries open\ncompeting_approaches: Silent-engram optogenetic reactivation in mouse infantile-amnesia and early-Alzheimer's models (Tonegawa/Ryan); Rac1-cofilin & microglial complement active-forgetting pathways; clinical propranolol/extinction reconsolidation boundary conditions"
+}

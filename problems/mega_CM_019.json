@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_019",
+  "title": "Excitonic Insulators & Room-Temperature Bose–Einstein Condensation of Exciton-Polaritons",
+  "statement": "Can a purely electronic equilibrium excitonic insulator (free of structural Peierls lattice distortion) be definitively isolated in bulk crystals, and can electrically pumped room-temperature exciton-polariton condensates power coherent low-threshold devices?",
+  "field": "Quantum Optoelectronics & Semimetals",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "Denis Jérome, T. M. Rice, Walter Kohn & Keldysh–Kopaev"
+  ],
+  "prize": {
+    "label": "Quantum Optoelectronics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-014",
+    "CM-044",
+    "CM-046",
+    "CM-061"
+  ],
+  "related": [],
+  "notes": "formal_expression: E_b(exciton) > E_{gap}  ⇒  ⟨c†_k v_k⟩ ≠ 0  (spontaneous e–h Bose condensate & superfluidity)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; ultrafast time-resolved ARPES separates electronic excitons from lattice phonons\nregistry_source: Condensed Matter Excitonics Frontier / Nature Materials Reviews\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Spatially separated TMD bilayers demonstrated counterflow excitonic transport and dipolar condensates at cryogenic T; in bulk Ta2NiSe5, structural orthorhombic distortion still obscures pure electronic condensation, and electrical room-T polariton lasing remains challenging\ncompeting_approaches: 1T-TiSe2 & Ta2NiSe5 ultrafast ARPES/momentum-resolved EELS; bilayer 2D TMD (MoSe2/WSe2) spatially indirect interlayer excitons; organic & halide-perovskite microcavity polariton condensates"
+}

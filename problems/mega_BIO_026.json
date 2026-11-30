@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_026",
+  "title": "Quantum Effects in Warm Wet Biological Systems (Quantum Biology Threshold)",
+  "statement": "Beyond trivial chemical bonding, does evolution functionally exploit non-trivial quantum coherence, radical-pair spin entanglement (avian magnetoreception), or proton tunneling inside warm, noisy 300 K living cells?",
+  "field": "Quantum Biophysics",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1944,
+  "originators": [
+    "Erwin Schrödinger ('What Is Life?') / Klaus Schulten / Graham Fleming"
+  ],
+  "prize": {
+    "label": "Leverhulme Quantum Biology Doctoral Center / NSF",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-044",
+    "BIO-003",
+    "NEURO-001",
+    "HUB:QM_MEASUREMENT",
+    "HUB:QUANTUM_CHEM"
+  ],
+  "related": [],
+  "notes": "formal_expression: τ_{coherence} vs. τ_{decoherence}(300 K) in Cryptochrome Radical Pairs, FMO Complexes & Enzymes\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Open quantum system simulations test spin dynamics; direct in vivo entanglement measurement in living organisms remains experimental\nregistry_source: Quantum Biology Research Consortia / Nature Physics Reviews\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Purified European robin Cry4 demonstrated genuine radical-pair magnetic sensitivity in vitro and ultrafast spectroscopy revised photosynthetic coherence largely to vibronic coupling; definitive proof of functional in vivo quantum entanglement in intact animals remains pending\ncompeting_approaches: Cryptochrome-4 FAD-tryptophan radical-pair spin chemistry in migratory birds; vibronic (not purely electronic) photosynthetic transport; enzymatic kinetic isotope tunneling; optogenetic magnetic-spin perturbation"
+}

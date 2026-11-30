@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_017",
+  "title": "Drugging the 'Undruggable' Human Proteome (Transcription Factors, RAS/MYC & Disordered Proteins)",
+  "statement": "Over 80% of human disease-driving proteins—including oncogenic transcription factors (MYC, β-catenin), tumor suppressors (mutant p53 restoration), scaffolding hubs, and intrinsically disordered proteins—lack classic enzyme pockets; how can we systematically drug the entire human proteome?",
+  "field": "Medicinal Chemistry & Chemical Biology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2002,
+  "originators": [
+    "Andrew Hopkins & Colin Groom / Kevan Shokat / Jay Bradner / Craig Crews"
+  ],
+  "prize": {
+    "label": "Target 2035 Global Open-Science Chemical Probe Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-003",
+    "BIO-037",
+    "BIO-038",
+    "MED-021",
+    "MED-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: ~85% Human Proteome Pocketless / Disordered ==> Generalizable Cryptic-Pocket, Covalent, Glue & IDP Ligand Rules\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — AI cryptic-pocket & macrocycle/degrader design crack KRAS-G12C/pan-RAS; targeting ~85% of disease proteins lacking deep hydrophobic pockets (MYC, p53, tau, IDPs) remains mostly unsolved\nregistry_source: Target 2035 / Chemical Biology Grand Challenges\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Pan-RAS tri-complex glues shattered KRAS's 40-year 'undruggable' status in clinical trials and chemoproteomics uncovered hundreds of ligandable cryptic cysteines—yet rationally drugging featureless transcription factors like MYC and dynamic disordered ensembles remains fundamentally open\ncompeting_approaches: Tri-complex molecular glues (RMC-6236 pan-RAS inhibitors showing strong 2024–2026 pancreatic/lung clinical responses!); covalent electrophile chemoproteomics (Cravatt); condensate-partitioning small molecules; conformation-stabilizing mutant-p53 reactivators; generative de novo miniprotein/peptide binders"
+}

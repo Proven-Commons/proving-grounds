@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_003",
+  "title": "The Hubble Tension (H_0 Crisis)",
+  "statement": "Why do early-universe CMB + BAO sound-horizon models infer H_0 = 67.4 ± 0.5 km/s/Mpc while the local SH0ES Cepheid–SNe Ia distance ladder measures H_0 = 73.0 ± 1.0 km/s/Mpc (a >5σ crisis)?",
+  "field": "Observational Cosmology",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Planck Collaboration vs. SH0ES (Adam Riess) / CCHP (Wendy Freedman)"
+  ],
+  "prize": {
+    "label": "JWST / DESI / Rubin LSST / LIGO-Virgo-KAGRA",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-002",
+    "ASTRO-006",
+    "ASTRO-007",
+    "GR-059"
+  ],
+  "related": [],
+  "notes": "formal_expression: H_0^{CMB, ΛCDM} = 67.4 ± 0.5  vs.  H_0^{SH0ES} = 73.0 ± 1.0  vs.  H_0^{CCHP JWST} ≈ 69.9 km s^{-1} Mpc^{-1}\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI closure; observational arbitrage between JWST distance ladders, lensing time delays, and GW standard sirens continues\nregistry_source: Astro2020 / JWST SH0ES vs. CCHP Debate / Hubble Tension Literature\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: JWST eliminated Cepheid crowding errors for SH0ES (~73 km/s/Mpc), whereas Freedman's JWST TRGB and JAGB carbon-star calibrations sit closer to ~69–70 km/s/Mpc; DESI BAO + standard sirens will deliver the tie-breaker\ncompeting_approaches: Early Dark Energy (EDE) & pre-recombination sound-horizon shifters; self-interacting neutrinos / ΔN_eff; JWST Cepheid vs. TRGB & JAGB calibration audits; strong-lensing time delays (TDCOSMO); LVK/LISA gravitational-wave standard sirens"
+}

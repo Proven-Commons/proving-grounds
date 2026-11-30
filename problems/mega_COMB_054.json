@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_054",
+  "title": "Combinatorial Interpretation of Plethysm Coefficients (Stanley's Problem 9)",
+  "statement": "Does there exist a positive combinatorial rule (counting explicit combinatorial objects without subtraction) for the Schur-function plethysm coefficients a^ν_{λ, μ} defined by s_λ[s_μ] = ∑_ν a^ν_{λ, μ} s_ν?",
+  "field": "Algebraic Combinatorics & Symmetric Functions",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1936,
+  "originators": [
+    "Dudley E. Littlewood (1936) / Richard P. Stanley (Problem 9, 2000)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Stanley Problem #9)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-053",
+    "COMB-055",
+    "HUB:P_VS_NP",
+    "GEOM-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: s_λ(s_μ(x)) = ∑_ν a^ν_{λ, μ} s_ν(x)  ==>  manifestly positive combinatorial count for a^ν_{λ, μ} ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No general combinatorial rule; Fischer-Ikenmeyer (2020) proved positivity is NP-hard and recent #P-barrier analyses mirror Kronecker coefficients.\nregistry_source: Stanley (2000) Positivity Problems and Conjectures in Algebraic Combinatorics (#9)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Solved only when |λ| = 2, for minimal hook/row cases, and for isolated stability regimes; even Foulkes's 1950 positivity conjecture s_a[s_b] - s_b[s_a] ≥_s 0 for a ≥ b remains open for a, b ≥ 6, leaving general plethysm one of algebraic combinatorics's crowning mysteries.\ncompeting_approaches: Carré-Leclerc domino tableaux (λ of size 2); Loehr-Remmel / Wildon / Paget-Wildon / de Boeck-Paget-Wildon hook and 2-row cases; Foulkes's Conjecture (a^ν_{(a),(b)} ≤ a^ν_{(b),(a)} for a ≥ b — ALSO open since 1950!); Geometric Complexity Theory (VP vs VNP)"
+}

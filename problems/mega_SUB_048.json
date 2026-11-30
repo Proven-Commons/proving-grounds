@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_048",
+  "title": "Color Qualia Space Geometry, Metamerism & Cross-Species Perceptual Mapping",
+  "statement": "Given that human perceptual color differences violate Riemannian geometry (diminishing returns on large chromatic distances), what exact non-Riemannian metric or neural-manifold structure governs subjective color space—and can tetrachromatic/AI perceptual spaces be rigorously mapped?",
+  "field": "Sensory Neuroscience & Psychophysics",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1854,
+  "originators": [
+    "Bernhard Riemann / Hermann von Helmholtz / Erwin Schrödinger"
+  ],
+  "prize": {
+    "label": "CIE / NSF / NEI",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:CONSCIOUSNESS",
+    "HUB:NEURAL_CODE",
+    "HUB:ERGONOMICS",
+    "HUB:SYMBOL_GROUNDING"
+  ],
+  "related": [],
+  "notes": "formal_expression: Perceptual Distance d(c_1, c_3) < d(c_1, c_2) + d(c_2, c_3)  (Non-Riemannian Diminishing-Returns Metric)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; Bujack et al. (2022) proved perceptual color space is fundamentally non-Riemannian.\nregistry_source: Psychophysics & Color Science Open Problems\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Bujack et al. (PNAS 2022) overturned a 100-year Schrödinger assumption by showing perceptual color space cannot be Riemannian, yet a unified neuro-geometric theory matching both small and large color differences remains open.\ncompeting_approaches: Non-Riemannian Finsler/psychophysical embeddings, V4 cortical population imaging, adaptive-optics single-cone laser stimulation, cross-species opsin modeling"
+}

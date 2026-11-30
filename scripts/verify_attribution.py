@@ -34,6 +34,14 @@ from typing import Any, Iterator, Protocol
 REPO_ROOT = Path(__file__).resolve().parent.parent
 COMMITMENTS_CONFIG = REPO_ROOT / "config" / "commitments.json"
 
+# Registry / ledger schemas (see problems/schema.json and docs/platform-architecture.md).
+PROBLEM_SCHEMA = "proving-grounds-problem/0.1"
+CREDIT_SCHEMA = "proving-grounds-credit/0.2"
+SOURCE_LICENSES = frozenset({"CC BY 4.0", "CC BY-SA 4.0", "CC0 1.0", "Apache-2.0", "MIT", "public-domain"})
+PROBLEM_STATUSES = frozenset({"open", "needs-statement", "listed"})
+CONTRACTS = frozenset({"lean-proof", "listed"})
+VERIFY_MODES = frozenset({"named-theorem", "pinned-statement"})
+
 # ---------------------------------------------------------------------------
 # Data shapes
 # ---------------------------------------------------------------------------
@@ -101,6 +109,9 @@ class Evidence:
     commit_sha: str | None
     kernel_expr_sha256: str
     commitment_sha256: str | None = None
+    # Who submitted on the holder's behalf (koinos: actor vs human principal).
+    agent: str | None = None
+    model: str | None = None
 
     def to_record_fields(self) -> dict[str, Any]:
         fields: dict[str, Any] = {
@@ -112,6 +123,11 @@ class Evidence:
             "evidence_url": self.evidence_url,
             "commit_sha": self.commit_sha,
             "kernel_expr_sha256": self.kernel_expr_sha256,
+            "submitted_by": {
+                "principal": self.credit_holder,
+                "agent": self.agent,
+                "model": self.model,
+            },
         }
         if self.commitment_sha256 is not None:
             fields["commitment_sha256"] = self.commitment_sha256
@@ -131,7 +147,11 @@ STATUS_INDEPENDENT = "independent_proof"
 # plain identifier. No dots, slashes, or leading digits: no path traversal.
 # Core and repo module roots are reserved so a submitted module cannot shadow them.
 PROBLEM_ID_RE = re.compile(r"[A-Za-z][A-Za-z0-9_]{0,127}")
-RESERVED_PROBLEM_IDS = frozenset({"Init", "Std", "Lean", "Lake", "KernelHash", "PGFixtures"})
+RESERVED_PROBLEM_IDS = frozenset({
+    "Init", "Std", "Lean", "Lake", "KernelHash", "PGFixtures", "PGStatements",
+    # registry-internal file stems that must never parse as problem ids
+    "index", "schema",
+})
 PATH_SEGMENT_RE = re.compile(r"[A-Za-z0-9_][A-Za-z0-9_.+-]{0,127}")
 DECL_NAME_RE = re.compile(r"[A-Za-z_][A-Za-z0-9_']*(?:\.[A-Za-z_][A-Za-z0-9_']*)*")
 CLAIM_ID_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]{0,127}")
@@ -242,13 +262,158 @@ def parse_claim(claim_id: str, data: object) -> Claim:
 
 
 def load_claim(path: Path) -> Claim:
-    if path.suffix != ".json":
-        raise VerificationError(f"claim file must end in .json: {path}")
+    # Compare the literal name, not Path.suffix: "..json" has suffix "" on
+    # Python >= 3.14 and ".json" on older versions.
+    if not path.name.endswith(".json"):
+        raise VerificationError(f"claim file must end in .json (invalid claim_id): {path}")
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
         raise VerificationError(f"cannot read claim {path}: {exc}") from exc
     return parse_claim(path.stem, data)
+
+
+# ---------------------------------------------------------------------------
+# Problem registry validation (problems/<id>.json; schema: problems/schema.json)
+# ---------------------------------------------------------------------------
+
+DATE_RE = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}")
+URL_RE = re.compile(r"https://[!-~]{1,500}")
+TEXT_RE = re.compile(r"[!-~]")
+HEADER_VALUE_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9 ._/()+,#:-]{0,63}")
+
+
+def _str(value: object, what: str, *, max_len: int) -> str:
+    if not isinstance(value, str) or not value or len(value) > max_len:
+        raise VerificationError(f"invalid {what}: {value!r}")
+    return value
+
+
+def _opt_str(value: object, what: str, *, max_len: int) -> str | None:
+    if value is None:
+        return None
+    return _str(value, what, max_len=max_len)
+
+
+def _str_list(value: object, what: str, *, max_items: int = 30, max_len: int = 200) -> list[str]:
+    if not isinstance(value, list) or len(value) > max_items:
+        raise VerificationError(f"invalid {what}: {value!r}")
+    return [_str(v, f"{what} entry", max_len=max_len) for v in value]
+
+
+def validate_problem(data: object) -> dict[str, Any]:
+    """Validate one problems/<id>.json object; return it. Caller checks id/filename."""
+    if not isinstance(data, dict):
+        raise VerificationError("problem must be a JSON object")
+    if data.get("schema") != PROBLEM_SCHEMA:
+        raise VerificationError(f"problem schema must be {PROBLEM_SCHEMA!r}: {data.get('schema')!r}")
+    pid = validate_problem_id(data.get("id"))
+    _str(data.get("title"), "title", max_len=300)
+    _str(data.get("statement"), "statement", max_len=20000)
+    _str(data.get("field"), "field", max_len=200)
+    _str_list(data.get("subfields", []), "subfields")
+    _str_list(data.get("tags", []), "tags")
+    year = data.get("year_posed")
+    if year is not None and (isinstance(year, bool) or not isinstance(year, int) or not -5000 <= year <= 3000):
+        raise VerificationError(f"invalid year_posed: {year!r}")
+    _str_list(data.get("originators", []), "originators", max_items=20, max_len=200)
+    prize = data.get("prize")
+    if prize is not None:
+        if not isinstance(prize, dict):
+            raise VerificationError("prize must be an object or null")
+        _str(prize.get("label"), "prize.label", max_len=200)
+        amount = prize.get("amount_usd")
+        if amount is not None and (isinstance(amount, bool) or not isinstance(amount, int) or amount < 0):
+            raise VerificationError(f"invalid prize.amount_usd: {amount!r}")
+        _opt_str(prize.get("offered_by"), "prize.offered_by", max_len=200)
+    scores = data.get("scores")
+    if not isinstance(scores, dict) or not isinstance(scores.get("note"), str):
+        raise VerificationError("scores must be an object with a 'note' string")
+    verif = data.get("verification")
+    if not isinstance(verif, dict):
+        raise VerificationError("verification must be an object")
+    if verif.get("contract") not in CONTRACTS:
+        raise VerificationError(f"invalid verification.contract: {verif.get('contract')!r}")
+    if verif.get("mode") not in VERIFY_MODES:
+        raise VerificationError(f"invalid verification.mode: {verif.get('mode')!r}")
+    stmt_decl = verif.get("statement_decl")
+    if stmt_decl is not None:
+        validate_decl_name(stmt_decl)
+    type_hash = verif.get("type_sha256")
+    if type_hash is not None:
+        validate_sha256(type_hash, "verification.type_sha256")
+    if verif.get("mode") == "pinned-statement":
+        if stmt_decl != f"{pid}_target" or type_hash is None:
+            raise VerificationError(
+                "pinned-statement mode needs statement_decl='<id>_target' and type_sha256"
+            )
+    else:
+        if stmt_decl is not None or type_hash is not None:
+            raise VerificationError("named-theorem mode must leave statement_decl/type_sha256 null")
+    status = data.get("status")
+    if status not in PROBLEM_STATUSES:
+        raise VerificationError(f"invalid status: {status!r}")
+    if verif["contract"] == "listed" and status != "listed":
+        raise VerificationError("a 'listed' contract must have status 'listed'")
+    src = data.get("source")
+    if not isinstance(src, dict):
+        raise VerificationError("source must be an object")
+    validate_repo(src.get("repo"))
+    _str(src.get("path"), "source.path", max_len=400)
+    _check(FULL_SHA_RE, src.get("commit"), "source.commit (40 hex)")
+    if src.get("license") not in SOURCE_LICENSES:
+        raise VerificationError(f"invalid source.license: {src.get('license')!r}")
+    _check(URL_RE, src.get("url"), "source.url")
+    _str_list(src.get("authors", []), "source.authors", max_items=10, max_len=300)
+    _check(DATE_RE, src.get("retrieved"), "source.retrieved (YYYY-MM-DD)")
+    _str_list(data.get("references", []), "references", max_items=20, max_len=500)
+    # `related` lists cross-source duplicates as "<source-prefix>:<raw id>"
+    # (e.g. "mega:NT-001"); the duplicate itself is not a registry entry.
+    _str_list(data.get("related", []), "related", max_items=50, max_len=200)
+    _opt_str(data.get("notes"), "notes", max_len=4000)
+    return data
+
+
+# ---------------------------------------------------------------------------
+# Credit ledger chain (hash-linked append-only events, koinos record vocabulary)
+# ---------------------------------------------------------------------------
+
+def canonical_json(value: object) -> str:
+    return json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+
+
+def chain_entry(prev_sha256: str | None, seq: int, kind: str, fields: dict[str, Any]) -> dict[str, Any]:
+    """One chain entry; `entry_sha256` commits to everything before it."""
+    entry = {"seq": seq, "kind": kind, "prev_sha256": prev_sha256, **fields}
+    digest = hashlib.sha256(canonical_json(entry).encode("utf-8")).hexdigest()
+    entry["entry_sha256"] = digest
+    return entry
+
+
+CHAIN_KIND_ACCEPTED = "contribution.accepted"
+CHAIN_KIND_DISPUTED = "contribution.disputed"
+
+
+def verify_chain(record: dict[str, Any]) -> None:
+    """Recompute the record's hash chain; raise on any mismatch or gap."""
+    if record.get("schema") != CREDIT_SCHEMA:
+        raise VerificationError(f"credit schema must be {CREDIT_SCHEMA!r}: {record.get('schema')!r}")
+    chain = record.get("chain")
+    if not isinstance(chain, list) or not chain:
+        raise VerificationError("credit record has no chain")
+    prev: str | None = None
+    for i, entry in enumerate(chain):
+        if not isinstance(entry, dict) or entry.get("seq") != i:
+            raise VerificationError(f"chain entry {i} has wrong seq")
+        if entry.get("prev_sha256") != prev:
+            raise VerificationError(f"chain entry {i} does not link to its predecessor")
+        body = {k: v for k, v in entry.items() if k != "entry_sha256"}
+        digest = hashlib.sha256(canonical_json(body).encode("utf-8")).hexdigest()
+        if entry.get("entry_sha256") != digest:
+            raise VerificationError(f"chain entry {i} hash mismatch")
+        prev = digest
+    if record.get("head_sha256") != prev:
+        raise VerificationError("head_sha256 does not match the chain head")
 
 
 def commitments_issue(override: int | None = None, config: Path = COMMITMENTS_CONFIG) -> int:
@@ -572,10 +737,22 @@ def evidence_from_run(
 def apply_evidence(existing: dict[str, Any] | None, ev: Evidence) -> dict[str, Any]:
     """Return the credit record after `ev`, or raise if `ev` is not strictly earlier."""
     fields = ev.to_record_fields()
+    entry_fields = {
+        "problem_id": ev.problem_id,
+        "credit_holder": ev.credit_holder,
+        "verified_at": format_ts(ev.verified_at),
+        "evidence_url": ev.evidence_url,
+        "kernel_expr_sha256": ev.kernel_expr_sha256,
+    }
     if existing is None:
-        return {**fields, "history": []}
+        chain = [chain_entry(None, 0, CHAIN_KIND_ACCEPTED, entry_fields)]
+        return {"schema": CREDIT_SCHEMA, **fields, "history": [], "chain": chain,
+                "head_sha256": chain[-1]["entry_sha256"]}
     if existing.get("problem_id") != ev.problem_id:
         raise VerificationError("existing credit record is for a different problem_id")
+    if existing.get("schema") != CREDIT_SCHEMA or not isinstance(existing.get("chain"), list):
+        raise VerificationError("existing credit record predates the chain schema; migrate it first")
+    verify_chain(existing)
     current_at = parse_ts(existing.get("verified_at"))
     if ev.verified_at >= current_at:
         raise VerificationError(
@@ -592,7 +769,11 @@ def apply_evidence(existing: dict[str, Any] | None, ev: Evidence) -> dict[str, A
         "status": STATUS_DUPLICATE if same_proof else STATUS_INDEPENDENT,
     }
     history = list(existing.get("history") or [])
-    return {**fields, "history": [*history, archived]}
+    chain = [*existing["chain"],
+             chain_entry(existing["head_sha256"], len(existing["chain"]), CHAIN_KIND_ACCEPTED,
+                         entry_fields)]
+    return {"schema": CREDIT_SCHEMA, **fields, "history": [*history, archived], "chain": chain,
+            "head_sha256": chain[-1]["entry_sha256"]}
 
 
 def render_record(record: dict[str, Any]) -> str:
@@ -612,7 +793,12 @@ def read_record_from_dir(credits_dir: Path, problem_id: str) -> dict[str, Any] |
 
 def read_record_from_ref(ref: str, problem_id: str, cwd: Path) -> dict[str, Any] | None:
     """Read `credits/<problem_id>.json` at a git ref; None if absent there."""
-    spec = f"{ref}:credits/{validate_problem_id(problem_id)}.json"
+    return read_json_from_ref(ref, f"credits/{validate_problem_id(problem_id)}.json", cwd)
+
+
+def read_json_from_ref(ref: str, path: str, cwd: Path) -> dict[str, Any] | None:
+    """Read a JSON file at a git ref; None if absent there."""
+    spec = f"{ref}:{path}"
     proc = subprocess.run(
         ["git", "cat-file", "-e", spec], cwd=cwd, capture_output=True, check=False
     )
@@ -798,6 +984,32 @@ def verify_prior_art(
     return evidence_from_run(claim, run, full_sha, holder)
 
 
+def check_problem_for_reveal(problem: dict[str, Any] | None, problem_id: str,
+                             computed_type_sha256: str | None) -> None:
+    """A reveal must target a registered, still-open problem with a matching pinned type."""
+    if problem is None:
+        raise VerificationError(
+            f"problem {problem_id!r} is not registered: problems/{problem_id}.json "
+            "must exist on the base branch"
+        )
+    validate_problem(problem)
+    if problem["id"] != problem_id:
+        raise VerificationError("registry id does not match the proof file name")
+    verif = problem["verification"]
+    if verif["contract"] != "lean-proof":
+        raise VerificationError(f"problem {problem_id!r} is listed, not a Lean target")
+    if problem["status"] not in {"open", "needs-statement"}:
+        raise VerificationError(f"problem {problem_id!r} is not open (status {problem['status']!r})")
+    if verif["mode"] == "pinned-statement":
+        if computed_type_sha256 is None:
+            raise VerificationError("no --computed-type-sha256 for a pinned-statement problem")
+        if validate_sha256(computed_type_sha256, "computed type hash") != verif["type_sha256"]:
+            raise VerificationError(
+                "the proof's theorem type does not match the pinned statement "
+                f"(expected {verif['type_sha256']}, got {computed_type_sha256})"
+            )
+
+
 def verify_reveal(
     gh: GitHub,
     *,
@@ -808,8 +1020,13 @@ def verify_reveal(
     nonce: str,
     source: str,
     kernel_expr_sha256: str,
+    problem: dict[str, Any] | None = None,
+    computed_type_sha256: str | None = None,
+    agent: str | None = None,
+    model: str | None = None,
 ) -> Evidence:
     check_source(source)
+    check_problem_for_reveal(problem, problem_id, computed_type_sha256)
     digest = commitment_hash(problem_id, pr_author, nonce, source)
     comment = find_reveal_comment(fetch_comments(gh, repo, issue), pr_author, problem_id, digest)
     return Evidence(
@@ -822,6 +1039,8 @@ def verify_reveal(
         commit_sha=None,
         kernel_expr_sha256=validate_sha256(kernel_expr_sha256),
         commitment_sha256=digest,
+        agent=agent,
+        model=model,
     )
 
 
@@ -830,24 +1049,69 @@ def verify_reveal(
 # ---------------------------------------------------------------------------
 
 SUBMISSION_KINDS = {
-    # kind: (directory, submission file pattern)
-    "reveal": ("proofs/", re.compile(r"proofs/([A-Za-z][A-Za-z0-9_]{0,127})\.lean")),
-    "claim": ("claims/", re.compile(r"claims/([A-Za-z0-9][A-Za-z0-9_-]{0,127})\.json")),
+    # kind: (submission file pattern, extra paths the PR may also change)
+    "reveal": (
+        re.compile(r"proofs/([A-Za-z][A-Za-z0-9_]{0,127})\.lean"),
+        {"credits/{pid}.json"},
+    ),
+    "claim": (
+        re.compile(r"claims/([A-Za-z0-9][A-Za-z0-9_-]{0,127})\.json"),
+        {"credits/{pid}.json"},
+    ),
+    "problem": (
+        re.compile(r"problems/([A-Za-z][A-Za-z0-9_]{0,127})\.json"),
+        {"problems/index.json", "problems/sources.lock.json",
+         "statements/PGStatements/{pid}.lean"},
+    ),
+    "statement": (
+        re.compile(r"statements/PGStatements/([A-Za-z][A-Za-z0-9_]{0,127})\.lean"),
+        {"problems/{pid}.json", "problems/index.json"},
+    ),
+    "proposal": (
+        re.compile(r"problems/proposals/([A-Za-z0-9][A-Za-z0-9_-]{0,127})\.json"),
+        set(),
+    ),
 }
 _NONCE_LINE_RE = re.compile(r"^[ \t]*nonce:[ \t]*([0-9a-f]{32,128})[ \t]*$", re.MULTILINE)
+_HEADER_LINE_RE = re.compile(
+    r"^[ \t]*(nonce|agent|model)[ \t]*:[ \t]*([^\r\n]*?)[ \t]*$", re.MULTILINE | re.IGNORECASE
+)
+
+
+def extract_headers(pr_body: str) -> dict[str, str]:
+    """Parse `nonce:` / `agent:` / `model:` header lines from a PR body."""
+    headers: dict[str, str] = {}
+    for m in _HEADER_LINE_RE.finditer(pr_body.replace("\r", "")):
+        key = m.group(1).lower()
+        if key in headers:
+            raise VerificationError(f"PR body has more than one {key}: line")
+        headers[key] = m.group(2)
+    if "nonce" not in headers:
+        raise VerificationError("PR body needs a line 'nonce: <32-128 lowercase hex>'")
+    validate_nonce(headers["nonce"])
+    for key in ("agent", "model"):
+        if key in headers:
+            if not HEADER_VALUE_RE.fullmatch(headers[key]):
+                raise VerificationError(f"invalid {key}: header: {headers[key]!r}")
+    return headers
 
 
 def submission_scope(kind: str, added: list[str], changed: list[str], read_blob) -> dict[str, str]:
-    """Check a PR adds exactly one submission and touches nothing but its credit file."""
-    directory, pattern = SUBMISSION_KINDS[kind]
-    subs = [f for f in added if f.startswith(directory)]
-    if len(subs) != 1 or not (m := pattern.fullmatch(subs[0])):
+    """Check a PR adds exactly one submission and touches nothing else unexpected."""
+    pattern, extra_patterns = SUBMISSION_KINDS[kind]
+    subs = [
+        f for f in added
+        if (m := pattern.fullmatch(f)) and m.group(1) not in RESERVED_PROBLEM_IDS
+        and m.group(1) not in {"index", "schema"}
+    ]
+    if len(subs) != 1:
         raise VerificationError(f"a {kind} PR must add exactly one {pattern.pattern}")
     path = subs[0]
+    m = pattern.fullmatch(path)
     if kind == "reveal":
         pid = validate_problem_id(m.group(1))
         out = {"pid": pid, "path": path}
-    else:
+    elif kind == "claim":
         try:
             data = json.loads(read_blob(path))
         except json.JSONDecodeError as exc:
@@ -855,7 +1119,19 @@ def submission_scope(kind: str, added: list[str], changed: list[str], read_blob)
         claim = parse_claim(m.group(1), data)
         pid = claim.problem_id
         out = {"pid": pid, "path": path, "claim_id": claim.claim_id}
-    allowed = {path, f"credits/{pid}.json"}
+    elif kind == "proposal":
+        pid = _check(re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]{0,127}"), m.group(1), "proposal slug")
+        try:
+            validate_problem(json.loads(read_blob(path)))
+        except json.JSONDecodeError as exc:
+            raise VerificationError(f"{path} is not JSON: {exc}") from exc
+        out = {"pid": f"proposal_{pid}", "slug": pid, "path": path}
+    else:  # problem / statement
+        pid = validate_problem_id(m.group(1))
+        out = {"pid": pid, "path": path}
+    allowed = {path} | {p.format(pid=pid) for p in extra_patterns}
+    if kind == "reveal" or kind == "claim":
+        allowed.add(f"credits/{pid}.json")
     extra = sorted(set(changed) - allowed)
     if extra:
         raise VerificationError(f"a {kind} PR may only change {sorted(allowed)}; found {extra}")
@@ -957,6 +1233,13 @@ def build_parser() -> argparse.ArgumentParser:
 
     p = sub.add_parser("extract-nonce", help="read a PR body on stdin; print its nonce")
 
+    sub.add_parser("extract-headers", help="read a PR body on stdin; print nonce=/agent=/model= lines")
+
+    p = sub.add_parser("verify-ledger", help="validate every credits/*.json chain and registry link")
+    p.add_argument("--credits-dir", default=str(REPO_ROOT / "credits"))
+    p.add_argument("--problems-dir", default=str(REPO_ROOT / "problems"),
+                   help="registry dir used to check that credited problems exist")
+
     p = sub.add_parser("claim-info", help="validate a claim offline; print key=value lines")
     p.add_argument("claim")
 
@@ -971,6 +1254,12 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--nonce", required=True)
     p.add_argument("--file", required=True)
     p.add_argument("--kernel-expr-sha256", required=True)
+    p.add_argument("--agent", help="agent identity declared in the PR body (agent: line)")
+    p.add_argument("--model", help="model declared in the PR body (model: line)")
+    p.add_argument("--computed-type-sha256",
+                   help="type hash computed by the base check-statement on the verified olean")
+    p.add_argument("--problems-dir", default=str(REPO_ROOT / "problems"),
+                   help="registry dir used when --base-ref is not given")
     _add_ledger_flags(p)
 
     p = sub.add_parser("verify-prior-art", help="Pipeline B: retroactive prior art")
@@ -986,6 +1275,39 @@ def build_parser() -> argparse.ArgumentParser:
     )
     _add_ledger_flags(p)
     return ap
+
+
+def _verify_ledger(credits_dir: Path, problems_dir: Path) -> int:
+    """Validate every credit record's schema, chain, and registry link."""
+    files = sorted(credits_dir.glob("*.json")) if credits_dir.is_dir() else []
+    if not files:
+        print(f"ok {credits_dir}: no credit records yet")
+        return 0
+    errors = 0
+    for path in files:
+        try:
+            record = json.loads(path.read_text(encoding="utf-8"))
+            if not isinstance(record, dict):
+                raise VerificationError("credit record must be a JSON object")
+            pid = validate_problem_id(record.get("problem_id"))
+            if path.stem != pid:
+                raise VerificationError("credit file name does not match problem_id")
+            validate_login(record.get("credit_holder"))
+            parse_ts(record.get("verified_at"))
+            validate_sha256(record.get("kernel_expr_sha256"))
+            _check(URL_RE, record.get("evidence_url"), "evidence_url")
+            verify_chain(record)
+            if problems_dir.is_dir() and not (problems_dir / f"{pid}.json").exists():
+                raise VerificationError(f"credited problem {pid!r} is not in the registry")
+            print(f"ok {path} (head {record['head_sha256'][:12]}…)")
+        except (VerificationError, json.JSONDecodeError, KeyError, OSError) as exc:
+            errors += 1
+            sys.stderr.write(f"verify_attribution: {path}: {exc}\n")
+    if errors:
+        sys.stderr.write(f"verify_attribution: {errors} bad credit record(s)\n")
+        return 2
+    print(f"ok {len(files)} credit record(s), chains intact")
+    return 0
 
 
 def main(argv: list[str] | None = None, gh: GitHub | None = None) -> int:
@@ -1016,6 +1338,11 @@ def main(argv: list[str] | None = None, gh: GitHub | None = None) -> int:
         if args.cmd == "extract-nonce":
             print(extract_nonce(sys.stdin.read()))
             return 0
+        if args.cmd == "extract-headers":
+            _print_outputs(extract_headers(sys.stdin.read()))
+            return 0
+        if args.cmd == "verify-ledger":
+            return _verify_ledger(Path(args.credits_dir), Path(args.problems_dir))
         if args.cmd == "claim-info":
             c = load_claim(Path(args.claim))
             _print_outputs({
@@ -1029,6 +1356,14 @@ def main(argv: list[str] | None = None, gh: GitHub | None = None) -> int:
             print(f"head_sha={full_sha}")
             return 0
         if args.cmd == "verify-reveal":
+            problem: dict[str, Any] | None
+            if args.base_ref:
+                problem = read_json_from_ref(
+                    args.base_ref, f"problems/{args.problem_id}.json", REPO_ROOT
+                )
+            else:
+                pfile = Path(args.problems_dir) / f"{args.problem_id}.json"
+                problem = json.loads(pfile.read_text(encoding="utf-8")) if pfile.exists() else None
             ev = verify_reveal(
                 client,
                 repo=args.repo,
@@ -1038,6 +1373,10 @@ def main(argv: list[str] | None = None, gh: GitHub | None = None) -> int:
                 nonce=args.nonce,
                 source=_read_source(args.file),
                 kernel_expr_sha256=args.kernel_expr_sha256,
+                problem=problem,
+                computed_type_sha256=args.computed_type_sha256,
+                agent=args.agent or None,
+                model=args.model or None,
             )
         else:
             if args.allow_unverified_hash and (args.apply or args.check):

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_005",
+  "title": "Cognitive Ergonomics, Attention Ecology & Human–AI Co-Design Interface Optimization",
+  "statement": "As digital, spatial, and agentic AI interfaces saturate work and leisure, how do we scientifically measure and design interfaces that amplify deep human agency and critical thinking while preventing cognitive overload, dark-pattern addiction, and skill atrophy?",
+  "field": "Cognitive Ergonomics, HCI & Interaction Design",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "Herbert Simon / Don Norman / Douglas Engelbart"
+  ],
+  "prize": {
+    "label": "ACM CHI / Center for Humane Technology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-001",
+    "ARC-010",
+    "ARC-027",
+    "ARC-033",
+    "HUB:AI_ALIGNMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: Maximize Joint Human-AI Agency & Deep Cognition Subject to Working-Memory Limit (~4 Chunks) & Attention Health\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Human-AI Socio-Technical Design Frontier\nregistry_source: ACM CHI / HFES / Center for Humane Technology\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: AI copilots boosted short-term output yet triggered mounting empirical evidence of automation bias, shallow comprehension, and cognitive deskilling—revealing a sharp divergence between commercial engagement metrics and cognitive ergonomics\ncompeting_approaches: Calm technology and intentional cognitive friction; closed-loop cognitive-load adaptive UIs (eye-tracking/pupil/HRV); Engelbart intelligence augmentation vs. engagement-maximizing feeds; explainable AI co-pilot interfaces"
+}

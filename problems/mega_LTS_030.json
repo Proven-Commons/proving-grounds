@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_030",
+  "title": "Ben Green Problem 27: Upper Bounds for Arithmetic Progression-Free Subsets of the Primes",
+  "statement": "What is the sharpest quantitative upper bound on the relative density of a subset of the primes <= N containing no non-trivial 3-term arithmetic progression (beyond Kelley-Meka / Green-Tao transference)?",
+  "field": "Primes & Additive Structure",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2024,
+  "originators": [
+    "Ben Green (Problem 27)"
+  ],
+  "prize": {
+    "label": "Ben Green's 100 Open Problems / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RIEMANN",
+    "HUB:GOLDBACH",
+    "HUB:TWIN_PRIME"
+  ],
+  "related": [],
+  "notes": "formal_expression: r_3(Primes cap [N]) / pi(N) <= exp(-c (log N)^beta)  — maximizing beta\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Green's 100 Open Problems (Green27.green_27.upper)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Naslund, Leng-Sah-Sawhney, and Kelley-Meka dramatically improved integer bounds, while pushing matching quasi-polynomial bounds directly inside the primes remains active.\ncompeting_approaches: Green-Tao transference principle, Kelley-Meka density increment, W-trick pseudorandom majorants, zero-free regions for Dirichlet L-functions"
+}

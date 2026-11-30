@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_034",
+  "title": "Origin of Giant Hydrothermal & Magmatic Critical Ore Deposits (Porphyry Copper, Lithium, Rare Earths)",
+  "statement": "Clean electrification demands more copper, lithium, cobalt, and rare earths in the next 30 years than mined in all prior human history—yet shallow outcropping ore bodies are exhausted; what rare crustal-scale magmatic-hydrothermal focusing laws concentrate trace metals 10,000x into giant buried (>1 km deep) deposits?",
+  "field": "Economic Geology & Ore Geochemistry",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1972,
+  "originators": [
+    "Richard Sillitoe / Christoph Heinrich / Economic Geology Community"
+  ],
+  "prize": {
+    "label": "USGS Earth MRI / IEA Critical Minerals Security",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-009",
+    "GEO-031",
+    "ENR-022",
+    "ENR-032",
+    "ENR-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: Trace Crustal Metal (~50 ppm Cu) -> Focused Magmatic-Brine Fluid Plumbing -> Giant >10 Mt Buried Ore Body\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Mineral Systems Exploration Frontier (AI prospectivity mapping active)\nregistry_source: USGS Earth MRI / SEG Economic Geology / IEA Critical Minerals\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: AI prospectivity and deep magnetotellurics enabled notable deep copper discoveries in Zambia (2024), yet predicting exactly which volcanic arcs host barren intrusions versus supergiant porphyry deposits remains an open geochemical puzzle\ncompeting_approaches: 4D mineral-systems crustal-scale magnetotellurics & ambient-noise tomography; fluid-inclusion synchrotron X-ray geochemistry; AI multimodal exploration targeting concealed deposits under deep cover (KoBold/USGS Earth MRI)"
+}

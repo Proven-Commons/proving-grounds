@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_017",
+  "title": "Optimal Urban Agglomeration, Housing Supply Elasticity & Land-Value Capture Economics",
+  "statement": "Why do superstar cities with highest productivity systematically trap themselves in political zoning sclerosis (NIMBY homevoter coalitions) causing severe housing affordability crises and macro-GDP drag—and what incentive-compatible land-value capture mechanism unlocks abundant, equitable urban density?",
+  "field": "Urban & Spatial Economics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1879,
+  "originators": [
+    "Henry George / Edward Glaeser / Enrico Moretti / Chang-Tai Hsieh & Esteban Rossi-Hansberg"
+  ],
+  "prize": {
+    "label": "Urban & Spatial Economics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:REGEN_CITIES",
+    "ECON-004",
+    "ECON-049",
+    "ECON-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: Spatial Misallocation Cost (Hsieh-Moretti):  Restrictive Zoning in High-TFP Hubs  ==>  Massive National GDP & Mobility Loss\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Not Applicable (Spatial Political Economy & Urban Planning)\nregistry_source: Journal of Urban Economics / NBER Spatial Economics\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Empirical natural experiments in Auckland, Minneapolis, and Austin confirmed rapid rent moderation after supply liberalization, yet scaling politically durable land-value capture and affordable-density bargains across major metros remains deeply stalled\ncompeting_approaches: Split-Rate Georgist Land-Value Taxation (zero deadweight loss); Upzoning & By-Right Transit-Oriented Density (Japan/Auckland models); Homeowner Equity-Sharing / Density Compensation Buyouts; Quantitative Spatial Equilibrium Models"
+}
