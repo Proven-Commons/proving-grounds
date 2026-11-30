@@ -77,7 +77,7 @@ jobs:
           ref: ${{ github.event.pull_request.base.sha }}
           fetch-depth: 0
           persist-credentials: false
-      - name: Overlay the PR's allowed files onto base and check the registries
+      - name: Overlay the PR's registry files onto base and check the registries
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
@@ -87,17 +87,25 @@ jobs:
           git fetch --no-tags origin "refs/pull/$PR_NUMBER/head"
           [ "$(git rev-parse FETCH_HEAD)" = "$HEAD_SHA" ] || { echo "::error::PR head moved"; exit 1; }
           overlay="$RUNNER_TEMP/overlay"
-          mkdir -p "$overlay"
+          tools="$RUNNER_TEMP/tools"
+          mkdir -p "$overlay" "$tools" "$RUNNER_TEMP/scripts"
           for d in problems credits disputes statements; do
             [ -d "$d" ] && cp -r "$d" "$overlay/"
           done
           git diff --name-only --no-renames "$BASE_SHA...$HEAD_SHA" \
-            | grep -E '^(problems|statements)/' > "$RUNNER_TEMP/changed" || true
+            | grep -E '^(problems|statements|credits|disputes)/' > "$RUNNER_TEMP/changed" || true
           while IFS= read -r f; do
             mkdir -p "$overlay/$(dirname "$f")"
             git show "$HEAD_SHA:$f" > "$overlay/$f"
           done < "$RUNNER_TEMP/changed"
-          python3 -I -B tools/check_registry.py --root "$overlay"
+          # The base branch has no registry tooling yet: run the PR's checker on
+          # the overlaid data (same trust level as the ci job on this PR; the
+          # authoritative post-merge validation is ci on main).
+          for f in tools/check_registry.py tools/ingest_problems.py scripts/verify_attribution.py; do
+            mkdir -p "$RUNNER_TEMP/$(dirname "$f")"
+            git show "$HEAD_SHA:$f" > "$RUNNER_TEMP/$f"
+          done
+          python3 -I -B "$tools/check_registry.py" --root "$overlay"
 
   compile-statement:
     needs: scope
