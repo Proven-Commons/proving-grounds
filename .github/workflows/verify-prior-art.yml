@@ -1,53 +1,154 @@
 name: verify-prior-art
 
 # Pipeline B. A PR adds one claims/<claim_id>.json and the credits/<problem_id>.json
-# that `verify_attribution.py verify-prior-art --apply` produces from it. This job
-# recomputes that record from GitHub server-side evidence and fails on any mismatch.
+# that `verify_attribution.py verify-prior-art --apply` produces from it.
+#
+# compile-evidence fetches proof_path from evidence_repo at the run's head_sha and
+# compiles it in an empty scratch directory with no token and no workflow command
+# files, handing over only the .olean. verify-prior-art runs on a fresh runner with
+# only the base branch checked out: it re-checks the .olean with leanchecker, hashes
+# it with the base KernelHash, and requires that hash to equal the claimed one.
 
 on:
   pull_request:
-    paths: ["claims/**"]
+    paths: ["claims/*.json"]
 
 permissions:
   contents: read
 
 jobs:
-  verify:
+  compile-evidence:
     runs-on: ubuntu-latest
     env:
       PYTHONDONTWRITEBYTECODE: "1"
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: trusted
           fetch-depth: 0
-      - name: Check PR scope
-        id: scope
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
-          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-        run: |
-          set -euo pipefail
-          mapfile -t added < <(git diff --name-only --diff-filter=A "$BASE_SHA...$HEAD_SHA" -- claims/)
-          if [ "${#added[@]}" -ne 1 ] || [[ ! ${added[0]} =~ ^claims/[A-Za-z0-9][A-Za-z0-9_-]{0,127}\.json$ ]]; then
-            echo "::error::a claim PR must add exactly one claims/<claim_id>.json"; exit 1
-          fi
-          claim=${added[0]}
-          pid=$(python3 -I -B -c 'import json,sys; print(json.load(open(sys.argv[1]))["problem_id"])' "$claim")
-          [[ $pid =~ ^[A-Za-z][A-Za-z0-9_]{0,127}$ ]] || { echo "::error::invalid problem_id"; exit 1; }
-          while IFS= read -r f; do
-            if [ "$f" != "$claim" ] && [ "$f" != "credits/$pid.json" ]; then
-              echo "::error::claim PRs may only change $claim and credits/$pid.json (found $f)"; exit 1
-            fi
-          done < <(git diff --name-only "$BASE_SHA...$HEAD_SHA")
-          echo "claim=$claim" >> "$GITHUB_OUTPUT"
-      - name: Verify with the base branch's verifier
+          persist-credentials: false
+      - name: Fetch PR head, check scope, resolve evidence commit
+        id: claim
+        working-directory: trusted
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
-          CLAIM: ${{ steps.scope.outputs.claim }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
           set -euo pipefail
-          git worktree add --detach "$RUNNER_TEMP/base" "$BASE_SHA"
-          python3 -I -B "$RUNNER_TEMP/base/scripts/verify_attribution.py" verify-prior-art \
-            "$GITHUB_WORKSPACE/$CLAIM" \
-            --credits-dir "$GITHUB_WORKSPACE/credits" --base-ref "$BASE_SHA" --check
+          git fetch --no-tags origin "refs/pull/$PR_NUMBER/head"
+          [ "$(git rev-parse FETCH_HEAD)" = "$HEAD_SHA" ] || { echo "::error::PR head moved"; exit 1; }
+          python3 -I -B scripts/verify_attribution.py scope --kind claim \
+            --base "$BASE_SHA" --head "$HEAD_SHA" > "$RUNNER_TEMP/scope"
+          path=$(sed -n 's/^path=//p' "$RUNNER_TEMP/scope")
+          mkdir -p "$RUNNER_TEMP/claim"
+          claim="$RUNNER_TEMP/claim/$(basename "$path")"
+          git show "$HEAD_SHA:$path" > "$claim"
+          python3 -I -B scripts/verify_attribution.py claim-info "$claim" | tee -a "$GITHUB_OUTPUT"
+          python3 -I -B scripts/verify_attribution.py resolve-evidence "$claim" | tee -a "$GITHUB_OUTPUT"
+      - name: Fetch evidence source into the sandbox
+        env:
+          REPO: ${{ steps.claim.outputs.evidence_repo }}
+          SHA: ${{ steps.claim.outputs.head_sha }}
+          PROOF_PATH: ${{ steps.claim.outputs.proof_path }}
+          PID: ${{ steps.claim.outputs.pid }}
+        run: |
+          set -euo pipefail
+          sandbox="$RUNNER_TEMP/sandbox"
+          mkdir "$sandbox"
+          git init -q "$RUNNER_TEMP/evidence"
+          git -C "$RUNNER_TEMP/evidence" fetch -q --depth 1 --no-tags "https://github.com/$REPO" "$SHA"
+          git -C "$RUNNER_TEMP/evidence" show "$SHA:$PROOF_PATH" > "$sandbox/$PID.lean"
+          cp trusted/lean-toolchain "$sandbox/"
+          python3 -I -B trusted/scripts/verify_attribution.py check-source --file "$sandbox/$PID.lean"
+      - name: Install elan (toolchain from base lean-toolchain)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Compile untrusted evidence in the sandbox
+        env:
+          PID: ${{ steps.claim.outputs.pid }}
+        run: |
+          set -euo pipefail
+          sandbox="$RUNNER_TEMP/sandbox"
+          cd "$sandbox"
+          env -u GITHUB_OUTPUT -u GITHUB_ENV -u GITHUB_PATH -u GITHUB_STEP_SUMMARY -u GITHUB_TOKEN \
+            -u ACTIONS_RUNTIME_TOKEN -u ACTIONS_ID_TOKEN_REQUEST_TOKEN \
+            timeout 1200 lake env lean --root="$sandbox" -o "$sandbox/$PID.olean" "$sandbox/$PID.lean"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evidence-olean
+          path: ${{ runner.temp }}/sandbox/${{ steps.claim.outputs.pid }}.olean
+          if-no-files-found: error
+          retention-days: 1
+
+  verify-prior-art:
+    needs: compile-evidence
+    runs-on: ubuntu-latest
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Re-derive scope and claim from git
+        id: claim
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin "refs/pull/$PR_NUMBER/head"
+          [ "$(git rev-parse FETCH_HEAD)" = "$HEAD_SHA" ] || { echo "::error::PR head moved"; exit 1; }
+          python3 -I -B scripts/verify_attribution.py scope --kind claim \
+            --base "$BASE_SHA" --head "$HEAD_SHA" > "$RUNNER_TEMP/scope"
+          path=$(sed -n 's/^path=//p' "$RUNNER_TEMP/scope")
+          mkdir -p "$RUNNER_TEMP/claim" "$RUNNER_TEMP/credits"
+          claim="$RUNNER_TEMP/claim/$(basename "$path")"
+          git show "$HEAD_SHA:$path" > "$claim"
+          python3 -I -B scripts/verify_attribution.py claim-info "$claim" > "$RUNNER_TEMP/info"
+          pid=$(sed -n 's/^pid=//p' "$RUNNER_TEMP/info")
+          if git cat-file -e "$HEAD_SHA:credits/$pid.json" 2>/dev/null; then
+            git show "$HEAD_SHA:credits/$pid.json" > "$RUNNER_TEMP/credits/$pid.json"
+          fi
+          { echo "claim=$claim"; cat "$RUNNER_TEMP/info"; } >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: evidence-olean
+          path: ${{ runner.temp }}/artifact
+      - name: Install elan (toolchain from base lean-toolchain)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Re-check the .olean and hash it with the base KernelHash
+        id: khash
+        env:
+          PID: ${{ steps.claim.outputs.pid }}
+          DECL: ${{ steps.claim.outputs.decl_name }}
+        run: |
+          set -euo pipefail
+          olean="$RUNNER_TEMP/olean"
+          mkdir "$olean"
+          cp "$RUNNER_TEMP/artifact/$PID.olean" "$olean/$PID.olean"
+          lake build kernel-hash
+          LEAN_PATH="$olean" lake env leanchecker --fresh "$PID"
+          kh=$(lake exe kernel-hash --path "$olean" "$PID" "$DECL" | sha256sum | cut -d' ' -f1)
+          echo "computed_hash=$kh" | tee -a "$GITHUB_OUTPUT"
+      - name: Verify claim against GitHub server-side evidence
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          CLAIM: ${{ steps.claim.outputs.claim }}
+          COMPUTED_HASH: ${{ steps.khash.outputs.computed_hash }}
+        run: |
+          set -euo pipefail
+          python3 -I -B scripts/verify_attribution.py verify-prior-art "$CLAIM" \
+            --computed-kernel-hash "$COMPUTED_HASH" \
+            --credits-dir "$RUNNER_TEMP/credits" --base-ref "$BASE_SHA" --check

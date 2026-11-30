@@ -15,6 +15,8 @@ Standard library only. Python 3.11+.
 from __future__ import annotations
 
 import argparse
+import base64
+import binascii
 import hashlib
 import json
 import os
@@ -30,6 +32,7 @@ from pathlib import Path
 from typing import Any, Iterator, Protocol
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+COMMITMENTS_CONFIG = REPO_ROOT / "config" / "commitments.json"
 
 # ---------------------------------------------------------------------------
 # Data shapes
@@ -81,6 +84,8 @@ class Claim:
     pr_number: int | None
     commit_sha: str
     kernel_expr_sha256: str
+    proof_path: str
+    decl_name: str
 
 
 @dataclass(frozen=True)
@@ -124,7 +129,11 @@ STATUS_INDEPENDENT = "independent_proof"
 
 # problem_id doubles as a Lean module and declaration name, so it must be a
 # plain identifier. No dots, slashes, or leading digits: no path traversal.
+# Core and repo module roots are reserved so a submitted module cannot shadow them.
 PROBLEM_ID_RE = re.compile(r"[A-Za-z][A-Za-z0-9_]{0,127}")
+RESERVED_PROBLEM_IDS = frozenset({"Init", "Std", "Lean", "Lake", "KernelHash", "PGFixtures"})
+PATH_SEGMENT_RE = re.compile(r"[A-Za-z0-9_][A-Za-z0-9_.+-]{0,127}")
+DECL_NAME_RE = re.compile(r"[A-Za-z_][A-Za-z0-9_']*(?:\.[A-Za-z_][A-Za-z0-9_']*)*")
 CLAIM_ID_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]{0,127}")
 REPO_RE = re.compile(r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})/[A-Za-z0-9._-]{1,100}")
 LOGIN_RE = re.compile(r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})(?:\[bot\])?")
@@ -139,8 +148,9 @@ CLAIM_KEYS_REQUIRED = {
     "actions_run_id",
     "commit_sha",
     "kernel_expr_sha256",
+    "proof_path",
 }
-CLAIM_KEYS_OPTIONAL = {"pr_number"}
+CLAIM_KEYS_OPTIONAL = {"pr_number", "decl_name"}
 
 
 def _check(pattern: re.Pattern[str], value: object, what: str) -> str:
@@ -150,7 +160,26 @@ def _check(pattern: re.Pattern[str], value: object, what: str) -> str:
 
 
 def validate_problem_id(value: object) -> str:
-    return _check(PROBLEM_ID_RE, value, "problem_id")
+    pid = _check(PROBLEM_ID_RE, value, "problem_id")
+    if pid in RESERVED_PROBLEM_IDS:
+        raise VerificationError(f"problem_id is reserved: {value!r}")
+    return pid
+
+
+def validate_proof_path(value: object) -> str:
+    """A relative `.lean` path with plain segments: no `..`, no absolute paths."""
+    if not isinstance(value, str) or not value.endswith(".lean") or len(value) > 512:
+        raise VerificationError(f"invalid proof_path: {value!r}")
+    for seg in value.split("/"):
+        if not PATH_SEGMENT_RE.fullmatch(seg) or set(seg) == {"."}:
+            raise VerificationError(f"invalid proof_path: {value!r}")
+    return value
+
+
+def validate_decl_name(value: object) -> str:
+    if isinstance(value, str) and len(value) > 512:
+        raise VerificationError("decl_name too long")
+    return _check(DECL_NAME_RE, value, "decl_name")
 
 
 def validate_claim_id(value: object) -> str:
@@ -198,14 +227,17 @@ def parse_claim(claim_id: str, data: object) -> Claim:
     if unknown:
         raise VerificationError(f"claim has unknown keys: {sorted(unknown)}")
     pr_number = data.get("pr_number")
+    problem_id = validate_problem_id(data["problem_id"])
     return Claim(
         claim_id=claim_id,
-        problem_id=validate_problem_id(data["problem_id"]),
+        problem_id=problem_id,
         evidence_repo=validate_repo(data["evidence_repo"]),
         actions_run_id=_positive_int(data["actions_run_id"], "actions_run_id"),
         pr_number=None if pr_number is None else _positive_int(pr_number, "pr_number"),
         commit_sha=validate_commit_sha(data["commit_sha"]),
         kernel_expr_sha256=validate_sha256(data["kernel_expr_sha256"]),
+        proof_path=validate_proof_path(data["proof_path"]),
+        decl_name=validate_decl_name(data.get("decl_name", problem_id)),
     )
 
 
@@ -217,6 +249,24 @@ def load_claim(path: Path) -> Claim:
     except (OSError, json.JSONDecodeError) as exc:
         raise VerificationError(f"cannot read claim {path}: {exc}") from exc
     return parse_claim(path.stem, data)
+
+
+def commitments_issue(override: int | None = None, config: Path = COMMITMENTS_CONFIG) -> int:
+    """Commitments issue number: `--issue`, else `$COMMITMENTS_ISSUE`, else the config file."""
+    if override is not None:
+        return _positive_int(override, "issue")
+    env = os.environ.get("COMMITMENTS_ISSUE")
+    if env:
+        if not env.isdigit():
+            raise VerificationError(f"invalid COMMITMENTS_ISSUE: {env!r}")
+        return _positive_int(int(env), "COMMITMENTS_ISSUE")
+    try:
+        data = json.loads(config.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise VerificationError(f"cannot read {config}: {exc}") from exc
+    if not isinstance(data, dict):
+        raise VerificationError(f"{config} must be a JSON object")
+    return _positive_int(data.get("commitments_issue"), "commitments_issue")
 
 
 # ---------------------------------------------------------------------------
@@ -251,22 +301,21 @@ _CHAR_LIT_RE = re.compile(r"'(?:\\(?:x[0-9a-fA-F]{2}|u[0-9a-fA-F]{4}|.)|[^\\'\n]
 _RAW_STR_RE = re.compile(r'r(#*)"')
 
 
-def normalize_lean(source: str) -> str:
-    """Strip `--` and nested `/- -/` comments; collapse whitespace outside literals.
+def _segments(source: str) -> list[tuple[bool, str]]:
+    """Lex Lean source into `(is_literal, text)` pieces with comments removed.
 
-    String, raw-string, char literals and «guillemet» names are copied
-    verbatim, so comment markers inside them survive. Each removed comment
-    becomes a single space.
+    String, raw-string and char literals and «guillemet» names are literal
+    pieces, copied verbatim. Each comment or whitespace run becomes one space.
     """
-    out: list[str] = []
+    out: list[tuple[bool, str]] = []
     i, n = 0, len(source)
 
     def prev_is_ident() -> bool:
         return i > 0 and bool(_IDENT_CHAR_RE.match(source[i - 1]))
 
     def space() -> None:
-        if out and out[-1] != " ":
-            out.append(" ")
+        if out and out[-1] != (False, " "):
+            out.append((False, " "))
 
     while i < n:
         c = source[i]
@@ -292,7 +341,7 @@ def normalize_lean(source: str) -> str:
             if end < 0:
                 raise VerificationError("unterminated raw string literal")
             j = end + 1 + len(m.group(1))
-            out.append(source[i:j])
+            out.append((True, source[i:j]))
             i = j
         elif c == '"':
             j = i + 1
@@ -300,25 +349,101 @@ def normalize_lean(source: str) -> str:
                 j += 2 if source[j] == "\\" else 1
             if j >= n:
                 raise VerificationError("unterminated string literal")
-            out.append(source[i : j + 1])
+            out.append((True, source[i : j + 1]))
             i = j + 1
         elif c == "'" and not prev_is_ident() and (m := _CHAR_LIT_RE.match(source, i)):
-            out.append(m.group(0))
+            out.append((True, m.group(0)))
             i = m.end()
         elif c == "«":
             j = source.find("»", i)
             if j < 0:
                 raise VerificationError("unterminated «name»")
-            out.append(source[i : j + 1])
+            out.append((True, source[i : j + 1]))
             i = j + 1
         elif c.isspace():
             while i < n and source[i].isspace():
                 i += 1
             space()
         else:
-            out.append(c)
+            out.append((False, c))
             i += 1
-    return "".join(out).strip(" ")
+    return out
+
+
+def normalize_lean(source: str) -> str:
+    """Strip `--` and nested `/- -/` comments; collapse whitespace outside literals.
+
+    Literals survive verbatim, so comment markers inside them are kept.
+    """
+    return "".join(text for _, text in _segments(source)).strip(" ")
+
+
+# ---------------------------------------------------------------------------
+# Source policy: no code may run while a submitted proof compiles
+# ---------------------------------------------------------------------------
+
+# Commands and keywords that define or run metaprograms at elaboration time.
+BANNED_WORDS = frozenset({
+    "run_cmd", "run_elab", "run_meta", "run_tac",
+    "elab", "elab_rules", "macro", "macro_rules", "syntax", "declare_syntax_cat",
+    "initialize", "builtin_initialize", "meta", "unsafe",
+    "simproc", "dsimproc", "builtin_simproc", "builtin_dsimproc", "simproc_decl",
+    "include_str", "implemented_by", "extern", "export",
+    "register_option", "register_builtin_option", "register_simp_attr",
+    "register_label_attr",
+})
+# Attributes that only affect elaboration hints or instance search.
+ALLOWED_ATTRIBUTES = frozenset({
+    "simp", "reducible", "irreducible", "semireducible", "inline", "noinline",
+    "instance", "local", "scoped", "ext", "match_pattern", "elab_as_elim",
+    "induction_eliminator", "cases_eliminator", "refl", "symm", "trans", "congr",
+    "default_instance", "specialize", "grind", "high", "mid", "low", "default",
+})
+ALLOWED_IMPORT_ROOTS = frozenset({"Init", "Std"})
+_WORD_RE = re.compile(r"[A-Za-z_][A-Za-z0-9_'!?]*")
+_HASH_COMMAND_RE = re.compile(r"#[A-Za-z_]+")
+_IMPORT_RE = re.compile(r"\bimport\s+([A-Za-z_][A-Za-z0-9_'.]*)")
+_ATTR_OPEN_RE = re.compile(r"@\[|\battribute\s*\[")
+
+
+def _skeleton(source: str) -> str:
+    """Code with every literal replaced by a neutral placeholder."""
+    return "".join(" \x00 " if lit else text for lit, text in _segments(source))
+
+
+def _bracket_body(text: str, start: int) -> str:
+    depth, j = 1, start
+    while j < len(text) and depth:
+        depth += {"[": 1, "]": -1}.get(text[j], 0)
+        j += 1
+    if depth:
+        raise VerificationError("unterminated attribute list")
+    return text[start : j - 1]
+
+
+def source_violations(source: str) -> list[str]:
+    """Reasons this Lean source could run code during compilation, if any."""
+    code = _skeleton(source)
+    found: list[str] = []
+    for m in _HASH_COMMAND_RE.finditer(code):
+        found.append(f"command {m.group(0)}")
+    for m in _WORD_RE.finditer(code):
+        if m.group(0) in BANNED_WORDS:
+            found.append(f"keyword {m.group(0)}")
+    for m in _IMPORT_RE.finditer(code):
+        if m.group(1).split(".")[0] not in ALLOWED_IMPORT_ROOTS:
+            found.append(f"import {m.group(1)}")
+    for m in _ATTR_OPEN_RE.finditer(code):
+        for w in _WORD_RE.findall(_bracket_body(code, m.end())):
+            if w not in ALLOWED_ATTRIBUTES:
+                found.append(f"attribute {w}")
+    return sorted(set(found))
+
+
+def check_source(source: str) -> None:
+    found = source_violations(source)
+    if found:
+        raise VerificationError("source can run code at compile time: " + ", ".join(found))
 
 
 def commitment_hash(problem_id: str, handle: str, nonce: str, source: str) -> str:
@@ -571,14 +696,51 @@ def fetch_repo_owner(gh: GitHub, repo: str) -> str:
     return str(_obj(r.get("owner"), "repository owner")["login"])
 
 
+def fetch_file_at(gh: GitHub, repo: str, path: str, ref: str) -> str:
+    """Text of `path` at commit `ref`; fails if it is missing or not a regular file."""
+    quoted = urllib.parse.quote(validate_proof_path(path), safe="/")
+    data = gh.get(f"/repos/{validate_repo(repo)}/contents/{quoted}?ref={ref}")
+    if not isinstance(data, dict) or data.get("type") != "file":
+        raise VerificationError(f"{path} is not a file at {ref} in {repo}")
+    if data.get("encoding") != "base64":
+        raise VerificationError(f"{path} at {ref} is too large to fetch")
+    try:
+        return base64.b64decode(str(data.get("content", "")), validate=False).decode("utf-8")
+    except (binascii.Error, UnicodeDecodeError) as exc:
+        raise VerificationError(f"{path} at {ref} is not UTF-8 text") from exc
+
+
 # ---------------------------------------------------------------------------
 # Pipelines
 # ---------------------------------------------------------------------------
 
 
-def verify_prior_art(gh: GitHub, claim: Claim) -> Evidence:
+def check_kernel_hash(claim: Claim, computed: str | None, allow_unverified: bool) -> None:
+    """The claimed hash must equal one computed from the evidence commit's proof."""
+    if computed is None:
+        if allow_unverified:
+            return
+        raise VerificationError("no --computed-kernel-hash: the claimed hash is unverified")
+    if validate_sha256(computed, "computed kernel hash") != claim.kernel_expr_sha256:
+        raise VerificationError(
+            f"claimed kernel_expr_sha256 {claim.kernel_expr_sha256} does not match "
+            f"the hash computed from {claim.proof_path}: {computed}"
+        )
+
+
+def resolve_run(gh: GitHub, claim: Claim) -> tuple[ActionsRun, str]:
     run = fetch_run(gh, claim.evidence_repo, claim.actions_run_id)
-    full_sha = check_run(run, claim)
+    return run, check_run(run, claim)
+
+
+def verify_prior_art(
+    gh: GitHub,
+    claim: Claim,
+    *,
+    computed_kernel_hash: str | None,
+    allow_unverified_hash: bool = False,
+) -> Evidence:
+    run, full_sha = resolve_run(gh, claim)
     if claim.pr_number is not None:
         pr = fetch_pr(gh, claim.evidence_repo, claim.pr_number)
         if pr.head_sha != full_sha:
@@ -588,6 +750,10 @@ def verify_prior_art(gh: GitHub, claim: Claim) -> Evidence:
         holder = pr.author
     else:
         holder = fetch_repo_owner(gh, claim.evidence_repo)
+    source = fetch_file_at(gh, claim.evidence_repo, claim.proof_path, full_sha)
+    if not allow_unverified_hash:
+        check_source(source)
+    check_kernel_hash(claim, computed_kernel_hash, allow_unverified_hash)
     return evidence_from_run(claim, run, full_sha, holder)
 
 
@@ -602,6 +768,7 @@ def verify_reveal(
     source: str,
     kernel_expr_sha256: str,
 ) -> Evidence:
+    check_source(source)
     digest = commitment_hash(problem_id, pr_author, nonce, source)
     comment = find_reveal_comment(fetch_comments(gh, repo, issue), pr_author, problem_id, digest)
     return Evidence(
@@ -615,6 +782,57 @@ def verify_reveal(
         kernel_expr_sha256=validate_sha256(kernel_expr_sha256),
         commitment_sha256=digest,
     )
+
+
+# ---------------------------------------------------------------------------
+# PR scope (used by the workflows; reads git objects only)
+# ---------------------------------------------------------------------------
+
+SUBMISSION_KINDS = {
+    # kind: (directory, submission file pattern)
+    "reveal": ("proofs/", re.compile(r"proofs/([A-Za-z][A-Za-z0-9_]{0,127})\.lean")),
+    "claim": ("claims/", re.compile(r"claims/([A-Za-z0-9][A-Za-z0-9_-]{0,127})\.json")),
+}
+_NONCE_LINE_RE = re.compile(r"^[ \t]*nonce:[ \t]*([0-9a-f]{32,128})[ \t]*$", re.MULTILINE)
+
+
+def submission_scope(kind: str, added: list[str], changed: list[str], read_blob) -> dict[str, str]:
+    """Check a PR adds exactly one submission and touches nothing but its credit file."""
+    directory, pattern = SUBMISSION_KINDS[kind]
+    subs = [f for f in added if f.startswith(directory)]
+    if len(subs) != 1 or not (m := pattern.fullmatch(subs[0])):
+        raise VerificationError(f"a {kind} PR must add exactly one {pattern.pattern}")
+    path = subs[0]
+    if kind == "reveal":
+        pid = validate_problem_id(m.group(1))
+        out = {"pid": pid, "path": path}
+    else:
+        try:
+            data = json.loads(read_blob(path))
+        except json.JSONDecodeError as exc:
+            raise VerificationError(f"{path} is not JSON: {exc}") from exc
+        claim = parse_claim(m.group(1), data)
+        pid = claim.problem_id
+        out = {"pid": pid, "path": path, "claim_id": claim.claim_id}
+    allowed = {path, f"credits/{pid}.json"}
+    extra = sorted(set(changed) - allowed)
+    if extra:
+        raise VerificationError(f"a {kind} PR may only change {sorted(allowed)}; found {extra}")
+    return out
+
+
+def _git(*args: str, cwd: Path) -> str:
+    proc = subprocess.run(["git", *args], cwd=cwd, capture_output=True, text=True, check=False)
+    if proc.returncode != 0:
+        raise VerificationError(f"git {' '.join(args)} failed: {proc.stderr.strip()}")
+    return proc.stdout
+
+
+def extract_nonce(pr_body: str) -> str:
+    m = _NONCE_LINE_RE.search(pr_body.replace("\r", ""))
+    if not m:
+        raise VerificationError("PR body needs a line 'nonce: <32-128 lowercase hex>'")
+    return m.group(1)
 
 
 # ---------------------------------------------------------------------------
@@ -660,6 +878,11 @@ def _client() -> GitHubClient:
     return GitHubClient(os.environ.get("GITHUB_TOKEN") or None)
 
 
+def _print_outputs(values: dict[str, str]) -> None:
+    for key, value in values.items():
+        print(f"{key}={value}")
+
+
 def _add_ledger_flags(p: argparse.ArgumentParser) -> None:
     p.add_argument("--credits-dir", default=str(REPO_ROOT / "credits"))
     p.add_argument("--base-ref", help="read the existing record from this git ref")
@@ -675,15 +898,33 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("normalize", help="print normalized Lean source")
     p.add_argument("--file", required=True)
 
+    p = sub.add_parser("check-source", help="reject source that can run code when compiled")
+    p.add_argument("--file", required=True)
+
     p = sub.add_parser("hash-commitment", help="print the commitment hash H")
     p.add_argument("--problem-id", required=True)
     p.add_argument("--handle", required=True)
     p.add_argument("--nonce", required=True)
     p.add_argument("--file", required=True)
 
+    sub.add_parser("commitments-issue", help="print the Commitments issue number")
+
+    p = sub.add_parser("scope", help="check a submission PR's diff; print key=value lines")
+    p.add_argument("--kind", choices=sorted(SUBMISSION_KINDS), required=True)
+    p.add_argument("--base", required=True)
+    p.add_argument("--head", required=True)
+
+    p = sub.add_parser("extract-nonce", help="read a PR body on stdin; print its nonce")
+
+    p = sub.add_parser("claim-info", help="validate a claim offline; print key=value lines")
+    p.add_argument("claim")
+
+    p = sub.add_parser("resolve-evidence", help="check the claim's run; print its full head SHA")
+    p.add_argument("claim")
+
     p = sub.add_parser("verify-reveal", help="Pipeline A: commit-reveal")
     p.add_argument("--repo", required=True, help="owner/repo holding the Commitments issue")
-    p.add_argument("--issue", type=int, default=1)
+    p.add_argument("--issue", type=int, help="default: $COMMITMENTS_ISSUE, else config file")
     p.add_argument("--pr-author", required=True)
     p.add_argument("--problem-id", required=True)
     p.add_argument("--nonce", required=True)
@@ -693,6 +934,15 @@ def build_parser() -> argparse.ArgumentParser:
 
     p = sub.add_parser("verify-prior-art", help="Pipeline B: retroactive prior art")
     p.add_argument("claim", help="path to claims/<claim_id>.json")
+    p.add_argument(
+        "--computed-kernel-hash",
+        help="kernel hash computed by compiling proof_path at the evidence commit",
+    )
+    p.add_argument(
+        "--allow-unverified-hash",
+        action="store_true",
+        help="metadata-only dry run: skip the hash and source checks (no --apply/--check)",
+    )
     _add_ledger_flags(p)
     return ap
 
@@ -703,15 +953,45 @@ def main(argv: list[str] | None = None, gh: GitHub | None = None) -> int:
         if args.cmd == "normalize":
             print(normalize_lean(_read_source(args.file)))
             return 0
+        if args.cmd == "check-source":
+            check_source(_read_source(args.file))
+            print(f"ok {args.file}: no compile-time code")
+            return 0
         if args.cmd == "hash-commitment":
             print(commitment_hash(args.problem_id, args.handle, args.nonce, _read_source(args.file)))
             return 0
+        if args.cmd == "commitments-issue":
+            print(commitments_issue())
+            return 0
+        if args.cmd == "scope":
+            diff = ["diff", "--name-only", "--no-renames", f"{args.base}...{args.head}"]
+            added = _git(*diff, "--diff-filter=A", cwd=REPO_ROOT).split()
+            changed = _git(*diff, cwd=REPO_ROOT).split()
+            _print_outputs(submission_scope(
+                args.kind, added, changed,
+                lambda path: _git("show", f"{args.head}:{path}", cwd=REPO_ROOT),
+            ))
+            return 0
+        if args.cmd == "extract-nonce":
+            print(extract_nonce(sys.stdin.read()))
+            return 0
+        if args.cmd == "claim-info":
+            c = load_claim(Path(args.claim))
+            _print_outputs({
+                "pid": c.problem_id, "claim_id": c.claim_id, "evidence_repo": c.evidence_repo,
+                "proof_path": c.proof_path, "decl_name": c.decl_name,
+            })
+            return 0
         client = gh or _client()
+        if args.cmd == "resolve-evidence":
+            _, full_sha = resolve_run(client, load_claim(Path(args.claim)))
+            print(f"head_sha={full_sha}")
+            return 0
         if args.cmd == "verify-reveal":
             ev = verify_reveal(
                 client,
                 repo=args.repo,
-                issue=_positive_int(args.issue, "issue"),
+                issue=commitments_issue(args.issue),
                 pr_author=args.pr_author,
                 problem_id=args.problem_id,
                 nonce=args.nonce,
@@ -719,7 +999,14 @@ def main(argv: list[str] | None = None, gh: GitHub | None = None) -> int:
                 kernel_expr_sha256=args.kernel_expr_sha256,
             )
         else:
-            ev = verify_prior_art(client, load_claim(Path(args.claim)))
+            if args.allow_unverified_hash and (args.apply or args.check):
+                raise VerificationError("--allow-unverified-hash is for dry runs only")
+            ev = verify_prior_art(
+                client,
+                load_claim(Path(args.claim)),
+                computed_kernel_hash=args.computed_kernel_hash,
+                allow_unverified_hash=args.allow_unverified_hash,
+            )
         return _settle(args, ev)
     except VerificationError as exc:
         sys.stderr.write(f"verify_attribution: {exc}\n")

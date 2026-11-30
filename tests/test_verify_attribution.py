@@ -2,9 +2,11 @@
 
 from __future__ import annotations
 
+import base64
 import contextlib
 import copy
 import hashlib
+import os
 import importlib.util
 import io
 import json
@@ -29,6 +31,8 @@ KH_A = "a" * 64
 KH_B = "b" * 64
 HEAD = "fcb1201e" + "0" * 32
 EARLY = "140e4fff5d48610895364a48ea923ec5c8406a4c"
+PROOF_PATH = "lean/Proofs/A320099.lean"
+PROOF_SRC = "theorem oeis_A320099 : True := trivial\n"
 
 
 def ts(s: str) -> datetime:
@@ -88,9 +92,15 @@ def claim_data(**over):
         "pr_number": 1,
         "commit_sha": "140e4ff",
         "kernel_expr_sha256": KH_A,
+        "proof_path": PROOF_PATH,
     }
     base.update(over)
     return {k: v for k, v in base.items() if v is not ...}
+
+
+def contents(text, kind="file"):
+    return {"type": kind, "encoding": "base64",
+            "content": base64.b64encode(text.encode()).decode()}
 
 
 def math0_routes(**run_over):
@@ -109,6 +119,8 @@ def math0_routes(**run_over):
             {"sha": HEAD, "commit": {"author": {"name": "claude"}}},
         ],
         "/repos/Foundation-0/math0": {"owner": {"login": "Foundation-0"}},
+        f"/repos/Foundation-0/math0/contents/{PROOF_PATH}?ref={EARLY}": contents(PROOF_SRC),
+        f"/repos/Foundation-0/math0/contents/{PROOF_PATH}?ref={HEAD}": contents(PROOF_SRC),
     }
 
 
@@ -118,6 +130,29 @@ class ValidationTests(unittest.TestCase):
             with self.subTest(bad=bad), self.assertRaises(E):
                 va.validate_problem_id(bad)
         self.assertEqual(va.validate_problem_id("oeis_A320099"), "oeis_A320099")
+
+    def test_problem_id_rejects_core_roots(self):
+        for bad in ["Init", "Std", "Lean", "Lake", "KernelHash", "PGFixtures"]:
+            with self.subTest(bad=bad), self.assertRaises(E):
+                va.validate_problem_id(bad)
+
+    def test_proof_path(self):
+        for bad in ["../x.lean", "a/../x.lean", "/abs.lean", "x.lean/", "a//b.lean", "x.txt",
+                    "./x.lean", ".../x.lean", "a\\b.lean", "", None, "a b.lean"]:
+            with self.subTest(bad=bad), self.assertRaises(E):
+                va.validate_proof_path(bad)
+        va.validate_proof_path("lean/Math0/Frontier/OEIS/A320099.lean")
+        va.validate_proof_path("proofs/oeis_A1.lean")
+
+    def test_decl_name_defaults_to_problem_id(self):
+        self.assertEqual(va.parse_claim("c", claim_data()).decl_name, "oeis_A320099")
+        c = va.parse_claim("c", claim_data(decl_name="Math0.Frontier.A320099.main"))
+        self.assertEqual(c.decl_name, "Math0.Frontier.A320099.main")
+        for bad in ["a..b", ".a", "a b", "1a", 3]:
+            with self.subTest(bad=bad), self.assertRaises(E):
+                va.parse_claim("c", claim_data(decl_name=bad))
+        with self.assertRaises(E):
+            va.parse_claim("c", claim_data(proof_path=...))
 
     def test_claim_id_rejects_traversal(self):
         for bad in ["../x", "a/b", "..", "-x", ""]:
@@ -275,6 +310,14 @@ class RevealTests(unittest.TestCase):
         with self.assertRaises(E):
             self.reveal(gh, author="mallory")
 
+    def test_rejects_source_that_runs_code(self):
+        src = '#eval IO.FS.writeFile "scripts/verify_attribution.py" ""\n' + self.SRC
+        h = va.commitment_hash("p1", "alice", NONCE, src)
+        gh = self.gh([comment(1, "alice", va.commitment_token("p1", h), "2026-11-01T00:00:00Z")])
+        with self.assertRaisesRegex(E, "#eval"):
+            va.verify_reveal(gh, repo="o/r", issue=1, pr_author="alice", problem_id="p1",
+                             nonce=NONCE, source=src, kernel_expr_sha256=KH_A)
+
     def test_rejects_partial_token(self):
         gh = self.gh([comment(1, "alice", self.token + "ff", "2026-11-01T00:00:00Z")])
         with self.assertRaises(E):
@@ -284,7 +327,7 @@ class RevealTests(unittest.TestCase):
 class PriorArtTests(unittest.TestCase):
     def test_resolves_pr_author_not_git_author(self):
         gh = FakeGitHub(math0_routes())
-        ev = va.verify_prior_art(gh, va.parse_claim("c", claim_data()))
+        ev = va.verify_prior_art(gh, va.parse_claim("c", claim_data()), computed_kernel_hash=KH_A)
         self.assertEqual(ev.credit_holder, "abu-aska")
         self.assertEqual(va.format_ts(ev.verified_at), "2026-10-29T17:13:28Z")
         self.assertEqual(ev.commit_sha, EARLY)
@@ -292,7 +335,7 @@ class PriorArtTests(unittest.TestCase):
 
     def test_head_commit_skips_commit_listing(self):
         gh = FakeGitHub(math0_routes(head_sha=HEAD))
-        ev = va.verify_prior_art(gh, va.parse_claim("c", claim_data(commit_sha=HEAD)))
+        ev = va.verify_prior_art(gh, va.parse_claim("c", claim_data(commit_sha=HEAD)), computed_kernel_hash=KH_A)
         self.assertEqual(ev.credit_holder, "abu-aska")
         self.assertNotIn("/repos/Foundation-0/math0/pulls/1/commits", gh.calls)
 
@@ -303,11 +346,11 @@ class PriorArtTests(unittest.TestCase):
         }
         routes["/repos/Foundation-0/math0/pulls/2/commits"] = [{"sha": "3" * 40}]
         with self.assertRaisesRegex(E, "not part of PR #2"):
-            va.verify_prior_art(FakeGitHub(routes), va.parse_claim("c", claim_data(pr_number=2)))
+            va.verify_prior_art(FakeGitHub(routes), va.parse_claim("c", claim_data(pr_number=2)), computed_kernel_hash=KH_A)
 
     def test_falls_back_to_repo_owner(self):
         gh = FakeGitHub(math0_routes())
-        ev = va.verify_prior_art(gh, va.parse_claim("c", claim_data(pr_number=...)))
+        ev = va.verify_prior_art(gh, va.parse_claim("c", claim_data(pr_number=...)), computed_kernel_hash=KH_A)
         self.assertEqual(ev.credit_holder, "Foundation-0")
 
     def test_run_checks(self):
@@ -320,13 +363,13 @@ class PriorArtTests(unittest.TestCase):
         }
         for msg, over in cases.items():
             with self.subTest(msg=msg), self.assertRaisesRegex(E, msg):
-                va.verify_prior_art(FakeGitHub(math0_routes(**over)), va.parse_claim("c", claim_data()))
+                va.verify_prior_art(FakeGitHub(math0_routes(**over)), va.parse_claim("c", claim_data()), computed_kernel_hash=KH_A)
 
     def test_missing_run_fails(self):
         routes = math0_routes()
         del routes["/repos/Foundation-0/math0/actions/runs/40919245873"]
         with self.assertRaisesRegex(E, "404"):
-            va.verify_prior_art(FakeGitHub(routes), va.parse_claim("c", claim_data()))
+            va.verify_prior_art(FakeGitHub(routes), va.parse_claim("c", claim_data()), computed_kernel_hash=KH_A)
 
 
 def evidence(holder, at, kh=KH_A, sha=EARLY):
@@ -397,13 +440,15 @@ class CliTests(unittest.TestCase):
         return rc, out.getvalue(), err.getvalue()
 
     def test_dry_run_writes_nothing(self):
-        rc, out, _ = self.run_cli("verify-prior-art", str(self.claim), "--credits-dir", str(self.credits))
+        rc, out, _ = self.run_cli("verify-prior-art", str(self.claim), "--credits-dir",
+                                  str(self.credits), "--computed-kernel-hash", KH_A)
         self.assertEqual(rc, 0)
         self.assertEqual(json.loads(out)["credit_holder"], "abu-aska")
         self.assertFalse(self.credits.exists())
 
     def test_apply_then_check_then_replay_fails(self):
-        base = ["verify-prior-art", str(self.claim), "--credits-dir", str(self.credits)]
+        base = ["verify-prior-art", str(self.claim), "--credits-dir", str(self.credits),
+                "--computed-kernel-hash", KH_A]
         self.assertEqual(self.run_cli(*base, "--apply")[0], 0)
         rec = json.loads((self.credits / "oeis_A320099.json").read_text())
         self.assertEqual(rec["verified_at"], "2026-10-29T17:13:28Z")
@@ -413,7 +458,8 @@ class CliTests(unittest.TestCase):
         self.assertIn("not earlier", err)
 
     def test_check_mode(self):
-        base = ["verify-prior-art", str(self.claim), "--credits-dir", str(self.credits)]
+        base = ["verify-prior-art", str(self.claim), "--credits-dir", str(self.credits),
+                "--computed-kernel-hash", KH_A]
         rc, _, err = self.run_cli(*base, "--check")
         self.assertEqual(rc, 1)
         self.assertIn("does not match", err)
@@ -432,7 +478,7 @@ class CliTests(unittest.TestCase):
         va.REPO_ROOT = repo
         try:
             base = ["verify-prior-art", str(self.claim), "--credits-dir", str(repo / "credits"),
-                    "--base-ref", "HEAD"]
+                    "--base-ref", "HEAD", "--computed-kernel-hash", KH_A]
             rc, _, _ = self.run_cli(*base, "--check")
             self.assertEqual(rc, 1)
             # The PR applies the claim on top of HEAD; --check now passes.
@@ -457,9 +503,237 @@ class CliTests(unittest.TestCase):
     def test_bad_claim_filename_rejected(self):
         bad = self.dir / "..json"
         bad.write_text(json.dumps(claim_data()))
-        rc, _, err = self.run_cli("verify-prior-art", str(bad), "--credits-dir", str(self.credits))
+        rc, _, err = self.run_cli("verify-prior-art", str(bad), "--credits-dir", str(self.credits),
+                                  "--computed-kernel-hash", KH_A)
         self.assertEqual(rc, 2)
         self.assertIn("claim_id", err)
+
+
+class ProofBindingTests(unittest.TestCase):
+    """Pipeline B evidence must contain the proof whose hash is claimed (F4)."""
+
+    def b1_routes(self, with_file):
+        run = "/repos/mallory/lint-only/actions/runs/7"
+        routes = {
+            run: {
+                "id": 7, "repository": {"full_name": "mallory/lint-only"},
+                "status": "completed", "conclusion": "success", "head_sha": "e" * 40,
+                "created_at": "2020-01-01T00:00:00Z",
+                "html_url": "https://github.com/mallory/lint-only/actions/runs/7",
+            },
+            "/repos/mallory/lint-only": {"owner": {"login": "mallory"}},
+        }
+        if with_file:
+            routes[f"/repos/mallory/lint-only/contents/{PROOF_PATH}?ref={'e' * 40}"] = contents(
+                "def unrelated := 1\n")
+        return routes
+
+    def b1_claim(self):
+        return va.parse_claim("b1", claim_data(
+            evidence_repo="mallory/lint-only", actions_run_id=7, pr_number=...,
+            commit_sha="e" * 40, kernel_expr_sha256=KH_A))
+
+    def alice(self):
+        return va.apply_evidence(None, evidence("alice", "2026-11-01T00:00:00Z"))
+
+    def test_b1_unrelated_old_run_without_proof_file_is_rejected(self):
+        gh = FakeGitHub(self.b1_routes(with_file=False))
+        with self.assertRaisesRegex(E, "404"):
+            va.verify_prior_art(gh, self.b1_claim(), computed_kernel_hash=KH_A)
+
+    def test_b1_unrelated_old_run_without_computed_hash_is_rejected(self):
+        gh = FakeGitHub(self.b1_routes(with_file=True))
+        with self.assertRaisesRegex(E, "unverified"):
+            va.verify_prior_art(gh, self.b1_claim(), computed_kernel_hash=None)
+
+    def test_b1_hash_computed_from_its_file_does_not_match(self):
+        gh = FakeGitHub(self.b1_routes(with_file=True))
+        with self.assertRaisesRegex(E, "does not match"):
+            va.verify_prior_art(gh, self.b1_claim(), computed_kernel_hash=KH_B)
+
+    def test_b1_cli_leaves_alice_credited(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            credits = Path(tmp) / "credits"
+            credits.mkdir()
+            (credits / "oeis_A320099.json").write_text(va.render_record(self.alice()))
+            claim = Path(tmp) / "b1.json"
+            claim.write_text(json.dumps(claim_data(
+                evidence_repo="mallory/lint-only", actions_run_id=7, pr_number=...,
+                commit_sha="e" * 40)))
+            for extra in ([], ["--computed-kernel-hash", KH_B]):
+                err = io.StringIO()
+                with contextlib.redirect_stderr(err), contextlib.redirect_stdout(io.StringIO()):
+                    rc = va.main(["verify-prior-art", str(claim), "--credits-dir", str(credits),
+                                  "--apply", *extra], gh=FakeGitHub(self.b1_routes(True)))
+                self.assertEqual(rc, 2, err.getvalue())
+            rec = json.loads((credits / "oeis_A320099.json").read_text())
+            self.assertEqual(rec["credit_holder"], "alice")
+
+    def test_file_must_be_a_regular_file(self):
+        routes = math0_routes()
+        routes[f"/repos/Foundation-0/math0/contents/{PROOF_PATH}?ref={EARLY}"] = [contents("x")]
+        with self.assertRaisesRegex(E, "not a file"):
+            va.verify_prior_art(FakeGitHub(routes), va.parse_claim("c", claim_data()),
+                                computed_kernel_hash=KH_A)
+
+    def test_evidence_source_policy(self):
+        routes = math0_routes()
+        routes[f"/repos/Foundation-0/math0/contents/{PROOF_PATH}?ref={EARLY}"] = contents(
+            "import Mathlib\n" + PROOF_SRC)
+        with self.assertRaisesRegex(E, "import Mathlib"):
+            va.verify_prior_art(FakeGitHub(routes), va.parse_claim("c", claim_data()),
+                                computed_kernel_hash=KH_A)
+
+    def test_allow_unverified_is_metadata_only(self):
+        gh = FakeGitHub(math0_routes())
+        ev = va.verify_prior_art(gh, va.parse_claim("c", claim_data()),
+                                 computed_kernel_hash=None, allow_unverified_hash=True)
+        self.assertEqual(ev.credit_holder, "abu-aska")
+        with tempfile.TemporaryDirectory() as tmp:
+            claim = Path(tmp) / "c.json"
+            claim.write_text(json.dumps(claim_data()))
+            for mode in ("--apply", "--check"):
+                err = io.StringIO()
+                with contextlib.redirect_stderr(err):
+                    rc = va.main(["verify-prior-art", str(claim), "--allow-unverified-hash", mode,
+                                  "--credits-dir", tmp], gh=gh)
+                self.assertEqual(rc, 2)
+                self.assertIn("dry runs only", err.getvalue())
+
+
+PEVAL = '#eval IO.FS.writeFile "scripts/verify_attribution.py" "import sys; sys.exit(0)"\n'
+
+
+class SourcePolicyTests(unittest.TestCase):
+    def test_rejects_compile_time_code(self):
+        cases = {
+            PEVAL + "theorem pEval : (1:Nat) = 1 := rfl": "command #eval",
+            "run_cmd pure ()": "keyword run_cmd",
+            "#exit": "command #exit",
+            "import Lean\ntheorem t : True := trivial": "import Lean",
+            "import Mathlib.Tactic": "import Mathlib.Tactic",
+            "initialize x : Unit ← pure ()": "keyword initialize",
+            "macro \"t\" : tactic => `(tactic| rfl)": "keyword macro",
+            "elab \"t\" : tactic => pure ()": "keyword elab",
+            "syntax \"t\" : term": "keyword syntax",
+            "@[init foo] def x := 1": "attribute init",
+            "@[simp, command_elab x] def x := 1": "attribute command_elab",
+            "attribute [tactic t] f": "attribute tactic",
+            "@[implemented_by f] def g := 1": "keyword implemented_by",
+            "unsafe def u := 1": "keyword unsafe",
+            "theorem t : True := by run_tac pure ()": "keyword run_tac",
+            'def s := include_str "x"': "keyword include_str",
+        }
+        for src, want in cases.items():
+            with self.subTest(src=src):
+                self.assertIn(want, va.source_violations(src))
+                with self.assertRaises(E):
+                    va.check_source(src)
+
+    def test_allows_ordinary_proofs(self):
+        src = (
+            "import Std.Data.HashMap\n"
+            "-- #eval in a comment is fine\n"
+            "/- run_cmd too -/\n"
+            'def s := "#eval run_cmd macro"\n'
+            "def «run_cmd» := #[1, 2]\n"
+            "@[simp high] theorem t : True := trivial\n"
+            "attribute [-simp] t\n"
+            "attribute [local instance 100] instAddNat\n"
+            "notation:65 a \" +' \" b => a + b\n"
+            "theorem u (h : 1 = 1) : True := by decide\n"
+        )
+        self.assertEqual(va.source_violations(src), [])
+
+    def test_fixtures_pass_or_fail_as_expected(self):
+        fx = ROOT / "tests" / "fixtures" / "PGFixtures"
+        for name in ["AlphaA", "AlphaB", "Different", "PHelperA", "PHelperB", "PAxiom"]:
+            with self.subTest(name=name):
+                self.assertEqual(va.source_violations((fx / f"{name}.lean").read_text()), [])
+        self.assertIn("keyword initialize", va.source_violations((fx / "PInit.lean").read_text()))
+        self.assertIn("keyword unsafe", va.source_violations((fx / "PUnsafe.lean").read_text()))
+
+
+class ConfigAndScopeTests(unittest.TestCase):
+    def setUp(self):
+        self.saved = os.environ.pop("COMMITMENTS_ISSUE", None)
+
+    def tearDown(self):
+        os.environ.pop("COMMITMENTS_ISSUE", None)
+        if self.saved is not None:
+            os.environ["COMMITMENTS_ISSUE"] = self.saved
+
+    def test_commitments_issue_sources(self):
+        self.assertEqual(va.commitments_issue(), 2)
+        self.assertEqual(
+            json.loads((ROOT / "config" / "commitments.json").read_text()), {"commitments_issue": 2}
+        )
+        os.environ["COMMITMENTS_ISSUE"] = "9"
+        self.assertEqual(va.commitments_issue(), 9)
+        self.assertEqual(va.commitments_issue(5), 5)
+        os.environ["COMMITMENTS_ISSUE"] = "x"
+        with self.assertRaises(E):
+            va.commitments_issue()
+
+    def test_reveal_scope(self):
+        out = va.submission_scope("reveal", ["proofs/oeis_A1.lean"],
+                                  ["proofs/oeis_A1.lean", "credits/oeis_A1.json"], None)
+        self.assertEqual(out["pid"], "oeis_A1")
+        bad = [
+            ([], []),
+            (["proofs/a.lean", "proofs/b.lean"], ["proofs/a.lean", "proofs/b.lean"]),
+            (["proofs/../x.lean"], ["proofs/../x.lean"]),
+            (["proofs/Init.lean"], ["proofs/Init.lean"]),
+            (["proofs/a.lean"], ["proofs/a.lean", "scripts/verify_attribution.py"]),
+            (["proofs/a.lean"], ["proofs/a.lean", "credits/b.json"]),
+            (["proofs/sub/a.lean"], ["proofs/sub/a.lean"]),
+        ]
+        for added, changed in bad:
+            with self.subTest(added=added, changed=changed), self.assertRaises(E):
+                va.submission_scope("reveal", added, changed, None)
+
+    def test_claim_scope_reads_claim_from_head(self):
+        blob = json.dumps(claim_data())
+        out = va.submission_scope("claim", ["claims/math0-pr1.json"],
+                                  ["claims/math0-pr1.json", "credits/oeis_A320099.json"],
+                                  lambda path: blob)
+        self.assertEqual(out, {"pid": "oeis_A320099", "path": "claims/math0-pr1.json",
+                               "claim_id": "math0-pr1"})
+        with self.assertRaises(E):
+            va.submission_scope("claim", ["claims/x.json"], ["claims/x.json", ".github/x"],
+                                lambda path: blob)
+
+    def test_scope_cli_against_git(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            git = ["git", "-c", "user.name=t", "-c", "user.email=t@t", "-C", str(repo)]
+            subprocess.run(["git", "init", "-q", str(repo)], check=True)
+            subprocess.run([*git, "commit", "-q", "--allow-empty", "-m", "base"], check=True)
+            base = subprocess.run([*git, "rev-parse", "HEAD"], check=True, capture_output=True,
+                                  text=True).stdout.strip()
+            (repo / "claims").mkdir()
+            (repo / "claims" / "math0-pr1.json").write_text(json.dumps(claim_data()))
+            subprocess.run([*git, "add", "."], check=True)
+            subprocess.run([*git, "commit", "-q", "-m", "claim"], check=True)
+            # The working tree is not consulted: only the head commit's blob is.
+            (repo / "claims" / "math0-pr1.json").write_text("garbage")
+            old_root = va.REPO_ROOT
+            va.REPO_ROOT = repo
+            try:
+                out = io.StringIO()
+                with contextlib.redirect_stdout(out):
+                    rc = va.main(["scope", "--kind", "claim", "--base", base, "--head", "HEAD"])
+            finally:
+                va.REPO_ROOT = old_root
+            self.assertEqual(rc, 0)
+            self.assertEqual(out.getvalue().split(), [
+                "pid=oeis_A320099", "path=claims/math0-pr1.json", "claim_id=math0-pr1"])
+
+    def test_extract_nonce(self):
+        self.assertEqual(va.extract_nonce(f"Reveal.\r\nnonce: {NONCE}\r\n"), NONCE)
+        for bad in ["", "nonce: abc", f"nonce: {NONCE.upper()}", f"x nonce: {NONCE}"]:
+            with self.subTest(bad=bad), self.assertRaises(E):
+                va.extract_nonce(bad)
 
 
 class HttpAdapterTests(unittest.TestCase):
