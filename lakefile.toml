@@ -1,0 +1,29 @@
+name = "proving-grounds"
+defaultTargets = ["kernel-hash", "check-ast"]
+
+[[lean_lib]]
+name = "KernelHash"
+srcDir = "lean"
+
+[[lean_exe]]
+name = "kernel-hash"
+root = "KernelHash"
+srcDir = "lean"
+supportInterpreter = true
+
+[[lean_lib]]
+name = "CheckAst"
+srcDir = "lean"
+roots = ["CheckAst"]
+
+[[lean_exe]]
+name = "check-ast"
+root = "CheckAst"
+srcDir = "lean"
+supportInterpreter = true
+
+# Self-test fixtures for KernelHash; built by tests/kernel_hash_selftest.sh.
+[[lean_lib]]
+name = "PGFixtures"
+srcDir = "tests/fixtures"
+globs = ["PGFixtures.+"]

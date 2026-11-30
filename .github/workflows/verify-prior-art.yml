@@ -1,0 +1,210 @@
+name: verify-prior-art
+
+# Pipeline B. A PR adds one claims/<claim_id>.json and the credits/<problem_id>.json
+# that `verify_attribution.py verify-prior-art --apply` produces from it.
+#
+# compile-evidence fetches proof_path from evidence_repo at the run's head_sha,
+# runs both source gates (`check-source` and the base-built `check-ast`),
+# deletes both checkouts, and compiles with tools/sandbox_compile.sh: no network,
+# no surviving processes, no tokens, no workflow command files. It publishes the
+# .olean and its sha256 as a job output. verify-prior-art runs on a fresh runner
+# with only the base branch checked out: it fetches the source again, runs both
+# gates, checks the artifact against that sha256, re-checks the .olean with
+# leanchecker, hashes it with the base KernelHash, and requires that hash to
+# equal the claimed one.
+
+on:
+  pull_request:
+    paths: ["claims/*.json"]
+
+permissions:
+  contents: read
+
+jobs:
+  compile-evidence:
+    runs-on: ubuntu-latest
+    outputs:
+      olean_sha256: ${{ steps.compile.outputs.olean_sha256 }}
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: trusted
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Fetch PR head, check scope, resolve evidence commit
+        id: claim
+        working-directory: trusted
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin "refs/pull/$PR_NUMBER/head"
+          [ "$(git rev-parse FETCH_HEAD)" = "$HEAD_SHA" ] || { echo "::error::PR head moved"; exit 1; }
+          python3 -I -B scripts/verify_attribution.py scope --kind claim \
+            --base "$BASE_SHA" --head "$HEAD_SHA" > "$RUNNER_TEMP/scope"
+          path=$(sed -n 's/^path=//p' "$RUNNER_TEMP/scope")
+          mkdir -p "$RUNNER_TEMP/claim"
+          claim="$RUNNER_TEMP/claim/$(basename "$path")"
+          git show "$HEAD_SHA:$path" > "$claim"
+          python3 -I -B scripts/verify_attribution.py claim-info "$claim" | tee -a "$GITHUB_OUTPUT"
+          python3 -I -B scripts/verify_attribution.py resolve-evidence "$claim" | tee -a "$GITHUB_OUTPUT"
+      - name: Install elan (toolchain from base lean-toolchain)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch evidence source, run both source gates, delete the checkouts
+        id: prep
+        env:
+          REPO: ${{ steps.claim.outputs.evidence_repo }}
+          SHA: ${{ steps.claim.outputs.head_sha }}
+          PROOF_PATH: ${{ steps.claim.outputs.proof_path }}
+          PID: ${{ steps.claim.outputs.pid }}
+        run: |
+          set -euo pipefail
+          sandbox=$(mktemp -d /tmp/pg-sandbox.XXXXXX)
+          git init -q "$RUNNER_TEMP/evidence"
+          git -C "$RUNNER_TEMP/evidence" fetch -q --depth 1 --no-tags "https://github.com/$REPO" "$SHA"
+          git -C "$RUNNER_TEMP/evidence" show "$SHA:$PROOF_PATH" > "$sandbox/$PID.lean"
+          cp trusted/lean-toolchain "$sandbox/"
+          python3 -I -B trusted/scripts/verify_attribution.py check-source --file "$sandbox/$PID.lean"
+          # Build the base check-ast (this also installs the toolchain while the
+          # network is up), keep it and the sandbox script, then delete the checkout.
+          (cd trusted && lake build check-ast)
+          mkdir -p "$RUNNER_TEMP/bin"
+          cp trusted/tools/sandbox_compile.sh trusted/.lake/build/bin/check-ast "$RUNNER_TEMP/bin/"
+          rm -rf trusted "$RUNNER_TEMP/evidence"
+          (cd "$sandbox" && "$RUNNER_TEMP/bin/check-ast" "$sandbox/$PID.lean")
+          echo "dir=$sandbox" >> "$GITHUB_OUTPUT"
+      - name: Compile untrusted evidence in the sandbox
+        id: compile
+        env:
+          SANDBOX: ${{ steps.prep.outputs.dir }}
+          PID: ${{ steps.claim.outputs.pid }}
+        run: |
+          set -euo pipefail
+          # Ignore workflow commands the compile prints; the token is never passed in.
+          stop=$(od -An -N16 -tx1 /dev/urandom | tr -d ' \n')
+          echo "::stop-commands::$stop"
+          sha=$("$RUNNER_TEMP/bin/sandbox_compile.sh" "$SANDBOX" "$PID")
+          echo "::$stop::"
+          [[ $sha =~ ^[0-9a-f]{64}$ ]] || { echo "::error::bad olean hash"; exit 1; }
+          echo "olean_sha256=$sha" | tee -a "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evidence-olean
+          path: ${{ steps.prep.outputs.dir }}/${{ steps.claim.outputs.pid }}.olean
+          if-no-files-found: error
+          retention-days: 1
+
+  verify-prior-art:
+    needs: compile-evidence
+    runs-on: ubuntu-latest
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Re-derive scope and claim from git
+        id: claim
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin "refs/pull/$PR_NUMBER/head"
+          [ "$(git rev-parse FETCH_HEAD)" = "$HEAD_SHA" ] || { echo "::error::PR head moved"; exit 1; }
+          python3 -I -B scripts/verify_attribution.py scope --kind claim \
+            --base "$BASE_SHA" --head "$HEAD_SHA" > "$RUNNER_TEMP/scope"
+          path=$(sed -n 's/^path=//p' "$RUNNER_TEMP/scope")
+          mkdir -p "$RUNNER_TEMP/claim" "$RUNNER_TEMP/credits"
+          claim="$RUNNER_TEMP/claim/$(basename "$path")"
+          git show "$HEAD_SHA:$path" > "$claim"
+          python3 -I -B scripts/verify_attribution.py claim-info "$claim" > "$RUNNER_TEMP/info"
+          pid=$(sed -n 's/^pid=//p' "$RUNNER_TEMP/info")
+          if git cat-file -e "$HEAD_SHA:credits/$pid.json" 2>/dev/null; then
+            git show "$HEAD_SHA:credits/$pid.json" > "$RUNNER_TEMP/credits/$pid.json"
+          fi
+          { echo "claim=$claim"; cat "$RUNNER_TEMP/info"; } >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: evidence-olean
+          path: ${{ runner.temp }}/artifact
+      - name: Install elan (toolchain from base lean-toolchain)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch the evidence source and run both source gates on it
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CLAIM: ${{ steps.claim.outputs.claim }}
+          PID: ${{ steps.claim.outputs.pid }}
+          REPO: ${{ steps.claim.outputs.evidence_repo }}
+          PROOF_PATH: ${{ steps.claim.outputs.proof_path }}
+        run: |
+          set -euo pipefail
+          sha=$(python3 -I -B scripts/verify_attribution.py resolve-evidence "$CLAIM" | sed -n 's/^head_sha=//p')
+          [[ $sha =~ ^[0-9a-f]{40}$ ]] || { echo "::error::bad evidence commit"; exit 1; }
+          mkdir -p "$RUNNER_TEMP/src"
+          git init -q "$RUNNER_TEMP/evidence"
+          git -C "$RUNNER_TEMP/evidence" fetch -q --depth 1 --no-tags "https://github.com/$REPO" "$sha"
+          git -C "$RUNNER_TEMP/evidence" show "$sha:$PROOF_PATH" > "$RUNNER_TEMP/src/$PID.lean"
+          python3 -I -B scripts/verify_attribution.py check-source --file "$RUNNER_TEMP/src/$PID.lean"
+          lake build check-ast
+          lake exe check-ast "$RUNNER_TEMP/src/$PID.lean"
+      - name: Check the artifact is the olean the sandbox hashed
+        env:
+          PID: ${{ steps.claim.outputs.pid }}
+          WANT: ${{ needs.compile-evidence.outputs.olean_sha256 }}
+        run: |
+          set -euo pipefail
+          [[ $WANT =~ ^[0-9a-f]{64}$ ]] || { echo "::error::missing olean_sha256 job output"; exit 1; }
+          got=$(sha256sum "$RUNNER_TEMP/artifact/$PID.olean" | cut -d' ' -f1)
+          [ "$got" = "$WANT" ] || { echo "::error::artifact hash $got does not match $WANT"; exit 1; }
+          echo "artifact olean sha256 $got matches the compile job"
+      - name: Re-check the .olean and hash it with the base KernelHash
+        id: khash
+        env:
+          PID: ${{ steps.claim.outputs.pid }}
+          DECL: ${{ steps.claim.outputs.decl_name }}
+        run: |
+          set -euo pipefail
+          olean="$RUNNER_TEMP/olean"
+          mkdir "$olean"
+          cp "$RUNNER_TEMP/artifact/$PID.olean" "$olean/$PID.olean"
+          lake build kernel-hash
+          stop=$(od -An -N16 -tx1 /dev/urandom | tr -d ' \n')
+          echo "::stop-commands::$stop"
+          # leanchecker and kernel-hash read untrusted data: no workflow command files.
+          # shellcheck disable=SC2016
+          env -u GITHUB_OUTPUT -u GITHUB_ENV -u GITHUB_PATH -u GITHUB_STEP_SUMMARY -u GITHUB_STATE \
+            bash -euo pipefail -c '
+              LEAN_PATH="$1" lake env leanchecker --fresh "$2"
+              lake exe kernel-hash --path "$1" "$2" "$3" | sha256sum | cut -d" " -f1 > "$4"
+            ' bash "$olean" "$PID" "$DECL" "$RUNNER_TEMP/kernel_hash"
+          echo "::$stop::"
+          kh=$(cat "$RUNNER_TEMP/kernel_hash")
+          [[ $kh =~ ^[0-9a-f]{64}$ ]] || { echo "::error::bad kernel hash"; exit 1; }
+          echo "kernel_hash=$kh" | tee -a "$GITHUB_OUTPUT"
+      - name: Verify claim against GitHub server-side evidence
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          CLAIM: ${{ steps.claim.outputs.claim }}
+          COMPUTED_HASH: ${{ steps.khash.outputs.kernel_hash }}
+        run: |
+          set -euo pipefail
+          python3 -I -B scripts/verify_attribution.py verify-prior-art "$CLAIM" \
+            --computed-kernel-hash "$COMPUTED_HASH" \
+            --credits-dir "$RUNNER_TEMP/credits" --base-ref "$BASE_SHA" --check
