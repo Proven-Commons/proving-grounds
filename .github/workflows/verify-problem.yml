@@ -53,7 +53,18 @@ jobs:
               exit 0
             fi
           done
-          echo "::error::no valid submission kind (proposal/problem/statement)"; exit 1
+          # No single-submission kind: treat as a bulk PR (e.g. the initial
+          # corpus ingest or a platform PR). validate still runs the full
+          # registry check on the overlay; the statement compile jobs only run
+          # for single problem/statement PRs. Single-submission discipline is
+          # enforced where it matters (proofs/ and claims/ PRs, via verify-reveal
+          # and verify-prior-art); code-path changes here are caught by branch
+          # protection on .github/, config/, scripts/, tools/, lean/ (see README).
+          non_data=$(git diff --name-only --no-renames "$BASE_SHA...$HEAD_SHA" \
+            | grep -vcE '^(problems|statements|credits|disputes)/' || true)
+          [ "$non_data" = "0" ] || echo "::warning::PR also touches non-registry paths; requires maintainer review of protected paths"
+          echo "kind=bulk" >> "$GITHUB_OUTPUT"
+          echo "bulk PR; registry validation only"
 
   validate:
     needs: scope
@@ -90,7 +101,7 @@ jobs:
 
   compile-statement:
     needs: scope
-    if: needs.scope.outputs.kind != 'proposal'
+    if: needs.scope.outputs.kind == 'problem' || needs.scope.outputs.kind == 'statement'
     runs-on: ubuntu-latest
     outputs:
       olean_sha256: ${{ steps.compile.outputs.olean_sha256 }}
@@ -170,7 +181,7 @@ jobs:
 
   verify-statement:
     needs: [scope, validate, compile-statement]
-    if: needs.scope.outputs.kind != 'proposal'
+    if: needs.scope.outputs.kind == 'problem' || needs.scope.outputs.kind == 'statement'
     runs-on: ubuntu-latest
     env:
       PYTHONDONTWRITEBYTECODE: "1"

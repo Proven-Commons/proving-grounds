@@ -81,6 +81,8 @@ def git_commit(path: Path) -> str:
 def slug_to_id(prefix: str, raw: str) -> str | None:
     """Map a source slug/id to a Lean-safe problem id, or None if unusable."""
     cleaned = re.sub(r"[^A-Za-z0-9_]+", "_", raw).strip("_")
+    if not cleaned:
+        return None
     pid = f"{prefix}{cleaned}"
     return pid if ID_RE.fullmatch(pid) else None
 
@@ -313,8 +315,8 @@ def index_entry(p: dict[str, Any]) -> dict[str, Any]:
         "prize": (p.get("prize") or {}).get("label"),
         "source_repo": src["repo"],
         "source_license": src["license"],
-        "year_posed": p["year_posed"],
-        "originators": p["originators"],
+        "year_posed": p.get("year_posed"),
+        "originators": p.get("originators", []),
     }
 
 
