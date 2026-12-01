@@ -26,7 +26,7 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterator, Protocol
@@ -112,6 +112,8 @@ class Evidence:
     # Who submitted on the holder's behalf (koinos: actor vs human principal).
     agent: str | None = None
     model: str | None = None
+    # Strictest kernel-hash `--axioms` profile the proof passed (see AXIOM_PROFILES).
+    axiom_profile: str = "default"
 
     def to_record_fields(self) -> dict[str, Any]:
         fields: dict[str, Any] = {
@@ -395,6 +397,24 @@ def chain_entry(prev_sha256: str | None, seq: int, kind: str, fields: dict[str, 
 CHAIN_KIND_ACCEPTED = "contribution.accepted"
 CHAIN_KIND_DISPUTED = "contribution.disputed"
 
+# kernel-hash / check-statement `--axioms` profiles. `default` allows propext,
+# Classical.choice and Quot.sound; `constructive` drops Classical.choice.
+# Chain entries written before the field existed carry no `axiom_profile` and
+# read as `default`.
+AXIOM_PROFILES = ("default", "constructive")
+
+
+def validate_axiom_profile(value: object) -> str:
+    if value not in AXIOM_PROFILES:
+        raise VerificationError(
+            f"axiom_profile must be one of {', '.join(AXIOM_PROFILES)}: {value!r}")
+    return value  # type: ignore[return-value]
+
+
+def entry_axiom_profile(entry: dict[str, Any]) -> str:
+    """An entry's axiom profile; entries that predate the field are `default`."""
+    return validate_axiom_profile(entry.get("axiom_profile", "default"))
+
 
 def verify_chain(record: dict[str, Any]) -> None:
     """Recompute the record's hash chain; raise on any mismatch or gap."""
@@ -412,6 +432,11 @@ def verify_chain(record: dict[str, Any]) -> None:
             raise VerificationError(f"chain entry {i} has unknown kind {entry.get('kind')!r}")
         if entry.get("problem_id") != record.get("problem_id"):
             raise VerificationError(f"chain entry {i} is for a different problem_id")
+        if "axiom_profile" in entry:
+            try:
+                validate_axiom_profile(entry["axiom_profile"])
+            except VerificationError as exc:
+                raise VerificationError(f"chain entry {i}: {exc}") from None
         if entry.get("kind") == CHAIN_KIND_ACCEPTED:
             last_accepted = entry
         if entry.get("prev_sha256") != prev:
@@ -758,6 +783,7 @@ def apply_evidence(existing: dict[str, Any] | None, ev: Evidence) -> dict[str, A
         "verified_at": format_ts(ev.verified_at),
         "evidence_url": ev.evidence_url,
         "kernel_expr_sha256": ev.kernel_expr_sha256,
+        "axiom_profile": validate_axiom_profile(ev.axiom_profile),
     }
     if existing is None:
         chain = [chain_entry(None, 0, CHAIN_KIND_ACCEPTED, entry_fields)]
@@ -1231,6 +1257,9 @@ def _print_outputs(values: dict[str, str]) -> None:
 def _add_ledger_flags(p: argparse.ArgumentParser) -> None:
     p.add_argument("--credits-dir", default=str(REPO_ROOT / "credits"))
     p.add_argument("--base-ref", help="read the existing record from this git ref")
+    p.add_argument("--axiom-profile", choices=AXIOM_PROFILES, default="default",
+                   help="strictest kernel-hash --axioms profile the proof passed "
+                        "(recorded in the chain entry)")
     mode = p.add_mutually_exclusive_group()
     mode.add_argument("--apply", action="store_true", help="write credits/<problem_id>.json")
     mode.add_argument("--check", action="store_true", help="require credits file to match")
@@ -1327,7 +1356,9 @@ def _verify_ledger(credits_dir: Path, problems_dir: Path) -> int:
             verify_chain(record)
             if problems_dir.is_dir() and not (problems_dir / f"{pid}.json").exists():
                 raise VerificationError(f"credited problem {pid!r} is not in the registry")
-            print(f"ok {path} (head {record['head_sha256'][:12]}…)")
+            accepted = [e for e in record["chain"] if e.get("kind") == CHAIN_KIND_ACCEPTED]
+            profile = entry_axiom_profile(accepted[-1])
+            print(f"ok {path} (head {record['head_sha256'][:12]}…, axiom profile {profile})")
         except (VerificationError, json.JSONDecodeError, KeyError, OSError) as exc:
             errors += 1
             sys.stderr.write(f"verify_attribution: {path}: {exc}\n")
@@ -1415,6 +1446,7 @@ def main(argv: list[str] | None = None, gh: GitHub | None = None) -> int:
                 computed_kernel_hash=args.computed_kernel_hash,
                 allow_unverified_hash=args.allow_unverified_hash,
             )
+        ev = replace(ev, axiom_profile=validate_axiom_profile(args.axiom_profile))
         return _settle(args, ev)
     except VerificationError as exc:
         sys.stderr.write(f"verify_attribution: {exc}\n")

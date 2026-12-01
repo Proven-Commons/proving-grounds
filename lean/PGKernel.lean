@@ -12,7 +12,28 @@ namespace KernelHash
 /-- Format version, emitted as the head of every output. Bump on any change. -/
 def formatTag : String := "kexpr-v3"
 
-def allowedAxioms : List Name := [``propext, ``Classical.choice, ``Quot.sound]
+/-- Axiom profile for the trust policy. `default` allows Lean's three standard
+axioms; `constructive` drops `Classical.choice`. The profile only changes which
+proofs are accepted: the serialization (and so every hash) is the same. -/
+inductive AxiomProfile where
+  | default
+  | constructive
+  deriving BEq, Inhabited
+
+def AxiomProfile.ofString? : String → Option AxiomProfile
+  | "default" => some .default
+  | "constructive" => some .constructive
+  | _ => none
+
+def AxiomProfile.toString : AxiomProfile → String
+  | .default => "default"
+  | .constructive => "constructive"
+
+def AxiomProfile.allowed : AxiomProfile → List Name
+  | .default => [``propext, ``Classical.choice, ``Quot.sound]
+  | .constructive => [``propext, ``Quot.sound]
+
+def allowedAxioms : List Name := AxiomProfile.default.allowed
 
 def trustedRoots : List Name := [`Init, `Std, `Lean, `Lake]
 
@@ -253,13 +274,16 @@ where
         go next (seen.insert n) (out.push n)
 
 /-- First trust-policy violation among `names`, if any. -/
-def policyViolation (env : Environment) (trusted : NameSet) (names : Array Name) : Option String := Id.run do
+def policyViolation (env : Environment) (trusted : NameSet) (names : Array Name)
+    (profile : AxiomProfile := .default) : Option String := Id.run do
   for n in names do
     let some ci := env.find? n | return some s!"unknown constant {n}"
     if ci.isUnsafe then return some s!"uses unsafe constant {n}"
     if let .axiomInfo _ := ci then
       unless allowedAxioms.contains n do
         return some s!"uses non-standard axiom {n}"
+      unless profile.allowed.contains n do
+        return some s!"uses axiom {n}, which the {profile.toString} axiom profile does not allow"
     if isLocal env trusted n then
       if let .opaqueInfo _ := ci then return some s!"uses local opaque or partial constant {n}"
       if (Compiler.getImplementedBy? env n).isSome then
@@ -284,6 +308,7 @@ def render (env : Environment) (trusted : NameSet) (cinfo : ConstantInfo)
 
 structure Args where
   printType : Bool := false
+  axioms : AxiomProfile := .default
   paths : Array System.FilePath := #[]
   positional : Array String := #[]
 
@@ -293,6 +318,11 @@ where
   go : List String → Args → Except String Args
     | [], a => .ok a
     | "--type" :: rest, a => go rest { a with printType := true }
+    | "--axioms" :: p :: rest, a =>
+      match AxiomProfile.ofString? p with
+      | some prof => go rest { a with axioms := prof }
+      | none => .error s!"--axioms must be default or constructive, got {p}"
+    | "--axioms" :: [], _ => .error "--axioms needs an argument"
     | "--path" :: d :: rest, a => go rest { a with paths := a.paths.push d }
     | "--path" :: [], _ => .error "--path needs a directory"
     | s :: rest, a =>
@@ -300,7 +330,7 @@ where
       else go rest { a with positional := a.positional.push s }
 
 def usage : String :=
-  "usage: kernel-hash [--type] [--path DIR]... <Module> <Decl>"
+  "usage: kernel-hash [--type] [--axioms default|constructive] [--path DIR]... <Module> <Decl>"
 
 def fail (code : UInt32) (msg : String) : IO UInt32 := do
   IO.eprintln s!"kernel-hash: {msg}"

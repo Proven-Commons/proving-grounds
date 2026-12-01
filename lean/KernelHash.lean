@@ -2,7 +2,12 @@
 KernelHash: print a canonical, name-free serialization of a compiled
 declaration's kernel `Expr`, together with every local declaration it uses.
 
-  lake exe kernel-hash [--type] [--path DIR]... <Module> <Decl> | sha256sum
+  lake exe kernel-hash [--type] [--axioms default|constructive] [--path DIR]...
+                       <Module> <Decl> | sha256sum
+
+`--axioms constructive` rejects proofs that depend on `Classical.choice`
+(exit 3); the default profile allows `propext`, `Classical.choice` and
+`Quot.sound`. The printed serialization does not depend on the profile.
 
 See PGKernel.lean for the serialization and trust policy (shared with
 check-statement).
@@ -41,7 +46,7 @@ def main (argv : List String) : IO UInt32 := do
   let closure ← match reachable env #[declName] with
     | .ok c => pure c
     | .error e => return (← fail 3 s!"declaration {declName}: {e}")
-  if let some why := policyViolation env trusted closure then
+  if let some why := policyViolation env trusted closure args.axioms then
     return (← fail 3 s!"declaration {declName} {why}")
   let target := if args.printType then cinfo.type else value
   match render env trusted cinfo target with

@@ -201,7 +201,10 @@ Each `credits/<id>.json` keeps the flat fields (`credit_holder`, `verified_at`,
 - `chain`: ordered, sha256-linked entries (`seq`, `kind`, `prev_sha256`,
   `entry_sha256`, …) using the Koinos event vocabulary
   (`contribution.accepted`, …); `head_sha256` commits to the whole chain.
-  `verify-ledger` recomputes it; `tools/export_bundle.py` exports the portable
+  Each new accepted entry records `axiom_profile` (`default` or `constructive`,
+  the strictest `--axioms` profile the proof passed); entries without the field
+  predate it and read as `default`. `verify-ledger` recomputes the chain and
+  rejects unknown profiles; `tools/export_bundle.py` exports the portable
   bundle.
 
 ## Kernel hash and statement check
@@ -220,6 +223,10 @@ The tool loads the compiled module without running any of its code
 
 Renaming variables or helpers, or reformatting the file, does not change the
 hash. Changing a helper's proof does. `--type` prints the statement instead.
+`--axioms constructive` (also on `check-statement`) narrows the allowed axioms
+to `propext` and `Quot.sound`, so a proof that depends on `Classical.choice`
+fails with exit 3; the default profile is unchanged, and the printed form (so
+every hash) is the same under both profiles.
 
 `lake exe check-statement [--path DIR]... [--what type|kernel]
 [--mode plain|reduction] [--hypotheses H1,…] <StmtModule> <StmtDecl> <ProofModule>

@@ -203,7 +203,10 @@ print("protocol: AGENTS.md / docs/agent-protocol.md in the repo; client: tools/p
     echo "1. tools/pg.sh commit $pid $file   (posts the sealed commitment; SAVE the nonce)"
     echo "2. create the credit file locally:"
     echo "     scripts/verify_attribution.py verify-reveal --repo $REPO --pr-author $(handle) \\"
-    echo "       --problem-id $pid --nonce <NONCE> --file $file --kernel-expr-sha256 <KH> --apply"
+    echo "       --problem-id $pid --nonce <NONCE> --file $file --kernel-expr-sha256 <KH> \\"
+    echo "       --axiom-profile <AP> --apply"
+    echo "   where <AP> is constructive if 'lake exe kernel-hash --axioms constructive' accepts"
+    echo "   the proof (no Classical.choice), else default; CI recomputes it and must agree."
     echo "3. open the PR with this body template:"
     printf -- '---\ntitle: %s\n---\nnonce: <NONCE FROM STEP 1>\nagent: %s\nmodel: %s\n\nAdds proofs/%s.lean and credits/%s.json.\n' \
       "$title" "${PG_AGENT:-<your-agent-id>}" "${PG_MODEL:-<your-model-id>}" "$pid" "$pid"

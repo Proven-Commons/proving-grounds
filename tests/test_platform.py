@@ -312,6 +312,102 @@ class BundleTests(unittest.TestCase):
             eb.build_bundle(problem, rec, [])
 
 
+def rehash(record: dict) -> dict:
+    """Recompute every entry hash and the head after editing chain entries."""
+    prev = None
+    for entry in record["chain"]:
+        entry["prev_sha256"] = prev
+        body = {k: v for k, v in entry.items() if k != "entry_sha256"}
+        entry["entry_sha256"] = hashlib.sha256(va.canonical_json(body).encode()).hexdigest()
+        prev = entry["entry_sha256"]
+    record["head_sha256"] = prev
+    return record
+
+
+class AxiomProfileTests(unittest.TestCase):
+    def test_profile_recorded_in_chain_entry(self):
+        rec = va.apply_evidence(None, evidence("alice", "2026-11-01T00:00:00Z"))
+        self.assertEqual(rec["chain"][0]["axiom_profile"], "default")
+        ev = va.Evidence(**{**evidence("bob", "2026-10-01T00:00:00Z").__dict__,
+                            "axiom_profile": "constructive"})
+        rec2 = va.apply_evidence(rec, ev)
+        va.verify_chain(rec2)
+        self.assertEqual(rec2["chain"][1]["axiom_profile"], "constructive")
+        self.assertEqual(va.entry_axiom_profile(rec2["chain"][1]), "constructive")
+
+    def test_profile_is_hash_committed(self):
+        rec = va.apply_evidence(None, evidence("alice", "2026-11-01T00:00:00Z"))
+        bad = json.loads(json.dumps(rec))
+        bad["chain"][0]["axiom_profile"] = "constructive"
+        with self.assertRaisesRegex(E, "hash mismatch"):
+            va.verify_chain(bad)
+
+    def test_legacy_entry_without_profile_reads_as_default(self):
+        rec = va.apply_evidence(None, evidence("alice", "2026-11-01T00:00:00Z"))
+        legacy = json.loads(json.dumps(rec))
+        del legacy["chain"][0]["axiom_profile"]
+        rehash(legacy)
+        va.verify_chain(legacy)
+        self.assertEqual(va.entry_axiom_profile(legacy["chain"][0]), "default")
+        # A new entry appends cleanly onto a legacy chain.
+        rec2 = va.apply_evidence(legacy, evidence("bob", "2026-10-01T00:00:00Z", kh=KH_B))
+        va.verify_chain(rec2)
+        self.assertNotIn("axiom_profile", rec2["chain"][0])
+        self.assertEqual(rec2["chain"][1]["axiom_profile"], "default")
+
+    def test_unknown_profile_rejected(self):
+        rec = va.apply_evidence(None, evidence("alice", "2026-11-01T00:00:00Z"))
+        for value in ("classical", "", None, 1):
+            bad = json.loads(json.dumps(rec))
+            bad["chain"][0]["axiom_profile"] = value
+            rehash(bad)
+            with self.assertRaisesRegex(E, "axiom_profile must be one of"):
+                va.verify_chain(bad)
+        ev = va.Evidence(**{**evidence("alice", "2026-11-01T00:00:00Z").__dict__,
+                            "axiom_profile": "classical"})
+        with self.assertRaisesRegex(E, "axiom_profile"):
+            va.apply_evidence(None, ev)
+
+    def test_cli_flag(self):
+        base = ["verify-reveal", "--repo", "o/r", "--pr-author", "a", "--problem-id", "p1",
+                "--nonce", NONCE, "--file", "x.lean", "--kernel-expr-sha256", KH_A]
+        self.assertEqual(va.build_parser().parse_args(base).axiom_profile, "default")
+        args = va.build_parser().parse_args([*base, "--axiom-profile", "constructive"])
+        self.assertEqual(args.axiom_profile, "constructive")
+        with tempfile.TemporaryFile("w+") as err:
+            saved, sys.stderr = sys.stderr, err
+            try:
+                with self.assertRaises(SystemExit):
+                    va.build_parser().parse_args([*base, "--axiom-profile", "classical"])
+            finally:
+                sys.stderr = saved
+
+    def test_verify_ledger_checks_profile(self):
+        rec = va.apply_evidence(None, evidence("alice", "2026-11-01T00:00:00Z"))
+        ev = va.Evidence(**{**evidence("bob", "2026-10-01T00:00:00Z").__dict__,
+                            "axiom_profile": "constructive"})
+        rec = va.apply_evidence(rec, ev)
+        with tempfile.TemporaryDirectory() as d, tempfile.TemporaryFile("w+") as out:
+            credits = Path(d) / "credits"
+            credits.mkdir()
+            (credits / "p1.json").write_text(va.render_record(rec))
+            saved, sys.stdout, sys.stderr = (sys.stdout, sys.stderr), out, out
+            try:
+                ok = va._verify_ledger(credits, Path(d) / "no-problems")
+                bad = json.loads(json.dumps(rec))
+                bad["chain"][1]["axiom_profile"] = "classical"
+                (credits / "p1.json").write_text(va.render_record(rehash(bad)))
+                rc_bad = va._verify_ledger(credits, Path(d) / "no-problems")
+            finally:
+                sys.stdout, sys.stderr = saved
+            out.seek(0)
+            log = out.read()
+        self.assertEqual(ok, 0)
+        self.assertIn("axiom profile constructive", log)
+        self.assertEqual(rc_bad, 2)
+        self.assertIn("axiom_profile must be one of", log)
+
+
 if __name__ == "__main__":
     unittest.main()
 
