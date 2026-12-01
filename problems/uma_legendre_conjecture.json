@@ -27,9 +27,9 @@
   },
   "verification": {
     "contract": "lean-proof",
-    "mode": "named-theorem",
-    "statement_decl": null,
-    "type_sha256": null
+    "mode": "pinned-statement",
+    "statement_decl": "uma_legendre_conjecture_target",
+    "type_sha256": "9d7e16dc086a980bd9f10ff88f7060dbfff7ceb80f9d58395fc4c4bb1652b66b"
   },
   "status": "open",
   "source": {
