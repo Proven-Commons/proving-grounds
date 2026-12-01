@@ -20,6 +20,12 @@ declaration (usually `main`) must be a theorem whose type is
 `T` is defeq to the parent statement target. The hypotheses are peeled one
 binder at a time; each binder domain must be defeq to the corresponding
 constant.
+A reduction must also make progress, so its hypotheses are rejected when they
+are vacuous: a hypothesis named twice, two hypotheses that are defeq to each
+other, a hypothesis defeq to `False` (every step would be unprovable), or a
+hypothesis defeq to the parent target itself (the reduction would assume what
+it reduces). These are kernel `isDefEq` checks, so `let`, `have`, ascriptions
+and definitional unfolding do not hide them.
 
 In both modes the proof declaration's full dependency closure is checked with
 KernelHash's trust policy (allowed axioms, no unsafe/opaque/partial/extern),
@@ -80,12 +86,33 @@ def whnfG (env : Environment) (e : Expr) : Expr :=
   | .ok e => e
   | .error _ => e
 
+/-- Reject reduction hypotheses that make no progress towards `target`: a
+repeated name, two hypotheses defeq to each other, a hypothesis defeq to
+`False`, or a hypothesis defeq to the parent target. -/
+def checkNonVacuous (env : Environment) (hyps : Array Name) (target : Expr) :
+    Except String Unit := do
+  let defEq (a b : Expr) : Bool := Kernel.isDefEqGuarded env .empty a b
+  let mut seen : Array Name := #[]
+  for hi in hyps do
+    let ei : Expr := .const hi []
+    if defEq ei (.const ``False []) then
+      throw s!"hypothesis {hi} is defeq to False (vacuous reduction)"
+    if defEq ei target then
+      throw s!"hypothesis {hi} is defeq to the parent target (self-assuming reduction)"
+    for hj in seen do
+      if hj == hi then
+        throw s!"hypothesis {hi} is listed more than once (duplicate reduction step)"
+      if defEq (.const hj []) ei then
+        throw s!"hypotheses {hj} and {hi} are defeq (duplicate reduction step)"
+    seen := seen.push hi
+
 /-- Peel `hyps.length` Pi binders, checking each binder domain against the
 corresponding hypothesis constant; return the remaining (closed) body.
 Hypotheses are root-level `def Hi : Prop` in the proof module, so their full
-names are the plain `Hi` (modules do not prefix declaration names). -/
+names are the plain `Hi` (modules do not prefix declaration names). Vacuous
+hypotheses are rejected first (see `checkNonVacuous`). -/
 def peelHypotheses (env : Environment) (trusted : NameSet) (proofMod : Name)
-    (hyps : Array Name) (t : Expr) : Except String Expr := do
+    (hyps : Array Name) (target : Expr) (t : Expr) : Except String Expr := do
   for h in hyps do
     -- the hypothesis must be a local definition into Prop, not a trusted constant
     let some ci := env.find? h
@@ -96,6 +123,7 @@ def peelHypotheses (env : Environment) (trusted : NameSet) (proofMod : Name)
     unless isPropDef && KernelHash.isLocal env trusted h
         && KernelHash.declInModule env proofMod h do
       throw s!"hypothesis {h} is not a local `def … : Prop` in the proof module"
+  checkNonVacuous env hyps target
   let mut t := t
   for h in hyps do
     let w := whnfG env t
@@ -160,7 +188,7 @@ def main (argv : List String) : IO UInt32 := do
     let hyps := args.hypotheses.map (fun h => h.toName)
     if hyps.isEmpty then
       return (← fail 1 "--mode reduction needs --hypotheses H1,H2,...")
-    match peelHypotheses env trusted proofMod hyps proofInfo.type with
+    match peelHypotheses env trusted proofMod hyps target proofInfo.type with
     | .error e => return (← fail 3 e)
     | .ok rest =>
       unless Kernel.isDefEqGuarded env .empty rest target do
