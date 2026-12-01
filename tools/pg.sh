@@ -29,6 +29,8 @@ STATE="${PG_STATE:-$HERE/.pg}"
 mkdir -p "$STATE"
 
 die() { echo "pg: $*" >&2; exit 1; }
+valid_pid() { case "$1" in [A-Za-z]*[!A-Za-z0-9_]*|""|[!A-Za-z]*) die "invalid problem id: $1";; esac; }
+clean_text() { printf '%s' "$1" | tr '\n\r:' '   '; }
 need() { command -v "$1" >/dev/null 2>&1 || die "missing $1 (see AGENTS.md, PREREQUISITES)"; }
 jget() { python3 -I -c 'import json,sys
 d=json.load(sys.stdin)
@@ -51,29 +53,32 @@ fetch_problem() { curl -fsSL "$RAW/problems/$1.json" 2>/dev/null || die "no such
 fetch_credits() { curl -fsSL "$RAW/credits/$1.json" 2>/dev/null || echo ""; }
 
 active_leases() {
-  # prints "id handle expiry" for leases not expired and not released
-  gh api --paginate "repos/$REPO/issues/$(issue)/comments" --jq '.[].body' 2>/dev/null \
-  | python3 -I -c '
+  # prints "id handle expiry" for leases not expired and not released.
+  # Comments arrive in chronological order; a release clears the lease it
+  # follows, and a later lease re-takes the problem.
+  local bodies
+  bodies=$(gh api --paginate "repos/$REPO/issues/$(issue)/comments" --jq '.[].body' 2>/dev/null) \
+    || die "cannot fetch coordination comments (gh api failed); refusing to guess lease state"
+  printf '%s\n' "$bodies" | python3 -I -c '
 import sys, re, datetime
 now = datetime.datetime.now(datetime.timezone.utc)
 lease = {}   # id -> (expiry, handle)
-released = set()
 for line in sys.stdin:
     line = line.strip()
-    m = re.fullmatch(r"lease:(\S+):(\S+):(\S+)", line)
+    m = re.fullmatch(r"lease:([A-Za-z][A-Za-z0-9_]*):([A-Za-z0-9-]+):(\S+)", line)
     if m:
         pid, h, exp = m.groups()
         try: t = datetime.datetime.fromisoformat(exp.replace("Z", "+00:00"))
         except ValueError: continue
         if pid not in lease or t > lease[pid][0]: lease[pid] = (t, h)
         continue
-    m = re.fullmatch(r"release:(\S+):(\S+):.*", line)
-    if m and m.group(2) == lease.get(m.group(1), (None, ""))[1]:
-        released.add(m.group(1))
+    m = re.fullmatch(r"release:([A-Za-z][A-Za-z0-9_]*):([A-Za-z0-9-]+):.*", line)
+    if m and lease.get(m.group(1), (None, ""))[1] == m.group(2):
+        del lease[m.group(1)]
 for pid, (t, h) in sorted(lease.items()):
-    if t > now and pid not in released:
+    if t > now:
         print(pid, h, t.strftime("%Y-%m-%dT%H:%M:%SZ"))
-' || true
+'
 }
 
 cmd="${1:-}"; [ $# -gt 0 ] && shift || true
@@ -114,6 +119,7 @@ for p in idx["problems"]:
       while [ $# -gt 0 ]; do case "$1" in
         --ttl-hours) ttl=$2; shift 2;; *) die "unknown option: $1";; esac; done
     fi
+    [ -z "$pid" ] || valid_pid "$pid"
     h=$(handle)
     taken=$(active_leases | awk '{print $1}' | sort -u)
     if [ -z "$pid" ]; then
@@ -137,12 +143,14 @@ for p in idx["problems"]:
     ;;
   release)
     [ $# -ge 2 ] || die "usage: pg.sh release <id> <reason>"
-    gh issue comment "$(issue)" --repo "$REPO" --body "release:$1:$(handle):$2" >/dev/null
+    valid_pid "$1"
+    gh issue comment "$(issue)" --repo "$REPO" --body "release:$1:$(handle):$(clean_text "$2")" >/dev/null
     echo "released $1 ($2)"
     ;;
   note)
     [ $# -ge 2 ] || die "usage: pg.sh note <id> <text>"
-    gh issue comment "$(issue)" --repo "$REPO" --body "note:$1:$(handle):$2" >/dev/null
+    valid_pid "$1"
+    gh issue comment "$(issue)" --repo "$REPO" --body "note:$1:$(handle):$(clean_text "$2")" >/dev/null
     echo "noted on $1"
     ;;
   leases)
@@ -150,6 +158,7 @@ for p in idx["problems"]:
     ;;
   brief)
     [ $# -ge 1 ] || die "usage: pg.sh brief <id>"
+    valid_pid "$1"
     fetch_problem "$1" | python3 -I -c '
 import json, sys
 p = json.load(sys.stdin)
@@ -162,7 +171,7 @@ print(f"field: {p[\"field\"]}   status: {p[\"status\"]}   contract: {v[\"contrac
 if v["mode"] == "pinned-statement":
     print(f"pinned statement: statements/PGStatements/{p[\"id\"]}.lean (def {p[\"id\"]}_target), type_sha256 {v[\"type_sha256\"]}")
 else:
-    print(f"target: theorem {p[\"id\"]} in proofs/{p[\"id\"]}.lean (self-contained, Init/Std only)")
+    print(f"no pinned statement yet: pin statements/PGStatements/{p[\"id\"]}.lean first; credit requires it")
 for r in p.get("references", []): print("ref:", r)
 print()
 print(f"source: {p[\"source\"][\"repo\"]} @ {p[\"source\"][\"commit\"][:12]} ({p[\"source\"][\"license\"]}) {p[\"source\"][\"url\"]}")
@@ -172,6 +181,8 @@ print("protocol: AGENTS.md / docs/agent-protocol.md in the repo; client: tools/p
   check)
     [ $# -ge 2 ] || die "usage: pg.sh check <id> <file.lean>"
     pid=$1; file=$2
+    valid_pid "$pid"
+    case "$file" in /*) ;; *) file="$PWD/$file";; esac
     py check-source --file "$file"
     if command -v lake >/dev/null 2>&1; then
       (cd "$HERE" && lake build check-ast >/dev/null 2>&1 || lake build check-ast)
@@ -186,8 +197,9 @@ print("protocol: AGENTS.md / docs/agent-protocol.md in the repo; client: tools/p
     ;;
   submit)
     [ $# -ge 2 ] || die "usage: pg.sh submit <id> <file.lean> [--title T]"
-    pid=$1; file=$2; title="proof: $pid"
-    while [ $# -gt 2 ]; do case "$1" in --title) title=$2; shift 2;; *) die "unknown option: $1";; esac; done
+    pid=$1; file=$2; title="proof: $pid"; shift 2
+    valid_pid "$pid"
+    while [ $# -gt 0 ]; do case "$1" in --title) title=$2; shift 2;; *) die "unknown option: $1";; esac; done
     echo "1. tools/pg.sh commit $pid $file   (posts the sealed commitment; SAVE the nonce)"
     echo "2. create the credit file locally:"
     echo "     scripts/verify_attribution.py verify-reveal --repo $REPO --pr-author $(handle) \\"

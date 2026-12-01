@@ -60,10 +60,27 @@ def build_bundle(problem: dict[str, Any], credit: dict[str, Any] | None,
         records.append(rec)
         prev = rec["id"]
 
+    events: list[tuple[Any, int, tuple]] = []
+    order = 0
+
+    def queue(kind: str, at: str, holder: str, body: dict[str, Any],
+              submitted_by: dict[str, Any] | None, attestation: dict[str, Any]) -> None:
+        nonlocal order
+        events.append((va.parse_ts(at), order, (kind, at, holder, body, submitted_by, attestation)))
+        order += 1
+
     if credit is not None:
+        if credit.get("problem_id") != problem["id"]:
+            raise va.VerificationError("credit record is for a different problem_id")
         va.verify_chain(credit)
+        if not isinstance(credit.get("history", []), list):
+            raise va.VerificationError("credit history must be a list")
         for entry in credit["chain"]:
-            push(
+            for key in ("kind", "verified_at", "credit_holder", "problem_id",
+                        "kernel_expr_sha256", "evidence_url", "entry_sha256"):
+                if key not in entry:
+                    raise va.VerificationError(f"chain entry is missing {key!r}")
+            queue(
                 entry["kind"], entry["verified_at"], entry["credit_holder"],
                 {
                     "problem_id": entry["problem_id"],
@@ -76,7 +93,13 @@ def build_bundle(problem: dict[str, Any], credit: dict[str, Any] | None,
                             "chain_entry_sha256": entry["entry_sha256"]}},
             )
         for h in credit.get("history", []):
-            push(
+            if not isinstance(h, dict):
+                raise va.VerificationError("credit history entry must be an object")
+            for key in ("verified_at", "previous_holder", "kernel_expr_sha256",
+                        "evidence_url", "status"):
+                if key not in h:
+                    raise va.VerificationError(f"credit history entry is missing {key!r}")
+            queue(
                 "contribution.superseded", h["verified_at"], h["previous_holder"],
                 {"problem_id": credit["problem_id"],
                  "artifact_sha256": h["kernel_expr_sha256"],
@@ -86,13 +109,20 @@ def build_bundle(problem: dict[str, Any], credit: dict[str, Any] | None,
                 {"github": {"url": h["evidence_url"]}},
             )
     for d in disputes:
-        push(
+        if not isinstance(d, dict) or d.get("problem_id") != problem["id"]:
+            raise va.VerificationError("dispute is for a different problem_id")
+        va.validate_login(d.get("filed_by"))
+        va._str(d.get("reason"), "dispute reason", max_len=4000)
+        va._check(va.URL_RE, d.get("evidence_url"), "dispute evidence_url")
+        queue(
             "contribution.disputed", d.get("filed_at", ""), d["filed_by"],
             {"problem_id": d["problem_id"], "reason": d["reason"],
              "evidence_url": d["evidence_url"]},
             None,
             {"github": {"url": d["evidence_url"]}},
         )
+    for _, _, event in sorted(events, key=lambda e: (e[0], e[1])):
+        push(*event)
     return {
         "format": BUNDLE_FORMAT,
         "problem": {

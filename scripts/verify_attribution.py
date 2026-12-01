@@ -286,6 +286,8 @@ HEADER_VALUE_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9 ._/()+,#:-]{0,63}")
 def _str(value: object, what: str, *, max_len: int) -> str:
     if not isinstance(value, str) or not value or len(value) > max_len:
         raise VerificationError(f"invalid {what}: {value!r}")
+    if any((ord(c) < 32 and c not in "\n\t") or ord(c) == 127 for c in value):
+        raise VerificationError(f"invalid {what}: control characters are not allowed")
     return value
 
 
@@ -402,9 +404,16 @@ def verify_chain(record: dict[str, Any]) -> None:
     if not isinstance(chain, list) or not chain:
         raise VerificationError("credit record has no chain")
     prev: str | None = None
+    last_accepted: dict[str, Any] | None = None
     for i, entry in enumerate(chain):
         if not isinstance(entry, dict) or entry.get("seq") != i:
             raise VerificationError(f"chain entry {i} has wrong seq")
+        if entry.get("kind") not in {CHAIN_KIND_ACCEPTED, CHAIN_KIND_DISPUTED}:
+            raise VerificationError(f"chain entry {i} has unknown kind {entry.get('kind')!r}")
+        if entry.get("problem_id") != record.get("problem_id"):
+            raise VerificationError(f"chain entry {i} is for a different problem_id")
+        if entry.get("kind") == CHAIN_KIND_ACCEPTED:
+            last_accepted = entry
         if entry.get("prev_sha256") != prev:
             raise VerificationError(f"chain entry {i} does not link to its predecessor")
         body = {k: v for k, v in entry.items() if k != "entry_sha256"}
@@ -414,6 +423,12 @@ def verify_chain(record: dict[str, Any]) -> None:
         prev = digest
     if record.get("head_sha256") != prev:
         raise VerificationError("head_sha256 does not match the chain head")
+    if last_accepted is None:
+        raise VerificationError("credit record has no accepted chain entry")
+    for key in ("credit_holder", "verified_at", "evidence_url", "kernel_expr_sha256"):
+        if last_accepted.get(key) != record.get(key):
+            raise VerificationError(
+                f"record field {key!r} does not match the last accepted chain entry")
 
 
 def commitments_issue(override: int | None = None, config: Path = COMMITMENTS_CONFIG) -> int:
@@ -560,7 +575,7 @@ BANNED_WORDS = frozenset({
     "include_str", "implemented_by", "extern", "export",
     "register_option", "register_builtin_option", "register_simp_attr",
     "register_label_attr",
-    "native", "native_decide", "bv_decide",
+    "native", "native_decide", "bv_decide", "sorry", "admit", "axiom",
     "ofReduceBool", "reduceBool", "ofReduceNat", "reduceNat",
     "unsafeBaseIO", "unsafeIO", "unsafeEIO", "unsafePerformIO", "unsafeCast",
     "IO", "EIO", "BaseIO", "EST", "RealWorld", "lcProof",
@@ -1000,6 +1015,10 @@ def check_problem_for_reveal(problem: dict[str, Any] | None, problem_id: str,
         raise VerificationError(f"problem {problem_id!r} is listed, not a Lean target")
     if problem["status"] not in {"open", "needs-statement"}:
         raise VerificationError(f"problem {problem_id!r} is not open (status {problem['status']!r})")
+    if verif["mode"] != "pinned-statement":
+        raise VerificationError(
+            f"problem {problem_id!r} has no pinned statement: a credit-bearing reveal "
+            "needs mode 'pinned-statement' so the proof type is bound to the registry")
     if verif["mode"] == "pinned-statement":
         if computed_type_sha256 is None:
             raise VerificationError("no --computed-type-sha256 for a pinned-statement problem")
@@ -1126,7 +1145,16 @@ def submission_scope(kind: str, added: list[str], changed: list[str], read_blob)
         except json.JSONDecodeError as exc:
             raise VerificationError(f"{path} is not JSON: {exc}") from exc
         out = {"pid": f"proposal_{pid}", "slug": pid, "path": path}
-    else:  # problem / statement
+    elif kind == "problem":
+        pid = validate_problem_id(m.group(1))
+        try:
+            problem = validate_problem(json.loads(read_blob(path)))
+        except json.JSONDecodeError as exc:
+            raise VerificationError(f"{path} is not JSON: {exc}") from exc
+        if problem["id"] != pid:
+            raise VerificationError(f"{path} declares id {problem['id']!r}, not {pid!r}")
+        out = {"pid": pid, "path": path}
+    else:  # statement
         pid = validate_problem_id(m.group(1))
         out = {"pid": pid, "path": path}
     allowed = {path} | {p.format(pid=pid) for p in extra_patterns}

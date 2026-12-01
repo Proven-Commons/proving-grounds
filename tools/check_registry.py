@@ -94,6 +94,10 @@ def check_index(problems_dir: Path, problems: dict[str, dict], rep: Reporter) ->
     except (json.JSONDecodeError, OSError) as exc:
         rep.err(f"problems/index.json: {exc}")
         return
+    if not isinstance(index, dict) or not isinstance(index.get("problems"), list) \
+            or not all(isinstance(e, dict) for e in index["problems"]):
+        rep.err("problems/index.json: malformed index (expected object with a problems list)")
+        return
     want = expected_index(problems, index.get("generated_at", ""))
     if index != want:
         # pinpoint the first difference for a useful message
@@ -113,13 +117,52 @@ def check_index(problems_dir: Path, problems: dict[str, dict], rep: Reporter) ->
     else:
         try:
             lock_data = json.loads(lock.read_text(encoding="utf-8"))
-            if lock_data.get("totals", {}).get("imported") != len(problems):
-                rep.err(
-                    f"sources.lock.json totals.imported={lock_data['totals'].get('imported')} "
-                    f"but {len(problems)} problem files exist"
-                )
-        except (json.JSONDecodeError, OSError, KeyError) as exc:
+            check_lock(lock_data, problems, rep)
+        except (json.JSONDecodeError, OSError) as exc:
             rep.err(f"problems/sources.lock.json: {exc}")
+
+
+def check_lock(lock_data: object, problems: dict[str, dict], rep: Reporter) -> None:
+    """The lock must describe the ingested files: per-source counts and commits.
+
+    Promoted proposals carry their own source and stay outside the lock, so
+    totals.imported counts ingested problems only, not every registry file.
+    """
+    if not isinstance(lock_data, dict):
+        rep.err("problems/sources.lock.json: lock must be a JSON object")
+        return
+    sources = lock_data.get("sources")
+    totals = lock_data.get("totals")
+    if not isinstance(sources, list) or not isinstance(totals, dict):
+        rep.err("problems/sources.lock.json: malformed lock (expected sources list and totals)")
+        return
+    imported_total = 0
+    for entry in sources:
+        if not isinstance(entry, dict):
+            rep.err("problems/sources.lock.json: source entry must be an object")
+            continue
+        repo = entry.get("repo")
+        commit = entry.get("commit")
+        stats = entry.get("stats")
+        if not isinstance(repo, str) or not isinstance(commit, str) or not isinstance(stats, dict):
+            rep.err(f"problems/sources.lock.json: malformed source entry {entry!r}")
+            continue
+        mine = [p for p in problems.values() if p["source"]["repo"] == repo]
+        if stats.get("imported") != len(mine):
+            rep.err(
+                f"sources.lock.json: source {repo} stats.imported={stats.get('imported')} "
+                f"but {len(mine)} problem files carry that source")
+        bad = [p["id"] for p in mine if p["source"]["commit"] != commit]
+        if bad:
+            rep.err(
+                f"sources.lock.json: source {repo} pins commit {commit} but "
+                f"{len(bad)} problem files carry a different commit (e.g. {bad[0]})")
+        if isinstance(stats.get("imported"), int):
+            imported_total += stats["imported"]
+    if totals.get("imported") != imported_total:
+        rep.err(
+            f"sources.lock.json totals.imported={totals.get('imported')} but the "
+            f"per-source imported counts sum to {imported_total}")
 
 
 def check_statements(statements_dir: Path, problems: dict[str, dict], rep: Reporter) -> None:
@@ -141,7 +184,7 @@ def check_statements(statements_dir: Path, problems: dict[str, dict], rep: Repor
         elif pid not in pinned:
             rep.err(f"{path}: problem {pid} is not pinned-statement in the registry")
         text = path.read_text(encoding="utf-8")
-        if f"def {pid}_target" not in text:
+        if not re.search(rf"^\s*def\s+{re.escape(pid)}_target\b", text, flags=re.M):
             rep.err(f"{path}: must define `def {pid}_target : Prop := ...`")
     for pid in sorted(pinned):
         if not (stmt_root / f"{pid}.lean").exists():
@@ -160,6 +203,7 @@ def check_proposals(problems_dir: Path, problems: dict[str, dict], rep: Reporter
     prop_dir = problems_dir / "proposals"
     if not prop_dir.is_dir():
         return
+    seen: set[str] = set()
     for path in sorted(prop_dir.glob("*.json")):
         try:
             slug = path.stem
@@ -167,6 +211,9 @@ def check_proposals(problems_dir: Path, problems: dict[str, dict], rep: Reporter
                 raise E(f"invalid proposal slug {slug!r}")
             data = json.loads(path.read_text(encoding="utf-8"))
             va.validate_problem(data)
+            if data["id"] in seen:
+                raise E(f"duplicate proposal id {data['id']!r}")
+            seen.add(data["id"])
             if data["id"] in problems:
                 raise E(f"proposal id {data['id']!r} already exists in the registry")
         except (E, json.JSONDecodeError, OSError) as exc:
@@ -175,6 +222,7 @@ def check_proposals(problems_dir: Path, problems: dict[str, dict], rep: Reporter
 
 def check_credits(credits_dir: Path, problems: dict[str, dict], rep: Reporter) -> None:
     if not credits_dir.is_dir():
+        rep.err(f"{credits_dir}: credits directory is missing")
         return
     for path in sorted(credits_dir.glob("*.json")):
         try:
@@ -191,6 +239,7 @@ def check_credits(credits_dir: Path, problems: dict[str, dict], rep: Reporter) -
 
 def check_disputes(disputes_dir: Path, problems: dict[str, dict], rep: Reporter) -> None:
     if not disputes_dir.is_dir():
+        rep.err(f"{disputes_dir}: disputes directory is missing")
         return
     for path in sorted(disputes_dir.glob("*.json")):
         try:

@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -28,6 +29,9 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--root", type=Path, default=Path(__file__).resolve().parent.parent)
     args = ap.parse_args(argv)
 
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,127}", args.slug):
+        sys.stderr.write(f"promote_proposal: invalid proposal slug: {args.slug!r}\n")
+        return 2
     problems_dir = args.root / "problems"
     prop = problems_dir / "proposals" / f"{args.slug}.json"
     if not prop.exists():
@@ -43,16 +47,12 @@ def main(argv: list[str] | None = None) -> int:
         sys.stderr.write(f"promote_proposal: {prop}: {exc}\n")
         return 2
 
-    (problems_dir / f"{pid}.json").write_text(
-        json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
-    )
-    prop.unlink()
-
     problems = {}
     for path in sorted(problems_dir.glob("*.json")):
         if path.name in {"index.json", "sources.lock.json", "schema.json"}:
             continue
         problems[path.stem] = json.loads(path.read_text(encoding="utf-8"))
+    problems[pid] = data
     lock = problems_dir / "sources.lock.json"
     date = json.loads(lock.read_text(encoding="utf-8")).get("retrieved", "") if lock.exists() else ""
     entries = [ing.index_entry(problems[p]) for p in sorted(problems)]
@@ -68,9 +68,13 @@ def main(argv: list[str] | None = None) -> int:
         "counts": {"total": len(entries), "by_status": by_status, "by_contract": by_contract},
         "problems": entries,
     }
+    (problems_dir / f"{pid}.json").write_text(
+        json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+    )
     (problems_dir / "index.json").write_text(
         json.dumps(index, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
+    prop.unlink()
     print(f"promoted {args.slug} -> problems/{pid}.json ({len(entries)} problems total)")
     return 0
 

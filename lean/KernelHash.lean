@@ -23,22 +23,27 @@ def main (argv : List String) : IO UInt32 := do
     return (← fail 1 s!"invalid module or declaration name\n{usage}")
   if isTrustedModule modName then
     return (← fail 1 s!"refusing to hash a module under a trusted root: {modName}")
-  initSearchPath (← findSysroot) args.paths.toList
+  let sysroot ← findSysroot
+  initSearchPath sysroot args.paths.toList
   -- `loadExts := false` and no `enableInitializersExecution`: no imported code runs.
   let env ← try
       importModules #[{ module := modName }] {} (loadExts := false)
     catch e => return (← fail 2 s!"cannot import {modName}: {e}")
   let some cinfo := env.find? declName
     | fail 2 s!"declaration {declName} not found in {modName}"
+  unless declInModule env modName declName do
+    return (← fail 2 s!"declaration {declName} does not live in module {modName}")
+  let trusted ← trustedModules args.paths.toList env
   let value ← match cinfo with
     | .thmInfo v => pure v.value
     | .defnInfo v => pure v.value
     | _ => return (← fail 2 s!"declaration {declName} is not a theorem or definition")
   let closure ← match reachable env #[declName] with
     | .ok c => pure c
-    | .error n => return (← fail 3 s!"declaration {declName} uses unknown constant {n}")
-  if let some why := policyViolation env closure then
+    | .error e => return (← fail 3 s!"declaration {declName}: {e}")
+  if let some why := policyViolation env trusted closure then
     return (← fail 3 s!"declaration {declName} {why}")
   let target := if args.printType then cinfo.type else value
-  IO.print (render env cinfo target)
-  return 0
+  match render env trusted cinfo target with
+  | some out => IO.print out; return 0
+  | none => return (← fail 3 s!"declaration {declName} exceeds serialization limits")

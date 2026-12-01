@@ -266,8 +266,8 @@ class RevealTests(unittest.TestCase):
     PROBLEM = {
         "schema": va.PROBLEM_SCHEMA, "id": "p1", "title": "t", "statement": "s",
         "field": "f", "scores": {"note": "n"},
-        "verification": {"contract": "lean-proof", "mode": "named-theorem",
-                         "statement_decl": None, "type_sha256": None},
+        "verification": {"contract": "lean-proof", "mode": "pinned-statement",
+                         "statement_decl": "p1_target", "type_sha256": KH_B},
         "status": "open",
         "source": {"repo": "o/r", "path": "problems/p1.json", "commit": "0" * 40,
                    "license": "MIT", "url": "https://example.invalid/p1",
@@ -285,6 +285,7 @@ class RevealTests(unittest.TestCase):
         return va.verify_reveal(
             gh, repo="o/r", issue=1, pr_author=author, problem_id="p1",
             nonce=NONCE, source=self.SRC, kernel_expr_sha256=KH_A, problem=self.PROBLEM,
+            computed_type_sha256=KH_B,
         )
 
     def test_accepts_unedited_comment_across_pages(self):
@@ -327,7 +328,19 @@ class RevealTests(unittest.TestCase):
         with self.assertRaisesRegex(E, "#eval"):
             va.verify_reveal(gh, repo="o/r", issue=1, pr_author="alice", problem_id="p1",
                              nonce=NONCE, source=src, kernel_expr_sha256=KH_A,
-                             problem=self.PROBLEM)
+                             problem=self.PROBLEM, computed_type_sha256=KH_B)
+
+    def test_rejects_named_theorem_reveal(self):
+        # Without a pinned statement the proof type binds to nothing, so a
+        # reveal must not earn credit (theorem t : True would pass).
+        problem = dict(self.PROBLEM)
+        problem["verification"] = {"contract": "lean-proof", "mode": "named-theorem",
+                                   "statement_decl": None, "type_sha256": None}
+        gh = self.gh([comment(1, "alice", self.token, "2026-11-01T00:00:00Z")])
+        with self.assertRaisesRegex(E, "pinned statement"):
+            va.verify_reveal(gh, repo="o/r", issue=1, pr_author="alice", problem_id="p1",
+                             nonce=NONCE, source=self.SRC, kernel_expr_sha256=KH_A,
+                             problem=problem)
 
     def test_rejects_partial_token(self):
         gh = self.gh([comment(1, "alice", self.token + "ff", "2026-11-01T00:00:00Z")])
@@ -658,9 +671,10 @@ class SourcePolicyTests(unittest.TestCase):
 
     def test_fixtures_pass_or_fail_as_expected(self):
         fx = ROOT / "tests" / "fixtures" / "PGFixtures"
-        for name in ["AlphaA", "AlphaB", "Different", "PHelperA", "PHelperB", "PAxiom"]:
+        for name in ["AlphaA", "AlphaB", "Different", "PHelperA", "PHelperB"]:
             with self.subTest(name=name):
                 self.assertEqual(va.source_violations((fx / f"{name}.lean").read_text()), [])
+        self.assertIn("keyword axiom", va.source_violations((fx / "PAxiom.lean").read_text()))
         self.assertIn("keyword initialize", va.source_violations((fx / "PInit.lean").read_text()))
         self.assertIn("keyword native_decide", va.source_violations((fx / "PNative.lean").read_text()))
         self.assertIn("keyword unsafe", va.source_violations((fx / "PUnsafe.lean").read_text()))
@@ -750,10 +764,16 @@ class SourcePolicyBypassTests(unittest.TestCase):
 
     def test_legitimate_proofs_still_pass(self):
         fx = ROOT / "tests" / "fixtures" / "PGFixtures"
-        for name in ["AlphaA", "AlphaB", "Different", "Sorry", "SorryDef", "PAxiom", "PFalse",
+        for name in ["AlphaA", "AlphaB", "Different",
                      "PPartial", "PHelperA", "PHelperB", "PHelperRenamed"]:
             with self.subTest(name=name):
                 self.assertEqual(va.source_violations((fx / f"{name}.lean").read_text()), [])
+        for name in ["Sorry", "SorryDef"]:
+            with self.subTest(name=name):
+                self.assertIn("keyword sorry", va.source_violations((fx / f"{name}.lean").read_text()))
+        for name in ["PAxiom", "PFalse"]:
+            with self.subTest(name=name):
+                self.assertIn("keyword axiom", va.source_violations((fx / f"{name}.lean").read_text()))
         ok = [
             "theorem em (p : Prop) : p ∨ ¬p := Classical.em p",
             "structure P where\n  a : Nat\nderiving instance DecidableEq for P",

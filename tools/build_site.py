@@ -82,22 +82,40 @@ def badge(status: str) -> str:
 
 
 def load_all(root: Path) -> dict[str, Any]:
+    """Load and validate the registries; the site never publishes unchecked data."""
     problems_dir = root / "problems"
     problems = {}
     for path in sorted(problems_dir.glob("*.json")):
         if path.name in {"index.json", "sources.lock.json", "schema.json"}:
             continue
-        problems[path.stem] = json.loads(path.read_text(encoding="utf-8"))
+        data = json.loads(path.read_text(encoding="utf-8"))
+        va.validate_problem(data)
+        if data["id"] != path.stem:
+            raise va.VerificationError(f"{path}: file name does not match id {data['id']!r}")
+        problems[path.stem] = data
     credits = {}
     cdir = root / "credits"
     if cdir.is_dir():
         for path in sorted(cdir.glob("*.json")):
-            credits[path.stem] = json.loads(path.read_text(encoding="utf-8"))
+            record = json.loads(path.read_text(encoding="utf-8"))
+            pid = va.validate_problem_id(record.get("problem_id"))
+            if path.stem != pid:
+                raise va.VerificationError(f"{path}: file name does not match problem_id")
+            if pid not in problems:
+                raise va.VerificationError(f"{path}: credited problem {pid!r} is not registered")
+            va.verify_chain(record)
+            va._check(va.URL_RE, record.get("evidence_url"), "evidence_url")
+            credits[path.stem] = record
     disputes = {}
     ddir = root / "disputes"
     if ddir.is_dir():
         for path in sorted(ddir.glob("*.json")):
-            disputes[path.stem] = json.loads(path.read_text(encoding="utf-8"))
+            d = json.loads(path.read_text(encoding="utf-8"))
+            pid = va.validate_problem_id(d.get("problem_id"))
+            if path.stem != pid or pid not in problems:
+                raise va.VerificationError(f"{path}: dispute for unregistered problem {pid!r}")
+            va._check(va.URL_RE, d.get("evidence_url"), "evidence_url")
+            disputes[path.stem] = d
     statements = sorted(
         p.stem for p in (root / "statements" / "PGStatements").glob("*.lean")
     ) if (root / "statements" / "PGStatements").is_dir() else []
@@ -176,7 +194,10 @@ def build_problem_page(pid: str, p: dict[str, Any], data: dict[str, Any]) -> str
     verif = p["verification"]
     pinned = verif["mode"] == "pinned-statement" or pid in data["statements"]
     src = p["source"]
-    refs = "".join(f"<li><a href='{esc(r)}'>{esc(r)}</a></li>" for r in p.get("references", []))
+    refs = "".join(
+        f"<li><a href='{esc(r)}'>{esc(r)}</a></li>" if va.URL_RE.fullmatch(r)
+        else f"<li>{esc(r)}</li>"
+        for r in p.get("references", []))
     related = ", ".join(f"<code>{esc(r)}</code>" for r in p.get("related", []))
     credit_html = ""
     if credit:
@@ -241,7 +262,11 @@ def agent_brief(pid: str, p: dict[str, Any], data: dict[str, Any]) -> str:
             "your theorem's type must be defeq to the pinned target (checked by check-statement)",
         ]
     else:
-        lines += [f"target: theorem {pid} : <statement> in proofs/{pid}.lean (self-contained, Init/Std only)"]
+        lines += [
+            "no pinned statement yet: credit requires one. Pin a statement first",
+            f"(statements/PGStatements/{pid}.lean with def {pid}_target), then prove it",
+            f"as theorem {pid} in proofs/{pid}.lean (self-contained, Init/Std only)",
+        ]
     if p.get("references"):
         lines += ["", "references:"] + [f"  {r}" for r in p["references"]]
     lines += [
@@ -297,11 +322,13 @@ Validate locally: <code>python3 scripts/verify_attribution.py verify-ledger</cod
 def build_api(data: dict[str, Any], root: Path) -> dict[str, Any]:
     problems = data["problems"]
     credits = data["credits"]
-    try:
-        index = json.loads((root / "problems" / "index.json").read_text(encoding="utf-8"))
-        counts = index.get("counts", {})
-    except (OSError, json.JSONDecodeError):
-        counts = {}
+    by_status: dict[str, int] = {}
+    by_contract: dict[str, int] = {}
+    for p in problems.values():
+        by_status[p["status"]] = by_status.get(p["status"], 0) + 1
+        contract = p["verification"]["contract"]
+        by_contract[contract] = by_contract.get(contract, 0) + 1
+    counts = {"total": len(problems), "by_status": by_status, "by_contract": by_contract}
     return {
         "schema": "proving-grounds-api/0.1",
         "counts": counts,
@@ -399,7 +426,11 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--root", type=Path, default=Path(__file__).resolve().parent.parent)
     ap.add_argument("--out", type=Path, required=True)
     args = ap.parse_args(argv)
-    build(args.root, args.out)
+    try:
+        build(args.root, args.out)
+    except (va.VerificationError, json.JSONDecodeError, OSError, KeyError) as exc:
+        sys.stderr.write(f"build_site: {exc}\n")
+        return 2
     n = len(list((args.out / "p").glob("*.html")))
     print(f"site written to {args.out} ({n} problem pages)")
     return 0

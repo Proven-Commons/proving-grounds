@@ -84,17 +84,18 @@ def whnfG (env : Environment) (e : Expr) : Expr :=
 corresponding hypothesis constant; return the remaining (closed) body.
 Hypotheses are root-level `def Hi : Prop` in the proof module, so their full
 names are the plain `Hi` (modules do not prefix declaration names). -/
-def peelHypotheses (env : Environment) (hyps : Array Name)
-    (t : Expr) : Except String Expr := do
+def peelHypotheses (env : Environment) (trusted : NameSet) (proofMod : Name)
+    (hyps : Array Name) (t : Expr) : Except String Expr := do
   for h in hyps do
     -- the hypothesis must be a local definition into Prop, not a trusted constant
     let some ci := env.find? h
       | throw s!"hypothesis {h} not found"
     let isPropDef ← match ci with
-      | .defnInfo v => match v.type with | .sort _ => pure true | _ => pure false
+      | .defnInfo v => match v.type with | .sort .zero => pure true | _ => pure false
       | _ => pure false
-    unless isPropDef && KernelHash.isLocal env h do
-      throw s!"hypothesis {h} is not a local `def … : Prop`"
+    unless isPropDef && KernelHash.isLocal env trusted h
+        && KernelHash.declInModule env proofMod h do
+      throw s!"hypothesis {h} is not a local `def … : Prop` in the proof module"
   let mut t := t
   for h in hyps do
     let w := whnfG env t
@@ -104,6 +105,8 @@ def peelHypotheses (env : Environment) (hyps : Array Name)
         throw s!"binder domain is not hypothesis {h}"
       t := body
     | _ => throw s!"expected a Pi binder for hypothesis {h}, found {w}"
+  if t.hasLooseBVars then
+    throw "reduced target still mentions a hypothesis binder (dependent reduction)"
   return t
 
 end CheckStatement
@@ -123,23 +126,29 @@ def main (argv : List String) : IO UInt32 := do
     return (← fail 1 s!"invalid module or declaration name\n{usage}")
   if KernelHash.isTrustedModule proofMod then
     return (← fail 1 s!"refusing to check a module under a trusted root: {proofMod}")
-  initSearchPath (← findSysroot) args.paths.toList
+  let sysroot ← findSysroot
+  initSearchPath sysroot args.paths.toList
   -- `loadExts := false`: no imported code runs.
   let env ← try
       importModules #[{ module := stmtMod }, { module := proofMod }] {} (loadExts := false)
     catch e => return (← fail 2 s!"cannot import {stmtMod} or {proofMod}: {e}")
+  let trusted ← KernelHash.trustedModules args.paths.toList env
   let some stmtInfo := env.find? stmtDecl
     | return (← fail 2 s!"declaration {stmtDecl} not found in {stmtMod}")
+  unless KernelHash.declInModule env stmtMod stmtDecl do
+    return (← fail 2 s!"declaration {stmtDecl} does not live in module {stmtMod}")
   let target : Option Expr := match stmtInfo with
     | .defnInfo v =>
       match v.type with
-      | .sort _ => some v.value
+      | .sort .zero => some v.value
       | _ => none
     | _ => none
   let some target := target
-    | return (← fail 2 s!"statement {stmtDecl} is not a definition into a Sort (e.g. Prop)")
+    | return (← fail 2 s!"statement {stmtDecl} is not a definition into Prop")
   let some proofInfo := env.find? proofDecl
     | return (← fail 2 s!"declaration {proofDecl} not found in {proofMod}")
+  unless KernelHash.declInModule env proofMod proofDecl do
+    return (← fail 2 s!"declaration {proofDecl} does not live in module {proofMod}")
   let proofValue : Option Expr := match proofInfo with
     | .thmInfo v => some v.value
     | _ => none
@@ -151,7 +160,7 @@ def main (argv : List String) : IO UInt32 := do
     let hyps := args.hypotheses.map (fun h => h.toName)
     if hyps.isEmpty then
       return (← fail 1 "--mode reduction needs --hypotheses H1,H2,...")
-    match peelHypotheses env hyps proofInfo.type with
+    match peelHypotheses env trusted proofMod hyps proofInfo.type with
     | .error e => return (← fail 3 e)
     | .ok rest =>
       unless Kernel.isDefEqGuarded env .empty rest target do
@@ -162,13 +171,14 @@ def main (argv : List String) : IO UInt32 := do
   -- Trust policy over the proof's whole dependency closure (as KernelHash).
   let closure ← match KernelHash.reachable env #[proofDecl] with
     | .ok c => pure c
-    | .error n => return (← fail 3 s!"proof {proofDecl} uses unknown constant {n}")
-  if let some why := KernelHash.policyViolation env closure then
+    | .error e => return (← fail 3 s!"proof {proofDecl}: {e}")
+  if let some why := KernelHash.policyViolation env trusted closure then
     return (← fail 3 s!"proof {proofDecl} {why}")
   -- `--what type` prints the pinned statement's canonical form (the same
   -- serialization kernel-hash prints for the statement's value), so the
   -- registry's type_sha256 is reproducible from either tool.
   let printed := if args.what == "type" then target else proofValue
   let printedInfo := if args.what == "type" then stmtInfo else proofInfo
-  IO.print (KernelHash.render env printedInfo printed)
-  return 0
+  match KernelHash.render env trusted printedInfo printed with
+  | some out => IO.print out; return 0
+  | none => return (← fail 3 s!"proof {proofDecl} exceeds serialization limits")

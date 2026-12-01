@@ -27,6 +27,8 @@ va = _load("verify_attribution", ROOT / "scripts" / "verify_attribution.py")
 ing = _load("ingest_problems", ROOT / "tools" / "ingest_problems.py")
 cr = _load("check_registry", ROOT / "tools" / "check_registry.py")
 eb = _load("export_bundle", ROOT / "tools" / "export_bundle.py")
+bs = _load("build_site", ROOT / "tools" / "build_site.py")
+pp = _load("promote_proposal", ROOT / "tools" / "promote_proposal.py")
 
 E = va.VerificationError
 KH_A = "a" * 64
@@ -312,3 +314,161 @@ class BundleTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ChainBindingTests(unittest.TestCase):
+    def test_record_fields_must_match_last_accepted_entry(self):
+        rec = va.apply_evidence(None, evidence("alice", "2026-11-01T00:00:00Z"))
+        forged = json.loads(json.dumps(rec))
+        forged["credit_holder"] = "mallory"
+        with self.assertRaisesRegex(E, "does not match the last accepted"):
+            va.verify_chain(forged)
+
+    def test_unknown_entry_kind_rejected(self):
+        rec = va.apply_evidence(None, evidence("alice", "2026-11-01T00:00:00Z"))
+        bad = json.loads(json.dumps(rec))
+        bad["chain"][0]["kind"] = "contribution.forged"
+        body = {k: v for k, v in bad["chain"][0].items() if k != "entry_sha256"}
+        bad["chain"][0]["entry_sha256"] = hashlib.sha256(
+            va.canonical_json(body).encode()).hexdigest()
+        bad["head_sha256"] = bad["chain"][0]["entry_sha256"]
+        with self.assertRaisesRegex(E, "unknown kind"):
+            va.verify_chain(bad)
+
+
+class ScopeBindingTests(unittest.TestCase):
+    def test_problem_scope_binds_filename_to_id(self):
+        def blob(path):
+            return json.dumps(problem_fixture("other"))
+        with self.assertRaisesRegex(E, "declares id"):
+            va.submission_scope("problem", ["problems/p1.json"], ["problems/p1.json"], blob)
+
+
+class PromoteTests(unittest.TestCase):
+    def _root(self, d: str) -> Path:
+        root = Path(d)
+        probs = root / "problems"
+        (probs / "proposals").mkdir(parents=True)
+        (root / "credits").mkdir()
+        (root / "disputes").mkdir()
+        (probs / "p1.json").write_text(json.dumps(problem_fixture("p1")))
+        (probs / "proposals" / "idea.json").write_text(json.dumps(problem_fixture("p2")))
+        (probs / "sources.lock.json").write_text(json.dumps({
+            "sources": [{"repo": "o/r", "commit": "0" * 40, "stats": {"imported": 1}}],
+            "totals": {"imported": 1},
+        }))
+        return root
+
+    def test_promote_keeps_registry_consistent(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = self._root(d)
+            self.assertEqual(pp.main(["idea", "--root", str(root)]), 0)
+            self.assertTrue((root / "problems" / "p2.json").exists())
+            self.assertFalse((root / "problems" / "proposals" / "idea.json").exists())
+            self.assertEqual(cr.main(["--root", str(root)]), 0)
+
+    def test_promote_rejects_traversal_slug(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = self._root(d)
+            self.assertEqual(pp.main(["../p1", "--root", str(root)]), 2)
+            self.assertTrue((root / "problems" / "p1.json").exists())
+
+
+class RegistryHardeningTests(unittest.TestCase):
+    def _root(self, d: str) -> Path:
+        root = Path(d)
+        probs = root / "problems"
+        probs.mkdir()
+        (root / "credits").mkdir()
+        (root / "disputes").mkdir()
+        (probs / "p1.json").write_text(json.dumps(problem_fixture("p1")))
+        (probs / "sources.lock.json").write_text(json.dumps({
+            "sources": [{"repo": "o/r", "commit": "0" * 40, "stats": {"imported": 1}}],
+            "totals": {"imported": 1},
+        }))
+        return root
+
+    def test_lock_commit_drift_detected(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = self._root(d)
+            lock = json.loads((root / "problems" / "sources.lock.json").read_text())
+            lock["sources"][0]["commit"] = "f" * 40
+            (root / "problems" / "sources.lock.json").write_text(json.dumps(lock))
+            self.assertEqual(cr.main(["--root", str(root), "--no-index"]), 2)
+
+    def test_statement_comment_does_not_count_as_definition(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = self._root(d)
+            p = problem_fixture("p1")
+            p["verification"] = {"contract": "lean-proof", "mode": "pinned-statement",
+                                 "statement_decl": "p1_target", "type_sha256": KH_A}
+            (root / "problems" / "p1.json").write_text(json.dumps(p))
+            stmt = root / "statements" / "PGStatements"
+            stmt.mkdir(parents=True)
+            (stmt / "p1.lean").write_text("-- def p1_target : Prop := True\n")
+            self.assertEqual(cr.main(["--root", str(root), "--no-index"]), 2)
+
+    def test_duplicate_proposal_ids_detected(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = self._root(d)
+            prop = root / "problems" / "proposals"
+            prop.mkdir()
+            (prop / "a.json").write_text(json.dumps(problem_fixture("p9")))
+            (prop / "b.json").write_text(json.dumps(problem_fixture("p9")))
+            self.assertEqual(cr.main(["--root", str(root), "--no-index"]), 2)
+
+
+class SiteHardeningTests(unittest.TestCase):
+    def _root(self, d: str) -> Path:
+        root = Path(d)
+        probs = root / "problems"
+        probs.mkdir()
+        (root / "credits").mkdir()
+        (root / "disputes").mkdir()
+        p = problem_fixture("p1")
+        p["references"] = ["javascript:alert(1)", "https://example.invalid/x"]
+        (probs / "p1.json").write_text(json.dumps(p))
+        return root
+
+    def test_non_https_references_render_as_text(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = self._root(d)
+            data = bs.load_all(root)
+            page_html = bs.build_problem_page("p1", data["problems"]["p1"], data)
+            self.assertNotIn("href='javascript:", page_html)
+            self.assertIn("<li>javascript:alert(1)</li>", page_html)
+            self.assertIn("href='https://example.invalid/x'", page_html)
+
+    def test_orphan_credit_rejected(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = self._root(d)
+            rec = va.apply_evidence(None, evidence("alice", "2026-11-01T00:00:00Z"))
+            rec["problem_id"] = "ghost"
+            rec["chain"][0]["problem_id"] = "ghost"
+            body = {k: v for k, v in rec["chain"][0].items() if k != "entry_sha256"}
+            rec["chain"][0]["entry_sha256"] = hashlib.sha256(
+                va.canonical_json(body).encode()).hexdigest()
+            rec["head_sha256"] = rec["chain"][0]["entry_sha256"]
+            (root / "credits" / "ghost.json").write_text(json.dumps(rec))
+            with self.assertRaisesRegex(E, "not registered"):
+                bs.load_all(root)
+
+
+class IngestHardeningTests(unittest.TestCase):
+    def test_uma_non_open_status_not_imported(self):
+        rec = {"slug": "solved-one", "status": "solved", "title": "T",
+               "statement_plain": "S", "field": "F"}
+        self.assertIsNone(ing.uma_to_problem(rec, "0" * 40, "2026-11-30"))
+
+    def test_bundle_rejects_mismatched_credit(self):
+        rec = va.apply_evidence(None, evidence("alice", "2026-11-01T00:00:00Z"))
+        with self.assertRaisesRegex(E, "different problem_id"):
+            eb.build_bundle(problem_fixture("p2"), rec, [])
+
+    def test_bundle_rejects_mismatched_dispute(self):
+        with self.assertRaisesRegex(E, "different problem_id"):
+            eb.build_bundle(problem_fixture("p1"), None, [{
+                "problem_id": "p2", "filed_by": "bob",
+                "filed_at": "2026-11-02T00:00:00Z", "reason": "r",
+                "evidence_url": "https://example.invalid/e",
+            }])

@@ -57,3 +57,21 @@ set -e
 [ "$rc" -eq 3 ] || fail "sorry proof not rejected (exit $rc, want 3)"
 case "$err" in *"non-standard axiom"*) ;; *) fail "sorry rejection was not the trust policy: $err";; esac
 echo "ok sorry-backed proof rejected by the trust policy (exit 3): ${err#check-statement: }"
+
+# Declaration-module binding: the proof module's own S2_target must not
+# substitute for a statement module that does not define it.
+set +e
+err=$(lake exe check-statement PGStmtFixtures.S2 S2_target PGStmtFixtures.P3 S2 2>&1 >/dev/null)
+rc=$?
+set -e
+[ "$rc" -eq 2 ] || fail "statement-module mismatch not rejected (exit $rc, want 2)"
+echo "ok statement-module mismatch rejected (exit 2): ${err#check-statement: }"
+
+# Reduction hypotheses must be definitions into Prop, not Type.
+set +e
+err=$(lake exe check-statement --mode reduction --hypotheses HT \
+  PGStmtFixtures.S1 S1_target PGStmtFixtures.R3 main 2>&1 >/dev/null)
+rc=$?
+set -e
+[ "$rc" -eq 3 ] || fail "Type-valued hypothesis not rejected (exit $rc, want 3)"
+echo "ok Type-valued hypothesis rejected (exit 3): ${err#check-statement: }"

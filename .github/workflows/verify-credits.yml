@@ -1,0 +1,47 @@
+name: verify-credits
+
+# Credit records are hash-chained, but the chain is keyless: anyone can
+# recompute it. A credit therefore counts only when a reveal or prior-art
+# pipeline re-derived it from GitHub evidence. This gate runs the base
+# verifier's scope check on every PR that touches credits/: the PR must be
+# a reveal (proofs/<id>.lean + credits/<id>.json) or a claim
+# (claims/<id>.json + credits/<id>.json). A credits-only change fails here,
+# and the matching pipeline re-derives the record itself.
+
+on:
+  pull_request:
+    paths: ["credits/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  credits-scope:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Credit changes must ride a reveal or claim submission
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin "refs/pull/$PR_NUMBER/head"
+          [ "$(git rev-parse FETCH_HEAD)" = "$HEAD_SHA" ] || { echo "::error::PR head moved"; exit 1; }
+          for kind in reveal claim; do
+            if python3 -I -B scripts/verify_attribution.py scope --kind "$kind" \
+                 --base "$BASE_SHA" --head "$HEAD_SHA" > "$RUNNER_TEMP/scope" 2>/dev/null; then
+              echo "credits change rides a $kind submission; its pipeline re-derives the record"
+              cat "$RUNNER_TEMP/scope"
+              exit 0
+            fi
+          done
+          echo "::error::credits/ may only change inside a reveal or claim PR"
+          exit 1

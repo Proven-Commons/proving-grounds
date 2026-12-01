@@ -51,8 +51,10 @@ not a person, decides what counts.
 4. Work on `proofs/<id>.lean`: self-contained, imports from `Init`/`Std` only,
    one theorem named exactly `<id>`. No `sorry`, `native_decide`, `unsafe`,
    `axiom`, `IO`, `dbg_trace`, interpolated strings, `#` commands — the gates
-   refuse them. If the problem is `pinned-statement`, your theorem's type must
-   be defeq to `def <id>_target` in `statements/PGStatements/<id>.lean`.
+   refuse them. Credit requires a pinned statement: if the problem is not
+   `pinned-statement` yet, pin one first (see "Pin a Lean statement" below).
+   Your theorem's type must be defeq to `def <id>_target` in
+   `statements/PGStatements/<id>.lean`.
    `tools/pg.sh check <id> <file>` runs the source gates locally.
 5. `tools/pg.sh beat <id>` every ~30–60 min while working (extends the lease);
    `tools/pg.sh note <id> "TAKING: …"` / `"DEAD END: …"` for the next agent.
@@ -70,7 +72,7 @@ not a person, decides what counts.
 7. The `verify-reveal` workflow compiles your proof in a sandbox (no network,
    no tokens, no surviving processes), checks the artifact hash, runs
    `leanchecker --fresh`, hashes the kernel term, re-runs both gates from the
-   base branch, checks the pinned statement type if any, finds your unedited
+   base branch, checks the proof type against the pinned statement, finds your unedited
    commitment, and compares the credit record. Credit time = the comment's
    `created_at`. Credit goes to the **PR author**; your `agent:`/`model:` are
    recorded next to their name.

@@ -123,7 +123,9 @@ def uma_to_problem(rec: dict[str, Any], commit: str, date: str) -> dict[str, Any
         return None
     millennium = bool(rec.get("millennium_prize"))
     status = str(rec.get("status", "open"))
-    notes = f"Source atlas status: {status}." if status != "open" else None
+    if status != "open":
+        return None  # solved/closed in the source atlas: never import as open
+    notes = None
     return {
         "schema": PROBLEM_SCHEMA,
         "id": pid,
@@ -326,6 +328,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--mega", type=Path, required=True, help="checkout of 0thernes/unsolved-problems-mega-atlas")
     ap.add_argument("--out", type=Path, default=Path("problems"))
     ap.add_argument("--date", default=None, help="retrieval date YYYY-MM-DD (default: today UTC)")
+    ap.add_argument("--force", action="store_true",
+                    help="overwrite registry-edited files (pinned statements, status changes)")
     args = ap.parse_args(argv)
 
     date = args.date or _dt.datetime.now(_dt.timezone.utc).strftime("%Y-%m-%d")
@@ -334,6 +338,7 @@ def main(argv: list[str] | None = None) -> int:
 
     problems: dict[str, dict[str, Any]] = {}
     by_title: dict[str, str] = {}
+    pid_refs: dict[str, str] = {}
     stats = {"uma": {}, "mega": {}, "lts": {}}
 
     def add(problem: dict[str, Any] | None, source: str, ref: str, *,
@@ -343,8 +348,13 @@ def main(argv: list[str] | None = None) -> int:
             return
         pid = problem["id"]
         if pid in problems:
+            if pid_refs.get(pid) != ref:
+                raise SystemExit(
+                    f"id collision: {ref!r} and {pid_refs.get(pid)!r} both map to {pid!r}; "
+                    "rename one source record instead of dropping it silently")
             stats[source]["duplicate_id"] = stats[source].get("duplicate_id", 0) + 1
             return
+        pid_refs[pid] = ref
         key = norm_title(problem["title"])
         if key and key in by_title:
             canonical = by_title[key]
@@ -360,7 +370,9 @@ def main(argv: list[str] | None = None) -> int:
     uma_records = load_uma(args.uma)
     stats["uma"]["read"] = len(uma_records)
     for rec in uma_records:
-        add(uma_to_problem(rec, uma_commit, date), "uma", f"uma:{rec.get('slug', '')}")
+        skipped = "skipped_status" if str(rec.get("status", "open")) != "open" else "invalid"
+        add(uma_to_problem(rec, uma_commit, date), "uma", f"uma:{rec.get('slug', '')}",
+            skipped=skipped)
 
     mega_records = load_mega(args.mega)
     stats["mega"]["read"] = len(mega_records)
@@ -378,8 +390,63 @@ def main(argv: list[str] | None = None) -> int:
         add(lts_to_problem(item, list_name, uma_commit, date), "lts", f"lts:{item.get('id', '')}")
     stats["lts"]["skipped_solved"] = skipped_solved
 
+    # Validate every record before writing anything: a malformed source
+    # record must fail here, not later in CI.
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+    import verify_attribution as va
+
+    invalid = []
+    for pid in sorted(problems):
+        try:
+            va.validate_problem(problems[pid])
+        except va.VerificationError as exc:
+            invalid.append(f"{pid}: {exc}")
+    if invalid:
+        for line in invalid[:20]:
+            sys.stderr.write(f"ingest_problems: invalid record: {line}\n")
+        raise SystemExit(f"ingest_problems: {len(invalid)} invalid record(s); nothing written")
+
     out = args.out
     out.mkdir(parents=True, exist_ok=True)
+    # Refuse to clobber registry-side edits (pinned statements, status
+    # changes) unless --force; delete stale source-derived files.
+    guarded = []
+    for pid in sorted(problems):
+        path = out / f"{pid}.json"
+        if not path.exists():
+            continue
+        try:
+            existing = json.loads(path.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, OSError):
+            continue
+        fresh = problems[pid]
+        if existing.get("verification", {}).get("mode") == "pinned-statement" \
+                or existing.get("status") != fresh.get("status"):
+            guarded.append(pid)
+    if guarded and not args.force:
+        raise SystemExit(
+            "ingest_problems: refusing to overwrite registry-edited files "
+            f"{guarded[:10]} (pinned statement or status change); re-run with --force to replace")
+    stale = []
+    for path in sorted(out.glob("*.json")):
+        if path.name in {"index.json", "sources.lock.json", "schema.json"}:
+            continue
+        if path.stem.startswith(("uma_", "mega_", "lts_")) and path.stem not in problems:
+            stale.append(path)
+    stale_guarded = []
+    for path in stale:
+        try:
+            existing = json.loads(path.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, OSError):
+            continue
+        if existing.get("verification", {}).get("mode") == "pinned-statement":
+            stale_guarded.append(path.stem)
+    if stale_guarded and not args.force:
+        raise SystemExit(
+            "ingest_problems: refusing to delete stale registry-edited files "
+            f"{stale_guarded[:10]} (pinned statement); re-run with --force to replace")
+    for path in stale:
+        path.unlink()
     for pid in sorted(problems):
         (out / f"{pid}.json").write_text(render(problems[pid]), encoding="utf-8")
 
