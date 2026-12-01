@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_064",
+  "title": "High-Dimensional Computational Geometry: Flip-Graph Diameter & ∃ℝ-Complete Frontiers",
+  "statement": "Is the bistellar flip graph of triangulations of every 3D point set connected (or can flip diameter grow exponentially in 3D?), can minimum-weight triangulation / Euclidean Steiner tree complexity be pinned down tightly, and where does the Existential Theory of the Reals (∃ℝ, containing Art Gallery & neural training!) sit between NP and PSPACE?",
+  "field": "Computational Geometry",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "Daniel Sleator, Robert Tarjan & William Thurston / Marcus Schaefer / Mikkel Abrahamsen & Tillmann Miltzow"
+  ],
+  "prize": {
+    "label": "SoCG / TOPP Core Open Problems",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-050",
+    "CS-005",
+    "CS-037",
+    "HUB:SPHERE_PACK"
+  ],
+  "related": [],
+  "notes": "formal_expression: FlipGraph(Triangulations in ℝ³) connected?   NP ⊆ ∃ℝ ⊆ PSPACE   (Abrahamsen–Adamczyk–Miltzow: Art Gallery ∈ ∃ℝ-complete)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active computational-geometry & real-complexity frontier\nregistry_source: The Open Problems Project (TOPP — Demaine–Mitchell–O'Rourke)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: ∃ℝ-completeness surged into a major complexity hub classifying geometric packing, Art Gallery, and neural training (2018–2025), while connectivity of 3D triangulation flip graphs (after Santos disproved 5D!) and optimal high-dimensional convex-hull / point-location bounds remain open\ncompeting_approaches: Santos (2000) disconnected flip graphs in ℝ⁵ (leaving ℝ³ & ℝ⁴ OPEN!); Abrahamsen–Miltzow–Seiferth ∃ℝ-completeness framework (Art Gallery, packing, neural network training); Chan optimal 3D/4D convex hulls & range searching; polynomial-time motion planning"
+}

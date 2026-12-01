@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_056",
+  "title": "Infinite-Dimensional Large Deviations & Macroscopic Fluctuation Theory Far From Equilibrium",
+  "statement": "Can rigorous path-space large deviation principles (Macroscopic Fluctuation Theory) and Freidlin–Wentzell instanton transition rates be established for generic interacting particle systems with phase transitions, conservation-law shocks, and active-matter / turbulent far-from-equilibrium dynamics?",
+  "field": "Large Deviations & Non-Equilibrium Probability",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1970,
+  "originators": [
+    "Mark Freidlin & Alexander Wentzell / Lorenzo Bertini, Alberto De Sole, Davide Gabrielli, Giovanni Jona-Lasinio & Claudio Landim"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-005",
+    "STAT-023",
+    "STAT-059",
+    "HUB:ARROW_OF_TIME",
+    "HUB:TIPPING_POINTS"
+  ],
+  "related": [],
+  "notes": "formal_expression: ℙ(ρ_ε ≈ ρ, j_ε ≈ j)  ≍  exp(−ε^{-d} I_{[0,T]}(ρ, j))   (Rigorous LDP beyond weakly asymmetric exclusion & across shocks?)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — open non-equilibrium statistical-mechanics & probability frontier\nregistry_source: Macroscopic Fluctuation Theory (MFT) & Large Deviations Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Rigorous MFT holds for symmetric exclusion and zero-range models, and Fehrman–Gess proved LDPs for Dean–Kawasaki-type fluctuating hydrodynamics (2023–2025), yet the Jensen–Varadhan shock LDP for 1D ASEP and far-from-equilibrium turbulent/active-matter LDPs remain open\ncompeting_approaches: Bertini–De Sole–Gabrielli–Jona-Lasinio–Landim MFT; Jensen–Varadhan shock large deviations for asymmetric exclusion (conjectured full LDP still open!); Fehrman–Gess SPDE zero-noise large deviations; rare-event instanton numerics"
+}

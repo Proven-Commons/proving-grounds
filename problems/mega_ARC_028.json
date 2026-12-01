@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_028",
+  "title": "Robotic On-Site Architectural Fabrication & Mass-Customized Affordable Modular Construction",
+  "statement": "Construction labor productivity has stagnated for 50 years while housing affordability worsened globally; why have factory modular builders and 3D-printed concrete startups struggled to beat stick-built site economics, and how can flexible on-site construction robots deliver bespoke affordable housing?",
+  "field": "Construction Architecture & Digital Fabrication",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "Shimizu / Behrokh Khoshnevis / Fabio Gramazio & Matthias Kohler"
+  ],
+  "prize": {
+    "label": "ETH NCCR Digital Fabrication / DOE Advanced Building Construction",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-002",
+    "ENG-003",
+    "ARC-012",
+    "ENG-042",
+    "HUB:SAFE_AUTONOMY"
+  ],
+  "related": [],
+  "notes": "formal_expression: Unstructured Weather-Exposed Site Variance + MEP Trade Integration -> Automated High-Productivity Housing\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Architectural Robotics & Manufacturing Frontier\nregistry_source: ETH Zurich NCCR Digital Fabrication / McKinsey Construction Productivity\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: High-profile modular giants (Katerra) collapsed under factory fixed-cost volatility and fragmented local permitting codes, while 3D concrete printers still automate only raw walls (~15% of total building cost) leaving plumbing/wiring manual\ncompeting_approaches: Mobile cable-driven and multi-arm on-site finishing robots; automated MEP-integrated mass-timber factory cassettes; 3D-printed earth/low-carbon concrete shells with embedded reinforcement; standardized open BIM-to-robot pipelines"
+}

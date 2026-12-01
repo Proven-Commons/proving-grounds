@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_022",
+  "title": "Haptic, Tactile & Force-Feedback Interface Ergonomics for Teleoperation and Blind/Low-Vision Accessibility",
+  "statement": "Human fingertips resolve 50-micron textures, micro-slip, thermal flow, and subtle stiffness simultaneously; how can compact, affordable multi-modal haptic wearables and refreshable full-page tactile graphics displays deliver natural tactile richness for remote surgery, robotics, and blind users?",
+  "field": "Tactile Ergonomics & Assistive Interface Design",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "Raymond Goertz / Allison Okamura / Tactile HCI Community"
+  ],
+  "prize": {
+    "label": "IEEE Haptics / AFB Tactile Graphics Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-001",
+    "ARC-010",
+    "ARC-005",
+    "HUB:NEURAL_CODE",
+    "HUB:SAFE_AUTONOMY"
+  ],
+  "related": [],
+  "notes": "formal_expression: Reproduce Multi-Modal Cutaneous + Kinesthetic Cues (1-1,000 Hz Vibrotactile, Shear, Thermal, Force) at Low Cost\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Tactile Hardware & Psychophysics Frontier\nregistry_source: IEEE World Haptics / ACM ASSETS Accessibility\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Surgical robots and VR gloves still offer crude vibration or bulky grounded linkages rather than lifelike fingertip slip/texture, while multi-line refreshable Braille graphic displays remain priced in thousands of dollars\ncompeting_approaches: Dielectric elastomer & ultrasonic mid-air acoustic radiation haptic arrays; fluidic/pneumatic micro-pin full-page Braille graphics tablets; electrostatic surface-friction modulation; neural tactile encoding"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_058",
+  "title": "Pathophysiology of Epileptogenesis, Seizure Prediction & Drug-Resistant Network Synchronization",
+  "statement": "Why do ~30% of epilepsy patients fail all anti-seizure medications, what exact cellular cascade converts an injured or mutated brain into a spontaneously seizing epileptogenic network, and can closed-loop devices predict and abort seizures with near-100% precision?",
+  "field": "Clinical Neurology & Dynamical Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1873,
+  "originators": [
+    "John Hughlings Jackson / Wilder Penfield / Mark Cook / Brian Litt / Ivan Soltesz"
+  ],
+  "prize": {
+    "label": "NIH NINDS / CURE Epilepsy / Epilepsy Foundation",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-033",
+    "NEURO-025",
+    "NEURO-062",
+    "MED-015",
+    "MED-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: Cortical E/I Bifurcation + Multi-Day Circadian/Multidien Cycles ==> Hypersynchronous Seizure Transition\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Wearable & intracranial AI forecasts multi-day seizure-risk cycles; preventing epileptogenesis after injury and curing ~30% drug-resistant epilepsy remains unsolved\nregistry_source: NINDS Epilepsy Research Benchmarks / ILAE\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Discovery of patient-specific multi-day circadian/multidien risk cycles revolutionized probabilistic seizure forecasting and GABAergic cell-graft trials showed dramatic seizure reductions in focal temporal-lobe epilepsy—yet true anti-epileptogenic prevention remains unachieved\ncompeting_approaches: Multidien (multi-day) seizure-risk forecasting via chronic intracranial EEG & wearables (Baud/Cook); inhibitory interneuron stem-cell transplantation (NRTX-1001 clinical trials 2024–2026!); closed-loop responsive neurostimulation (RNS) & focused-ultrasound ablation"
+}

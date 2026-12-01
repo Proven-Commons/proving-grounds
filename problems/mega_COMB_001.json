@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_001",
+  "title": "Hadwiger's Conjecture (Graph Coloring and Clique Minors)",
+  "statement": "Does every finite loopless graph G with chromatic number χ(G) ≥ k necessarily contain the complete graph K_k as a graph minor (generalizing the Four Color Theorem to all k ≥ 1)?",
+  "field": "Structural Graph Theory & Coloring",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1943,
+  "originators": [
+    "Hugo Hadwiger"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Premier Open Problem in Graph Theory)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-003",
+    "COMB-006",
+    "COMB-008",
+    "GEOM-070",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: χ(G) ≥ k  ==>  K_k ≼_{minor} G   (open for all k ≥ 7)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; Delcourt-Postle's breakthrough O(k log log k) upper bound (2021-2025) remains purely human extremal graph theory.\nregistry_source: Bondy-Murty Graph Theory / Seymour Hadwiger Survey\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for k ≤ 6 (k=5,6 equivalent to Four Color Theorem); Delcourt & Postle (2021/2025) shattered the 40-year Kostochka-Thomason barrier down to O(k log log k) colors for K_k-minor-free graphs; even linear O(k) and the exact case k = 7 remain open!\ncompeting_approaches: Robertson-Seymour-Thomas (1993) reduction of k=6 to Four Color Theorem; Norin-Postle-Song (2019) breaking the 1980s O(k √log k) Kostochka-Thomason barrier; Delcourt-Postle (2021-2025) O(k log log k) & linear fractional/odd-minor bounds; K_7 minor minimal counterexample structure"
+}

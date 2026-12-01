@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_016",
+  "title": "Classification Theory Dividing Lines Beyond NIP & Simple Theories (NSOP₁ / NTP₂)",
+  "statement": "Can a complete, canonical map of model-theoretic dividing lines (NSOP_1, NTP_2, k-NIP, Keisler's order) be constructed with unified independence calculi generalizing non-forking and Kim-independence to all tame unstable theories?",
+  "field": "Model Theory (Stability & Neostability)",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1978,
+  "originators": [
+    "Saharon Shelah / Artem Chernikov / Nicholas Ramsey / Maryanthe Malliaris"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-013",
+    "LOG-019",
+    "LOG-020",
+    "HUB:RAMSEY"
+  ],
+  "related": [],
+  "notes": "formal_expression: Stable ⊂ Simple ⊂ NSOP_1;   NIP ⊂ NTP_2;   Complete structure of Keisler's order ⊴ ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active human research frontier in neostability theory\nregistry_source: Shelah Classification Theory / Neostability Map\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Kim-independence revolutionized NSOP_1 theories (including ω-free PAC fields and bilinear forms) and NIP_k links to higher-order graph regularity, yet a unified calculus for NTP_2 and full Keisler's order structure remains open\ncompeting_approaches: Kaplan–Ramsey Kim-independence in NSOP_1; Malliaris–Shelah Keisler's order & p = t breakthrough; Chernikov–Towsner hypergraph regularity and higher-arity NIP_k"
+}

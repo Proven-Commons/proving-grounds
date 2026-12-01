@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_022",
+  "title": "Compositional Systematic Generalization & Length Extrapolation Beyond Context Windows",
+  "statement": "Why do neural sequence models master complex in-distribution reasoning yet abruptly fail when asked to compose familiar rules to 10× greater nesting depth or sequence length—and what architecture achieves true algebraic systematicity?",
+  "field": "Cognitive AI & Neural Architectures",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "Jerry Fodor & Zenon Pylyshyn / Brenden Lake & Marco Baroni"
+  ],
+  "prize": {
+    "label": "Cognitive AI & Compositional Generalization Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-002",
+    "AI-023",
+    "AI-025",
+    "HUB:SYMBOL_GROUNDING"
+  ],
+  "related": [],
+  "notes": "formal_expression: Train on Depth d ≤ D_0  ==>  Exact Zero-Error Generalization on Compositional Depth d = 10 D_0\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Open cognitive-AI gap; transformers still degrade sharply on algorithmic length extrapolation beyond trained depth\nregistry_source: SCAN / COGS / Algorithmic Extrapolation Benchmarks\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Looped transformers and chain-of-thought scratchpads extend length extrapolation substantially on arithmetic and formal grammars, yet true unrestricted systematic compositionality matching algebraic parsers remains elusive in pure neural weights\ncompeting_approaches: Recurrent-depth / looped transformers (adaptive compute depth); external differentiable scratchpads & Turing-complete tool calling; Abacus / relative positional encodings; neuro-symbolic program induction"
+}

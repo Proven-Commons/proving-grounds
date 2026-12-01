@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_036",
+  "title": "Hardware-Rooted Supply-Chain Trust, Trojan-Free Silicon Inspection & PUF Unclonability",
+  "statement": "How can a chip designer non-destructively verify with mathematical certainty that a fabricated 100-billion-transistor 2 nm chip built in an untrusted offshore foundry contains ZERO stealth hardware Trojans, dopant-level backdoors, or machine-learning-clonable PUF flaws?",
+  "field": "Hardware Trust & Semiconductor Security",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2007,
+  "originators": [
+    "DARPA TRUST / Ramesh Karri / Srinivas Devadas / Hardware Trojan Community"
+  ],
+  "prize": {
+    "label": "DARPA TRUST / Zero-Trust Silicon Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-018",
+    "HW-041",
+    "AI-013",
+    "HUB:CRYPTO_OWF"
+  ],
+  "related": [],
+  "notes": "formal_expression: Non-Destructively Certify Fabricated Silicon (10^{11} Transistors) ≡ Golden GDSII  (Zero Stealth Dopant Trojans)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Critical geopolitical-security open problem; verifying that a 2 nm foundry did not insert a 5-transistor stealth hardware Trojan among 100B transistors is unsolved\nregistry_source: IEEE HOST / DARPA TRUST & Hardware Assurance Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: X-ray ptychography imaged 14 nm copper layers non-destructively in small regions (requiring synchrotron beams), yet dopant-level Trojans (invisible to geometry imaging!) and sub-2nm full-die inspection remain vastly beyond current metrology throughput\ncompeting_approaches: Ptychographic X-ray laminography non-destructive 3D chip imaging (PSI/MIT); split manufacturing & logic locking; ML-resistant Physical Unclonable Functions (PUFs); runtime self-checking redundant execution monitors"
+}

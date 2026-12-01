@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_033",
+  "title": "Irrationality of Brun's Twin-Prime Constant B_2",
+  "statement": "Is Brun's constant B_2 = ∑_{p, p+2 prime} (1/p + 1/(p+2)) ≈ 1.9021605831... irrational (which would strictly imply there are infinitely many twin primes)?",
+  "field": "Analytic & Sieve Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1919,
+  "originators": [
+    "Viggo Brun"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Implies Twin Prime Conjecture)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 2,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 3,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:TWIN_PRIME",
+    "XNT-031",
+    "XNT-032"
+  ],
+  "related": [],
+  "notes": "formal_expression: B_2 = (1/3 + 1/5) + (1/5 + 1/7) + (1/11 + 1/13) + ... ∉ ℚ ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; proving B_2 irrational would immediately prove the Twin Prime Conjecture\nregistry_source: Brun 1919 / Prime Constants Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Estimated via twin prime counts up to 10^{18} as B_2 ≈ 1.902160583104 ± 10^{-9}; because proving B_2 ∉ ℚ strictly implies the Twin Prime Conjecture, it inherits the full parity barrier of sieve theory\ncompeting_approaches: Twin-prime sieve asymptotics; Hardy–Littlewood twin-prime constant extrapolation; irrationality criteria for slowly converging prime-reciprocal sums"
+}

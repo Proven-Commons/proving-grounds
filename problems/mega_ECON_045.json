@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_045",
+  "title": "Quantitative Laws of Polarization, Information Cascades & Epistemic Resilience in Social Networks",
+  "statement": "What exact feedback loops between human tribal psychology, recommendation algorithms, synthetic AI persuasion, and network topology trigger phase transitions into affective hyper-polarization—and how do we engineer epistemically resilient public spheres?",
+  "field": "Computational Social Science & Network Sociology",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1992,
+  "originators": [
+    "Sushil Bikhchandani, David Hirshleifer & Ivo Welch / Duncan Watts / Cass Sunstein / Filippo Menczer"
+  ],
+  "prize": {
+    "label": "Computational Social Science & Civic Integrity Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-002",
+    "ECON-037",
+    "ECON-038",
+    "ECON-047",
+    "PHIL-039"
+  ],
+  "related": [],
+  "notes": "formal_expression: Coupled Opinion-Topology Dynamics d(x_i, A_{ij})/dt  ==>  Bimodal Polarization Phase Transition vs. Consensus\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Bridging Matrix-Factorization Ranking Active — Polarization Dynamics Unsolved\nregistry_source: PNAS / Science / Nature Computational Social Science\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Large-scale platform experiments showed chronological feeds alone did not quickly reverse offline partisan animosity as assumed, while bridging-consensus algorithms emerged as a promising but still incomplete design paradigm\ncompeting_approaches: Bridging-Based Ranking Algorithms (Community Notes Matrix Factorization, Ovadya-Thorburn); Bounded-Confidence Opinion Dynamics (Deffuant, Hegselmann-Krause); Large-Scale Platform Field Experiments (2023–2025 Meta/X collaborations); Media-Literacy & Friction Inoculation"
+}

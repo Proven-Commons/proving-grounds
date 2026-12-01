@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_012",
+  "title": "Group Field Theory (GFT), Spin Foams & Tensor Models for Pre-Geometric Spacetime",
+  "statement": "Can classical spacetime emerge as a hydrodynamic Bose–Einstein condensate of pre-geometric 'atoms of space' governed by a renormalizable rank-4 Group Field Theory or melonic tensor model?",
+  "field": "Pre-Geometric Quantum Gravity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1991,
+  "originators": [
+    "Djamel Boulatov, Daniele Oriti, Razvan Gurau & Vincent Rivasseau"
+  ],
+  "prize": {
+    "label": "Quantum Gravity & Random Geometry Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-001",
+    "GR-008",
+    "GR-018",
+    "GR-044"
+  ],
+  "related": [],
+  "notes": "formal_expression: S[φ] = ∫ dg_i φ̄ 𝒦 φ + λ ∫ φ^5  (condensate ⟨φ⟩ ≠ 0  ==>  emergent Friedmann cosmology?)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof; proving geometric condensate phase transitions produce realistic 4D GR perturbations remains open\nregistry_source: Tensor Models & Group Field Theory Quantum Gravity Literature\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: GFT condensates reproduce bouncing isotropic Friedmann dynamics at mean-field level, yet deriving full anisotropic cosmological perturbations and smooth local gravitational waves from pre-geometric quanta stays open\ncompeting_approaches: GFT condensate cosmology (Oriti–Gielen–Sindoni); Gurau 1/N colored tensor expansion; SYK-like melonic tensor field theories; functional RG for non-local combinatoric interactions"
+}

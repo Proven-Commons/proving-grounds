@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_030",
+  "title": "Tusnády's Combinatorial Discrepancy Problem for Planar Axis-Aligned Rectangles",
+  "statement": "For EVERY set P of n points in the unit square [0, 1]^2, can P be two-colored with ±1 so that EVERY axis-aligned rectangle R ⊆ [0, 1]^2 has discrepancy |∑_{p ∈ P ∩ R} χ(p)| ≤ O(log n) (matching Schmidt's Ω(log n) lower bound)?",
+  "field": "Combinatorial Discrepancy Theory & Quasi-Monte Carlo",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Gábor Tusnády (formalized by József Beck 1981 & Jiří Matoušek)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Crown Problem of Discrepancy Theory)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XCOMB-022",
+    "XCOMB-024",
+    "XGEOM-016",
+    "XNT-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: disc(n, Rect_2) = max_{|P|=n} min_{χ:P→{±1}} max_{R axis-box} |∑_{p∈P∩R} χ(p)|  =?  Θ(log n)   (known: [Ω(log n), O(log^{3/2} n)])\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; Nikolov–Matoušek (2015) achieved O((log n)^{3/2}) vs. the Ω(log n) Schmidt lower bound, leaving the exact √(log n) gap open after 45 years\nregistry_source: Beck 1981 / Matoušek Geometric Discrepancy / Nikolov 2017\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Schmidt (1972) proved Ω(log n) lower bound and Beck (1981) proved O(log^4 n), sharpened successively via Bansal–Garg and Matoušek–Nikolov (2015) to O((log n)^{3/2}); closing the final √(log n) exponent gap between log n and (log n)^{3/2} is the single most famous open problem in geometric discrepancy theory\ncompeting_approaches: Banaszczyk Gaussian-measure & partial-coloring Lovett–Meka / Bansal–Dadush–Garg algorithms; Matoušek–Nikolov (2015) hereditary-discrepancy determinant-lower-bound / γ_2-norm characterization (achieved O(log^{3/2} n)); Nikolov (2017) O(log^{d - 1/2} n) in ℝ^d"
+}

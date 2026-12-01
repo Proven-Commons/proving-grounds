@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_002",
+  "title": "High-Thrust Non-Chemical Space Propulsion Beyond the Tsiolkovsky Rocket Tyranny",
+  "statement": "How can spacecraft break the exponential chemical-propellant mass fraction ceiling (I_sp <= 460 s) by achieving simultaneously high thrust and ultra-high specific impulse (I_sp > 5,000-100,000 s) for rapid interplanetary and interstellar transit?",
+  "field": "Astronautical & Propulsion Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1903,
+  "originators": [
+    "Konstantin Tsiolkovsky / Robert Goddard / Freeman Dyson"
+  ],
+  "prize": {
+    "label": "NASA/DARPA DRACO / Breakthrough Starshot",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-001",
+    "HUB:FUSION_PLASMA",
+    "ENG-004",
+    "ENG-007",
+    "ENG-023"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δv = I_sp g_0 ln(m_0 / m_f)  (Chemical I_sp <= 460 s vs. Nuclear/Fusion I_sp ~ 10^3-10^5 s)\nstatus_2026: Completely Open\nai_verification_nov2026: None — Hardware/Propulsion Frontier\nregistry_source: NASA Space Technology Grand Challenges / DARPA DRACO\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Reusable chemical launch vehicles slashed Earth-to-LEO costs 20x, yet chemical rockets remain trapped by molecular bond-energy ceilings (~460 s), while high-I_sp Hall/ion thrusters offer millinewton thrust and fusion drives remain conceptual\ncompeting_approaches: Nuclear Thermal Propulsion (NTP, DARPA DRACO); megawatt Nuclear Electric Propulsion (NEP); Direct Fusion Drive (DFD) & pulsed fission-fusion; laser-beamed light sails; orbital cryogenic propellant depots"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_017",
+  "title": "Caccetta–Häggkvist Conjecture on Short Directed Cycles",
+  "statement": "Must EVERY n-vertex simple directed graph with minimum out-degree at least n/r (for integer r ≥ 3) contain a directed cycle of length at most r (in particular, does minimum out-degree ≥ n/3 force a directed triangle)?",
+  "field": "Extremal & Directed Graph Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1978,
+  "originators": [
+    "Louis Caccetta & Roland Häggkvist"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-016",
+    "COMB-018",
+    "COMB-023",
+    "COMB-027"
+  ],
+  "related": [],
+  "notes": "formal_expression: δ^+(D) ≥ n / r  ==>  girth(D) ≤ r   (even r = 3: δ^+(D) ≥ n/3 ==> directed C_3 ?)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No proof; flag-algebra SDP calculations (Hladký-Král'-Norin, Razborov) tightened the r = 3 constant down to 0.3465 without reaching 1/3.\nregistry_source: Caccetta-Häggkvist (1978) / Sullivan & Razborov Digraph Survey\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Even the triangle case r = 3 (conjectured 1/3 ≈ 0.3333 n) stands at 0.3465 n via heavy flag-algebra SDP optimization (Hladký-Král'-Norin), while general r has additive error +73 (Shen) instead of exact 0; exact conjecture remains open across all r ≥ 3!\ncompeting_approaches: Chvátal-Szemerédi (1983) & Shen (2000) additive bound δ^+ ≥ n/r + 73; Hladký-Král'-Norin (2017) flag-algebra bound δ^+ ≥ 0.3465 n for r=3; Razborov / Grzesik-Janzer-Nagy; Seymour Second Neighborhood link"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_012",
+  "title": "Moravec's Paradox & Generalist Embodied Physical World Modeling",
+  "statement": "Why do AI models excel at Olympiad mathematics and software synthesis while struggling to fold arbitrary laundry, handle slippery fragile food, or generalize a 3-year-old's physical common sense across unseen kitchens—and how do we break the embodied data wall?",
+  "field": "Embodied AI & Robotics Foundation Models",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "Hans Moravec / Rodney Brooks"
+  ],
+  "prize": {
+    "label": "Global Humanoid & Embodied AI Industry Race",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-002",
+    "AI-033",
+    "SYS-004",
+    "SYS-010",
+    "SYS-033"
+  ],
+  "related": [],
+  "notes": "formal_expression: Vision-Language-Tactile-Action (VLTA) Policy π(a_t | o_{1:t}) with >99.9% Zero-Shot Unstructured Contact Reliability\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active robotics-AI convergence frontier; 2025-2026 VLA models handle lab demos but fail 99.9% open-home reliability\nregistry_source: Embodied AI & Generalist Robotics Grand Challenges\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Generalist humanoid and bimanual VLA systems perform impressive multi-step chores in controlled labs, yet performance collapses on novel deformable objects, occluded contacts, and out-of-distribution household messes\ncompeting_approaches: Vision-Language-Action (VLA) foundation models; GPU-accelerated differentiable physics simulators (Isaac/MuJoCo) with tactile skins; video-pretrained physical world models; large-scale human egocentric & teleoperation corpora"
+}

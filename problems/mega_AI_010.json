@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_010",
+  "title": "Worst-Case Adversarial Robustness & Certified Defenses in High-Dimensional Deep Perception",
+  "statement": "Why do superhuman deep vision and multimodal models remain catastrophically vulnerable to tiny imperceptible Lp perturbations and physical adversarial patches—and can any model achieve simultaneously high clean accuracy and human-level worst-case robustness?",
+  "field": "Adversarial Machine Learning & Security",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Christian Szegedy, Ian Goodfellow, Aleksander Mądry, Nicholas Carlini"
+  ],
+  "prize": {
+    "label": "RobustBench / DARPA GARD Legacy",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-019",
+    "AI-054",
+    "SYS-002",
+    "SYS-045"
+  ],
+  "related": [],
+  "notes": "formal_expression: min_θ E_{(x,y)} [ max_{‖δ‖_p ≤ ε} ℒ(f_θ(x + δ), y) ]  (Certified Accuracy vs. Clean Accuracy Pareto Wall)\nstatus_2026: Completely Open\nai_verification_nov2026: Open 13-year security chasm; multimodal vision-language models remain trivially broken by imperceptible perturbations\nregistry_source: RobustBench / Adversarial ML & AI Security Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: After 13 years of research, even frontier multimodal foundation models fall to single-image gradient perturbations and physical adversarial stickers; clean-vs-robust accuracy trade-offs and non-Lp semantic attacks remain wide open\ncompeting_approaches: Adversarial training (PGD/TRADES); randomized smoothing certificates; diffusion purification; biologically inspired foveated/top-down generative analysis-by-synthesis perception; certified interval bound propagation"
+}

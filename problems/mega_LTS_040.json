@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_040",
+  "title": "OEIS A179537 Supercongruence: Zhi-Wei Sun Central Binomial Sum Mod p^2",
+  "statement": "For every prime p with Legendre symbol (p/7)=1 written as p = x^2 + 7y^2, does the alternating central-binomial sum a(k) = sum C(k,j)^2 C(k-j,j)^2 (-16)^j satisfy sum_{k=0}^{p-1} (-1)^k a(k) == 4x^2 - 2p (mod p^2)?",
+  "field": "p-adic Supercongruences & Modular Forms",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2010,
+  "originators": [
+    "Zhi-Wei Sun (OEIS A179537)"
+  ],
+  "prize": {
+    "label": "OEIS A179537 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:BSD",
+    "HUB:LANGLANDS",
+    "HUB:RIEMANN"
+  ],
+  "related": [],
+  "notes": "formal_expression: sum_{k=0}^{p-1} (-1)^k a(k) == 4x^2 - 2p (mod p^2)  for p = x^2 + 7y^2\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: OEIS (OeisA179537.conjecture1)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: One of hundreds of Zhi-Wei Sun p-adic supercongruences systematically formalized into Lean 4 targets on Left to Solve.\ncompeting_approaches: Gross-Koblitz p-adic Gamma formulas, Wilf-Zeilberger creative telescoping, CM elliptic curve / Hecke eigenform Picard-Fuchs equations"
+}

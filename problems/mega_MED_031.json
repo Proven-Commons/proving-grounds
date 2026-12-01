@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_031",
+  "title": "Pancreatic Ductal Adenocarcinoma (PDAC) Early Detection & Desmoplastic Stroma Penetration",
+  "statement": "Why is pancreatic cancer diagnosed at unresectable late stages in >80% of patients (5-year survival ~13%), and how can we breach its dense fibrotic stroma, KRAS-driven immune desert, and early occult dissemination to convert PDAC into a curable disease?",
+  "field": "Oncology & Gastroenterological Medicine",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1935,
+  "originators": [
+    "Allen Whipple / David Tuveson / Dafna Bar-Sagi / Vinod Balachandran"
+  ],
+  "prize": {
+    "label": "Lustgarten Foundation / Stand Up To Cancer / NCI PDAC",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-017",
+    "MED-032",
+    "MED-033",
+    "MED-008",
+    "BIO-024"
+  ],
+  "related": [],
+  "notes": "formal_expression: >90% KRAS-Mutant PDAC + Dense Fibrotic Stroma + Silent Late Presentation ==> 5-Year Survival ~13% -> >80%?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Pan-RAS inhibitors and personalized mRNA vaccines (autogene cevumeran) yielded breakthrough 2024–2026 survival signals; asymptomatic Stage-I screening & curing metastatic PDAC (~13% 5-yr survival) remain unsolved\nregistry_source: NCI Recalcitrant Cancer Research Act / Pancreatic Cancer Action Network\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: 2024–2026 clinical breakthroughs with pan-RAS inhibitors and individualized mRNA vaccines delivered the strongest PDAC therapeutic signals in decades, yet asymptomatic early detection without excessive false-positive pancreatic biopsies and curing resistant metastatic PDAC remain unsolved\ncompeting_approaches: Direct pan-RAS(ON) molecular-glue inhibitors (daraxonrasib/RMC-6236 Phase III 2025–2026!); individualized mRNA neoantigen vaccines inducing durable 3+ year T-cell immunity post-resection (Balachandran Nature 2023–2025!); AI pre-diagnostic EHR/CT risk detection + blood exosome/protease biomarkers"
+}

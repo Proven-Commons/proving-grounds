@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_058",
+  "title": "Scalable End-to-End Formal Verification of Concurrent & Cyber-Physical Software",
+  "statement": "Despite Rice's Theorem undecidability in general, how can we slash the engineering cost of end-to-end formal verification by 10–50× so million-line concurrent operating systems, distributed protocols, optimizing compilers, and autonomous cyber-physical controllers are routinely mathematically proved bug-free from silicon to application?",
+  "field": "Formal Methods & Programming Languages",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1969,
+  "originators": [
+    "C. A. R. Hoare / Robert Floyd / Edsger Dijkstra / Edmund Clarke"
+  ],
+  "prize": {
+    "label": "DARPA PROVERS / Turing Award Lineage (Hoare, Clarke)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-033",
+    "LOG-034",
+    "CS-059",
+    "HUB:SAFE_AUTONOMY",
+    "HUB:AI_ALIGNMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ concurrent execution trace σ of System S:  σ ⊨ SafetySpec Φ   at < 2× conventional engineering cost ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active AI-assisted engineering — LLM-assisted Verus/Dafny/Lean proof synthesis accelerating systems verification (2024–2026), yet full-stack cost & specification-fidelity gaps remain open\nregistry_source: DARPA PROVERS / CAV–POPL Grand Challenge\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Verified components like seL4, CompCert, AWS Cedar/s2n, and Verus-verified Rust storage/OS modules proved feasibility, and 2025–2026 LLM proof-synthesis tools cut manual proof-writing overhead substantially, yet full-stack concurrent/hardware/ML verification remains prohibitively expensive and vulnerable to spec bugs\ncompeting_approaches: Higher-order concurrent separation logic (Iris / RustBelt); verified microkernels & compilers (seL4, CompCert, CakeML); Verus/Dafny SMT-automated Rust/C verification; LLM-guided loop-invariant & proof-script synthesis paired with Lean/Rocq checkers"
+}

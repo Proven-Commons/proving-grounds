@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_006",
+  "title": "Unconventional Pairing in Iron-Based Superconductors (Pnictides & Chalcogenides)",
+  "statement": "How do multi-orbital Hund's coupling, electronic nematicity, and interfacial phonons cooperate to produce s± or orbital-selective pairing—especially ~65–100 K superconductivity in monolayer FeSe on SrTiO3 without hole pockets?",
+  "field": "Strongly Correlated Solids",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "Hideo Hosono / Igor Mazin / Qimiao Si"
+  ],
+  "prize": {
+    "label": "Condensed Matter Superconductivity Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-001",
+    "CM-007",
+    "CM-011",
+    "CM-046"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δ(k_e) = -Δ(k_h)  (s± sign-changing gap)  vs.  Monolayer FeSe/SrTiO_3 (T_c > 65 K, no Γ hole pocket)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; DMFT + DFT workflows model Hund's-metal multi-orbital correlations\nregistry_source: Condensed Matter Unconventional Superconductivity Reviews (Hirschfeld–Korshunov–Mazin)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Hund's-metal physics and nematic quantum criticality are established across bulk pnictides, yet why monolayer FeSe/SrTiO3 boosts T_c nearly 8× over bulk FeSe (8 K) and whether bulk Fe(Te,Se) hosts true topological Majorana vortex cores remain unresolved\ncompeting_approaches: Spin-fluctuation s± pairing; orbital-fluctuation s++ pairing; Hund's-metal DMFT; interfacial optical phonon forward-scattering enhancement in FeSe/SrTiO3; quasiparticle interference (QPI) phase-sensitive STM"
+}

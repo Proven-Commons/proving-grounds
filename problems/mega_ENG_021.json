@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_021",
+  "title": "Hydrogen Embrittlement Prevention in High-Strength Pipeline Steels & Cryogenic Aerospace Alloys",
+  "statement": "Atomic hydrogen diffuses invisibly into high-strength steels, slashing fracture toughness by >50% and causing sudden brittle explosions; which competing atomic mechanism (HELP, HEDE, AIDE) dominates under service stress, and how do we design immune alloys and repurposed pipelines?",
+  "field": "Metallurgical & Mechanical Integrity Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1875,
+  "originators": [
+    "William H. Johnson / Hydrogen Metallurgy Community"
+  ],
+  "prize": {
+    "label": "DOE H2@Scale Pipeline Materials / Clean Hydrogen Partnership",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-001",
+    "HUB:FRACTURE",
+    "ENR-019",
+    "ENG-011",
+    "ENG-034"
+  ],
+  "related": [],
+  "notes": "formal_expression: Interstitial H Diffusion + Dislocation-Trap Binding Energy -> Premature Intergranular Decohesion\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — Atomistic Metallurgy Frontier\nregistry_source: DOE H2@Scale / ASME B31.12 / Materials Science Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Atom-probe tomography directly visualized hydrogen at grain boundaries, yet predicting crack growth rates in decades-old natural gas pipelines repurposed for 100% H2 remains uncertain enough to block massive global rollout\ncompeting_approaches: Nanoscale carbide/precipitate irreversible hydrogen traps; ultra-thin graphene/oxide permeation barrier linings; atom-probe tomography of trapped H; dual-phase & high-entropy H-resistant alloys"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_014",
+  "title": "Edwards–Anderson 3D Short-Range Spin Glass: RSB vs. Droplet Ground States",
+  "statement": "Does the physical 3D short-range Edwards–Anderson Ising spin glass exhibit infinitely many pure thermodynamic states with Parisi replica symmetry breaking (RSB) and an Almeida–Thouless transition line in a magnetic field, or only a single pair of spin-flip ground states (Fisher–Huse droplet picture)?",
+  "field": "Spin Glasses & Disordered Statistical Mechanics",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "Sam Edwards & Philip Anderson / Giorgio Parisi / Daniel Fisher & David Huse / Charles Newman & Daniel Stein"
+  ],
+  "prize": {
+    "label": "Nobel-Lineage Open Problem (Parisi 2021)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-015",
+    "STAT-016",
+    "HUB:GLASS_TRANSITION",
+    "STAT-030"
+  ],
+  "related": [],
+  "notes": "formal_expression: H_{EA}(σ) = −∑_{⟨i,j⟩ ∈ E(ℤ³)} J_{ij} σ_i σ_j:   |#PureStates(β > β_c)| = 2 (Droplet)  vs.  ∞ (Parisi RSB) ?\nstatus_2026: Completely Open\nai_verification_nov2026: None — 50-year-old central controversy of disordered systems\nregistry_source: Newman–Stein / Parisi Spin Glass Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Even after Giorgio Parisi's 2021 Nobel Prize for mean-field RSB, we still lack a mathematical proof that the 3D Edwards–Anderson model even has more than one pure state at low temperature—leaving RSB vs. droplet completely unsettled in d = 3\ncompeting_approaches: Newman–Stein metastate formalism & incongruent ground states; Janus II/III custom-FPGA 3D spin glass simulations; rigorous Ghirlanda–Guerra perturbations; renormalization group around d = 6"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_062",
+  "title": "Electrosynthetic & Photoredox Scaling Laws: Eliminating Mass-Transport & Photon-Penetration Limits",
+  "statement": "How can organic photoredox catalysis (limited by Beer–Lambert millimeter light attenuation) and organic electrosynthesis (limited by electrode fouling, supporting-electrolyte waste, and ohmic heating) be scaled seamlessly from milligram discovery vials to >100-ton pharmaceutical and commodity reactors?",
+  "field": "Process Chemistry & Electrified Synthesis",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "David W. C. MacMillan, Phil S. Baran, Timothy Noël & Song Lin"
+  ],
+  "prize": {
+    "label": "DOE Industrial Decarbonization & Electrified Chemistry Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-020",
+    "CHEM-040",
+    "CHEM-043",
+    "FLD-021"
+  ],
+  "related": [],
+  "notes": "formal_expression: I(z) = I_0 e^{-ε c z} (mm penetration wall)  &  V_{ohm} = I R_{sol} (low organic conductivity)  at ton scale\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; coupled multiphysics CFD + electrokinetic/radiative-transfer reactors guide pilot plants\nregistry_source: Chemical Reviews (Noël / Baran) / Electrification of the Chemical Industry Roadmap\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Photoredox and electrochemistry now power hundreds of novel medicinal-chemistry C–C/C–N bond formations, yet >90% of commercial ton-scale processes remain thermochemical due to reactor fouling, high supporting-salt separation costs, and nonlinear photon/mass-transport scale-up failures\ncompeting_approaches: Narrow-gap continuous microfluidic & spinning-disk photoreactors/electroreactors (Noël); alternating-polarity AC electrolysis preventing electrode passivation; heterogeneous recyclable photocatalysts & solid-polymer-electrolyte zero-salt cells; paired anodic-cathodic convergent electrosynthesis"
+}

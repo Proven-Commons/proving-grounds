@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_005",
+  "title": "Automated Formal Proof Fidelity Auditing (Lean 4 Kernel Verification vs. Human Statement Semantics)",
+  "statement": "When autonomous AI systems output massive zero-sorry Lean 4 proof repositories (as in the Oct 2026 722-manuscript release and Nov 20, 2026 Riemann Hypothesis Lean archive), how can we mechanically and reliably audit that formal definitions and theorem statements are semantically identical to the canonical human mathematical problem—free of subtle definition drift, vacuous hypotheses, or hidden axiom leakage?",
+  "field": "Autoformalization, Formal Verification & AI Mathematics",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2024,
+  "originators": [
+    "Interactive Theorem Proving & AI-for-Math Verification Community (Lean 4 / Mathlib / 2026 Proof-Audit Crisis)"
+  ],
+  "prize": {
+    "label": "AI Mathematical Olympiad (AIMO) / Formal Math Verification Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-007",
+    "AI-032",
+    "AI-046",
+    "HUB:RIEMANN",
+    "HUB:BUSY_BEAVER"
+  ],
+  "related": [],
+  "notes": "formal_expression: KernelCheck(π : T_{Lean}) = OK  ∧  SemanticEquiv(T_{Lean}, T_{textbook}) =? Verified  (Zero sorry / Zero Vacuity)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Core meta-problem exposed by the Oct 2026 722-manuscript AI proof release & Nov 20, 2026 RH Lean 4 archive: zero-sorry kernel checks do not automatically guarantee semantic fidelity to canonical textbook statements\nregistry_source: Lean 4 / Mathlib Community, Nov 2026 AI Proof Verification Audits\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Following the October 2026 722-manuscript AI wave and the November 20, 2026 RH Lean 4 archive, axiom-auditing (`#print axioms`) catches explicit cheats, yet auditing whether bespoke formal definitions faithfully match classical analytical objects remains a severe human-bottlenecked crisis\ncompeting_approaches: Canonical benchmarked Mathlib statement registries; bidirectional informal-to-formal round-trip semantic checking; adversarial witness/counterexample model-checking of formal definitions; multi-prover independent cross-formalization (Lean/Coq/Isabelle)"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_001",
+  "title": "Continuum Hypothesis (CH) & Ultimate Foundations of Set Theory",
+  "statement": "Beyond ZFC independence, is there a canonical, maximally natural extension of ZFC settling whether 2^{ℵ_0} = ℵ_1, or is set theory irreducibly pluralistic (a multiverse)?",
+  "field": "Axiomatic Set Theory",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1878,
+  "originators": [
+    "Georg Cantor (Hilbert's 1st Problem)"
+  ],
+  "prize": {
+    "label": "Hilbert's 1st Problem",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-003",
+    "LOG-005",
+    "LOG-007",
+    "LOG-049",
+    "HUB:MIND_BODY"
+  ],
+  "related": [],
+  "notes": "formal_expression: 2^{ℵ_0} =? ℵ_1   (ZFC-independent; Ultimate-L ⊢ CH  vs.  MM^{++} ⊢ (*) ⊢ 2^{ℵ_0} = ℵ_2)\nstatus_2026: Independent / Undecidable Suspected\nai_verification_nov2026: None — ZFC independence formalized in Lean (Flypitch); foundational axiom selection remains open philosophical-mathematical dispute\nregistry_source: Hilbert's 23 Problems (#1) / Set Theory Canon\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Gödel (1940) and Cohen (1963) proved independence from ZFC; Asperó & Schindler (2021) proved MM^{++} implies (*), sharpening the fundamental clash between Ultimate-L (CH) and Forcing Axioms (¬CH) through 2026\ncompeting_approaches: Woodin's Ultimate-L program (implies CH); Asperó–Schindler forcing axiom MM^{++} proving Woodin's (*) (implies 2^{ℵ_0} = ℵ_2); Hamkins set-theoretic multiverse; Homotopy Type Theory / Univalent Foundations"
+}

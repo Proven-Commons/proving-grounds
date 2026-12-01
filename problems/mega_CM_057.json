@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_057",
+  "title": "Shear-Thickening Suspensions, Frictional Contact Percolation & Discontinuous Jamming",
+  "statement": "How do nanoscale surface roughness, sliding/rolling friction, electrostatics, and hydrodynamic lubrication quantitatively control the onset of discontinuous shear thickening (DST) and dynamic jamming fronts in dense suspensions?",
+  "field": "Soft Matter & Complex Rheology",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1972,
+  "originators": [
+    "Richard L. Hoffman, Heinrich Jaeger, Ryohei Seto & Matthieu Wyart"
+  ],
+  "prize": {
+    "label": "Soft Matter Rheology Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-002",
+    "FLD-028",
+    "FLD-030",
+    "HUB:PERCOLATION"
+  ],
+  "related": [],
+  "notes": "formal_expression: η(σ) ~ (φ_J(σ) - φ)^{-2}   with stress-activated lubrication-to-frictional transition at σ*\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; discrete-particle hydrodynamic-contact simulations and ultrasonic imaging test theories\nregistry_source: Annual Review of Fluid Mechanics (Morris 2020) / Soft Matter Jamming\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Wyart–Cates frictional percolation explained core features of cornstarch-like DST, yet predicting exact σ* and non-local dynamic jamming fronts from real colloidal surface chemistry and polydispersity remains unresolved\ncompeting_approaches: Wyart–Cates frictional-transition scaling; acoustic/ultrasonic orthogonal shear perturbation; nanoscale AFM measurements of interparticle hydrogen-bond & capillary contact forces; continuum suspension balance models"
+}

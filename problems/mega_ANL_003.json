@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_003",
+  "title": "Higher-Dimensional Kakeya Conjecture (n ≥ 4)",
+  "statement": "Must every Besicovitch (Kakeya) set K ⊂ ℝ^n in dimension n ≥ 4—containing a unit line segment in every direction ω ∈ S^{n-1}—necessarily have full Hausdorff and Minkowski dimension n?",
+  "field": "Harmonic Analysis & Geometric Measure Theory",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1917,
+  "originators": [
+    "Sōichi Kakeya / Abram Besicovitch / Charles Fefferman"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Post-2025 3D Breakthrough Momentum)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-024",
+    "ANL-025",
+    "ANL-026",
+    "ANL-028",
+    "GEOM-069"
+  ],
+  "related": [],
+  "notes": "formal_expression: K ⊂ ℝ^n contains unit segment in every ω ∈ S^{n-1}  ==>  dim_H(K) = n  (n ≥ 4)?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; Hong Wang & Joshua Zahl's landmark February 2025 proof of the 3D Kakeya conjecture is undergoing ongoing community verification and Lean 4 formalization discussions, while n ≥ 4 stays open.\nregistry_source: Fefferman-Bourgain-Tao Harmonic Analysis Hierarchy\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: n=2 proved by Davies (1971); n=3 famously SOLVED by Hong Wang & Joshua Zahl in February 2025! Extending multiscale induction past algebraic-hypersurface traps to dimensions n ≥ 4 remains one of analysis's premier open frontiers.\ncompeting_approaches: Wang-Zahl (Feb 2025) multiscale sticky/non-sticky induction & graininess (solved n=3!); Guth polynomial partitioning; Katz-Tao arithmetic combinatorics & sum-product estimates; Wolff hairbrush & high-dim slabs"
+}

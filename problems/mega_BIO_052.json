@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_052",
+  "title": "Organelle Evolution & Transition From Obligate Endosymbiont to True Organelle (Nitroplasts & Chromatophores)",
+  "statement": "What molecular tipping point converts a transient bacterial endosymbiont into a synchronously dividing, host-protein-importing eukaryotic organelle—as just discovered in the nitrogen-fixing nitroplast (UCYN-A)—and can we engineer synthetic nitrogen-fixing organelles into crops?",
+  "field": "Evolutionary Cell Biology & Symbiosis",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Thomas Cavalier-Smith / Jonathan Zehr / Eva Nowack"
+  ],
+  "prize": {
+    "label": "Gordon & Betty Moore Symbiosis / NSF Plant Synthetic Biology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-006",
+    "BIO-042",
+    "HUB:CATALYSIS_N2",
+    "BIO-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: Free-Living Cyanobacterium --> Endosymbiont Genome Reduction + Host Protein Import ==> True Organelle (Nitroplast)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Soft X-ray tomography & proteomics confirmed UCYN-A nitroplast (2024); general rules for protein-import evolution remain open\nregistry_source: Science 2024 Breakthrough / Moore Symbiosis Initiative\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: In 2024, UCYN-A in marine alga Braarudosphaera bigelowii was confirmed as the first known nitrogen-fixing eukaryotic organelle ('nitroplast'), opening a blueprint to understand organelle genesis and potentially engineer self-fertilizing cereals\ncompeting_approaches: UCYN-A nitroplast host-protein targeting motif decoding (Science/Cell 2024); Paulinella chromatophore comparative import machinery; synthetic endosymbiosis engineering in yeast and plants"
+}

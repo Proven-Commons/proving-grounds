@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_015",
+  "title": "Lebesgue's Universal Covering Problem for Unit-Diameter Planar Sets",
+  "statement": "What is the minimum area A* of a planar convex region capable of covering a congruent copy (via rigid motions) of EVERY planar set of diameter 1?",
+  "field": "Convex & Metric Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1914,
+  "originators": [
+    "Henri Lebesgue"
+  ],
+  "prize": {
+    "label": "Academic Prestige (112-Year Convex Geometry Classic)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XGEOM-014",
+    "XGEOM-023",
+    "XGEOM-012"
+  ],
+  "related": [],
+  "notes": "formal_expression: A* = inf{Area(C) : C convex ⊂ ℝ^2 covers every S with diam(S) ≤ 1}  ∈  [0.832, 0.8441153]\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; Philip Gibbs (2018) shaved the upper bound down to 0.8441153 vs. Brass–Sharifi lower bound 0.832, leaving exact shape and area unknown after 112 years\nregistry_source: Lebesgue 1914 / Brass–Moser–Pach Discrete Geometry / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Successive micro-shavings of Pál's truncated hexagon reached 0.8441153 (Gibbs 2018), while the best rigorous lower bound stands at 0.832 (Brass–Sharifi 2005); neither the exact optimal area nor even whether the unique minimizer is asymmetric has been proved\ncompeting_approaches: Pál regular-hexagon circumscription & corner-truncation sequence (Sprague, Hansen, Baez–Bagdasaryan–Gibbs 2015, Gibbs 2018); Brass–Sharifi (2005) simultaneous circle + Reuleaux-triangle + pentagon lower bound (0.832)"
+}

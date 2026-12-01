@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_023",
+  "title": "Vernacular & Passive Bioclimatic Architecture Translation into Modern High-Density Codes",
+  "statement": "Centuries-old vernacular passive strategies—Persian badgir windcatchers, mashrabiya evaporative screens, thermal courtyards, and thick adobe mass—cooled desert cities with zero electricity; how can we rigorously model and adapt them into fire-safe, high-density contemporary urban building codes?",
+  "field": "Bioclimatic Architecture & Traditional Building Science",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1963,
+  "originators": [
+    "Victor Olgyay / Hassan Fathy / Balkrishna Doshi / Francis Kéré"
+  ],
+  "prize": {
+    "label": "Aga Khan Award / PLEA Passive Architecture",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-006",
+    "ARC-013",
+    "ARC-042",
+    "ARC-045",
+    "ARC-019"
+  ],
+  "related": [],
+  "notes": "formal_expression: Passive Stack + Evaporative + Night-Flush Thermal Mass -> Zero Mechanical Cooling Across Climate Zones\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Bioclimatic Building Physics Frontier\nregistry_source: PLEA Passive Low Energy Architecture / Aga Khan Architecture\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Globalization homogenized glass-box towers from Dubai to Delhi despite massive solar heat gain; translating vernacular passive physics into high-rise fire/smoke compartmentalization codes and developer economics remains rare\ncompeting_approaches: CFD validation of contemporary windcatchers and solar chimneys; porous ceramic evaporative facade panels; double-skin shaded balconies replacing all-glass curtain walls; climate-zone performance-based codes"
+}

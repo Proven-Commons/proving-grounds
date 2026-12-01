@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_063",
+  "title": "Alon–Jaeger–Tarsi Conjecture for Prime Fields (p ≥ 5)",
+  "statement": "For EVERY prime p ≥ 5 (and every n ≥ 1) and EVERY invertible n × n matrix M over the prime finite field 𝔽_p, does there exist a nowhere-zero vector x ∈ (𝔽_p^×)^n such that M x is ALSO nowhere-zero?",
+  "field": "Combinatorial Linear Algebra & Finite Fields",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1989,
+  "originators": [
+    "Noga Alon, François Jaeger & Michael Tarsi"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-043",
+    "COMB-010",
+    "COMB-041",
+    "COMB-048"
+  ],
+  "related": [],
+  "notes": "formal_expression: M ∈ GL_n(𝔽_p) (p ≥ 5 prime)  ==>  ∃ x ∈ (𝔽_p^×)^n  such that  Mx ∈ (𝔽_p^×)^n ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No proof for primes p ≥ 5; Alon-Tarsi proved all non-prime prime powers q = p^k (k ≥ 2), leaving prime fields 𝔽_p (p ≥ 5) mysteriously open.\nregistry_source: Alon-Tarsi (1989) A Nowhere-Zero Point in Linear Mappings\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Amazingly, Alon & Tarsi (1989) proved the conjecture for EVERY prime power q = p^k with k ≥ 2 (e.g., 𝔽_4, 𝔽_8, 𝔽_9, 𝔽_{25}), and it is known false for 𝔽_2, 𝔽_3; yet for EVERY PRIME FIELD 𝔽_p with p ≥ 5 (even 𝔽_{101} or 𝔽_{10^9+7}!), it remains completely open after 37 years!\ncompeting_approaches: Alon-Tarsi (1989) Combinatorial Nullstellensatz proof for ALL non-prime prime powers q = p^k (k ≥ 2); elementary Schwartz-Zippel bound for n < p - 1; DeVos / Jaeger-Linial-Payan-Tarsi nowhere-zero flow and linear-code reductions"
+}

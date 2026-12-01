@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_043",
+  "title": "Exact Quantitative Bounds on Straightedge-Compass vs. Origami & Neusis Constructibility Extensions",
+  "statement": "What is the exact Galois-theoretic classification of all algebraic numbers and higher-dimensional polytopes constructible by simultaneous multi-fold origami axioms, rusty-compass constraints, or bounded-step neusis ruler marks?",
+  "field": "Classical Constructive Geometry & Galois Theory",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": -300,
+  "originators": [
+    "Euclid / Archimedes / Apollonius / Pierpont"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:SPHERE_PACK",
+    "HUB:LANGLANDS",
+    "HUB:HODGE",
+    "HUB:ERGONOMICS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Field Tower [ℚ(α):ℚ] = 2^a 3^b (Single-Fold Origami)  ->  General k-Fold Simultaneous Axioms?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; classical antiquity geometry generalized to multi-fold origami & tropical/algebraic degree limits.\nregistry_source: Classical Geometry Canon (Antiquity) / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Single-fold Huzita–Justin axioms capture degree 2^a 3^b extensions (solving angle trisection and cube doubling), while the exact constructible field hierarchy for simultaneous k-fold origami remains open.\ncompeting_approaches: Alperin-Lang origami Galois theory, solvable-group radical towers, algebraic-geometry intersection multiplicity, computational Gröbner bases"
+}

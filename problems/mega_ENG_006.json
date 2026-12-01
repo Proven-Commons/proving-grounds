@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_006",
+  "title": "Active Turbulent Drag Reduction & Aeroacoustic Noise Elimination",
+  "statement": "Can closed-loop active flow control, micro-riblet or superhydrophobic skins, or plasma actuators slash turbulent skin-friction drag by >30-50% on aircraft, ships, and pipelines while suppressing aeroacoustic noise?",
+  "field": "Fluid & Mechanical Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1938,
+  "originators": [
+    "Ludwig Prandtl / M. J. Lighthill / Aviation Efficiency Community"
+  ],
+  "prize": {
+    "label": "Clean Aviation EU / NASA Aeronautics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:TURBULENCE",
+    "HUB:OPTIMAL_CONTROL",
+    "ENG-016",
+    "ENG-026",
+    "ENG-028"
+  ],
+  "related": [],
+  "notes": "formal_expression: C_f(Turbulent) ~ 10 * C_f(Laminar)  ==>  Real-Time Wall-Shear Suppression with Net Energy Gain > 0\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Fluid-Control Frontier (Deep RL wall-control active)\nregistry_source: Clean Aviation EU / NASA Aeronautics / AIAA\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Deep RL discovered wall-actuation strategies exceeding 25% drag reduction in DNS simulations, yet surviving rain, ice, marine biofouling, and actuator power-weight penalties on commercial fleets remains unresolved\ncompeting_approaches: Shark-skin riblet films (5-8% drag cut); spanwise oscillating walls & DRL active micro-jets; air-layer lubrication for ship hulls; owl-inspired serrated trailing edges for quiet rotors and wind blades"
+}

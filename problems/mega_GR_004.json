@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_004",
+  "title": "Dimensionality & Signature of Spacetime (Why 3+1 Dimensions?)",
+  "statement": "Why does macroscopic spacetime possess exactly three large spatial dimensions and one timelike dimension (Lorentzian signature -,+,+,+) rather than 2+1, 9+1, or multiple time dimensions?",
+  "field": "Spacetime Structure & Higher Dimensions",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1917,
+  "originators": [
+    "Paul Ehrenfest / Theodor Kaluza & Oskar Klein / String & M-Theory"
+  ],
+  "prize": {
+    "label": "Eöt-Wash Precision Gravity / Fundamental Physics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-001",
+    "GR-005",
+    "GR-056",
+    "HUB:SPC4",
+    "QM-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: D = d_space + d_time = 3 + 1  (vs. 9+1 Superstring / 10+1 M-Theory / 10+2 F-Theory)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI derivation; dynamical selection of 3 spatial + 1 Lorentzian time dimension remains unexplained\nregistry_source: Ehrenfest Dimensionality Canon / String & Matrix Cosmology\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: Sub-millimeter torsion balances verify Newtonian inverse-square gravity down to ~38 microns and LHC Kaluza–Klein searches remain null; numerical IKKT matrix studies explore spontaneous 3+1 symmetry breaking\ncompeting_approaches: Brandenberger–Vafa string-winding decompactification; IKKT matrix model spontaneous SO(9,1) → SO(3,1) breaking; Causal Dynamical Triangulations (emergent 4D spectral dimension); Ehrenfest–Tegmark stability constraints"
+}

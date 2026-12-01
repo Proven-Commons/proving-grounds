@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_032",
+  "title": "Multi-Dimensional Optimal Mechanism & Revenue-Maximizing Auction Design Beyond Myerson",
+  "statement": "While Myerson solved single-item optimal auctions in 1981, selling even TWO items to ONE buyer yields bizarre infinite-menu randomized lotteries and non-monotonic revenue—what unified theory characterizes simple, near-optimal, collusion-resistant multi-dimensional mechanisms?",
+  "field": "Mechanism Design & Auction Theory",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Roger Myerson / Paul Milgrom & Robert Wilson / Sergiu Hart & Noam Nisan / Costis Daskalakis"
+  ],
+  "prize": {
+    "label": "Nobel Economics Lineage (Myerson 2007, Milgrom-Wilson 2020)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-031",
+    "ECON-033",
+    "ECON-037",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: Myerson 1D Optimal Mechanism (Closed Form)  vs.  2+ Item Multi-Dim Auction (Infinite Lottery Menus & #P-Hardness)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Deep-Learning RegretNet Approximates Auctions — Analytical Closed-Form Open\nregistry_source: Econometrica / ACM EC / Nobel Economics Lineage (Milgrom-Wilson 2020)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Optimal-transport duality and constant-factor simple-mechanism bounds made major headway, yet exact characterization for correlated multi-buyer combinatorial auctions (spectrum, cloud compute, ad slots) remains mathematically intractable\ncompeting_approaches: Daskalakis-Deckelbaum-Tzamos Optimal Transport Duality; Simple vs. Optimal Approximation Guarantees (Constant-Factor Bundle Pricing, Cai-Devanur-Weinberg); Deep-Learning Automated Mechanism Design (RegretNet / RochetNet)"
+}

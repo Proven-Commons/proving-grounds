@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_020",
+  "title": "Hyperbolic 3-Space Bellows Conjecture for Flexible Polyhedra",
+  "statement": "Must the volume of EVERY continuous flexible polyhedron in 3-dimensional hyperbolic space ℍ^3 remain constant during any continuous isometric flexion (without changing face shapes)?",
+  "field": "Discrete & Hyperbolic Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1997,
+  "originators": [
+    "Robert Connelly, Idzhad Sabitov & Anke Walz (post-Gaifullin 2015)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XGEOM-008",
+    "XGEOM-011",
+    "XGEOM-023"
+  ],
+  "related": [],
+  "notes": "formal_expression: P(t) ⊂ ℍ^3 continuous isometric flexion of polyhedron  ==>  d/dt Vol_{ℍ^3}(P(t)) ≡ 0 ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof in ℍ^3; Euclidean bellows proved in ALL dimensions d ≥ 3 (Sabitov 1996, Gaifullin 2012), spherical disproved (Alexandrov 1997), and odd-dim ℍ^{2k+1} proved ONLY for k ≥ 2 (Gaifullin 2015) — leaving 3D hyperbolic space ℍ^3 open!\nregistry_source: Connelly–Sabitov–Walz 1997 / Gaifullin 2015–2017\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Euclidean Bellows holds in all d ≥ 3 (Sabitov, Gaifullin), spherical Bellows FAILS in all S^d (Alexandrov), and Gaifullin (2015) proved hyperbolic Bellows in ALL odd dimensions ≥ 5 (using non-zero Dehn-invariant vanishing via algebraic-place valuations); 3-dimensional hyperbolic space ℍ^3 (and even ℍ^{2k}) remains completely open\ncompeting_approaches: Sabitov–Connelly–Walz Cayley–Menger polynomial volume-root proof (fails in ℍ^3 where volume is transcendental via Lobachevsky dilogarithms!); Gaifullin (2015) Dehn-invariant / scissors-congruence proof for odd-dim ℍ^{2k+1} (k ≥ 2); Schläfli differential volume formula"
+}

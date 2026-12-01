@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_061",
+  "title": "Hilbert's 10th Problem over the Rational Numbers Q",
+  "statement": "Does there exist a general Turing algorithm that decides whether an arbitrary multivariable polynomial equation f(x_1, ..., x_n) = 0 with integer coefficients has a solution in Q^n?",
+  "field": "Diophantine Equations & Computability",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1900,
+  "originators": [
+    "David Hilbert (Rational Extension post-Matiyasevich 1970)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-006",
+    "NT-005",
+    "HUB:BUSY_BEAVER",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: Is  {f ∈ ℤ[x_1,...,x_n] : ∃x ∈ ℚ^n, f(x) = 0}  recursive (decidable)?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Late 2024 human breakthroughs resolved O_K for all number fields; Oct 2026 OpenAI math release posted preprints on Q-adjacent variants under audit; Hilbert's 10th over Q itself remains open\nregistry_source: Hilbert's 10th Problem (Rational Field); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Matiyasevich (1970) proved undecidability over Z; landmark late-2024 breakthroughs by Koymans-Pagano and Alpöge-Bhargava-Shnidman proved undecidability over the rings of integers O_K of ALL number fields K; Oct 2026 OpenAI preprints targeted Q-variants under audit, while decidability over the field Q itself remains open\ncompeting_approaches: Mazur's conjecture on topology of rational points; Poonen's Diophantine definition of Z inside subrings of Q; elliptic curve rank-jump & additive combinatorics encodings; Green-Tao primes in arithmetic progressions"
+}

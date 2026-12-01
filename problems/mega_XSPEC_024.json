@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XSPEC_024",
+  "title": "Rapid-Response Planetary Defense Against Short-Warning Sub-Kilometer Near-Earth Asteroids",
+  "statement": "How can humanity guarantee complete early detection (including sunward-approaching asteroids) and reliable, fragmentation-safe deflection or controlled disruption of heterogeneous 50–500 m rubble-pile asteroids discovered with only months to a few years of impact warning?",
+  "field": "Planetary Defense & Astrodynamics",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1994,
+  "originators": [
+    "Eugene Shoemaker, Clark Chapman, David Morrison & NASA PDCO (post-DART 2022)"
+  ],
+  "prize": {
+    "label": "NASA PDCO / UN Space Mission Planning Advisory Group (SMPAG)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XSPEC-006",
+    "HUB:SPACE_PROPULSION",
+    "HUB:OPTIMAL_CONTROL",
+    "XSPEC-021"
+  ],
+  "related": [],
+  "notes": "formal_expression: Given warning Δt < 2 yr & rubble-pile β-factor uncertainty:  guarantee miss distance Δb > R_⊕ (zero hazardous fragments)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: DART (2022) proved kinetic deflection of rubble-pile Dimorphos with years of warning, yet >55% of city-killer (140 m–1 km) NEOs remain undiscovered and sub-year-warning deflection/disruption remains untested\nregistry_source: NASA PDCO / ESA Hera (2026 Arrival) / IAA Planetary Defense Conference\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: DART proved momentum-enhancement factor β ≈ 3.6 on Dimorphos, Rubin Observatory began deep southern-sky sweeps, and ESA's Hera spacecraft arrived at Didymos in late 2026 to measure internal rubble-pile structure; however, short-warning (<1 year) sunward blind spots and non-fragmenting deflection of porous monoliths/binaries remain unresolved\ncompeting_approaches: Space-based infrared surveys (NASA NEO Surveyor) + Vera C. Rubin Observatory (2025–2026 sweeps); ESA Hera close-up DART crater audit (late 2026); pulsed X-ray standoff ablation & hypervelocity kinetic-impactor readiness"
+}

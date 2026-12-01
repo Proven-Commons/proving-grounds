@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_050",
+  "title": "Origin of the Fine-Structure Constant (α ≈ 1/137.036) & Fundamental Dimensionless Ratios",
+  "statement": "Is the electromagnetic coupling constant α = e^2 / (4πε_0 ℏc) ≈ 1/137.035999177 uniquely fixed by mathematical consistency of an ultimate unified theory, or is it an environmental accident of a string landscape vacuum?",
+  "field": "Fundamental Constants & Theory of Everything",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1916,
+  "originators": [
+    "Arnold Sommerfeld, Arthur Eddington, Wolfgang Pauli & Richard Feynman"
+  ],
+  "prize": {
+    "label": "CODATA / Fundamental Physics Foundations",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 2,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-036",
+    "QM-037",
+    "GR-006",
+    "GR-062"
+  ],
+  "related": [],
+  "notes": "formal_expression: α^{-1} = 4πε_0 ℏc / e^2 = 137.035999177(21);   m_p / m_e ≈ 1836.15267\nstatus_2026: Completely Open\nai_verification_nov2026: No AI derivation; remains a profound unexplained pure number in fundamental physics\nregistry_source: Feynman QED Canon / CODATA Fundamental Constants\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Rubidium/cesium recoil interferometry and single-electron Penning traps measure α to <0.1 parts per billion (with a mild ~5σ Cs-vs-Rb recoil tension under investigation), while its theoretical origin remains wholly unknown\ncompeting_approaches: String moduli stabilization; Asymptotic Safety UV fixed-point predictions; GUT gauge-coupling unification running; anthropic stellar-nucleosynthesis bounds; atom-interferometry & g_e-2 precision tests"
+}

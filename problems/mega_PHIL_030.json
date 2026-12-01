@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_030",
+  "title": "Sleeping Beauty Problem, Indexical Self-Locating Belief & Bayesian Updating Under Amnesia",
+  "statement": "If a fair coin decides whether Sleeping Beauty wakes once (Heads) or twice with memory erasure (Tails), upon awakening should her credence in Heads be 1/2 (Halfer, Lewis) or 1/3 (Thirder, Elga)—and what is the universal law for updating centered self-locating beliefs?",
+  "field": "Formal Epistemology & Probability",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "Arnold Zuboff / Adam Elga ('Self-Locating Belief', 2000) / David Lewis"
+  ],
+  "prize": {
+    "label": "Core Formal Epistemology Paradox",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-028",
+    "PHIL-029",
+    "PHIL-031",
+    "PHIL-036",
+    "HUB:QM_MEASUREMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: Fair Coin P(H)=1/2; Wakenings: 1 if H, 2 if T (Amnesiac)  ==>  P_Awake(H) = 1/2 or 1/3?\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Formal Bayesian Epistemology)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Closely intertwined with quantum Many-Worlds probability derivations (Sebens-Carroll self-locating uncertainty) and stateless AI agents running parallel clones, yet Halfers and Thirders remain deadlocked after 25+ years\ncompeting_approaches: Thirderism (Elga, Briggs: Dutch-book & long-run frequency optimality); Halferism (Lewis, Bostrom: no new uncentered information gained); Double-Halferism (Meacham); Evidential vs. Causal Decision Theory links to Everettian Quantum Branching"
+}

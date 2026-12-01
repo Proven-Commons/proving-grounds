@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_029",
+  "title": "The Histone Code & Combinatorial Post-Translational Modification (PTM) Grammar",
+  "statement": "Do hundreds of combinatorial histone and proteome PTMs (methylation, acetylation, lactylation, ubiquitination) constitute a deterministic causal regulatory code, or largely redundant biophysical charge/threshold switches?",
+  "field": "Epigenetics & Proteomics",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "Brian Strahl & C. David Allis / Tony Kouzarides"
+  ],
+  "prize": {
+    "label": "NIH Epigenomics / Chemical Proteomics Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-023",
+    "BIO-027",
+    "BIO-004",
+    "MED-023"
+  ],
+  "related": [],
+  "notes": "formal_expression: Combinatorial PTM Vector M ∈ {0,1}^{>400} --> Causal Chromatin / Protein State Transition?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Deep-learning chromatin predictors parse correlative marks; causal vs. passenger roles of >400 PTM types remain experimental\nregistry_source: Epigenetics & Chemical Biology Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Single-locus CRISPR-epigenetic editing revealed many classic 'active' marks (like H3K4me1) are dispensable passengers in specific contexts, while newly discovered metabolic acylations (lactylation, dopaminylation) expand an undeciphered combinatorial space\ncompeting_approaches: dCas9 targeted epigenetic writer/eraser perturbation; genetic code expansion installing site-specific synthetic PTMs in vivo; top-down intact-proteoform mass spectrometry"
+}

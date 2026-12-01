@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_001",
+  "title": "High-Dimensional Nonlinear & Stochastic Optimal Control (Breaking Bellman's Curse)",
+  "statement": "How can we compute globally optimal feedback policies with rigorous Lyapunov stability guarantees in real time for high-dimensional (d > 100) nonlinear, hybrid, partially observable stochastic dynamical systems—escaping Bellman's exponential curse of dimensionality?",
+  "field": "Control Theory & Dynamic Optimization",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "Richard Bellman / Lev Pontryagin / Rudolf Kálmán"
+  ],
+  "prize": {
+    "label": "IEEE Control Systems Grand Challenges",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-002",
+    "SYS-014",
+    "SYS-021",
+    "SYS-029",
+    "AI-024"
+  ],
+  "related": [],
+  "notes": "formal_expression: -∂V/∂t = min_u [ L(x,u) + ∇V·f(x,u) + ½ Tr(σ σ^T ∇^2 V) ]  (HJB PDE scales as O(k^d) — Curse of Dimensionality)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Open 69-year mathematical control barrier; HJB PDE discretization scales as O(k^d), leaving d > 100 nonlinear stochastic control without global guarantees\nregistry_source: IEEE Control Systems Society Grand Challenges\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Deep RL empirically controls 100-DOF humanoid and plasma systems impressively, yet unlike linear-quadratic LQR/Kalman control it still lacks worst-case global optimality proofs and hard stability certificates outside observed training distributions\ncompeting_approaches: Tensor-train & low-rank HJB PDE solvers; physics-informed neural Lyapunov & value-function certificates; Model Predictive Control (MPC) + Reinforcement Learning hybrids; Koopman operator linear lifting"
+}

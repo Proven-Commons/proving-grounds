@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_038",
+  "title": "Counterfactual Causality in Historiography: Structural Forces vs. Individual Contingency",
+  "statement": "Because history occurs exactly once without controlled experimental replays, how can historians rigorously test counterfactual causal claims ('without Archduke Franz Ferdinand's wrong turn, would WWI have happened?') or measure structural determinism against individual 'Great-Man' contingency?",
+  "field": "Philosophy of History & Historical Methodology",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1869,
+  "originators": [
+    "Leo Tolstoy ('War and Peace') / Max Weber / E. H. Carr / Niall Ferguson / Aviezer Tucker"
+  ],
+  "prize": {
+    "label": "Core Philosophy of History Problem",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 4,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-033",
+    "HUM-036",
+    "PHIL-012",
+    "ECON-044",
+    "HUB:CAUSAL_INFERENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Single Realized Trajectory H_actual  ==>  How to Estimate Counterfactual Probability P(Y | do(¬X)) Without Re-Running History?\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Epistemology of Historical Causation)\nregistry_source: History and Theory / SEP Philosophy of History\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Quasi-experimental studies of random leader deaths/assassinations (Jones & Olken) empirically proved individual leaders DO measurably shift national growth and war paths in autocracies, yet separating structural inevitability from butterfly-effect contingency in unique mega-events remains fundamentally underdetermined\ncompeting_approaches: Weberian Objective Possibility & Minimal-Rewrite Counterfactuals (Tetlock-Belkin); Synthetic Control & Natural-Experiment Economic History (Jones-Olken leadership assassination quasi-experiments!); Bayesian Process Tracing; Comparative Macro-History"
+}

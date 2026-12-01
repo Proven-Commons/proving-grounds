@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_054",
+  "title": "Charged Lepton Flavor Violation (μ → eγ, μ → 3e, μ–e Conversion)",
+  "statement": "Since neutral neutrinos violate lepton flavor freely, why have charged lepton flavor transitions (μ → eγ, μ → 3e, μN → eN) never been seen, and will 10^-17-level experiments uncover multi-thousand-TeV new physics?",
+  "field": "Rare Decay & Intensity Frontier",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1947,
+  "originators": [
+    "Bruno Pontecorvo & E. P. Hincks / MEG, Mu2e & COMET Collaborations"
+  ],
+  "prize": {
+    "label": "Fermilab Mu2e / J-PARC COMET / PSI Mu3e",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-035",
+    "QM-036",
+    "QM-039",
+    "QM-047"
+  ],
+  "related": [],
+  "notes": "formal_expression: BR(μ → eγ) < 3.1 × 10^{-13} (MEG II)  vs.  SM(ν-loop) ~ 10^{-54}  vs.  BSM ~ 10^{-14}–10^{-17}\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI discovery; 10,000-fold experimental sensitivity leaps at PSI, Fermilab, and J-PARC are underway\nregistry_source: Snowmass Rare Processes Frontier / PSI–Fermilab–J-PARC cLFV Roadmap\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: MEG II tightened BR(μ → eγ) to ~3×10^-13; Mu2e at Fermilab and COMET at J-PARC are commissioning intense pulsed muon beams to leap four orders of magnitude in sensitivity during 2026–2032\ncompeting_approaches: PSI MEG II (μ → eγ) & Mu3e (μ → eee to 10^-16); Fermilab Mu2e & J-PARC COMET (coherent μ-to-e conversion on Al nuclei to ~10^-17); Belle II τ → 3μ / τ → μγ"
+}

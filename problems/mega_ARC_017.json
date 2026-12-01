@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_017",
+  "title": "Informal Settlement Upgrading & Rapid Dignified Post-Disaster Transitional Housing Systems",
+  "statement": "Over 1.1 billion people live in informal settlements and >120 million are forcibly displaced; how can participatory incremental architecture and <$3,000 flat-pack resilient housing modules deliver safe water, sanitation, tenure security, and thermal dignity without erasing social networks?",
+  "field": "Humanitarian Architecture & Global South Urbanism",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1968,
+  "originators": [
+    "John F. C. Turner / Alejandro Aravena / Shigeru Ban / Humanitarian Architecture"
+  ],
+  "prize": {
+    "label": "UN-Habitat Scroll of Honour / Aga Khan Award for Architecture",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-002",
+    "ARC-042",
+    "ARC-013",
+    "ENR-044",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Cost < $3,000/Unit + Rapid <48-hr Assembly + Incremental Self-Expansion + Zero-Displacement In-Situ Upgrading\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Humanitarian Socio-Technical Design Frontier\nregistry_source: UN-Habitat / UNHCR Shelter Cluster / Pritzker Social Architecture\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Top-down suburban relocation blocks repeatedly fail by severing informal livelihoods, while emergency refugee tents routinely endure 10-20 years in harsh climates—highlighting a massive gap between temporary relief and dignified permanent urbanism\ncompeting_approaches: Incremental 'half-a-good-house' core frames (Elemental); paper-tube, earthbag, and locally sourced bamboo/compressed-earth blocks; decentralized container sanitation/solar micro-utilities; community land trusts"
+}

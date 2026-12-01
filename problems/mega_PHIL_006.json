@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_006",
+  "title": "Why Is There Something Rather Than Nothing? (Ultimate Primordial Existence)",
+  "statement": "Why does any contingent universe, physical law, or quantum vacuum exist at all rather than absolute, lawless nothingness—and can the Principle of Sufficient Reason terminate without an infinite regress or brute fact?",
+  "field": "Metaphysics & Philosophy of Cosmology",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1714,
+  "originators": [
+    "Gottfried Wilhelm Leibniz / Martin Heidegger / Derek Parfit / Robert Nozick"
+  ],
+  "prize": {
+    "label": "Leibniz's First Question of Metaphysics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 1,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:QUANTUM_GRAVITY",
+    "HUB:DARK_ENERGY",
+    "PHIL-011",
+    "PHIL-013",
+    "PHIL-014"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃x (Concrete(x))  vs.  ∅_Absolute;   Does PSR Require a Necessary Explanans or Is Existence a Brute Fact?\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Ultimate Metaphysical Question)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Philosophers of physics (David Albert, Sean Carroll) clarified that quantum-vacuum nucleation presupposes pre-existing Hilbert space and QFT laws, leaving Leibniz's deeper question of why those laws exist untouched\ncompeting_approaches: Brute-Fact Contingentism (Russell, Carroll); Necessary Being / Classical Theism; Axiarchism (John Leslie: ethical requirement); Mathematical Universe / Plenitude Hypothesis (Tegmark); Quantum Vacuum Fluctuation Critique (Krauss vs. Albert)"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_035",
+  "title": "Nature of the Present Moment ('Now'): Block Universe vs. Dynamical Becoming",
+  "statement": "Does the relativity of simultaneity force an eternalist 4D 'Block Universe' where past, present, and future equally exist—or can quantum indeterminacy and causal-set growth rescue an objective physical passage of time?",
+  "field": "Temporal Physics & Foundations of Spacetime",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1905,
+  "originators": [
+    "Albert Einstein, Hermann Minkowski, George Ellis, Lee Smolin & Carlo Rovelli"
+  ],
+  "prize": {
+    "label": "FQXi Time & Reality Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-010",
+    "GR-032",
+    "QM-006",
+    "HUB:FREE_WILL",
+    "HUB:MIND_BODY"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δt' = γ(Δt - v Δx / c^2)  (no global 'Now' hypersurface)  vs.  evolving causal-set frontier\nstatus_2026: Completely Open\nai_verification_nov2026: No AI resolution; empirical distinguishability between eternalist 4D block and local causal becoming remains open\nregistry_source: Foundations of Time / Relativity of Simultaneity Canon\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Relativistic causal-set growth and intuitionistic real-number physics (Gisin) showed how local becoming avoids violating Lorentz invariance, yet no laboratory test distinguishes eternalism from objective passage\ncompeting_approaches: Minkowski 4D Eternalism; George Ellis Crystallizing Block Universe (quantum collapse frontier); Sorkin–Dowker local asynchronous causal-set becoming; Nicolas Gisin intuitionistic finite-information indeterministic time"
+}

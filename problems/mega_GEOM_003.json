@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_003",
+  "title": "Sphere Packing Optimal Density in General Dimensions (d ≠ 1, 2, 3, 8, 24)",
+  "statement": "What is the maximum possible packing density Δ_d of non-overlapping congruent spheres in Euclidean space R^d for general dimensions d (including d=4, 5, 6, 7 and asymptotic exponential decay as d→∞)?",
+  "field": "Discrete & Metric Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1611,
+  "originators": [
+    "Johannes Kepler / Carl Friedrich Gauss / Henry Cohn & Noam Elkies"
+  ],
+  "prize": {
+    "label": "Academic Prestige / Viazovska Fields Medal Lineage",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-055",
+    "GEOM-062",
+    "HUB:GLASS_TRANSITION",
+    "HUB:CRYPTO_OWF"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δ_d = sup { density(P) : P sphere packing in ℝ^d },  d ∉ {1, 2, 3, 8, 24}\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No general AI proof; Lean 4 formalization of Viazovska's 8D proof actively underway (SpherePacking Lean project 2024-2026) and evolutionary/AI searches test non-lattice packings in d=10..20.\nregistry_source: Hilbert's 18th Problem (Part III) / Fields Medal Lineage (Viazovska 2022)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Solved in d=1,2,3 (Hales 1998/Flyspeck 2014), d=8 (Viazovska 2016), d=24 (Cohn et al. 2016); Campos et al. (2023) beat Rogers's bound by a log d factor asymptotically; even d=4 (D_4 lattice) remains open.\ncompeting_approaches: Cohn-Elkies linear programming bounds & modular forms; 3-point semidefinite programming hierarchies; Campos-Jenssen-Michelen-Sahasrabudhe disordered lower bounds; lattice theta-series optimization"
+}

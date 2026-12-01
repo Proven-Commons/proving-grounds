@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_029",
+  "title": "Granular Segregation (Brazil Nut Effect), Force-Chain Anisotropy & Silo Arching Clogging Laws",
+  "statement": "What unified microscopic transport theory predicts size-, density-, and shape-induced granular segregation (including reverse Brazil Nut transitions) and catastrophic probabilistic silo/hopper clogging across arbitrary geometries and polydispersity?",
+  "field": "Granular Flows & Particulate Systems",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Anthony Rosato, Kurt Binder, J. M. N. T. Gray & Iker Zuriguel"
+  ],
+  "prize": {
+    "label": "Particulate Handling & Granular Physics Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-028",
+    "FLD-020",
+    "FLD-059",
+    "HUB:PERCOLATION"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂φ_i/∂t + ∇·(φ_i u) + ∇·J_{seg}(S_r, ρ_r, P, γ̇) = ∇·(D ∇φ_i);   P_{clog}(D/d) power-law tail\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; X-ray CT tracking & DEM simulations quantify segregation fluxes and clog statistics\nregistry_source: Annual Review of Fluid Mechanics (Gray 2018) / Particulate Engineering Grand Challenges\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Generalized buoyancy-like segregation force laws improved binary-sphere predictions, yet multi-component irregular industrial powders, vibration-driven convective segregation, and predicting whether an exact clog-free critical aperture D_c/d exists remain unresolved\ncompeting_approaches: Kinetic sieving + squeeze expulsion + granular-buoyancy segregation-force models (Jing–Ottino–Lueptow); X-ray CT imaging of 3D arch formation; pedestrian/traffic/colloidal clogging universality (Zuriguel)"
+}

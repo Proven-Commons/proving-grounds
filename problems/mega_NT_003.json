@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_003",
+  "title": "Goldbach's Strong Conjecture",
+  "statement": "Can every even integer greater than 2 be expressed as the sum of two prime numbers?",
+  "field": "Additive Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1742,
+  "originators": [
+    "Christian Goldbach & Leonhard Euler"
+  ],
+  "prize": {
+    "label": "None (Faber $1,000,000 prize expired 2002)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-004",
+    "NT-016",
+    "NT-017",
+    "NT-077"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀n ∈ ℤ, n > 1: ∃p, q ∈ ℙ such that 2n = p + q\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Statement formalized in Lean 4; no verified AI proof claimed; parity barrier remains unbroken\nregistry_source: Landau's 1st Problem; Hilbert #8; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Ternary (weak) Goldbach proved by Harald Helfgott (2013); Chen's theorem establishes 2n = p + P_2; exceptional set density bounds sharpened; computationally verified up to 4×10^18\ncompeting_approaches: Hardy-Littlewood circle method; Chen-style sieve theory (overcoming the parity barrier); additive combinatorics & Gowers uniformity norms"
+}

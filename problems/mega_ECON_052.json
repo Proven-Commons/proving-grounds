@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_052",
+  "title": "Optimal Global Health & Pandemic Economic Preparedness Under Competing Behavioral Feedback",
+  "statement": "Because voluntary individual risk-avoidance responds endogenously to infection prevalence even without lockdowns, standard SIR epidemiology fails to capture economic cascades—what coupled behavioral-epidemiological framework and global vaccine-surge financing minimizes joint mortality and economic ruin?",
+  "field": "Health Economics & Epidemiological Economics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2020,
+  "originators": [
+    "Martin Eichenbaum, Sergio Rebelo & Mathias Trabandt / Michael Kremer / Christopher Avery / WHO"
+  ],
+  "prize": {
+    "label": "WHO Pandemic Accord & Health Economics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-003",
+    "ECON-013",
+    "ECON-044",
+    "PHIL-043",
+    "HUB:DRUG_DESIGN"
+  ],
+  "related": [],
+  "notes": "formal_expression: Coupled Epi-Econ SIR:  β(I_t, Policy_t) Depends Endogenously on Individual Risk Aversion, Supply Chains & Trust\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Coupled Epi-Econ ABM & Wastewater Telemetry Active — Optimal Policy Open\nregistry_source: NBER Health Economics / Lancet / Review of Financial Studies\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Post-COVID analyses revealed huge welfare returns (~100:1) from standby vaccine manufacturing and rapid diagnostics, yet international financing and pandemic-treaty pathogen-sharing incentives remain deadlocked by sovereign free-riding\ncompeting_approaches: Eichenbaum-Rebelo-Trabandt Macro-SIR Equilibrium Models; Advance Market Commitments & Always-On Vaccine-Capacity Retainers (Ahuja-Kremer-Snyder); Wastewater & Metagenomic Global Early Warning; High-Trust Behavioral Compliance Design"
+}

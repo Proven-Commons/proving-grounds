@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_011",
+  "title": "Constant-Depth Threshold Circuits (TC⁰ vs. NC¹) & NP vs. ACC⁰ Separation",
+  "statement": "Can we unconditionally separate NP from constant-depth circuits with modular gates (ACC⁰), and separate NC¹ (or even NEXP!) from polynomial-size constant-depth threshold circuits (TC⁰)?",
+  "field": "Circuit Complexity",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Alexander Razborov / Roman Smolensky / Ryan Williams / Eric Allender"
+  ],
+  "prize": {
+    "label": "Gödel Prize Lineage (Ryan Williams)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-010",
+    "CS-001",
+    "CS-014",
+    "CS-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: NP ⊄? ACC⁰;   NEXP ⊄? TC⁰;   TC⁰ ⊊? NC¹   (Known: NEXP ⊄ ACC⁰ [Williams 2011], E^{NP} ⊄ ACC⁰ [Chen–Williams])\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — core restricted-circuit frontier blocking deeper circuit lower bounds\nregistry_source: Circuit Complexity Open Problems (Williams / Chen)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Ryan Williams proved NEXP ⊄ ACC⁰ (2011) and Murray–Williams / Lijie Chen pushed ACC⁰ lower bounds to NQP, yet TC⁰ can already compute cryptographic PRFs (Naor–Reingold / LWE), meaning proving NEXP ⊄ TC⁰ must bypass Natural Proofs\ncompeting_approaches: Williams's algorithmic-method SAT-to-lower-bounds pipeline (needs non-trivial #SAT algorithms for TC⁰); Chen–Oliveira–Santhanam & Chen–Lyu–Williams non-trivial TC⁰ depth-2/3 bounds; pseudorandomness against threshold gates (Razborov–Rudich natural proofs already live in TC⁰ under LWE!)"
+}

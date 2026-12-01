@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_017",
+  "title": "Fine-Grained Complexity: All-Pairs Shortest Paths (APSP) Hypothesis & Sub-Cubic Barrier",
+  "statement": "Can All-Pairs Shortest Paths (APSP) on general n-vertex real-weighted graphs—equivalently Min-Plus (Tropical) Matrix Multiplication and Negative Triangle Detection—be solved in truly sub-cubic time O(n^{3−ε}), or is n^{3−o(1)} an irreducible fine-grained barrier?",
+  "field": "Fine-Grained Complexity & Graph Algorithms",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2010,
+  "originators": [
+    "Virginia Vassilevska Williams & Ryan Williams"
+  ],
+  "prize": {
+    "label": "Fine-Grained Complexity Core Program",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-018",
+    "CS-004",
+    "CS-060",
+    "LOG-033",
+    "CS-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: APSP ∈? O(n^{3−ε})   (Equivalent to Min-Plus MM ∈ O(n^{3−ε});  Ryan Williams 2014: O(n³ / 2^{Ω(√log n)}))\nstatus_2026: AI Proof Claim (Fall/Nov 2026) — Under Verification\nai_verification_nov2026: Under active audit (Nov 2026) — Fall 2026 AI-generated proof claim cataloged at ProofAtlas #243 targeting APSP sub-cubic barriers undergoing independent line-by-line & Lean statement-fidelity audit\nregistry_source: ProofAtlas #243 / Fine-Grained Complexity Core Hypotheses\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Ryan Williams beat n³/polylog(n) in 2014, yet no truly sub-cubic O(n^{3−ε}) algorithm exists; in Fall 2026, an AI-targeted proof claim related to APSP fine-grained complexity (ProofAtlas #243) entered community audit, testing both fine-grained lower bounds and Lean statement fidelity\ncompeting_approaches: Ryan Williams polynomial-method O(n³ / 2^{Ω(√log n)}) speedup; Vassilevska Williams–Williams sub-cubic equivalence web (APSP ≡ Radius ≡ Replacement Paths ≡ Second Shortest Path); Fall 2026 AI-proposed barrier/reduction arguments under audit (ProofAtlas #243)"
+}

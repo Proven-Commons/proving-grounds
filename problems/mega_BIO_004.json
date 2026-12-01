@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_004",
+  "title": "Quantitative Genotype-to-Phenotype Mapping & Non-Coding Regulatory Grammar",
+  "statement": "How do 98% non-coding DNA regulatory elements, 3D chromatin looping, gene-gene epistasis, and environmental exposures combine to predict complex organismal phenotypes and disease penetrance directly from DNA sequence?",
+  "field": "Genomics & Quantitative Genetics",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "Terri Manolio / Eric Lander / ENCODE & Genomic Foundation Model Pioneers"
+  ],
+  "prize": {
+    "label": "NHGRI IGVF Consortium / UK Biobank / Human Cell Atlas",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-005",
+    "BIO-022",
+    "BIO-027",
+    "MED-016",
+    "HUB:CAUSAL_INFERENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: DNA Sequence (3×10^9 bp) + Environment E --> Quantitative Multi-Tissue Phenotype Y\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — AlphaGenome and Evo 2 predict 1-Mb cis-regulatory assays; emergent whole-organism polygenic traits & epistasis remain unsolved\nregistry_source: NHGRI IGVF Consortium / Human Cell Atlas\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: AlphaGenome and Evo 2 achieved single-base-pair regulatory and splicing predictions across 1-Mb windows, yet predicting variable clinical penetrance, trans-regulatory cascades, and complex organismal traits from sequence alone remains open\ncompeting_approaches: Long-context genomic foundation models (AlphaGenome, Evo 2, Borzoi); Omnigenic Model (Pritchard); genome-scale Perturb-seq causal atlases; biophysical 3D chromatin models"
+}

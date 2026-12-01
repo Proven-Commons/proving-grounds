@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_035",
+  "title": "High-Power, Narrow-Linewidth Compact Deep-UV & Soft-X-Ray Solid-State Semiconductor Lasers",
+  "statement": "Can electrically injected solid-state AlN/AlGaN laser diodes operate continuously at room temperature below 230 nm (far-UVC pathogen sterilization & lithography) with >30% wall-plug efficiency—and can compact laser-plasma/metamaterial sources bring coherent soft-X-ray microscopy onto tabletops?",
+  "field": "Lasers & Short-Wavelength Photonics",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2002,
+  "originators": [
+    "Hiroshi Amano, Shuji Nakamura, Deep-UV AlGaN & Compact X-Ray Laser Community"
+  ],
+  "prize": {
+    "label": "Deep-UV & Compact Coherent X-Ray Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-009",
+    "HW-015",
+    "HW-022",
+    "HW-041"
+  ],
+  "related": [],
+  "notes": "formal_expression: Electrically Pumped CW Laser λ < 230 nm (E_g > 5.4 eV), WPE > 30%   &   Compact Tabletop Coherent λ ~ 1–13 nm\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active photonics-materials frontier; electrically pumped AlGaN laser diodes below 260 nm suffer severe p-type doping & wall-plug efficiency (<5%) limits\nregistry_source: IEEE / Optica Deep-UV & Tabletop Coherent X-Ray Roadmap\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Room-temperature continuous-wave 274 nm AlGaN laser diodes were demonstrated recently (Asahi Kasei / Nagoya), yet pushing below 230 nm (human-safe far-UVC) and reaching high continuous-wave efficiency or compact 13.5 nm coherent EUV lithography sources remains open\ncompeting_approaches: Distributed polarization doping (DPD) replacing deep magnesium acceptors in AlGaN; single-crystal AlN substrates reducing dislocation density <10^4 cm^-2; high-harmonic generation (HHG) & laser-wakefield compact X-ray sources"
+}

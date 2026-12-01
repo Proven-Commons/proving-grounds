@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_012",
+  "title": "Thymic Involution Reversal & Rejuvenation of Aged Adaptive Immune Function (Immunosenescence)",
+  "statement": "Why does the human thymus begin shrinking and turning to fat starting at puberty—collapsing naive T-cell output by >95% by age 60 and driving elderly susceptibility to infection, vaccine failure, and cancer—and how can we safely restore youthful adaptive immunity?",
+  "field": "Immunology & Geroscience",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1961,
+  "originators": [
+    "Jacques Miller / Gregory Fahy / Marcel van den Brink / Clare Blackburn / Irving Weissman"
+  ],
+  "prize": {
+    "label": "XPRIZE Healthspan / NIH NIA Immunosenescence Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-002",
+    "BIO-025",
+    "MED-003",
+    "MED-038",
+    "MED-041"
+  ],
+  "related": [],
+  "notes": "formal_expression: Age-Driven Thymic Involution + Myeloid-Biased HSC Drift ==> Naive T-Cell Collapse & Inflammaging\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Myeloid-biased HSC depletion (Nature 2024) and FOXN1/IL-7/growth-hormone protocols show early promise; safe durable adult human thymic regeneration remains unproven at scale\nregistry_source: NIA Immunosenescence Frontier / Geroscience Grand Challenges\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: A landmark Nature 2024 study showed antibody depletion of myeloid-biased aged stem cells rejuvenated vaccine immunity and cut inflammation in old mice—yet translating thymic/HSC rejuvenation safely to humans without triggering autoimmunity or lymphoproliferation remains open\ncompeting_approaches: Antibody depletion of aged myeloid-biased hematopoietic stem cells rebalancing youthful lymphoid output (Ross-Weissman, Nature 2024!); FOXN1 transcription-factor / KGF / bioengineered thymic organoids; TRIIM hormone/metformin clinical trials (Fahy)"
+}

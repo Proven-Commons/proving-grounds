@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_029",
+  "title": "Binary Black Hole Formation Channels & Pair-Instability Mass-Gap Events",
+  "statement": "What relative fractions of merging binary black holes form via isolated binary star evolution (common envelope/stable mass transfer), dynamical capture in globular/nuclear clusters, AGN accretion disks, or primordial black holes—and how do events populate both the lower (2.5–5 M_☉) and upper (60–130 M_☉) mass gaps?",
+  "field": "Gravitational Wave Astrophysics",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "LIGO–Virgo–KAGRA Collaboration (GW150914, GW190521, GW230529)"
+  ],
+  "prize": {
+    "label": "LIGO–Virgo–KAGRA / Einstein Telescope / Cosmic Explorer",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-025",
+    "ASTRO-050",
+    "ASTRO-038",
+    "GR-031",
+    "ASTRO-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: Pair-Instability Gap: 50–120 M_☉  violated by GW190521 (85 + 66 M_☉);   Lower Gap violated by GW230529 (~3.6 M_☉)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; LVK O4/O5 (>300 events) eccentricity, spin-tilt, and mass-gap statistics are disentangling channels\nregistry_source: LVK GWTC-3/GWTC-4 Population Catalogs / Astro2020\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: LVK O4 discovered GW230529 right inside the lower 2.5–5 M_☉ mass gap and accumulated >200 binary mergers showing multi-modal mass peaks (~10 & ~35 M_☉), yet separating isolated vs. dynamical vs. AGN channels cleanly remains open\ncompeting_approaches: Hierarchical population inference over O4/O5 spin-orbit tilts (χ_eff, χ_p) and residual orbital eccentricity; 12C(α,γ)16O nuclear reaction rates shifting the pair-instability edge; AGN-disk migration & hierarchical mergers"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_028",
+  "title": "Strong Asymptotic Freeness for Structured Random Tensors & Non-Commutative Polynomials",
+  "statement": "What is the exact domain of strong asymptotic freeness (operator-norm convergence with zero outlier eigenvalues) for general structured random matrices, higher-order random tensors, and random representations of surface/hyperbolic groups?",
+  "field": "Free Probability & Operator Algebras",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2005,
+  "originators": [
+    "Dan Voiculescu / Uffe Haagerup & Steen Thorbjørnsen / Charles Bordenave & Benoît Collins / Ramon van Handel"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-027",
+    "STAT-026",
+    "CS-025",
+    "LOG-011"
+  ],
+  "related": [],
+  "notes": "formal_expression: lim_{N→∞} ‖P(X_1^{(N)}, …, X_k^{(N)})‖_{op} = ‖P(s_1, …, s_k)‖_{op}   for structured/tensor/group ensembles ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active breakthrough frontier (Bandeira–Boedihardjo–van Handel & Magee–Puder–van Handel 2023–2025)\nregistry_source: Free Probability & Strong Convergence Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Polynomial-method breakthroughs (2023–2025) resolved strong convergence for random permutations, surface groups, and broad structured Gaussian matrices, yet extending strong asymptotic freeness to higher-order random tensors and non-Gaussian discrete group ensembles remains open\ncompeting_approaches: Ramon van Handel & collaborators (2023–2025) intrinsic freeness & polynomial method (dramatically simplified strong convergence proofs for permutations and random groups!); Chen–Garza-Vargas–Tropp–van Handel; non-commutative Schwinger–Dyson equations"
+}

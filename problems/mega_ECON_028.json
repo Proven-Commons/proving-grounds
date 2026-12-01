@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_028",
+  "title": "Corporate Governance Agency Problem: Shareholder Primacy, Common Ownership & Stakeholder Welfare",
+  "statement": "When giant index funds simultaneously hold controlling stakes across rival firms (Common Ownership) and corporations generate vast climate, AI-safety, and social externalities, should managers maximize pure market value (Friedman) or prosocial shareholder welfare (Hart-Zingales)—and who monitors the monitors?",
+  "field": "Corporate Finance & Organizational Economics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1932,
+  "originators": [
+    "Adolf Berle & Gardiner Means / Michael Jensen & William Meckling (1976) / Oliver Hart & Luigi Zingales"
+  ],
+  "prize": {
+    "label": "European Corporate Governance Institute Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-002",
+    "ECON-050",
+    "ECON-036",
+    "PHIL-056"
+  ],
+  "related": [],
+  "notes": "formal_expression: Incomplete Contracts + Managerial Agency + Common Ownership  ==>  Market-Value vs. Shareholder-Welfare Objective\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Governance & Contract Theory)\nregistry_source: Journal of Financial Economics / ECGI Corporate Governance\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: High-profile governance restructurings at frontier AI firms (non-profit vs. capped-profit vs. PBC tensions) and debates over passive index-fund voting power highlighted that multi-stakeholder accountability without clear metrics still breeds managerial entrenchment\ncompeting_approaches: Hart-Zingales Shareholder-Welfare Maximization & Pass-Through Proxy Voting; Public-Benefit Corporation Dual-Mission Charters (tested in frontier AI governance); Co-Determination Labor Board Models; Antitrust Limits on Horizontal Common Ownership"
+}

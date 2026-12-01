@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_014",
+  "title": "Optimal Intellectual Property, Patent Thickets & Open-Source Public-Goods Funding Incentives",
+  "statement": "Since knowledge is non-rival (optimal dissemination price = 0) yet costly to create, what optimal mix of patents, copyright, prizes, advance market commitments, and open-source funding maximizes cumulative innovation—especially when AI trains on all human creative/scientific output?",
+  "field": "Innovation Economics & Law and Economics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1962,
+  "originators": [
+    "Kenneth Arrow (Information Paradox) / William Nordhaus / Michael Kremer / Heidi Williams"
+  ],
+  "prize": {
+    "label": "NBER Innovation & Creative Economy Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-006",
+    "ECON-043",
+    "HUM-042",
+    "HUM-047",
+    "ECON-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: Maximize Cumulative Innovation W(IP) = Dynamic R&D Incentive(Monopoly Rent) - Static Deadweight & Patent-Thicket Drag\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Not Applicable (Innovation Mechanism Design & AI Copyright Crisis)\nregistry_source: NBER Innovation Policy / Journal of Economic Perspectives\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Generative AI training on copyrighted books, code, art, and music collided head-on with 18th-century copyright frameworks in global courts during 2024–2026, exposing the lack of an incentive-compatible economic model for open digital commons\ncompeting_approaches: Kremer Patent Buyouts & Advance Market Commitments (AMCs); Retroactive Public Goods Funding & Quadratic Grants; Data-Attribution Royalty Markets for AI Training; Reform of Software/Biotech Patent Thickets"
+}

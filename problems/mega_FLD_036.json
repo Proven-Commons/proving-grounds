@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_036",
+  "title": "Deflagration-to-Detonation Transition (DDT) & Multi-Dimensional Detonation Cell Structure",
+  "statement": "What exact shock–flame–turbulence feedback mechanism triggers sudden transition from subsonic deflagration to supersonic detonation (DDT) in both unobstructed terrestrial channels and Type Ia supernova white dwarfs, and what determines irregular 3D detonation cell size λ?",
+  "field": "Reacting Gas Dynamics & Explosions",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1881,
+  "originators": [
+    "Ernest-François Mallard, Henry Le Chatelier, Yakov Zel'dovich & Elaine Oran"
+  ],
+  "prize": {
+    "label": "Propulsion & Explosion Safety Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-007",
+    "FLD-037",
+    "FLD-040",
+    "HUB:SPACE_PROPULSION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Subsonic flame (v ~ 1 m/s)  ⇒  Zel'dovich reactivity gradient (SWACER)  ⇒  Chapman–Jouguet detonation (D ~ 2,000 m/s)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; GPU-accelerated reactive Euler/Navier–Stokes DNS resolves Mach-stem triple points\nregistry_source: Annual Review of Fluid Mechanics (Oran–Gamezo) / Propulsion & Type Ia Supernova Physics\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Unobstructed turbulent DDT mechanisms were unified across chemical flames and Type Ia supernovae, and rotating detonation rocket engines entered test flights, yet first-principles prediction of irregular 3D cell widths λ and reliable hydrogen-safety DDT thresholds remain unsolved\ncompeting_approaches: Zel'dovich gradient/SWACER spontaneous-wave theory; Poludnenko–Oran unobstructed turbulence-induced DDT (Science 2019); rotating detonation engine (RDE) stability tests; laser-induced fluorescence imaging of triple-point shock collisions"
+}

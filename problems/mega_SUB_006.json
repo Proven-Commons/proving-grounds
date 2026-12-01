@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_006",
+  "title": "Inverse Design of Self-Assembling Biological Robots (Xenobots & Anthrobots)",
+  "statement": "Given a desired macroscopic mechanical, healing, or kinematic behavior, can we solve the inverse problem from behavior back to minimal cellular/ciliary starting configurations that reliably self-assemble without genetic engineering?",
+  "field": "Synthetic Morphology & Living Machines",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2020,
+  "originators": [
+    "Joshua Bongard / Michael Levin"
+  ],
+  "prize": {
+    "label": "DARPA / NSF Synthetic Morphology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SUB-001",
+    "HUB:WHOLE_CELL",
+    "HUB:SAFE_AUTONOMY",
+    "HUB:DRUG_DESIGN"
+  ],
+  "related": [],
+  "notes": "formal_expression: Inverse Map: Target Behavior B*  --->  Initial Cellular Assembly C_0  (Morphospace Design)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; evolutionary-simulation-to-wetlab inverse morphogenesis frontier.\nregistry_source: Synthetic Biology & Developmental Robotics Open Problems\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Self-motile anthrobots bridged neuronal scratches in vitro, yet predictive inverse design across arbitrary multicellular morphologies remains largely trial-and-error.\ncompeting_approaches: Evolutionary physics simulators, differentiable morphogenesis surrogates, human tracheal-cell anthrobot assays, active ciliary hydrodynamics"
+}

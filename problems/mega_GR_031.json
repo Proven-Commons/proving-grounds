@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_031",
+  "title": "Exact General Relativistic Two-Body Problem & Extreme Mass-Ratio Inspirals (EMRIs)",
+  "statement": "How can the general relativistic two-body problem—with arbitrary mass ratios (1:1 to 1:10^7), spins, and orbital eccentricities—be solved analytically and numerically to sub-radian phase accuracy across 10^5+ orbits for LISA and 3G detectors?",
+  "field": "Relativistic Dynamics & Gravitational Waveforms",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1916,
+  "originators": [
+    "Albert Einstein / Thibault Damour / Gravitational Self-Force & NR Community"
+  ],
+  "prize": {
+    "label": "ESA/NASA LISA / Einstein Telescope / Cosmic Explorer",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-015",
+    "GR-021",
+    "GR-028",
+    "ASTRO-023",
+    "ASTRO-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: d^2 x^μ / dτ^2 + Γ^μ_{αβ} u^α u^β = ε f_{(1)}^μ + ε^2 f_{(2)}^μ + O(ε^3)  (2nd-order gravitational self-force)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closed-form solution; 2nd-order self-force and sub-radian eccentric spinning waveforms for LISA/ET remain open\nregistry_source: LISA Waveform Working Group / Einstein Telescope Science Case\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: First quasi-circular second-order self-force waveforms were completed for non-spinning binaries, but generic eccentric, inclined, rapidly spinning Kerr EMRI templates required before LISA's 2035 launch remain an urgent open frontier\ncompeting_approaches: Second-order gravitational self-force (Pound–Wardell–Warburton–Miller); post-Minkowskian scattering-amplitude effective-one-body (EOB) resummation; next-gen discontinuous-Galerkin numerical relativity (SpECTRE)"
+}

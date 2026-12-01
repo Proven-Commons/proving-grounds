@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_048",
+  "title": "Neural Origins of Mathematical Intuition, Approximate Number Sense & Symbolic Abstraction",
+  "statement": "How does an evolved primate brain equipped only for noisy approximate numerosity (Weber's law up to ~4 exact items) bootstrap exact symbolic arithmetic, the concept of zero, negative/imaginary numbers, and high-level mathematical proof?",
+  "field": "Cognitive & Developmental Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1997,
+  "originators": [
+    "Stanislas Dehaene / Andreas Nieder / Brian Butterworth / Elizabeth Spelke"
+  ],
+  "prize": {
+    "label": "ERC NeuroMath / Jacobs Foundation",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-035",
+    "NEURO-040",
+    "NEURO-028",
+    "NEURO-047",
+    "HUB:SYMBOL_GROUNDING"
+  ],
+  "related": [],
+  "notes": "formal_expression: Innate Logarithmic Approximate Number Neurons (IPS/MTL) ==> Exact Symbolic Algebra & Infinite Proof?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Human single-neuron number cells (including 'zero' neurons, Current Biology 2024) are confirmed; how evolutionary approximate magnitude maps onto infinite formal mathematics remains open\nregistry_source: Mathematical Cognition & Developmental Neuroscience Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: 2024 human single-unit experiments discovered dedicated 'zero' neurons integrating empty sets onto the number line, and neuroimaging confirmed higher mathematics relies on ancient spatial-geometric circuits rather than verbal language—yet how symbolic recursion unlocks formal proof remains unsolved\ncompeting_approaches: Human single-neuron recordings of exact symbolic & empty-set 'zero' cells in medial temporal lobe (Kutter-Nieder, 2024); fMRI proof that professional mathematicians recruit bilateral parietal-prefrontal space/number networks completely separate from language cortex (Amalric/Dehaene)"
+}

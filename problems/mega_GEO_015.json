@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_015",
+  "title": "Inner Core Crystallization Age, Differential Super-Rotation, Anisotropy & Light-Element Composition",
+  "statement": "When did Earth's solid iron inner core first nucleate (0.5 Ga vs. 1.5 Ga?), why does it exhibit hemispherical seismic anisotropy and an innermost inner core, which light elements (Si, O, S, C, H) alloy with its iron, and does it oscillate or reverse rotation relative to the mantle?",
+  "field": "Deep-Earth Seismology & Mineral Physics",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1936,
+  "originators": [
+    "Inge Lehmann / Xiaodong Song & Paul Richards / Deep Core Community"
+  ],
+  "prize": {
+    "label": "SEDI / NSF Deep Earth Processes",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-004",
+    "GEO-006",
+    "HUB:QUANTUM_CHEM",
+    "GEO-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: P ~ 330-360 GPa, T ~ 5,500-6,000 K: hcp-Fe + Light Elements -> Core Nucleation Supercooling Paradox\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Deep-Core Seismic & High-P Physics Frontier\nregistry_source: NSF Deep Earth / SEDI (Study of the Earth's Deep Interior)\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: 2023-2025 seismic doublet studies confirmed multi-decadal oscillation/backtracking of Earth's inner core rotation and possible outer-layer viscous deformation, while the 'core nucleation paradox' (how iron crystallized without extreme supercooling) remains hotly debated\ncompeting_approaches: Repeating-earthquake doublet PKIKP seismic waveform inversions; laser-driven dynamic ramp compression (NIF/Z-machine) at 360 GPa; ab-initio quantum-MD superionic iron alloys; Ediacaran paleomagnetic intensity spikes"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_026",
+  "title": "Exact Quantum & Classical Hardness of Post-Quantum Lattice Problems (LWE, MLWE, SVP)",
+  "statement": "Are Learning With Errors (LWE), algebraic Module-LWE (ML-KEM/Kyber & ML-DSA/Dilithium), and Approximate Shortest Vector Problem (GapSVP) truly immune to subexponential quantum algorithms—and does algebraic ring/module structure introduce hidden quantum vulnerabilities compared to plain LWE?",
+  "field": "Post-Quantum Cryptography",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2005,
+  "originators": [
+    "Oded Regev / Miklós Ajtai / NIST Post-Quantum Standardization"
+  ],
+  "prize": {
+    "label": "NIST Post-Quantum Global Migration Mandate",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-002",
+    "CS-003",
+    "CS-027",
+    "CS-028",
+    "HUB:SPHERE_PACK"
+  ],
+  "related": [],
+  "notes": "formal_expression: Find short v ∈ Λ \\ {0} with ‖v‖ ≤ γ(n) λ_1(Λ);   Solve LWE / Module-LWE (A, As + e mod q) in BQP ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active global cryptanalysis frontier (NIST ML-KEM/ML-DSA finalized 2024; Yilei Chen April 2024 quantum LWE attack retracted due to Step-9 bug)\nregistry_source: NIST PQC Standards & Lattice Cryptography Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: NIST standardized ML-KEM, ML-DSA, and SLH-DSA in August 2024 to secure the post-quantum internet, yet Yilei Chen's April 2024 quantum LWE attempt (retracted over a subtle periodicity flaw) underscored how urgently sharper quantum lower bounds on LWE and algebraic Module-LWE are needed\ncompeting_approaches: Regev worst-case-to-average-case quantum reduction; BKZ & quantum lattice sieving (Laarhoven, Chailloux–Loyer); algebraic ideal-lattice attacks (Cramer–Ducas–Peikert–Regev); quantum Fourier sampling attempts (Chen 2024 near-miss)"
+}

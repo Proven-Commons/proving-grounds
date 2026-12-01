@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_056",
+  "title": "Liquid Crystal Topological Defect Lattices, Blue Phases & Confined Chiral Ordering",
+  "statement": "How can arbitrary 3D knotted disclination lines, torons, heliknotons, and wide-temperature-range ferroelectric/blue-phase liquid crystal lattices be deterministically sculpted and dynamically switched with low voltage?",
+  "field": "Soft Condensed Matter & Liquid Crystals",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1972,
+  "originators": [
+    "Pierre-Gilles de Gennes, Maurice Kléman, Randall Kamien & Ivan Smalyukh"
+  ],
+  "prize": {
+    "label": "Soft Matter Topological Photonics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-026",
+    "CM-055",
+    "FLD-031",
+    "CM-060"
+  ],
+  "related": [],
+  "notes": "formal_expression: Q_{ij} = S (n_i n_j - δ_{ij}/3),   π_1(RP^2) = Z_2,  π_3(S^2) = Z  (knotted defect & Hopf soliton taxonomy)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; Landau–de Gennes tensor numerics & optical microscopy map 3D knotted disclinations\nregistry_source: Soft Matter Topology Reviews (Alexander–Chen–Matsumoto–Kamien) / Nature Materials\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Optical generation of 3D liquid-crystal hopfions and room-temperature ferroelectric nematics with giant dielectric constants (>10^4) opened major new phase diagrams, yet complete predictive classification of coupled bulk-boundary defect morphogenesis remains open\ncompeting_approaches: Ferroelectric nematic (N_F) phases discovered in 2017–2020; optical-tweezers & patterned-anchoring assembly of 3D liquid crystal hopfions/knots; chiral colloidal dispersions"
+}

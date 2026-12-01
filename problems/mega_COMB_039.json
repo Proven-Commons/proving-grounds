@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_039",
+  "title": "Sharp Quantitative Density Bounds for Szemerédi's Theorem (k ≥ 4 Arithmetic Progressions)",
+  "statement": "What is the exact asymptotic decay rate of r_k(N) / N—the maximum density of a subset of {1,...,N} avoiding k-term arithmetic progressions—for k ≥ 4 (closing the exponential-vs.-doubly-logarithmic gap between Behrend-Rankin lower bounds and Gowers/LSS upper bounds)?",
+  "field": "Additive Combinatorics",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "Endre Szemerédi / Felix Behrend / Timothy Gowers"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Fields Medal Lineage)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-038",
+    "COMB-037",
+    "COMB-049",
+    "COMB-048",
+    "COMB-064"
+  ],
+  "related": [],
+  "notes": "formal_expression: r_k(N) / N = exp(-c_k (log N)^{α_k}) ?   (k ≥ 4: lower exp(-C (log N)^{1/⌈log₂ k⌉}) vs. upper exp(-(log log N)^{c_k}))\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No sharp k ≥ 4 match to Behrend; Kelley-Meka (2023) came within a power in the exponent of Behrend for k = 3, and Leng-Sah-Sawhney (2024) achieved the first major bound jump for k ≥ 5 in 23 years.\nregistry_source: Gowers (2001) / Green-Tao / Leng-Sah-Sawhney (2024) Quantitative Szemerédi Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: In 2023 Kelley-Meka shocked combinatorics with Behrend-type bounds for k=3 (improved to 1/11 in 2024), and in 2024 Leng-Sah-Sawhney broke Gowers's 2001 iterated-log bound for all k ≥ 5 to exp(-(log log N)^{c_k}); achieving Kelley-Meka-style exp(-(log N)^c) bounds for k = 4 and k ≥ 5 stays wide open!\ncompeting_approaches: Kelley-Meka (2023) & Bloom-Sisask physical-space sifting for k=3: exp(-c(log N)^{1/12}); Green-Tao (2017) r_4(N) ≤ N / (log N)^c; Leng-Sah-Sawhney (2024) quasipolynomial inverse U^{k-1} theorem yielding r_k(N) ≤ N · exp(-(log log N)^{c_k})"
+}

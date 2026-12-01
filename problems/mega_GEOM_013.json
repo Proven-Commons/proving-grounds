@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_013",
+  "title": "Calabi–Yau Threefold Topological Finiteness (Yau's Conjecture & Reid's Fantasy)",
+  "statement": "Are there only finitely many topological types (and deformation families) of smooth compact simply connected Calabi–Yau threefolds, and are they all connected by conifold transitions (Reid's Fantasy)?",
+  "field": "Complex Algebraic & Differential Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Shing-Tung Yau / Miles Reid"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-007",
+    "GEOM-014",
+    "GEOM-015",
+    "HUB:DIMENSIONS",
+    "HUB:QUANTUM_GRAVITY"
+  ],
+  "related": [],
+  "notes": "formal_expression: |{ homeomorphism types of smooth Calabi–Yau 3-folds }| < ∞ ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No proof; machine-learning landscape scans over Kreuzer-Skarke reflexive polytopes (~473 million) and CICY databases assist conjecture testing without resolving finiteness.\nregistry_source: Yau's Open Problems / Reid (1987) The Moduli Space of 3-Folds with K=0\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Finiteness proved for elliptically fibered Calabi-Yau 3-folds (Gross 1994, birationally extended 2020-2024); general non-fibered Calabi-Yau 3-folds and boundedness of Hodge numbers remain open.\ncompeting_approaches: Elliptic Calabi-Yau boundedness (Gross, Di Cerbo-Svaldi, Birkar-Di Cerbo-Svaldi); toric hypersurfaces (Kreuzer-Skarke); conifold geometric transitions; mirror symmetry"
+}

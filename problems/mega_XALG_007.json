@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XALG_007",
+  "title": "Babai's Diameter Conjecture for Finite Simple Groups",
+  "statement": "Does every non-abelian finite simple group G satisfy diam(Cay(G, S)) ≤ (log |G|)^C for an absolute constant C independent of the generating set S?",
+  "field": "Finite Group Theory & Additive Combinatorics",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "László Babai & Ákos Seress"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XALG-006",
+    "XALG-012",
+    "XCOMB-022",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃C > 0:  ∀ finite simple G, ∀ generating S ⊆ G,  diam(Cay(G, S)) ≤ (log |G|)^C\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for alternating groups A_n; bounded-rank Lie-type groups proved via Helfgott–Pyber–Szabó–Breuillard–Green–Tao\nregistry_source: Babai–Seress 1988 / Kourovka Notebook / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all finite simple groups of Lie type of bounded rank (with C depending on rank); for A_n, Helfgott–Seress (2014) achieved exp(O((log n)^4 log log n)), leaving polynomial (log |A_n|)^C = n^{O(1)} open for alternating and unbounded-rank Lie-type groups\ncompeting_approaches: Product theorems in finite groups of Lie type (Helfgott, Pyber–Szabó, Breuillard–Green–Tao); Helfgott–Seress quasipolynomial bounds for Sym(n); permutation-group Schreier–Sims growth"
+}

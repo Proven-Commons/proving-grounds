@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_050",
+  "title": "Cross-Cultural Architectural & Visual Harmony: Mathematical Proportion, Biophilia & Perceptual Fluency",
+  "statement": "What exact quantitative geometric properties—mid-range fractal dimension (D ≈ 1.3–1.5), hierarchical scale symmetry, curvature, daylight rhythms, and biophilic natural statistics—universally lower human physiological stress and evoke architectural beauty across cultures versus learned stylistic convention?",
+  "field": "Architectural Aesthetics, Visual Perception & Neuroaesthetics",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": -25,
+  "originators": [
+    "Vitruvius / Gustav Fechner (1876) / Christopher Alexander ('The Nature of Order') / Nikos Salingaros / Richard Taylor"
+  ],
+  "prize": {
+    "label": "Academy of Neuroscience for Architecture (ANFA) Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-046",
+    "HUB:ERGONOMICS",
+    "HUB:REGEN_CITIES",
+    "HUM-047"
+  ],
+  "related": [],
+  "notes": "formal_expression: Visual Scene Statistics (Fractal D ∈ [1.3, 1.5], Scale Hierarchy, Curvature)  ==[Cortisol/EEG Stress Drop?]==>  Universal Harmony\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Eye-Tracking, VR & Fractal Visual-Fluency Models Active — Universal Beauty Law Open\nregistry_source: Frontiers in Architectural Research / Empirical Studies of the Arts / Neuroaesthetics\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: VR and mobile-EEG architectural studies consistently showed mid-fractal organic facades and curved natural geometries measurably reduce physiological stress compared to blank glass-box modernism, yet cleanly separating biological visual-cortex tuning from cultural nostalgia remains an active scientific frontier\ncompeting_approaches: Taylor Fractal-Fluency Stress-Reduction Neuroaesthetics; Christopher Alexander 15 Geometric Wholeness Properties & Salingaros Complexity Scaling; Immersive VR + Mobile EEG/HRV Urban-Streetscape Field Experiments; Cross-Cultural Architectural Preference Trials"
+}

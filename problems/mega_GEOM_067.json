@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_067",
+  "title": "Heilbronn Triangle Problem",
+  "statement": "For n points placed in the unit square [0, 1]², what is the exact asymptotic order Δ(n) of the largest possible minimum area of a triangle formed by three of the points?",
+  "field": "Discrete & Combinatorial Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "Hans Heilbronn"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-066",
+    "GEOM-069",
+    "ANL-003",
+    "COMB-061"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δ(n) = sup_{|P|=n, P⊂[0,1]²} min_{p,q,r ∈ P} Area(△pqr) = Θ(n^{-α}) ,  α = ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No proof; Cohen-Pohoata-Zakharov's 2023 breakthrough reignited incidence-geometry attacks, while exact asymptotic exponent remains wide open.\nregistry_source: Brass-Moser-Pach Discrete Geometry / Erdős Problems Registry\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Cohen, Pohoata & Zakharov (2023) broke the 41-year-old 8/7 barrier down to n^{-7/6 - c}; an enormous gap remains between lower bound Ω(log n / n²) and upper bound O(n^{-7/6 - c}).\ncompeting_approaches: Komlós-Pintz-Szemerédi (1981-1982) Ω(log n / n²) lower and O(n^{-8/7 + o(1)}) upper bounds; Cohen-Pohoata-Zakharov (2023) O(n^{-7/6 - 1/2000}) breakthrough via high-low incidence & projection theory"
+}

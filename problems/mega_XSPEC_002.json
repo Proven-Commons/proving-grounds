@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XSPEC_002",
+  "title": "Solid-State & Trapped-Ion Thorium-229 Nuclear Isomer Clock (10^{-21} Stability & Crystal Shift Cancellation)",
+  "statement": "Can solid-state ^229Th-doped crystal and single trapped ^229Th^{3+} ion nuclear optical clocks cancel quadrupole and thermal lattice shifts to reach 10^{-19}–10^{-21} fractional inaccuracy and unlock 10^4× enhanced laboratory sensitivity to nuclear-sector new physics?",
+  "field": "Nuclear Optical Metrology & Precision Spectroscopy",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2003,
+  "originators": [
+    "Ekkehard Peik & Christian Tamm (2024 VUV comb milestone: Chuankun Zhang / Jun Ye JILA & PTB/TU Wien)"
+  ],
+  "prize": {
+    "label": "ERC ThoriumNuclearClock / NIST–PTB Metrology Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XSPEC-019",
+    "HUB:DARK_MATTER",
+    "HUB:HIERARCHY",
+    "HUB:STRONG_CP"
+  ],
+  "related": [],
+  "notes": "formal_expression: ν_{Th-229} = 2,020,407,384,335(2) kHz (JILA 2024):  push fractional inaccuracy σ_y → 10^{-21} & Δα/α sensitivity |K_α| ≈ 10^4\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: 2024–2026 VUV frequency-comb spectroscopy on ^229Th:CaF_2 crystals directly locked the 148.38 nm nuclear transition; eliminating crystal temperature shifts to reach 10^{-21} accuracy remains open\nregistry_source: JILA–TU Wien–PTB 2024 Nature Milestone / Nuclear Clock Frontier 2026\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: In 2024, PTB/TU Wien and JILA (Zhang et al., Nature) directly laser-excited the ~8.3557 eV (148.38 nm) ^229Th nuclear isomer transition and measured its frequency to kHz precision with a VUV comb; 2025–2026 efforts target narrow-linewidth continuous VUV lasers and magic-temperature crystal cancellation toward operational 10^{-19} nuclear clocks\ncompeting_approaches: VUV vacuum-ultraviolet frequency combs locked to ^229Th:CaF_2 and LiSrAlF_6 at magic zero-thermal-shift temperatures; single trapped ^229Th^{3+} ion nuclear clocks; dual optical-lattice vs. nuclear clock ratio campaigns"
+}

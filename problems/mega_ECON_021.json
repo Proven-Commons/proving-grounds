@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_021",
+  "title": "Adaptive vs. Efficient Markets: Factor-Zoo Anomalies, Limits to Arbitrage & Reflexivity",
+  "statement": "Among hundreds of published return-predicting anomalies ('factor zoo': momentum, value, quality, post-earnings drift), what cleanly separates genuine priced risk factors, data-mined statistical mirages, and persistent behavioral mispricings protected by institutional limits to arbitrage?",
+  "field": "Financial Economics & Behavioral Finance",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1970,
+  "originators": [
+    "Eugene Fama / Andrei Shleifer & Robert Vishny / Andrew Lo (Adaptive Markets) / George Soros"
+  ],
+  "prize": {
+    "label": "Nobel Finance Lineage (Fama, Shiller, Hansen)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-019",
+    "ECON-020",
+    "ECON-046",
+    "ECON-055"
+  ],
+  "related": [],
+  "notes": "formal_expression: Joint Hypothesis Problem (Fama):  Test(Market Efficiency) Always Entangled With Unknown True Risk Model E[R]\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: ML Asset Pricing Maps Non-Linear Factors — Structural Risk vs. Mispricing Unresolved\nregistry_source: Journal of Finance / Review of Financial Studies\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: High-dimensional ML pricing models ('virtue of complexity', Kelly et al.) challenged sparse 3-to-5-factor orthodoxy while passive indexing (>50% US equity funds) raised fresh open questions about whether market price-discovery efficiency is structurally degrading\ncompeting_approaches: Joint-Hypothesis Econometrics & Multiple-Testing Factor Pruning (Harvey-Liu-Zhu); Shleifer-Vishny Limits to Arbitrage; Lo's Evolutionary Adaptive Markets Hypothesis; Machine-Learning Stochastic Discount Factors (Kelly-Malamud)"
+}

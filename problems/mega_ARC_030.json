@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_030",
+  "title": "Subterranean & Windowless Space Psychology: Designing Livable Underground Urban Districts",
+  "statement": "As surface land grows scarce and extreme heat intensifies, cities (Singapore, Helsinki, Montreal) push infrastructure and workplaces underground; how can subterranean architecture overcome claustrophobia, spatial disorientation, circadian deprivation, and emergency smoke-extraction hazards?",
+  "field": "Underground Architecture & Environmental Psychology",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "Gideon Golany / Raymond Sterling / Underground Space Planning Community"
+  ],
+  "prize": {
+    "label": "ACUUS Associated Research Centers for Urban Underground Space",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-013",
+    "ARC-003",
+    "ARC-016",
+    "ARC-024",
+    "ARC-034"
+  ],
+  "related": [],
+  "notes": "formal_expression: Zero Natural Horizon + Confined Egress -> Psychologically Restorative, Disorientation-Free Subterranean Urbanism\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Environmental Psychology & Subsurface Design Frontier\nregistry_source: ITA-ACUUS Underground Space / Singapore Underground Master Plan\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Helsinki and Singapore lead underground civil planning for transit, data centers, and cooling, yet long-term psychological acceptability of underground schools, homes, and offices remains sharply limited by windowless stress effects\ncompeting_approaches: Deep light-wells and solar fiber-optic daylight piping; realistic parallax virtual-sky/biophilic apertures; intuitive multi-level landmark wayfinding; pressurized vertical smoke-free escape shafts"
+}

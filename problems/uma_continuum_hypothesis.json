@@ -1,0 +1,52 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_continuum_hypothesis",
+  "title": "The Continuum Hypothesis",
+  "statement": "There is no set whose cardinality is strictly between that of the integers and that of the real numbers. Proven independent of ZFC (Gödel 1940, Cohen 1963); the live question is whether new axioms should decide it.",
+  "field": "Set Theory & Mathematical Logic",
+  "subfields": [
+    "Forcing",
+    "Large Cardinals",
+    "Descriptive Set Theory"
+  ],
+  "tags": [
+    "cardinality",
+    "forcing",
+    "ZFC",
+    "Woodin",
+    "large-cardinals"
+  ],
+  "year_posed": 1878,
+  "originators": [
+    "Georg Cantor"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 90,
+    "centrality": 78,
+    "tractability": 30,
+    "css": 76.267,
+    "rank": 12,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/continuum-hypothesis",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": "Source atlas status: independent."
+}

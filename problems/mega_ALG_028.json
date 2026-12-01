@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_028",
+  "title": "Profinite Rigidity of Free Groups & Surface Groups (Remeslennikov's Problem)",
+  "statement": "Is every finitely generated free group F_n (n >= 2) — and every closed orientable surface group π_1(Σ_g) — uniquely determined among all finitely generated residually finite groups by its set of finite quotients?",
+  "field": "Geometric & Profinite Group Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "Vladimir Remeslennikov (Expanded by Bridson, McReynolds, Reid & Spitler)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-027",
+    "ALG-030",
+    "ALG-038",
+    "NT-050"
+  ],
+  "related": [],
+  "notes": "formal_expression: Γ f.g. residually finite,  Γ̂ ≅ F̂_n  ==>  Γ ≅ F_n ?  (Likewise for π_1(Σ_g))\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Kourovka Notebook (#5.48, Remeslennikov); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Bridson-McReynolds-Reid-Spitler (2020) proved the first examples of absolute profinite rigidity among hyperbolic 3-manifold and triangle groups, while Baumslag/Bridson-Grunewald showed Grothendieck pairs fail in general; Remeslennikov's fundamental 1973 question for free groups F_n (n >= 2) and surface groups remains open\ncompeting_approaches: Bridson-McReynolds-Reid-Spitler profinite rigidity of specific hyperbolic 3-manifold lattices (2020); Grothendieck pairs & L^2-Betti invariants; Jaikin-Zapirain profinite coherence"
+}

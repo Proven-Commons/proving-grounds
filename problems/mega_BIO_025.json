@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_025",
+  "title": "Decoding the Adaptive Immune Repertoire (TCR/BCR-to-Epitope Specificity Mapping)",
+  "statement": "Can we predict exact T-cell receptor (TCR) and B-cell receptor (BCR) antigen specificity, binding affinity, and cross-reactivity directly from amino acid sequence across ~10^15 combinatorial immune receptors?",
+  "field": "Systems & Computational Immunology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "Frank Macfarlane Burnet / Susumu Tonegawa / Mark Davis"
+  ],
+  "prize": {
+    "label": "Human Immunome Project / Chan Zuckerberg Biohub",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-003",
+    "BIO-009",
+    "MED-033",
+    "MED-038",
+    "MED-041"
+  ],
+  "related": [],
+  "notes": "formal_expression: Seq(TCR/BCR) × Seq(pMHC / Conformational Epitope) ==> Binding K_d & Functional Activation\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Structure-based models (Boltz-2, RFantibody) aid antibody design; zero-shot TCR-pMHC specificity across 10^15 receptors fails out-of-distribution\nregistry_source: Human Immunome Project / NIH NIAID Systems Immunology\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: De novo AI antibody design achieved nanomolar binders to structured targets in 2024–2026, yet general zero-shot prediction of unseen TCR-pMHC recognition and off-target autoimmune cross-reactivity remains fundamentally open\ncompeting_approaches: Generative structure-conditioned antibody/TCR AI (RFantibody, Boltz-2, Chai-1); massive yeast-display pMHC-TCR screening libraries; single-cell paired repertoire + antigen barcoding (LIBRA-seq)"
+}

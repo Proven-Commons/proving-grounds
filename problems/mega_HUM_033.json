@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_033",
+  "title": "Cliodynamics: Are There Quantitative Laws of Civilizational Rise, Resilience & Collapse?",
+  "statement": "Are historical state crises and civilizational collapses governed by recurrent mathematical structural-demographic laws (elite overproduction, mass immiseration, diminishing marginal returns on complexity, climate shocks), or irreducibly contingent unique historical trajectories?",
+  "field": "Quantitative History & Cultural Evolution",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "Ibn Khaldun (1377) / Joseph Tainter / Jared Diamond / Jack Goldstone / Peter Turchin"
+  ],
+  "prize": {
+    "label": "Seshat Global History Databank / Complexity Science Hub Vienna",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-010",
+    "ECON-044",
+    "ECON-047",
+    "HUM-034",
+    "HUM-038"
+  ],
+  "related": [],
+  "notes": "formal_expression: Political Stress Indicator PSI = f(Mass Immiseration, Elite Overproduction, State Fiscal Distress)  vs.  Historical Contingency\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Seshat Historical Databank + Structural-Demographic ML Active — Predictive Laws Contested\nregistry_source: Seshat Global History Databank / Complexity Science Hub Vienna / Science Advances\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Seshat cross-polity datasets revealed recurring empirical links between elite overproduction, wage stagnation, and civil strife across pre-industrial empires, yet out-of-sample forecasting of specific modern political crises remains hotly disputed\ncompeting_approaches: Turchin-Goldstone Structural-Demographic Theory & Seshat Databank (500+ polities, 10,000 yrs); Tainter Diminishing Marginal Complexity; Acemoglu-Robinson Institutional Agency; Idiographic Historiographical Critiques of Quantitative Coding"
+}

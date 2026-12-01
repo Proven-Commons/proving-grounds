@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_035",
+  "title": "Anderson Localization Critical Exponent ν & Multifractal Wavefunctions in 3D",
+  "statement": "Can the existence of an extended-state metal phase and the exact 3D Anderson mobility-edge critical exponent ν be rigorously proven analytically for random Schrödinger operators, and can 3D Anderson localization of light be unequivocally observed?",
+  "field": "Disordered Quantum Transport",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1958,
+  "originators": [
+    "Philip W. Anderson / Elihu Abrahams, Donald Licciardello & T. V. Ramakrishnan"
+  ],
+  "prize": {
+    "label": "Barry Simon's 15 Problems in Mathematical Physics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-034",
+    "CM-033",
+    "HUB:PERCOLATION",
+    "HUB:QM_MEASUREMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: H = -Δ + λ V_ω(x)  on l^2(Z^3):  ξ(E) ~ |E - E_c|^{-ν}   (numerical ν ≈ 1.571 ± 0.004; analytical proof open)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claim; high-precision transfer-matrix numerics give ν ≈ 1.571 while analytical theory remains missing\nregistry_source: Nobel Legacy (Anderson 1977) / Mathematical Physics Open Problems (Simon)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: While strong localization at high disorder is mathematically proven (Fröhlich–Spencer, Aizenman–Molchanov), the existence of delocalized states at weak disorder in d ≥ 3 remains a famous open mathematical physics problem; vector-light 3D localization was numerically demonstrated in metallic spheres (2023) yet awaits clean lab confirmation\ncompeting_approaches: Supersymmetric nonlinear sigma models; functional renormalization group; mathematical spectral theory (extended-states conjecture in d ≥ 3); ultracold-atom matter-wave & vector-light scattering experiments"
+}

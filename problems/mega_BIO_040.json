@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_040",
+  "title": "De Novo Enzyme Catalysis Reaching Natural Diffusion-Limited Efficiency (k_cat/K_M ~ 10^8 M^-1 s^-1)",
+  "statement": "Why do computationally designed de novo enzymes remain 10^3–10^6× slower than natural enzymes without massive directed evolution—what dynamic electrostatic preorganization and transition-state physics are current design models missing?",
+  "field": "Protein Engineering & Synthetic Biocatalysis",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "David Baker / Frances Arnold / Donald Hilvert / Dan Tawfik"
+  ],
+  "prize": {
+    "label": "Nobel 2024 Computational Protein Design Lineage",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-003",
+    "BIO-038",
+    "HUB:QUANTUM_CHEM",
+    "HUB:CATALYSIS_N2",
+    "MED-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: De Novo AI Design (k_{cat}/K_M ~ 10^2–10^4)  vs.  Natural Enzymes (~10^7–10^9 M^{-1} s^{-1})\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — RFdiffusion & generative scaffold models design active sites; achieving natural catalytic turnover without directed evolution remains unsolved\nregistry_source: Nobel 2018 & 2024 Chemistry Follow-On Grand Challenge\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: 2025 AI-designed serine hydrolases and retro-aldolases achieved impressive first-pass multi-step catalysis from scratch, yet routinely matching natural enzymes' catalytic proficiency (~10^15 rate enhancement) strictly in silico without lab evolution remains open\ncompeting_approaches: Sub-angstrom generative diffusion scaffolding (RFdiffusion2/PLACER); QM/MM electric-field preorganization optimization (Warshel/Boxer); ultrahigh-throughput microfluidic droplet evolution + ML feedback"
+}

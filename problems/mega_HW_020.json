@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_020",
+  "title": "Room-Temperature Spintronic, Skyrmionic & Magnetoelectric Spin-Orbit (MESO) Logic Scalability",
+  "statement": "Can non-volatile room-temperature spintronic logic (Magnetoelectric Spin-Orbit MESO, antiferromagnetic THz spintronics, or topological skyrmion racetracks) achieve >100 mV cascadable output voltage, sub-nanosecond switching, and 10× lower energy than advanced CMOS?",
+  "field": "Spintronics & Magnetoelectronics",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2018,
+  "originators": [
+    "Sasikanth Manipatruni, Ian Young (Intel MESO), Stuart Parkin, Albert Fert"
+  ],
+  "prize": {
+    "label": "SRC / NIST nCORE & Beyond-CMOS Spintronics Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-001",
+    "HW-006",
+    "HW-019",
+    "HUB:SUPERCONDUCTIVITY"
+  ],
+  "related": [],
+  "notes": "formal_expression: MESO Logic:  Electric-Field Magnetoelectric Write (< 100 mV) + High Spin-to-Charge Readout Efficiency (λ_{IEE} > 10 nm)\nstatus_2026: Completely Open\nai_verification_nov2026: Open Beyond-CMOS physics frontier; magnetoelectric switching energy is theoretically attojoule-scale yet output voltage readout & picosecond speed remain too weak\nregistry_source: IEEE IRDS Beyond-CMOS Spintronic Logic Benchmarks\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Room-temperature multiferroic switching and topological spin-charge conversion made steady lab gains, yet output signal-to-noise ratio (typically microvolts to single millivolts) still falls 100× short of driving downstream cascadable logic gates reliably\ncompeting_approaches: Multiferroic BiFeO3 magnetoelectric switching + topological-insulator / heavy-metal spin-orbit readout; altermagnetic & antiferromagnetic THz dynamics; synthetic antiferromagnet (SAF) domain-wall & skyrmion logic"
+}

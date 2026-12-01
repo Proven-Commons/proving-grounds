@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_017",
+  "title": "Small-Scale Dark Matter Challenges (Cusp–Core, Diversity & Satellite Planes)",
+  "statement": "Why do dwarf galaxies show flat central dark-matter density cores and extreme rotation-curve diversity—and why do Milky Way, Andromeda, and Centaurus A satellites appear aligned in thin co-rotating planes—unlike pure collisionless CDM simulations?",
+  "field": "Galactic Dynamics & Dark Matter Structure",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1994,
+  "originators": [
+    "Ben Moore, Julio Navarro, Carlos Frenk, Simon White, Pavel Kroupa & Manoj Kaplinghat"
+  ],
+  "prize": {
+    "label": "Vera C. Rubin Observatory / ESA Gaia / JWST",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-001",
+    "ASTRO-031",
+    "ASTRO-032",
+    "QM-055"
+  ],
+  "related": [],
+  "notes": "formal_expression: ρ_{NFW}(r) ∝ r^{-1} (CDM cusp)  vs.  ρ_{obs}(r) ~ const (core)  &  σ_{SIDM}/m ~ 1–10 cm^2/g ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; separating supernova baryonic feedback from self-interacting or wave-like dark matter requires Rubin/JWST dwarf censuses\nregistry_source: Rubin LSST Dark Matter White Paper / Small-Scale ΛCDM Challenges\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Gaia DR3 proper motions weakened the long-term stability of the Milky Way satellite plane, while dense ultra-faint dwarfs and strong-lensing subhalos increasingly favor either vigorous baryonic feedback or velocity-dependent SIDM\ncompeting_approaches: Self-Interacting Dark Matter (SIDM gravothermal core collapse/expansion); Fuzzy/Wave ultralight axion dark matter; bursty supernova gravitational-potential heating; Gaia proper motions + Rubin LSST ultra-faint dwarf & stellar-stream lensing"
+}

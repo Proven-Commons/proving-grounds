@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_040",
+  "title": "Quantum Mpemba Effect & Classical Anomalous Thermal Relaxation in Condensed Systems",
+  "statement": "What universal necessary and sufficient microscopic conditions govern classical Mpemba cooling anomalies (including whether real freezing water exhibits a reproducible intrinsic effect) and accelerated symmetry restoration in the quantum Mpemba effect?",
+  "field": "Non-Equilibrium Condensed Matter",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1969,
+  "originators": [
+    "Erasto B. Mpemba & Denis G. Osborne (Classical) / Zhiyue Lu, Oren Raz & Pasquale Calabrese (Quantum)"
+  ],
+  "prize": {
+    "label": "Non-Equilibrium Statistical Physics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-002",
+    "CM-045",
+    "FLD-054",
+    "CHEM-010",
+    "CHEM-011"
+  ],
+  "related": [],
+  "notes": "formal_expression: D(ρ_{hot}(t), ρ_{eq}) < D(ρ_{cold}(t), ρ_{eq})  for t > t_M   (Strong Mpemba: a_2(T_{hot}) = 0)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; Markovian spectral-gap & entanglement-asymmetry proofs clarify model systems\nregistry_source: Nature Reviews Physics (2025 Mpemba Effect Review) / Physics Today\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Strong classical Mpemba relaxation in colloids and quantum Mpemba symmetry restoration in trapped-ion chains (2024) are cleanly proven, yet the original freezing-water Mpemba controversy remains unresolved due to supercooling, dissolved gas, and convection sensitivity\ncompeting_approaches: Markov-chain slowest-eigenmode orthogonality (Lu–Raz); colloidal optical-trap precision experiments (Bechhoefer); entanglement asymmetry in trapped-ion quantum simulators (Joshi et al., PRL 2024); supercooled water nucleation vs. convection tests"
+}

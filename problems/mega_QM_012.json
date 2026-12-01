@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_012",
+  "title": "Preferred Basis Problem & Quantum Darwinism Beyond Idealized Environments",
+  "statement": "Why do macroscopic systems consistently decohere into spatially localized pointer states rather than energy eigenstates, and when does redundant environmental encoding (Quantum Darwinism) fail in realistic strongly coupled baths?",
+  "field": "Decoherence & Open Quantum Systems",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Wojciech Zurek & H. Dieter Zeh"
+  ],
+  "prize": {
+    "label": "FQXi / Open Quantum Systems Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-001",
+    "QM-009",
+    "QM-017",
+    "HUB:LANDAUER"
+  ],
+  "related": [],
+  "notes": "formal_expression: I(S : E_f) ≈ H(S) for small environment fraction f ≪ 1  (Spectrum Broadcast Structure)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof; open non-Markovian and strongly coupled bath regimes remain intractable analytically\nregistry_source: Zurek Decoherence & Quantum Darwinism Research Program\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Experimental mutual-information plateaus observed in NV-center spins and photonic simulators; however, strongly non-Markovian intra-environment interactions can suppress redundancy, leaving general objectivity criteria open\ncompeting_approaches: Predictability sieve; Spectrum Broadcast Structures (Horodecki–Korbicz); non-Markovian tensor-network bath simulations; NV-center & photonic Quantum Darwinism experiments"
+}

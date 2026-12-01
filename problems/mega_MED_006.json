@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_006",
+  "title": "Long-Term Immunological & Physiological Viability of Gene-Edited Porcine Xenotransplantation",
+  "statement": "Can multiplex CRISPR-engineered pigs (deleting xeno-antigens, adding human complement/coagulation regulators, inactivating PERV retroviruses) provide decade-long functional human heart, kidney, and liver replacements free from chronic antibody rejection and zoonosis?",
+  "field": "Transplant Immunology & Genetic Bioengineering",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "Keith Reemtsma / George Church / David Cooper / Robert Montgomery / Muhammad Mohiuddin"
+  ],
+  "prize": {
+    "label": "FDA Xenotransplantation Trials / NIH NIAID Transplant Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-004",
+    "MED-016",
+    "MED-049",
+    "MED-057"
+  ],
+  "related": [],
+  "notes": "formal_expression: 69-Gene Edited Porcine Organ (GGTA1/CMAH/B4GALNT2 KO + hCD46/hCD55/hTBM + PERV-KO) ==> >10-Year Human Survival?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — 69-edit CRISPR pig kidneys entered first FDA-cleared living-human clinical trials (2024–2026); achieving multi-year graft survival without heavy immunosuppression or porcine viral risk remains unproven\nregistry_source: FDA Xenotransplantation Clinical Trials (2024–2026) / Transplant Medicine Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: 2024–2025 saw historic living-patient gene-edited pig kidney transplants functioning for months and FDA authorization of the first formal multi-patient xenokidney clinical trials—yet overcoming delayed humoral rejection, coagulation mismatches, and achieving 5–10+ year durability remains open\ncompeting_approaches: Multiplex CRISPR pig lines (eGenesis/Revivicor); anti-CD40/CD154 co-stimulation blockade; combined pig thymus-kidney ('thymokidney') immune-tolerance induction; stringent porcine CMV/PERV biosurveillance"
+}

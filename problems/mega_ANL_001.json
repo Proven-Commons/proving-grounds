@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_001",
+  "title": "3D Navier–Stokes Existence and Smoothness",
+  "statement": "Given smooth, divergence-free, rapidly decaying initial velocity data in ℝ³ (or on 𝕋³) with zero external force, do smooth globally defined solutions of the 3D incompressible Navier–Stokes equations always exist for all time, or can finite-time singularity blowup occur?",
+  "field": "Partial Differential Equations & Fluid Mechanics",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1822,
+  "originators": [
+    "Claude-Louis Navier & George Gabriel Stokes (Clay Formulation: Charles Fefferman, 2000)"
+  ],
+  "prize": {
+    "label": "Clay Millennium Prize ($1,000,000)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-002",
+    "ANL-017",
+    "ANL-018",
+    "HUB:TURBULENCE",
+    "HUB:CLIMATE_ECS"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂u/∂t + (u·∇)u = -∇p + νΔu,  ∇·u = 0,  u(x, 0) = u_0 ∈ C^∞_c(ℝ³)  ==>  u ∈ C^∞(ℝ³ × [0, ∞)) ?\nstatus_2026: AI Proof Claim (Fall/Nov 2026) — Under Verification\nai_verification_nov2026: HIGH-ALERT NOV 2026 AUDIT: On Sept 8, 2026, OpenAI announced an AI-generated finite-time blowup proof claim produced across ~10,000 parallel reasoning instances over 88 hours. The announcement triggered intense attribution controversy over uncredited human PDE blowup frameworks, a public joint statement by 28 Fields Medalists demanding rigorous peer review and attribution norms, and ongoing Cambr…\nregistry_source: Clay Mathematics Institute Millennium Prize Problems (2000)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: 2D solved (Ladyzhenskaya); partial regularity (CKN 1982); non-uniqueness of weak solutions (Buckmaster-Vicol 2019); Sept 8, 2026 OpenAI finite-time blowup claim undergoing intense Cambridge/KCL Lean-to-prose audits and community scrutiny following the 28 Fields Medalists' statement; CMI officially remains UNRESOLVED.\ncompeting_approaches: Self-similar & asymptotically self-similar blowup profiles; Tao's averaged Navier-Stokes blowup barrier; Hou-Luo / Chen-Hou numerical-assisted singularity machinery; Caffarelli-Kohn-Nirenberg partial regularity; AI-assisted Lean 4 formal verification audits (Fall 2026)"
+}

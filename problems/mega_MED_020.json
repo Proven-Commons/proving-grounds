@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_020",
+  "title": "Overcoming Pre-Existing Immunity, Neutralizing Antibodies & Repeat-Dosing Barriers in Viral Gene Therapy",
+  "statement": "Why do 30–70% of patients carry pre-existing neutralizing antibodies barring AAV gene therapy—and how can we eliminate high-dose complement/liver fatalities and allow safe repeat re-dosing when expression wanes in growing children?",
+  "field": "Gene Therapy & Viral Immunology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "Katherine High / James Wilson / Federico Mingozzi / Jude Samulski"
+  ],
+  "prize": {
+    "label": "ASGCT / Bespoke Gene Therapy Consortium (FNIH)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-016",
+    "MED-018",
+    "MED-026",
+    "BIO-025"
+  ],
+  "related": [],
+  "notes": "formal_expression: Pre-Existing / Post-Dose Anti-AAV Capsid Immunity + High-Dose Complement Toxicity ==> One-Shot Ceiling Broken?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — ML capsid-surface mutagenesis reduces neutralization in vitro; enabling safe multi-dose systemic AAV re-administration and eliminating high-dose liver/TMA toxicity in humans remains unsolved\nregistry_source: ASGCT / FDA Gene Therapy Safety & Re-Dosing Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: IgG-degrading enzymes cleared human anti-AAV antibodies transiently in early trials and engineered muscle/CNS capsids lowered required doses 10×—yet safe routine repeat systemic viral dosing and universal zero-toxicity dosing across high-burden neuromuscular disorders remain unsolved\ncompeting_approaches: IgG-cleaving bacterial endopeptidases (imlifidase / IceMG) transiently clearing neutralizing antibodies pre-infusion; immune-evading ML-designed chimeric capsids; rapamycin tolerogenic nanoparticles (ImmTOR); transitioning to non-viral LNP/eVLP repeat-dosable vectors"
+}

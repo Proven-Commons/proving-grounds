@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_061",
+  "title": "Unambiguous Exoplanet Biosignatures vs. Abiotic False Positives (O2/CH4 & Hycean DMS)",
+  "statement": "What Bayesian combination of atmospheric chemical disequilibrium (O_2+CH_4, N_2O, DMS), surface reflectance red-edges, and planetary context can prove extraterrestrial life beyond reasonable doubt without falling prey to abiotic false positives?",
+  "field": "Exoplanet Astrobiology & Remote Sensing",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "Joshua Lederberg, James Lovelock, Victoria Meadows & Nikku Madhusudhan"
+  ],
+  "prize": {
+    "label": "NASA Habitable Worlds Observatory / ESA LIFE / JWST",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-004",
+    "ASTRO-054",
+    "ASTRO-055",
+    "ASTRO-060",
+    "HUB:ABIOGENESIS"
+  ],
+  "related": [],
+  "notes": "formal_expression: P(Life | Spectra, Context)  vs.  Abiotic O_2 (H_2O UV photolysis) & Abiotic CH_4/DMS photochemical paths\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; disputed JWST K2-18b dimethyl sulfide (DMS) hints highlight how hard distinguishing life from abiotic photochemistry is\nregistry_source: NASA Habitable Worlds Observatory (HWO) Science Case / NASEM Biosignatures Framework\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: JWST detected CH_4 and CO_2 on temperate sub-Neptune K2-18b alongside controversial tentative hints of dimethyl sulfide (DMS), sparking vigorous rebuttals (abiotic photochemical/magma-ocean mimics) and underscoring the need for strict false-positive frameworks\ncompeting_approaches: JWST follow-up of K2-18b and temperate sub-Neptunes; NASA Habitable Worlds Observatory (6-m UV/optical/IR coronagraph direct imaging of ~25 Earth analogs); ESA LIFE nulling mid-IR interferometer; quantitative 'Confidence of Life Detection' (CoLD) ladders"
+}

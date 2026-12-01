@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_046",
+  "title": "Unified Behavioral Economics Beyond Prospect Theory: Context Dependence & Dynamic Inconsistency",
+  "statement": "Rather than an ad-hoc catalog of 150+ disparate cognitive biases (loss aversion, hyperbolic discounting, framing, anchoring, mental accounting), what compact, domain-general, neuro-computationally grounded theory predicts human choice across novel contexts and incentives?",
+  "field": "Behavioral & Experimental Economics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1979,
+  "originators": [
+    "Daniel Kahneman & Amos Tversky / Richard Thaler / David Laibson / Xavier Gabaix"
+  ],
+  "prize": {
+    "label": "Nobel Behavioral Economics Lineage",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-035",
+    "ECON-019",
+    "ECON-055",
+    "HUB:NEURAL_CODE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Fragmented Bias Catalog {Prospect, Hyperbolic, Salience, Sparsity}  ==>  Unified Resource-Rational Choice Theory?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Neural-Choice Predictive Models Outperform Axioms — Unifying Generative Theory Open\nregistry_source: Nobel Economics Lineage (Kahneman 2002, Thaler 2017) / Econometrica\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Efficient-coding and memory-cued salience theories unified several classic anomalies (reference dependence, probability weighting, decoy effects), yet predicting out-of-domain nudge effect sizes and cross-cultural replication remains surprisingly brittle\ncompeting_approaches: Bordalo-Gennaioli-Shleifer Salience & Memory-Based Choice Theory; Gabaix Sparse-Max Behavioral Macroeconomics; Efficient-Coding Perceptual Noise Models (Woodford, Frydman-Jin); Drift-Diffusion Neuroeconomics"
+}

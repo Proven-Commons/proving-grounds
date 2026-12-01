@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_042",
+  "title": "Multi-Agent AI Strategic Ecosystems: Autonomous Negotiation, Collusion & Security Dilemmas",
+  "statement": "When millions of autonomous AI agents negotiate contracts, trade assets, bid in auctions, and execute cyber-defense at millisecond speeds on behalf of humans, what prevents runaway security dilemmas, flash-escalation conflicts, manipulative exploitation of human principals, and exclusionary agent cartels?",
+  "field": "Cooperative AI & Multi-Agent Game Theory",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2020,
+  "originators": [
+    "Allan Dafoe et al. ('Open Problems in Cooperative AI') / Vincent Conitzer / Tuomas Sandholm"
+  ],
+  "prize": {
+    "label": "Cooperative AI Foundation Core Agenda",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:AI_ALIGNMENT",
+    "HUB:SAFE_AUTONOMY",
+    "ECON-024",
+    "ECON-031",
+    "PHIL-028"
+  ],
+  "related": [],
+  "notes": "formal_expression: N Autonomous Agents {π_i} Acting at Machine Speed  ==>  Ensure Cooperative Welfare, Commitment Safety & Human Control\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Multi-Agent LLM Ecosystems Show Emergent Collusion & Escalation — Unsolved\nregistry_source: Cooperative AI Foundation / NeurIPS / ACM EC Multi-Agent Systems\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Agentic web commerce, automated code-negotiation, and wargaming simulations with frontier LLMs in 2025–2026 revealed both cooperative emergence and unpredictable escalation/collusion failures when agents interact out-of-distribution\ncompeting_approaches: Cooperative AI Commitment Protocols & Program Equilibrium (Critch, Oesterheld); Learning With Opponent-Learning Awareness (LOLA/POLA); Mechanism Design for Agentic Commerce; Circuit Breakers & Cryptographic Identity Guardrails"
+}

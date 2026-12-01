@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_002",
+  "title": "Dark Energy & Cosmological Constant Problem (10^120 Discrepancy & DESI Evolving w(z))",
+  "statement": "What drives cosmic acceleration (~68.5% of cosmic energy), why is observed vacuum energy 10^120 times smaller than naive QFT predicts, and is dark energy genuinely weakening over cosmic time as DESI hints?",
+  "field": "Cosmology & Quantum Vacuum",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Albert Einstein (1917) / Saul Perlmutter, Brian Schmidt & Adam Riess (1998) / DESI (2024–2026)"
+  ],
+  "prize": {
+    "label": "DESI / ESA Euclid / NASA Roman Space Telescope",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 6,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-003",
+    "GR-001",
+    "GR-006",
+    "GR-063",
+    "QM-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: ρ_Λ^{obs} ≈ 10^{-47} GeV^4  vs.  ρ_{vac}^{QFT} ~ M_{Pl}^4;   w(a) = w_0 + w_a(1 - a) ≠ -1 ?\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI resolution; DESI DR1/DR2+CMB+SNe data actively test evolving dark energy against static ΛCDM\nregistry_source: DESI BAO Survey / Euclid & Roman Science Case / Cosmological Constant Canon\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: DESI BAO releases (2024–2026) combined with Planck CMB and Union3/DESY5 supernovae show a striking 2.8–4.2σ preference for evolving dark energy (w_0 > -1, w_a < 0) over constant Λ, potentially signaling the first crack in ΛCDM\ncompeting_approaches: Static Λ + Anthropic String Landscape; Dynamical Quintessence / Phantom-crossing fields; Unimodular / Sequestered Gravity; Modified IR Gravity; DESI, Euclid, Rubin LSST, and Nancy Grace Roman BAO/SNe tomography"
+}

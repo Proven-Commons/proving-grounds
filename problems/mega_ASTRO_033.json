@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_033",
+  "title": "Galactic Center GeV Gamma-Ray Excess (Dark Matter Annihilation vs. Millisecond Pulsars)",
+  "statement": "Does the bright, extended ~2 GeV gamma-ray glow discovered by Fermi-LAT at the center of the Milky Way originate from ~40–60 GeV WIMP dark-matter annihilation or from thousands of unresolved ancient millisecond pulsars in the Galactic bulge?",
+  "field": "High-Energy Astroparticle Physics",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2009,
+  "originators": [
+    "Lisa Goodenough & Dan Hooper / Fermi-LAT Collaboration / Tracy Slatyer"
+  ],
+  "prize": {
+    "label": "Fermi-LAT / Square Kilometre Array (SKA) / CTAO",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-001",
+    "ASTRO-028",
+    "ASTRO-034",
+    "ASTRO-047"
+  ],
+  "related": [],
+  "notes": "formal_expression: dΦ_γ/dE ∝ ⟨σv⟩ / (8π m_χ^2) ∫ ρ_{DM}^2 dl  (peaks ~2 GeV)  vs.  N_{MSP} ~ 10^4 bulge pulsars\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI closure; neural-network photon-count statistics still disagree on smooth DM vs. clumpy pulsar substructure\nregistry_source: Fermi-LAT Galactic Center Excess / Snowmass Indirect DM Detection\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Morphology analyses slightly favor the boxy stellar bulge over a purely spherical NFW dark-matter halo, while dwarf-galaxy limits squeeze WIMP cross-sections; definitive proof awaits SKA detecting (or ruling out) the predicted bulge pulsar population\ncompeting_approaches: SKA & MeerKAT deep radio searches for Galactic-bulge millisecond pulsars; improved 3D interstellar diffuse-gas foreground templates; CTAO TeV dark-matter halo searches; dwarf-spheroidal galaxy non-detection cross-checks (Rubin + Fermi/CTAO)"
+}

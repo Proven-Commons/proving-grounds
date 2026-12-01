@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_022",
+  "title": "Pólya's Conjecture on Dirichlet and Neumann Laplacian Eigenvalues",
+  "statement": "For EVERY bounded domain Ω ⊂ ℝ^n, do the k-th Dirichlet and Neumann eigenvalues of -Δ satisfy Weyl's asymptotic bound non-asymptotically for all k ≥ 1: λ_k^D(Ω) ≥ 4π² (k / (ω_n |Ω|))^{2/n} ≥ μ_{k+1}^N(Ω)?",
+  "field": "Spectral Theory & Partial Differential Equations",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1954,
+  "originators": [
+    "George Pólya"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-021",
+    "ANL-023",
+    "ANL-053",
+    "GEOM-021"
+  ],
+  "related": [],
+  "notes": "formal_expression: λ_k^D(Ω) ≥ 4π² (k / (ω_n |Ω|))^{2/n}  ∀k ≥ 1, ∀ bounded Ω ⊂ ℝ^n ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; Filonov-Levitin-Polterovich-Sher's 2023 proof for Euclidean disks/balls broke a 62-year stasis using refined lattice-point counting.\nregistry_source: Pólya (1954/1961) / Open Problems in Spectral Geometry\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Pólya solved tiling domains in 1961; after 62 years without a single new non-tiling shape, Filonov, Levitin, Polterovich & Sher (2023) proved Pólya's conjecture for disks and all balls (and annular sectors)! Arbitrary convex or general domains remain open.\ncompeting_approaches: Pólya (1961) proof for space-tiling domains; Li-Yau (1983) sharp universal bound with factor n/(n+2); Laptev product domains; Filonov-Levitin-Polterovich-Sher (2023) proof for disks and arbitrary-dim balls; Berezin-Li-Yau semiclassical phase-space bounds"
+}

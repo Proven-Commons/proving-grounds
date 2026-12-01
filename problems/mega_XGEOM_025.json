@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_025",
+  "title": "Morrison–Kawamata Cone Conjecture for Calabi–Yau Manifolds",
+  "statement": "For EVERY Calabi–Yau manifold X of dimension ≥ 3, does the automorphism group Aut(X) (resp. birational automorphism group Bir(X)) act on the effective nef cone (resp. movable cone) with a finite rational polyhedral fundamental domain?",
+  "field": "Birational Algebraic Geometry & Calabi–Yau Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1993,
+  "originators": [
+    "David R. Morrison (1993) & Yujiro Kawamata (1997)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XGEOM-026",
+    "XGEOM-029",
+    "HUB:HODGE",
+    "XALG-018"
+  ],
+  "related": [],
+  "notes": "formal_expression: X Calabi–Yau manifold (dim ≥ 3)  ==>  ∃ rational polyhedral fundamental domain Π for Aut(X) ↷ Nef^e(X)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof in dim ≥ 3; solved for K3/Enriques/abelian surfaces (Sterk, Totaro) and hyperkähler manifolds (Markman–Yoshioka, Amerik–Verbitsky), while general Calabi–Yau 3-folds remain open\nregistry_source: Morrison 1993 / Totaro Cone Conjecture Survey / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all dim-2 Calabi–Yau/K3 surfaces, all hyperkähler manifolds (for movable cone), abelian varieties, and many fibered CY 3-folds; general smooth Calabi–Yau 3-folds (including whether there are only finitely many birational minimal models up to isomorphism!) remain wide open\ncompeting_approaches: Sterk–Looijenga Torelli-theorem proof for K3 surfaces; Amerik–Verbitsky & Markman–Yoshioka hyperkähler proof; Kawamata–Oguiso–Lazić–Peternell elliptic Calabi–Yau 3-folds; string-theory flop-chamber finiteness"
+}

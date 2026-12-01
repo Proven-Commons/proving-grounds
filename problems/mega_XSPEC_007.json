@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XSPEC_007",
+  "title": "Clarion–Clipperton Abyssal Biodiversity Mapping, Sediment-Plume Tipping & Millennial Benthic Recovery",
+  "statement": "What are the true species-level biodiversity distribution, gene-flow connectivity, far-field sediment-plume smothering thresholds, and multi-century ecological recovery timelines of abyssal benthic ecosystems at 4,000–6,000 m depth following physical seabed disturbance?",
+  "field": "Abyssal Marine Ecology & Benthic Sediment Dynamics",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1978,
+  "originators": [
+    "Clarion–Clipperton Zone Baseline Surveys & Deep-Ocean Stewardship Initiative (DOSI)"
+  ],
+  "prize": {
+    "label": "UN ISA Environmental Baseline / Deep-Ocean Conservation Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:TIPPING_POINTS",
+    "HUB:GRID_STORAGE",
+    "XSPEC-006"
+  ],
+  "related": [],
+  "notes": "formal_expression: τ_{recovery}(abyssal benthos | substrate removal & plume burial Δz)  ∈  [10^2, 10^6] years ?\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No validated ecological recovery model; 40-year revisits of 1979–1989 benthic plow tracks still show near-zero megafaunal recovery while >80% of CCZ abyssal species remain unnamed\nregistry_source: International Seabed Authority (ISA) / Deep-Ocean Stewardship Initiative 2026\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Multi-decadal revisits of 1979–1989 DISCOL and OMCO seabed tracks confirm sediment compaction and microbial/faunal depletion persist past 40 years; Rabone et al. (2023) cataloged >5,000 mostly unnamed CCZ species (estimating >85% undescribed), leaving quantitative ecosystem-tipping thresholds unresolved as ISA regulatory deadlines unfold\ncompeting_approaches: Autonomous abyssal benthic lander & AUV eDNA biodiversity transects; deep-ocean turbidity-current plume dispersion modeling; long-term ecological baseline monitoring in Areas of Particular Environmental Interest (APEIs)"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_033",
+  "title": "Singer Conjecture on L²-Betti Numbers of Closed Aspherical Manifolds",
+  "statement": "For every closed aspherical n-manifold M (whose universal cover is contractible), do all L²-Betti numbers b_k^{(2)}(M) vanish for k ≠ n/2 (implying Hopf's sign conjecture (-1)^{n/2} χ(M) ≥ 0)?",
+  "field": "Geometric Topology & L²-Invariants",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Isadore Singer / Wolfgang Lück"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-019",
+    "GEOM-048",
+    "ANL-042",
+    "GEOM-054"
+  ],
+  "related": [],
+  "notes": "formal_expression: M^n closed aspherical  ==>  b_k^{(2)}(M̃) = 0  ∀k ≠ n/2\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; L²-cohomology vanishing for general aspherical manifolds remains deeply open.\nregistry_source: Lück (2002) L²-Invariants / Hopf-Singer Problem\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for dim ≤ 3 (Lott-Lück), Kähler hyperbolic manifolds (Gromov), locally symmetric spaces, and elementary amenable fundamental groups; open for general hyperbolic and aspherical manifolds of dim ≥ 4.\ncompeting_approaches: Gromov Kähler-hyperbolic proof; Lott-Lück & Davis-Okun right-angled Coxeter groups; von Neumann dimension & Atiyah L²-index theorem; Avramidi-Okun-Schreve progress"
+}

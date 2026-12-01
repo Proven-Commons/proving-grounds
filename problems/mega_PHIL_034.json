@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_034",
+  "title": "The Surprise Examination (Unexpected Hanging) Paradox & Common Knowledge",
+  "statement": "A judge announces a prisoner will be executed next week on a day he cannot deduce the night before; backward induction eliminates Friday through Monday, making any execution day genuinely surprising—where exactly does the seemingly valid backward-induction proof fail?",
+  "field": "Epistemic Logic & Game Theory",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1948,
+  "originators": [
+    "Lennart Ekbom / D. J. O'Connor / W. V. O. Quine / Timothy Chow"
+  ],
+  "prize": {
+    "label": "Classic Epistemic Paradox",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-027",
+    "PHIL-033",
+    "ECON-034",
+    "ECON-035",
+    "HUB:BUSY_BEAVER"
+  ],
+  "related": [],
+  "notes": "formal_expression: Announcement A: 'Event on day d ∈ {1..5} ∧ ¬K_{d-1}(d)'  ==>  Backward Induction Contradicts Actual Surprise\nstatus_2026: Completely Open\nai_verification_nov2026: No Single Consensus Diagnosis Across Logic & Game Theory\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / Epistemic Game Theory\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Kritchman & Raz's famous proof linked the Surprise Exam directly to Gödel's Second Incompleteness Theorem via Kolmogorov complexity, yet epistemologists and game theorists still disagree on the canonical diagnosis for backward-induction games\ncompeting_approaches: Epistemic-Logical Self-Reference Diagnosis (Fitch/Gödel-like blindspot: Kritchman-Raz proved a Gödelian link!); Belief Revision & Common-Knowledge Fragility (Halpern, Sorensen); Quine's Uncertainty About Credibility of the Announcement"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_046",
+  "title": "Smart Self-Sensing Pavements & Perpetual 100-Year Zero-Pothole Highway Structural Engineering",
+  "statement": "Roadway potholes, rutting, and freeze-thaw spalling cost drivers and cities hundreds of billions annually while heavier EVs accelerate axle-load fatigue by the fourth power; can low-carbon bio-asphalt and self-healing inductive pavements achieve 100-year zero-pothole lifespans?",
+  "field": "Transportation & Pavement Civil Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1958,
+  "originators": [
+    "AASHO Road Test / Modern Perpetual Pavement Community"
+  ],
+  "prize": {
+    "label": "FHWA Long-Life Pavement Programs / EU Forever Open Road",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-003",
+    "ENG-001",
+    "ARC-018",
+    "ARC-013",
+    "ENR-006"
+  ],
+  "related": [],
+  "notes": "formal_expression: Axle Fatigue Damage D ~ (W_axle / W_0)^4  +  Freeze-Thaw Moisture Stripping -> Perpetual Viscoelastic Design\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Civil Materials Engineering Frontier\nregistry_source: TRB / FHWA / RILEM Bituminous & Concrete Pavements\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Induction-heated self-healing asphalt test highways succeeded in Europe, yet higher upfront capex, microplastic tire/binder wear concerns, and rising heavy electric-truck axle loads keep municipal roads trapped in costly patch cycles\ncompeting_approaches: Steel-wool induction-heated self-healing asphalt; microencapsulated rejuvenator bio-binders; carbon-negative waste-plastic/lignin modifiers; piezoelectric/fiber-optic weigh-in-motion smart roads"
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_034",
+  "title": "Odd Greedy Egyptian Fraction Termination Conjecture (Stein–Selfridge–Graham–Erdős)",
+  "statement": "When expanding a rational number a/b with odd denominator b > 1 by repeatedly subtracting the largest unit fraction 1/m with m odd and 1/m ≤ r, does the algorithm ALWAYS terminate in finitely many steps?",
+  "field": "Additive & Elementary Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "Sherman K. Stein, John L. Selfridge, Ronald L. Graham & Paul Erdős"
+  ],
+  "prize": {
+    "label": "Erdős Cash Prize ($500 historical / Erdős–Graham)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 4,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-035",
+    "XNT-013",
+    "HUB:COLLATZ"
+  ],
+  "related": [],
+  "notes": "formal_expression: r_0 = a/b (b odd), m_k = least odd ≥ 1/r_k, r_{k+1} = r_k - 1/m_k  ==>  ∃K: r_K = 0 ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; classic open termination problem in algorithmic number theory (Erdős–Graham 1980)\nregistry_source: Guy UPINT D11 / Erdős–Graham Monograph\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Breusch (1954) and Stewart (1954) proved every fraction with odd denominator HAS a finite odd Egyptian expansion, yet the greedy odd algorithm triggers astronomical denominator explosions (e.g., 5/121) and termination remains completely unproved\ncompeting_approaches: Wagon–Eppstein denominator growth bounds; Breusch–Stewart existence proofs (non-greedy); 2-adic valuation dynamics of numerators"
+}

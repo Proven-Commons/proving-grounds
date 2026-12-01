@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_049",
+  "title": "Closed-Loop Chemical Depolymerization of Thermosets & Mixed Post-Consumer Polymers",
+  "statement": "Can we design chemically recyclable plastics and crosslinked thermosets (wind-turbine blades, tires, aerospace epoxies) that exhibit zero high-temperature creep during service yet selectively unzip back to >98% pure virgin monomer from unsorted mixed waste at low energy?",
+  "field": "Circular Polymer & Materials Chemistry",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2011,
+  "originators": [
+    "Ludwik Leibler (Vitrimers), Eugene Y.-X. Chen, Jeremiah Johnson & William Dichtel"
+  ],
+  "prize": {
+    "label": "Circular Economy & Sustainable Polymers Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-031",
+    "CHEM-048",
+    "CM-055",
+    "CM-050"
+  ],
+  "related": [],
+  "notes": "formal_expression: Thermoset Network (T_g > 150 °C, zero creep)  ⇄  >98% Virgin Monomer via Triggered Ceiling-Temp T_c Unzipping\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; ML screening of dynamic-covalent bonds & ceiling temperatures guides circular resin design\nregistry_source: Science / Nature Reviews Materials (Closed-Loop Circular Polymers & Vitrimers)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: PDK resins and tailored ring-opening polymers achieve repeated lab depolymerization to virgin monomer even from mixed dyed plastics, yet overcoming vitrimer slow-creep under structural load and achieving $1–2/kg industrial cost parity with legacy epoxies/polyurethanes remain open\ncompeting_approaches: Covalent adaptable networks / vitrimers with switchable catalysts defeating permanent creep; cleavable comonomer strand-breaking additives (Johnson); poly(diketoenamine) (PDK, Helms) & bridged polyhydroxyalkanoate closed-loop resins (Eugene Chen)"
+}

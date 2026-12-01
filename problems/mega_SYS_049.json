@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_049",
+  "title": "Scalable Real-Time Mean-Field Games & Population-Level Feedback Control of Millions of Strategic Agents",
+  "statement": "How can we solve the coupled infinite-dimensional Master Equation of Mean-Field Games (MFGs) in real time under common environmental shocks, non-monotone congestion/herding, and network heterogeneity—enabling stable incentive control of millions of EVs, drones, traders, or autonomous AI agents?",
+  "field": "Large-Scale Game Theory & Population Control",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "Jean-Michel Lasry & Pierre-Louis Lions / Minyi Huang, Roland Malhamé & Peter Caines"
+  ],
+  "prize": {
+    "label": "SIAM / Mean-Field Games International Research Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-001",
+    "SYS-005",
+    "AI-011",
+    "HUB:MACRO_ECON",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Forward Fokker-Planck ∂_t m + div(m α*) = ν Δm  ↔  Backward HJB -∂_t u + H(x, ∇u, m) = ν Δu  (Common Noise Master PDE)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active mathematical-control frontier; coupled forward Fokker-Planck / backward HJB Master Equations lack unique tractable solutions under common shocks & non-monotonicity\nregistry_source: SIAM / Fields-Medal-Lineage Mean-Field Games Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Mean-Field Game theory solved smooth monotone settings cleanly and sparked neural-MFG algorithms for crowd/EV routing, yet multiple non-unique equilibria, common macroeconomic/weather shocks, and finite-population convergence rates under strategic AI agents remain open\ncompeting_approaches: Deep neural Master-Equation & fictitious-play MFG RL solvers; graphon mean-field games for heterogeneous sparse networks; common-noise stochastic maximum principle; mean-field mechanism design & dynamic congestion pricing"
+}

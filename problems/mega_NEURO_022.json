@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_022",
+  "title": "Canonical Cortical Microcircuit: Is There One Universal Neocortical Algorithm Across Modalities?",
+  "statement": "Why does the six-layered mammalian neocortex look histologically remarkably uniform across vision, audition, touch, motor control, and abstract reasoning—does every cortical column execute the same universal computational algorithm?",
+  "field": "Systems & Theoretical Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1978,
+  "originators": [
+    "Vernon Mountcastle / Rodney Douglas & Kevan Martin / Jeff Hawkins / André Bastos"
+  ],
+  "prize": {
+    "label": "Allen Institute for Brain Science / NIH BICAN",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-002",
+    "NEURO-024",
+    "NEURO-023",
+    "NEURO-019",
+    "HUB:OOD_AGI"
+  ],
+  "related": [],
+  "notes": "formal_expression: 6-Layer Cortical Column (L1–L6, ~10^4–10^5 Neurons) ==> Single Universal Predictive/Reference-Frame Operator?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Cross-area laminar Neuropixels and cell-type transcriptomics reveal shared motifs alongside sharp regional specializations; one unified algorithm remains unproven\nregistry_source: Allen Brain Cell Atlas / Theoretical Neuroscience Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Large-scale mouse and primate laminar recordings confirmed conserved superficial-gamma / deep-beta spectral motifs across cortex (2024), yet whole-brain single-cell atlases revealed >5,000 specialized cell types undermining naive uniformity—leaving the true core invariant open\ncompeting_approaches: Predictive-routing laminar frequency division (Bastos/Miller: superficial gamma feedforward vs. deep alpha/beta feedback); Thousand Brains reference-frame columns (Hawkins); Allen Brain Cell Atlas regional transcriptomic divergence analysis"
+}

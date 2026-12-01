@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_053",
+  "title": "Evolution & Convergent Molecular Mechanisms of Bioluminescence, Electroreception & Extreme Sensory Modalities",
+  "statement": "Why has bioluminescence evolved independently >90 times across life (including ~76% of deep-sea animals) using radically different luciferin chemistries, and how do weakly electric fish and platypuses decode complex 3D electric images?",
+  "field": "Evolutionary Physiology & Marine Biology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "E. Newton Harvey / Edith Widder / Osamu Shimomura / Theodore Bullock"
+  ],
+  "prize": {
+    "label": "MBARI Deep-Sea Exploration / NSF Sensory Systems",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-017",
+    "BIO-044",
+    "BIO-069",
+    "NEURO-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: >90 Independent Bioluminescence Origins (40+ Luciferin/Luciferase Pairs) + Active Electrolocation Maps\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Deep-sea eDNA & structural genomics uncover new luciferin pathways; ecological signaling functions in the twilight zone remain vastly under-sampled\nregistry_source: Deep-Sea Biology & Sensory Evolution Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: 2024 phylogenomics pushed animal bioluminescence origins back to 540 Ma in octocorals and engineered self-glowing fungal-luciferin plants, yet biosynthetic pathways for most marine luciferins (including coelenterazine origin) remain unsolved\ncompeting_approaches: Deep-sea ROV low-light imaging & single-cell transcriptomics; biosynthetic pathway elucidation of unknown marine luciferins; electrosensory cerebellum-like cancellation circuits (Bell/Sawtell)"
+}

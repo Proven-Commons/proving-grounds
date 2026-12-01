@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_008",
+  "title": "Biological Function, Neural Generation & Phenomenology of Dreaming (REM & NREM Mentation)",
+  "statement": "Why does the sleeping brain generate vivid, bizarre, emotionally charged hallucinatory worlds during both REM and NREM sleep—is dreaming an adaptive simulator (threat rehearsal, overfitting prevention, emotional depotentiation) or an epiphenomenon of offline memory replay?",
+  "field": "Sleep & Consciousness Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1953,
+  "originators": [
+    "Eugene Aserinsky & Nathaniel Kleitman / Allan Hobson / Mark Solms / Ken Paller"
+  ],
+  "prize": {
+    "label": "NIH Sleep & Dream Neuroscience Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-043",
+    "NEURO-004",
+    "NEURO-018",
+    "NEURO-012",
+    "NEURO-064"
+  ],
+  "related": [],
+  "notes": "formal_expression: Brainstem Ponto-Geniculo-Occipital Waves + Prefrontal Hypoactivity + Replay ==> Vivid Conscious Dream World\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Two-way real-time lucid dream communication (2021–2025) & fMRI dream decoding probe content; evolutionary function of bizarre dream narratives remains unproven\nregistry_source: Sleep & Consciousness Research Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Interactive lucid dreamers answered math/yes-no questions in real time during verified REM sleep and fMRI/EEG models decoded coarse visual dream categories, yet proving a causal adaptive function of conscious dreaming separate from sleep physiology remains open\ncompeting_approaches: Overfitted Brain Hypothesis (Hoel, regularization via bizarre noise); emotional memory depotentiation (Walker); threat-simulation theory (Revonsuo); real-time interactive lucid-dreaming electrophysiology (Paller/Konkoly)"
+}

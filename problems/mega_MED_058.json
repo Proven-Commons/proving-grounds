@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_058",
+  "title": "Causal Mechanisms & Prevention of the Global Rise in Early-Onset Colorectal & Solid Cancers (<50 Years)",
+  "statement": "Why have incidence rates of colorectal, appendiceal, pancreatic, breast, and gastric cancers surged dramatically in adults under 50 across every birth cohort since ~1960—often in lean, athletic non-smokers—and which specific early-life exposome factors (microbiome toxins, antibiotics, ultraprocessed diets, microplastics) drive this?",
+  "field": "Cancer Epidemiology, Exposomics & Oncology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2017,
+  "originators": [
+    "Rebecca Siegel / Shuji Ogino / Kimmie Ng / Charles Swanton / Ludmil Alexandrov"
+  ],
+  "prize": {
+    "label": "Cancer Grand Challenges PROSPECT ($25M) / NCI",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-024",
+    "BIO-055",
+    "MED-032",
+    "MED-065",
+    "HUB:CAUSAL_INFERENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Birth-Cohort Effect (Post-1960s) × Early-Life Exposome (pks+ Colibactin, Diet, Plastics) ==> Accelerated Oncogenesis (<50 yr)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Empirical / Non-Formalizable — Mutational signature analysis linked childhood colibactin-producing E. coli (pks+) to early-onset CRC (Nature 2025!); explaining the simultaneous global birth-cohort surge across 14+ cancer types in fit young adults remains unsolved\nregistry_source: Cancer Grand Challenges PROSPECT ($25M, 2024) / NCI Early-Onset Cancer Crisis\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: A landmark 2025 Nature mutational-signature study uncovered childhood exposure to bacterial colibactin toxin (pks+ E. coli) as a major genetic fingerprint in early-onset colorectal cancer—yet why >14 distinct non-colonic cancers are also climbing simultaneously in young cohorts worldwide remains deeply mysterious\ncompeting_approaches: Whole-genome mutational-signature archaeology across global cohorts (Mutographs Nature 2025 finding 3× higher childhood colibactin pks+ E. coli mutations in early-onset CRC!); prospective birth-cohort exposomics & stool metabolomics (PROSPECT team); non-invasive screening expansion below age 45"
+}

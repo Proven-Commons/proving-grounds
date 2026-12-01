@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_030",
+  "title": "Yield-Stress Fluids (Bingham/Herschel–Bulkley) Thixotropy, Shear Banding & Elastoviscoplastic Failure",
+  "statement": "Does a true sharp static yield stress exist in amorphous soft solids (gels, emulsions, muds, concrete, foams), or do all yield-stress fluids creep slowly—and what constitutive equations capture thixotropic aging, transient shear banding, and ductile-to-brittle failure?",
+  "field": "Complex Fluids & Soft Rheology",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1922,
+  "originators": [
+    "Eugene Bingham, Howard Barnes, Daniel Bonn & Gareth McKinley"
+  ],
+  "prize": {
+    "label": "Soft Matter Yielding Transition Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-028",
+    "FLD-018",
+    "CM-002",
+    "CM-057",
+    "HUB:GREEN_CONCRETE"
+  ],
+  "related": [],
+  "notes": "formal_expression: σ = σ_y(λ(t)) + K γ̇^n   with structural aging dλ/dt = f_{build}(λ) - f_{break}(λ, γ̇) & elastoplastic yielding\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; elastoplastic mesoscale models & rheo-NMR probe transient shear-band localization\nregistry_source: Reviews of Modern Physics (Bonn–Denn–Berthier–Divoux–Manneville 2017)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Distinction between 'simple' (non-thixotropic emulsions) and 'thixotropic' (attractive colloidal gels) yield-stress fluids clarified much confusion, yet predictive 3D continuum models for concrete 3D printing, mudslides, and time-dependent gel fracture remain open\ncompeting_approaches: Soft Glassy Rheology (SGR, Sollich–Cates); nonlocal kinetic elastoplasticity (Picard–Bocquet); rheo-optical & ultrasonic velocimetry of permanent vs. transient shear bands; thixotropic elastoviscoplastic (TEVP) tensor frameworks"
+}

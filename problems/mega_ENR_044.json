@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_044",
+  "title": "End-to-End Clean Cooking & Decentralized Productive Microgrids for Energy Poverty Elimination",
+  "statement": "Over 2.1 billion people still cook over smoky wood/charcoal fires—causing ~3.2 million premature indoor air-pollution deaths yearly and driving deforestation—while ~675 million lack electricity; how can ultra-efficient insulated electric induction cookers coupled with productive solar DC microgrids break the stubborn 'fuel-stacking' affordability trap?",
+  "field": "Energy Access, Public Health & Sustainable Development",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "Kirk Smith / IEA Energy Access / UN SDG 7 Community"
+  ],
+  "prize": {
+    "label": "UN SDG 7 / IEA Global Clean Cooking Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-028",
+    "ARC-015",
+    "ARC-017",
+    "ENR-002",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Eliminate PM2.5 Household Air Pollution (3.2M Deaths/yr) via <$50 Insulated e-Cooking + Productive Solar Microgrids\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Appropriate-Technology Socio-Technical Frontier\nregistry_source: IEA Clean Cooking Summit / UN SDG 7 / WHO Household Air Pollution\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Generations of 'improved biomass stoves' repeatedly failed to cut clinical PM2.5 mortality enough or prevent fuel-stacking back to open fires; solar-plus-electric-pressure-cooking pilots showed genuine clinical and cost breakthroughs in East Africa (2024-2026) but face huge financing gaps\ncompeting_approaches: Battery-integrated DC solar electric pressure cookers (cutting energy 70% vs. open coils); pay-as-you-go productive agro-processing microgrids (milling, cold storage, irrigation); bioethanol/biogas community digesters; results-based climate finance"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_043",
+  "title": "Discrete Time Crystals in Open Driven-Dissipative Solid-State Systems",
+  "statement": "Can a truly rigid, long-range-ordered discrete or continuous time crystal survive indefinitely in an open room-temperature solid-state material coupled to a thermal bath without collapsing into trivial limit-cycle synchronization?",
+  "field": "Non-Equilibrium Quantum Matter",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "Frank Wilczek (Continuous) / Vedika Khemani, Norman Yao & Dominic Else (Discrete)"
+  ],
+  "prize": {
+    "label": "Non-Equilibrium Quantum Phases Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-018",
+    "CM-034",
+    "CM-042",
+    "FLD-060"
+  ],
+  "related": [],
+  "notes": "formal_expression: ⟨O(t + nT)⟩ = (-1)^n ⟨O(t)⟩  for t → ∞,  breaking discrete T-translation symmetry rigidly\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; Lindbladian & Floquet spectral analyses probe infinite-time subharmonic stability\nregistry_source: Reviews of Modern Physics (Else et al. / Zaletel et al. 2023) / Time Crystal Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: InGaAs nuclear-spin experiments demonstrated continuous time-crystalline oscillations lasting over 40 minutes (Greilich et al., Nature Physics 2024), yet separating genuine many-body rigidity from classical noisy limit cycles in 3D open solids remains unsettled\ncompeting_approaches: Prethermal Floquet time crystals; dissipative continuous time crystals in semiconductor nuclear spins (InGaAs, 40-minute persistence 2024) and Rydberg vapors; topological error-protected time crystals"
+}

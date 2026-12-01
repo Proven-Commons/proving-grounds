@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_039",
+  "title": "Origin & Evolution of Earth's Moon-Forming Giant Impact & Isotopic Twin Paradox (Theia Problem)",
+  "statement": "Canonical giant-impact simulations build the Moon mostly from the Mars-sized impactor Theia—yet Apollo lunar rocks have virtually identical oxygen, titanium, and tungsten isotopes to Earth's mantle; how did Earth and Moon end up isotopic twins while conserving Earth-Moon angular momentum?",
+  "field": "Planetary Geology & Early Solar System Geochemistry",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "William Hartmann & Donald Davis / Robin Canup / Sarah Stewart"
+  ],
+  "prize": {
+    "label": "NASA Artemis / Chang'e Lunar Sample Return Science",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-006",
+    "GEO-007",
+    "GEO-015",
+    "GEO-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δ17O(Moon - Earth) ~ 0 +/- 5 ppm  vs.  Canonical Giant Impact Predicting >70% Distinct Theia Mantle Material\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Planetary Hydrodynamics & Cosmochemistry Frontier\nregistry_source: NASA Lunar Science / Artemis / Cosmochemistry\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Chang'e-6 returned Earth's first lunar far-side samples (2024) and high-resolution SPH impacts showed direct Moon formation in hours, yet resolving exact Theia composition, synestia mixing, and buried LLSVP links remains open\ncompeting_approaches: High-energy vaporized 'synestia' magma-vapor torus equilibration (Lock-Stewart); immediate-satellite direct-insertion SPH simulations (Kegerreis 2022); isotopic twin inner-disk Theia; Artemis/Chang'e-6 far-side lunar mantle sampling"
+}

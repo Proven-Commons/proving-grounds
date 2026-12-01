@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_033",
+  "title": "The Fitch Knowability Paradox (Do All Truths Have to Be Knowable?)",
+  "statement": "Fitch's 5-line modal-epistemic proof shows that if every truth is merely *knowable* (∀p(p → ◇Kp)), then every truth is already *actually known* (∀p(p → Kp))—collapsing moderate verificationism/anti-realism into absurd omniscience!",
+  "field": "Epistemic Logic & Metaphysics",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1963,
+  "originators": [
+    "Frederic Fitch / Alonzo Church (1945 Referee Report) / Michael Dummett"
+  ],
+  "prize": {
+    "label": "Core Epistemic Logic Paradox",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 3,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-022",
+    "PHIL-027",
+    "PHIL-034",
+    "PHIL-040"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀p (p → ◇Kp)  ⊢  ∀p (p → Kp)   via Blindspot Sentence (q ∧ ¬Kq)\nstatus_2026: Completely Open\nai_verification_nov2026: No Verified Consensus (Multiple Rival Logic Restrictions)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / Epistemic Logic\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Dynamic epistemic logic clarified how Moore-style sentences (p ∧ ¬Kp) self-destruct upon announcement, yet philosophers still dispute whether any principled non-ad-hoc restriction salvages anti-realist knowability\ncompeting_approaches: Intuitionistic Logic Escape (Dummett, Williamson: ¬¬Kp does not entail Kp); Dynamic Epistemic Logic temporal indexing (van Benthem: knowing p changes whether ¬Kp holds); Restriction to Cartesian/Basic propositions (Tennant)"
+}

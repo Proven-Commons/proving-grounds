@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_023",
+  "title": "Conway's Fried Potato Convex-Slicing Optimization Problem",
+  "statement": "To reduce the inradius of a convex body K ⊂ ℝ^3 below a target threshold r using the minimum number of successive flat hyperplane cuts (always keeping the remaining core), is a greedy sequence of cuts always optimal, and what is the optimal worst-case cut count?",
+  "field": "Convex & Algorithmic Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "John Horton Conway"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 3,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XGEOM-015",
+    "XGEOM-012",
+    "XGEOM-020"
+  ],
+  "related": [],
+  "notes": "formal_expression: min k hyperplane cuts H_1,...,H_k reducing inradius(K) ≤ r;  is sequential greedy optimal?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; exact greedy vs. optimal planar slicing algorithm for arbitrary convex polyhedra remains open\nregistry_source: Conway 1995 / Bezdek–Brass Discrete Geometry Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Conway proved the analogous 2D inradius reduction for polygons via Bang's plank theorem lower bounds, whereas in ℝ^3 non-parallel hyperplane interactions allow strictly non-greedy multi-cut synergies whose exact optimal algorithm remains open\ncompeting_approaches: Bezdek–Brass plank-theorem generalizations (Bang's theorem / Ball's complex plank theorem); dual polar polytope covering; dynamic programming over Chebyshev centers"
+}

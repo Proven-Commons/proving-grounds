@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_022",
+  "title": "Electrohydrodynamic (EHD) Taylor Cones, Electrospray Jet Whipping & Charge-Droplet Fission",
+  "statement": "What exact leaky-dielectric and molecular ion-evaporation physics governs the nanoscale cone-jet transition, Rayleigh-limit Coulomb explosion asymmetry, and chaotic whipping instabilities in electrosprays, electrospinning, and ionic-liquid space thrusters?",
+  "field": "Electrohydrodynamics & Charged Fluids",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "Lord Rayleigh (1882), Geoffrey Ingram Taylor (1964) & Juan Fernández de la Mora"
+  ],
+  "prize": {
+    "label": "Electrospray Propulsion & Analytical Ionization Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-015",
+    "FLD-024",
+    "CHEM-044",
+    "HUB:SPACE_PROPULSION"
+  ],
+  "related": [],
+  "notes": "formal_expression: q_R = 8π √(ε_0 σ R^3)  (Rayleigh charge limit);  Taylor cone half-angle θ_T = 49.3°  ⇒  nanoscale jet/ion emission\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; coupled leaky-dielectric Navier–Stokes + ion-evaporation MD study cone-jet tips\nregistry_source: Annual Review of Fluid Mechanics (Gañán-Calvo et al. 2018) / Electrospray & Thruster Physics\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Scaling laws for steady cone-jet current and diameter are well established for simple liquids, yet direct transition from droplet jetting to pure ionic emission (critical for space propulsion and native protein mass spectrometry) remains quantitatively unresolved\ncompeting_approaches: Mixed ion-droplet emission modeling for colloid/electrospray CubeSat thrusters; MD simulation of ion-evaporation vs. charged-residue mass-spectrometry mechanisms; nonlinear electro-viscoelastic jet whipping control"
+}

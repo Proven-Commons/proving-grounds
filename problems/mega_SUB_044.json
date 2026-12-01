@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_044",
+  "title": "Exact Mechanism of Single-Bubble Sonoluminescence Picosecond Plasma Emission",
+  "statement": "What exact coupled shock-hydrodynamics, noble-gas rectification, and quantum-plasma radiative equation-of-state produce clockwork <50-picosecond broadband ultraviolet flashes inside an acoustically collapsing micron bubble in water?",
+  "field": "Acoustic Cavitation & Extreme Plasmas",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1934,
+  "originators": [
+    "H. Frenzel & H. Schultes / Felipe Gaitan / Seth Putterman"
+  ],
+  "prize": {
+    "label": "NSF / APS Fluid Dynamics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:NAVIER_STOKES",
+    "HUB:FUSION_PLASMA",
+    "HUB:TURBULENCE",
+    "SUB-035"
+  ],
+  "related": [],
+  "notes": "formal_expression: Rayleigh–Plesset Collapse: R R̈ + (3/2) Ṙ² = (p_g - p_∞)/ρ  -->  T_core > 15,000 K, τ_flash < 50 ps\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; bremsstrahlung vs. opaque plasma core temperatures (>20,000 K) remain constrained by picosecond diagnostics.\nregistry_source: Acoustics & Non-Equilibrium Plasma Physics Open Problems\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Bremsstrahlung from a weakly ionized opaque noble-gas plasma explains much of the visible spectrum, yet exact peak core temperature, shock-focusing vs. adiabatic compression ratio, and multi-bubble plasma chemistry stay unsettled.\ncompeting_approaches: Ultrafast streak-camera spectroscopy, coupled Navier–Stokes + radiation-hydrodynamics simulations, noble-gas doping (Ar/Xe) ionization chemistry"
+}

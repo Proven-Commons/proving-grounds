@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_010",
+  "title": "Ultimate Fate of the Universe (Heat Death, Big Rip, Big Crunch or Vacuum Decay)",
+  "statement": "Will the cosmos expand eternally into cold Heat Death (w = -1), tear itself apart in a Big Rip (w < -1), reverse into a Big Crunch/Bounce (if DESI's weakening dark energy turns negative), or end abruptly via Higgs false-vacuum decay?",
+  "field": "Physical Eschatology & Cosmology",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1922,
+  "originators": [
+    "Alexander Friedmann, Freeman Dyson, Robert Caldwell & DESI Collaboration"
+  ],
+  "prize": {
+    "label": "DESI / Euclid / NASA Roman Space Telescope",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-002",
+    "QM-033",
+    "QM-037",
+    "GR-040",
+    "QM-006"
+  ],
+  "related": [],
+  "notes": "formal_expression: a(t) ∝ e^{Ht} (Heat Death)  vs.  (t_{rip} - t)^{2/(3(1+w))} (Big Rip)  vs.  V(φ) < 0 (Big Crunch)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; depends fundamentally on dark energy equation of state w(z) and Higgs vacuum metastability\nregistry_source: Cosmological Eschatology / DESI & Roman Dark Energy Science\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: DESI's 2024–2026 hints of weakening dark energy revived serious physical models in which cosmic acceleration eventually halts and transitions to contraction within tens of billions of years—making the cosmic fate newly empirical\ncompeting_approaches: Precision w_0–w_a dark-energy reconstruction (DESI, Euclid, Roman, Rubin); top/Higgs vacuum metastability precision; proton-decay lifetime bounds; black-hole Hawking evaporation & de Sitter recurrence timescales"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_002",
+  "title": "Exact Ramsey Numbers (R(5, 5) and Diagonal Asymptotic Growth Rate)",
+  "statement": "What is the exact value of the diagonal Ramsey number R(5, 5) ∈ {43, 44, 45, 46}, and what is the exact exponential base c = lim_{k→∞} R(k, k)^{1/k} ∈ [√2, 4 - ε]?",
+  "field": "Ramsey Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1930,
+  "originators": [
+    "Frank P. Ramsey / Paul Erdős & George Szekeres"
+  ],
+  "prize": {
+    "label": "Erdős Prizes ($100 limit existence / $250 exact limit)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-035",
+    "COMB-036",
+    "COMB-034",
+    "COMB-003",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: R(5, 5) = ?   and   c = lim_{k→∞} R(k, k)^{1/k} ∈ [√2, 3.999...]\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No exact R(5,5) proof; Angeltveit & McKay's 2024 SAT/flag-algebra computation lowered the upper bound to R(5,5) ≤ 46, and Campos-Griffiths-Morris-Sahasrabudhe (2023) broke the 88-year 4^k asymptotic barrier.\nregistry_source: Erdős Problems Registry ($100/$250/$10,000) / Radziszowski Dynamic Survey\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: In 2023 Campos-Griffiths-Morris-Sahasrabudhe delivered the first exponential improvement to Erdős-Szekeres (1935) in 88 years (sharpened to ~3.799^k in 2024), while Angeltveit-McKay (2024) tightened 43 ≤ R(5,5) ≤ 46; exact R(5,5), existence of the limit, and improving the √2 lower bound remain open!\ncompeting_approaches: Campos-Griffiths-Morris-Sahasrabudhe (2023) book-algorithm breakthrough R(k,k) ≤ (4 - 1/128)^k; Gupta-Ndiaye-Norin-Wei (2024) refined bound (3.7992)^k; Erdős probabilistic lower bound √2^k; Angeltveit-McKay (2024) R(5,5) ≤ 46 SAT+isomorph-free gluing"
+}

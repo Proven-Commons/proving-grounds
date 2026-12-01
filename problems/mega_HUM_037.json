@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_037",
+  "title": "Fall of the Western Roman Empire & Late Antique Climate–Plague–Fiscal Feedback Loops",
+  "statement": "To what precise extent did external ecological shocks (536 CE volcanic winter, Late Antique Little Ice Age, Antonine and Justinianic Yersinia pestis plagues) drive the disintegration of the Roman Mediterranean versus internal civil wars, fiscal/tax-base loss, Germanic migrations, and elite decentralization?",
+  "field": "Late Antique History, Paleogenetics & Paleoclimatology",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1776,
+  "originators": [
+    "Edward Gibbon / Peter Brown / Bryan Ward-Perkins / Kyle Harper ('The Fate of Rome', 2017) / Merle Eisenberg"
+  ],
+  "prize": {
+    "label": "Late Antique Environmental History Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-033",
+    "HUM-034",
+    "HUM-039",
+    "ECON-052"
+  ],
+  "related": [],
+  "notes": "formal_expression: External Eco-Pandemic Shocks (LALIA + Y. pestis)  vs.  Internal Fiscal-Military Civil Wars & Cultural Transformation\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Not Applicable (Historical-Scientific Multi-Proxy Debate)\nregistry_source: PNAS / Past & Present / Journal of Interdisciplinary History\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Ancient DNA confirmed Yersinia pestis reached Britain and Germany during the Justinianic Plague, yet a sharp interdisciplinary clash persists between ecological-catastrophe historians (Harper) and revisionists arguing pollen, papyri, and inscriptions show far less demographic devastation than dramatic chroniclers claimed\ncompeting_approaches: Ancient Pathogen Genomics (Y. pestis confirmation across 6th-c. Europe); Ice-Core Volcanic Sulfate & Speleothem Climate Records (Büntgen et al., Harper); Revisionist Minimalist Plague-Impact Critiques (Mordechai-Eisenberg, PNAS 2019); Coin-Hoard & Shipwreck Economic Proxies"
+}

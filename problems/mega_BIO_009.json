@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_009",
+  "title": "Origin of Viruses, Giant Viruses & Deep Phylogeny of the Virosphere (Including Obelisks)",
+  "statement": "Did viruses arise before cellular life as primordial replicons, as escaped mobile genetic elements, or via cellular reduction—and what are the origins and ecological roles of giant viruses and newly discovered viroid-like Obelisks?",
+  "field": "Virology & Evolutionary Genomics",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1935,
+  "originators": [
+    "Wendell Stanley / Eugene Koonin / Patrick Forterre"
+  ],
+  "prize": {
+    "label": "Global Virome Project / NIH Structural Phylogenomics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-001",
+    "BIO-006",
+    "BIO-025",
+    "BIO-063",
+    "MED-045"
+  ],
+  "related": [],
+  "notes": "formal_expression: 6+ Disjoint Viral Realms + Subviral Obelisks ==> Polyphyletic Chimeric Origins?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — AI protein-structure clustering (Foldseek/ESM) uncovers remote viral homologies; deep pre-LUCA origin remains empirical\nregistry_source: ICTV Viral Realms / Global Virome Phylogenomics\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Metatranscriptomics uncovered 'Obelisks' (2024 circular ~1-kb RNA entities encoding Oblin proteins widespread in human oral/gut bacteria) and hundreds of thousands of novel RNA viruses, deepening mystery around pre-cellular replicator diversity\ncompeting_approaches: Koonin Chimeric Scenario (primordial replicons capturing cellular capsids); Forterre ancient virocell model; deep structural capsid phylogenomics via AI structure prediction"
+}

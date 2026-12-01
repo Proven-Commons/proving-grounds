@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_047",
+  "title": "Non-Linear Optical & Shift-Current Bulk Photovoltaic Efficiency Beyond the Shockley–Queisser Limit",
+  "statement": "Can non-centrosymmetric topological semimetals and polar semiconductors harness shift-current quantum geometry to convert sunlight at open-circuit voltages exceeding the bandgap and power efficiencies beyond the 33.7% single-junction Shockley–Queisser ceiling?",
+  "field": "Topological Optoelectronics & Photovoltaics",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1974,
+  "originators": [
+    "A. M. Glass, Vladimir Fridkin, Andrew Rappe & Takahiro Morimoto"
+  ],
+  "prize": {
+    "label": "Next-Gen Photovoltaics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-048",
+    "CM-061",
+    "CHEM-059",
+    "CM-017"
+  ],
+  "related": [],
+  "notes": "formal_expression: J_i^{shift} = σ_{ijk}(0; ω, -ω) E_j(ω) E_k(-ω)  ∝  ∫ Im[r^j_{nm} r^k_{mn;i}]  (Berry shift vector)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; high-throughput Berry-connection DFT screens polar/chiral semiconductors\nregistry_source: DOE Photovoltaics / Topological Nonlinear Optics Reviews\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Giant quantized circular photogalvanic and shift-current responses were demonstrated in WS2 nanotubes and Weyl semimetals in the IR, yet visible-spectrum solar bulk photovoltaic power conversion efficiency remains <1–3% due to recombination and high internal resistance\ncompeting_approaches: Weyl semimetals (TaAs, RhSi) and 2D ferroelectric/sliding-polar materials (WS2 nanotubes, α-In2Se3); excitonic shift-current enhancement; hot-carrier extraction before picosecond phonon relaxation"
+}

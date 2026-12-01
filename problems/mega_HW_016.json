@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_016",
+  "title": "Co-Packaged Silicon Photonics, Integrated On-Chip Lasers & Sub-pJ/bit Optical AI Interconnects",
+  "statement": "How can we co-package dense wavelength-division silicon-photonic engines and epitaxially grown on-chip lasers directly beside 1,000 W AI silicon—achieving <1 pJ/bit, >10 Tbps/mm shoreline density, and 100,000-hour laser reliability at 90 °C?",
+  "field": "Silicon Photonics & Optical Networking",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "John Bowers, Michal Lipson, Ayar Labs, TSMC COUPE & Hyperscale Interconnect Teams"
+  ],
+  "prize": {
+    "label": "OFC / Hyperscale Optical Interconnect Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 10,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-003",
+    "HW-022",
+    "HW-028",
+    "AI-049",
+    "QC-008"
+  ],
+  "related": [],
+  "notes": "formal_expression: Optical Interconnect Energy < 0.5 pJ/bit  ∧  Density > 10 Tbps/mm  ∧  On-Chip Laser MTTF > 10^5 hr at 90 °C\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Rapid 2025-2026 AI-cluster deployment frontier; copper dies past ~1 m at 224G/lane, yet reliable high-temperature integrated III-V lasers & thermal tuning remain challenging\nregistry_source: OFC / IEEE Co-Packaged Optics (CPO) & AI Interconnect Roadmaps\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Co-packaged optics (CPO) switches entered commercial hyperscale AI networks in 2025-2026, yet external pluggable laser modules remain necessary because direct hot-die laser integration, fiber-packaging cost, and thermal-wavelength-drift control stay unsolved at mass chiplet scale\ncompeting_approaches: Monolithic quantum-dot InAs/GaAs lasers grown directly on silicon (tolerant to threading dislocations & 100 °C heat); microring & micro-comb WDM modulators; TSMC COUPE 3D photonic-electronic stacking; optical circuit switches (OCS)"
+}

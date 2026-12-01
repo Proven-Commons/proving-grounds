@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_044",
+  "title": "Sampling Complexity & Metastability Barriers for Multimodal Non-Log-Concave MCMC",
+  "statement": "What exact structural landscape properties (beyond log-concavity and global functional inequalities) separate polynomial-time samplability via Langevin, HMC, parallel tempering, or annealed diffusion from exponential metastability intractability in high-dimensional multimodal distributions?",
+  "field": "Computational Statistics & Stochastic Dynamics",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1953,
+  "originators": [
+    "Nicholas Metropolis / Persi Diaconis / Sinho Chewi / Holden Lee / Andrej Risteski"
+  ],
+  "prize": {
+    "label": "Academic / Computational Statistics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-017",
+    "STAT-018",
+    "STAT-033",
+    "STAT-035",
+    "HUB:PROTEIN_DYNAMICS"
+  ],
+  "related": [],
+  "notes": "formal_expression: d_{TV}(Law(X_T), π) ≤ ε   for multimodal π ∝ e^{-V(x)} in ℝ^d:   Sharp poly(d, 1/ε) vs. exp(d) boundary ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active sampling-complexity frontier\nregistry_source: Sampling & Optimization Theory Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Non-asymptotic Langevin and HMC bounds are now near-optimal under log-Sobolev inequalities (2021–2025), yet provably fast general-purpose sampling across deep energy barriers in non-convex Bayesian and molecular landscapes remains open\ncompeting_approaches: Log-Sobolev / Poincaré / Weak Poincaré inequalities; Lee–Risteski–Ge simulated tempering for mixtures; reverse-diffusion / Schrödinger-bridge neural MCMC samplers; Eyring–Kramers metastable tunneling theory"
+}

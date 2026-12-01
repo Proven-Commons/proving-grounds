@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_024",
+  "title": "Sharp Leading Asymptotic Probability of Singularity of Random ±1 Matrices",
+  "statement": "Does the probability that a uniformly random n × n Bernoulli matrix M_n ∈ {-1, +1}^{n×n} is singular satisfy the exact leading asymptotic P(det M_n = 0) = (1 + o(1)) n^2 2^{1 - n} (dominated strictly by two equal/opposite rows or columns)?",
+  "field": "Probabilistic Combinatorics & Random Matrix Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "János Komlós (1967) & Jeff Kahn, János Komlós, Endre Szemerédi (1995; post-Tikhomirov 2020)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XCOMB-013",
+    "XCOMB-022",
+    "HUB:PERCOLATION"
+  ],
+  "related": [],
+  "notes": "formal_expression: M_n ~ Unif({-1, +1}^{n×n}):   P(det M_n = 0) = (1 + o(1)) n^2 · 2^{1 - n} ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof of the exact leading term; Konstantin Tikhomirov (2020, Annals) proved the exponential base (1/2 + o(1))^n, while the sharp leading asymptotic (1 + o(1)) n^2 2^{1 - n} remains open\nregistry_source: Kahn–Komlós–Szemerédi 1995 / Tikhomirov 2020 Annals / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Tikhomirov (2020) solved the 53-year exponential-base conjecture (proving P(det M_n = 0) = (1/2 + o(1))^n), and Jain–Sah–Sawhney resolved the symmetric exponential base; however, upgrading from o(1) in the exponent to the SHARP leading polynomial prefactor (1 + o(1)) n^2 2^{1-n} (ruling out 3-row and higher sparse linear dependencies) remains completely open\ncompeting_approaches: Tao–Vu & Rudelson–Vershynin inverse Littlewood–Offord theory; Tikhomirov (2020, Annals) random-rounding / least-common-denominator proof of (1/2 + o(1))^n; Jain–Sah–Sawhney (2021) symmetric ±1 matrix singularity & fine-scale sub-exponential structure"
+}

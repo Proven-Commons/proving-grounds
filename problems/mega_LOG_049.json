@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_049",
+  "title": "Structuralist Categorical Foundations (ETCS) vs. Cumulative Hierarchy Set Theory",
+  "statement": "Can a purely structural, membership-free foundation—such as Lawvere's ETCS with replacement, SEAR, or Univalent HoTT—faithfully and seamlessly support ALL of modern mathematics including large-cardinal set theory and Grothendieck universes without smuggling cumulative-hierarchy primitives?",
+  "field": "Categorical Logic & Foundations",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "F. William Lawvere / Colin McLarty / Michael Shulman"
+  ],
+  "prize": {
+    "label": "Academic Foundations Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-001",
+    "LOG-035",
+    "LOG-036",
+    "LOG-033"
+  ],
+  "related": [],
+  "notes": "formal_expression: ETCS + Replacement / HoTT  ≃?  ZFC + Large Cardinals   (Structural Equivalence & Expressive Fidelity)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — active foundational architecture debate across Lean/HoTT/Set Theory\nregistry_source: Categorical Foundations of Mathematics Program\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Mathlib in Lean 4 demonstrated that dependent type theory serves smoothly as a practical foundation for vast areas of modern algebra and analysis, yet exact categorical analogues of inner model theory and forcing remain underdeveloped\ncompeting_approaches: Shulman's SEAR & stack semantics; Trimble–McLarty categorical replacement; Lean's dependent type theory + classical choice + universes (Mathlib); algebraic set theory (Joyal–Moerdijk)"
+}

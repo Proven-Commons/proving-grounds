@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XANL_016",
+  "title": "Polynomial L^p Eigenfunction Savings on Negatively Curved Manifolds (Sogge–Sarnak Frontier)",
+  "statement": "On EVERY compact Riemannian manifold (M^n, g) of strictly negative sectional curvature, do normalized Laplace eigenfunctions (-Δ_g e_λ = λ^2 e_λ) satisfy POLYNOMIAL L^p-norm improvements ‖e_λ‖_{L^p(M)} ≪ λ^{δ(p,n) - ε} (in particular ‖e_λ‖_{L^∞} ≪ λ^{(n-1)/2 - ε}) over Sogge's universal sphere-sharp bounds?",
+  "field": "Harmonic Analysis, Microlocal Analysis & Quantum Chaos",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "Christopher D. Sogge & Peter Sarnak (post-Blair–Sogge 2015–2023)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XANL-023",
+    "XANL-027",
+    "XANL-013",
+    "XNT-026"
+  ],
+  "related": [],
+  "notes": "formal_expression: sec(M^n, g) < 0, -Δ_g e_λ = λ^2 e_λ, ‖e_λ‖_{L^2} = 1  ==>  ∃ε > 0:  ‖e_λ‖_{L^∞} ≪ λ^{(n-1)/2 - ε} ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof of polynomial λ^{-δ} savings; Blair–Sogge and Hassell–Tacy achieved logarithmic (log λ)^{-c} savings, while crossing to polynomial savings remains completely open\nregistry_source: Sogge Hangzhou Lectures / Iwaniec–Sarnak 1995 / Blair–Sogge Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: On general negatively curved manifolds, Ehrenfest-time microlocal wave propagation yields ONLY logarithmic (log λ)^{-c} savings (Bérard, Hassell–Tacy, Blair–Sogge); beating the Ehrenfest log-time barrier to obtain even an arbitrarily small POLYNOMIAL gain λ^{-ε} for non-arithmetic manifolds remains completely open\ncompeting_approaches: Bérard (1977) & Hassell–Tacy logarithmic (log λ)^{-1/2} savings via Ehrenfest time T ~ c log λ; Blair–Sogge (2015–2023) Kakeya–Nikodym geodesic-tube bounds; Iwaniec–Sarnak (1995) arithmetic Hecke-eigenfunction λ^{5/12} breakthrough on modular surfaces"
+}

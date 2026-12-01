@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_030",
+  "title": "Mantle Plumes vs. Plate-Driven Volcanism: Resolving Intraplate Hotspots and Large Igneous Provinces",
+  "statement": "Do intraplate volcanic chains (Hawaii, Iceland, Yellowstone) and continental-scale flood basalts originate from narrow, scorching thermal plumes rising 2,900 km from the core-mantle boundary—or from shallow plate-tectonic rifting and upper-mantle fertile compositional anomalies?",
+  "field": "Geodynamics & Igneous Geophysics",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "W. Jason Morgan / Don L. Anderson / Gillian Foulger"
+  ],
+  "prize": {
+    "label": "IRIS / EarthScope Global Tomography",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-006",
+    "GEO-005",
+    "GEO-009",
+    "GEO-022",
+    "GEO-044"
+  ],
+  "related": [],
+  "notes": "formal_expression: Deep Core-Mantle Thermal Plume Conduits (δT ~ +250 K) vs. Shallow Plate Extension & Fertile Mantle Melting\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Full-Waveform Seismic Imaging Frontier\nregistry_source: NSF EarthScope / IRIS / Mantle Plume Debate\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Full-waveform tomography imaged broad, sluggishly rising 800-km-wide conduits anchored to LLSVP margins beneath major hotspots (far fatter than textbook narrow stems), yet several minor hotspots show zero deep-mantle roots\ncompeting_approaches: Global full-waveform adjoint seismic tomography (French-Romanowicz); ocean-bottom seismometer arrays (PLUME/ORCA); primordial 3He/4He & tungsten-182 core-leakage isotope anomalies"
+}

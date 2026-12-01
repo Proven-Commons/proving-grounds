@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_018",
+  "title": "Exact Asymptotic Growth Constant and Critical Exponent of Planar Meanders",
+  "statement": "What are the rigorous exact values of the exponential growth rate R and polynomial critical exponent α in the number M_n ~ C · R^n · n^{-α} of closed planar meanders (non-self-intersecting closed loops crossing a straight line 2n times)?",
+  "field": "Enumerative Combinatorics & Statistical Physics",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1984,
+  "originators": [
+    "Jacques Touchard, Vladimir Arnold & Philippe Di Francesco, Olivier Golinelli, Emmanuel Guitter"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:PERCOLATION",
+    "XANL-029",
+    "XCOMB-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: M_n ~ C · R^n · n^{-α}:   R ≈ 12.26287... (rigorous bounds [11.38, 12.90]),   conj. α = (29 + √145)/12 ?\nstatus_2026: Completely Open\nai_verification_nov2026: No rigorous proof of either connective constant R ≈ 12.26287 or Di Francesco–Golinelli–Guitter KPZ critical exponent α = (29 + √145)/12 ≈ 3.4201\nregistry_source: Di Francesco–Golinelli–Guitter 2000 / Jensen Meander Enumeration / OEIS A005315\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Albert–Paterson and Jensen narrowed numerical estimates to R ≈ 12.26287 and α ≈ 3.420 (remarkably close to DGG's c = -4 KPZ prediction 3.42013...), yet rigorous proofs of the exact exponent α and exact connective constant R (even proving R is algebraic or transcendental) remain completely open\ncompeting_approaches: Di Francesco–Golinelli–Guitter c = -4 gravitational-dressing / KPZ Liouville quantum gravity prediction α = (29 + √145)/12; Jensen transfer-matrix exact enumeration up to 2n = 56; Delecroix–Goujard–Zograf–Zorich Masur–Veech volume meander asymptotics"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_063",
+  "title": "Direct Inner-Speech & Semantic Thought Decoding From Neural Activity Without Overt Articulation",
+  "statement": "How does unvocalized internal monologue and non-verbal conceptual thought map onto motor vs. semantic association cortex—can BCIs restore fluent silent communication for completely locked-in patients while preventing non-consensual mental privacy breaches?",
+  "field": "Cognitive Neurotechnology & Neurolinguistics",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2019,
+  "originators": [
+    "Edward Chang / Frank Willett / Jaimie Henderson / Alexander Huth / Jerry Tang"
+  ],
+  "prize": {
+    "label": "NIH BRAIN / BrainGate2 / UNESCO Neuroethics Framework",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-002",
+    "NEURO-040",
+    "NEURO-062",
+    "NEURO-010",
+    "HUB:ETHICS_IS_OUGHT"
+  ],
+  "related": [],
+  "notes": "formal_expression: Covert Inner Speech / Semantic Activity X(t) --(Neural Decoder + Prior LM)--> Intended Utterance (With Consent Gate)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Intracortical speech BCIs hit >97% accuracy on attempted speech (NEJM 2024) & pilot covert inner-speech decoding (2024–2025); generalizable cross-subject thought decoding & neurorights privacy safeguards remain open\nregistry_source: NEJM 2024–2025 Speech BCI Milestones / UNESCO Neurotechnology Ethics\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: 2024–2025 clinical trials decoded attempted speech at 97.5% accuracy (125,000-word vocabulary, NEJM 2024) and demonstrated real-time covert inner-speech decoding from supramarginal gyrus—yet decoding unstructured abstract thoughts reliably across individuals without training-data memorization remains open alongside urgent neurorights legislation\ncompeting_approaches: Supramarginal gyrus & ventral motor cortex intracortical inner-speech arrays (Andersen Nature Human Behaviour 2024; Willett NEJM 2024); non-invasive fMRI semantic decoders (Tang-Huth); hardware-level volitional 'mental-password' privacy gating"
+}

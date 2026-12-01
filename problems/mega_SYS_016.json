@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_016",
+  "title": "Autonomous Micro- & Nano-Scale Medical Robots Navigating Bloodstreams & Targeted Cellular Interventions",
+  "statement": "How can untethered biocompatible micro- and nanorobots (<10 μm) swim against pulsatile arterial blood flow, be tracked and steered in real time deep inside opaque human organs, deliver precision surgical/chemo payloads, and biodegrade safely with zero thrombosis?",
+  "field": "Medical Micro/Nanorobotics",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1959,
+  "originators": [
+    "Richard Feynman ('Swallow the Surgeon') / Bradley Nelson / Metin Sitti / Peer Fischer"
+  ],
+  "prize": {
+    "label": "NIH / ERC Medical Microrobotics Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-008",
+    "SYS-022",
+    "SYS-030",
+    "HUB:DRUG_DESIGN"
+  ],
+  "related": [],
+  "notes": "formal_expression: Low-Reynolds Swimming (Re ~ 10^{-4}, Scallop Theorem) + Real-Time Deep-Tissue Localization < 100 μm + Safe Clearance\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active bio-robotics frontier; low-Reynolds viscous swimming (Scallop Theorem), deep-tissue real-time tracking, immune clearance & safe actuation limit clinical translation\nregistry_source: Science Robotics Grand Challenges — Medical Microrobotics\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Magnetic micro-swimmers have navigated living animal bladders, eyes, and cerebral vessels under fluoroscopy/ultrasound, yet overcoming high-velocity arterial shear flow, real-time sub-millimeter tracking deep in torso organs, and FDA clinical safety hurdles remains open\ncompeting_approaches: Rotating magnetic helical micro-swimmers steered by clinical MRI/electromagnet arrays; ultrasound-propelled acoustic microbots; bio-hybrid magnetotactic/immune-cell carriers; photoacoustic & magnetic-particle deep-tissue tracking"
+}

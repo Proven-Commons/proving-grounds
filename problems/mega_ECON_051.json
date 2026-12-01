@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_051",
+  "title": "Crime, Deterrence & Social Contagion Dynamics Without Biased Predictive Feedback Loops",
+  "statement": "Why do major crime waves rise and fall across nations in partially synchronized patterns defying single-factor explanations, and how can cities optimize deterrence, mental-health/violence-interruption spending, and policing without algorithmic runaway-feedback bias loops?",
+  "field": "Economics of Crime & Computational Criminology",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1968,
+  "originators": [
+    "Gary Becker ('Crime and Punishment') / Aaron Chalfin / Sendhil Mullainathan / Kristian Lum"
+  ],
+  "prize": {
+    "label": "NBER Crime Economics & Algorithmic Justice Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-044",
+    "ECON-049",
+    "HUM-041",
+    "PHIL-055"
+  ],
+  "related": [],
+  "notes": "formal_expression: Observed Arrest Rate A_t = Crime_t × PatrolIntensity_t  ==>  Predictive Model Amplifies Historical Enforcement Skew\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Predictive-Policing Feedback Audits Active — Bias-Free Optimal Allocation Open\nregistry_source: Journal of Economic Literature / NBER Economics of Crime\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Empirical work consistently confirms certainty of swift apprehension deters far more effectively than harsh prison length, yet distinguishing unobserved true crime incidence from biased reporting/arrest telemetry remains a major econometric barrier\ncompeting_approaches: Certainty-Over-Severity Deterrence Economics (Chalfin-McCrary); Behavioral Cognitive-Behavioral Therapy Interventions (Blattman-Heller); Feedback-Corrected Causal Risk Allocation; Urban Built-Environment & Lead/Pollution Quasi-Experiments"
+}

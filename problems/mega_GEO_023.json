@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_023",
+  "title": "Tropical Cyclone Rapid Intensification (RI) & Maximum Intensity Limits in a Warming Ocean",
+  "statement": "Hurricanes Otis (2023) and Milton (2024) exploded from tropical storms into Category 5 monsters in <24 hours, blindsiding operational models; what inner-core vortex-convection and air-sea spray exchange physics govern Rapid Intensification, and can warming oceans spawn 'Category 6' (>192 mph) storms?",
+  "field": "Mesoscale Meteorology & Tropical Cyclones",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Kerry Emanuel / Hugh Willoughby / Hurricane Research Community"
+  ],
+  "prize": {
+    "label": "NOAA HFIP / WMO Tropical Cyclone Programme",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-011",
+    "GEO-002",
+    "GEO-032",
+    "ENG-050",
+    "HUB:TURBULENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Emanuel Potential Intensity V_max^2 = (C_k / C_D) ((T_s - T_o)/T_o) (k*_0 - k)  (Air-Sea C_k/C_D Unknown >50 m/s!)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Extreme Weather Physics Frontier (AI track/intensity models active)\nregistry_source: NOAA Hurricane Forecast Improvement Program (HFIP) / WMO\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Track forecast errors dropped 70% over 30 years, yet Rapid Intensification (>35 mph in 24 hr) and sea-spray enthalpy/drag ratios at >70 m/s winds remain poorly measured and notoriously under-predicted before coastal landfall\ncompeting_approaches: Autonomous uncrewed saildrones & air-launched micro-drones inside Category 5 eyewalls; coupled ocean-wave-spray-atmosphere km-scale models; AI hybrid ensemble intensity forecasting; eyewall replacement cycle physics"
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_077",
+  "title": "Markel's S_3-Conjecture on Finite Groups Determined by Conjugacy Class Sizes",
+  "statement": "Is the symmetric group S_3 the unique nontrivial finite group in which every non-central element's conjugacy class size divides the order in the exact ah-group pattern (known for all solvable groups)?",
+  "field": "Finite Group Theory & Conjugacy Classes",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "F. M. Markel"
+  ],
+  "prize": {
+    "label": "Left to Solve / Papers (ConjugacyClassSizes)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:LANGLANDS",
+    "HUB:HODGE",
+    "HUB:RAMSEY"
+  ],
+  "related": [],
+  "notes": "formal_expression: G nontrivial finite ah-group  ==>  G ~= S_3  (proved for solvable G; open non-solvable)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Papers (ConjugacyClassSizes.conjClassSizes_iff_sym_three)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for solvable groups by Markel (1973); reducing the remaining non-solvable/almost-simple cases via CFSG is formalized in Lean 4 on Left to Solve.\ncompeting_approaches: Classification of Finite Simple Groups (CFSG) reduction, Thompson's conjugacy-class-size theorem, almost-simple character/centralizer arithmetic"
+}

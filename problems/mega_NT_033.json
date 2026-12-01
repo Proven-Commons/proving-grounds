@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_033",
+  "title": "Paramodularity Conjecture (Modularity of Abelian Surfaces)",
+  "statement": "Does every abelian surface A/Q with End_Q(A) = Z and conductor N correspond to a weight-2 Siegel paramodular cusp eigenform of level N with matching L-function?",
+  "field": "Arithmetic Geometry & Automorphic Forms",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2014,
+  "originators": [
+    "Armand Brumer & Kenneth Kramer"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-008",
+    "NT-006",
+    "NT-034",
+    "NT-046"
+  ],
+  "related": [],
+  "notes": "formal_expression: A/ℚ abelian surface (End_ℚ(A)=ℤ, cond N)  <-->  f ∈ S_2(K(N))^{new} (non-lift)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Brumer-Kramer Paramodularity Conjecture; LMFDB; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Boxer-Calegari-Gee-Pilloni (2021) proved potential modularity for all abelian surfaces over totally real fields, and modularity for infinitely many over Q; full unconditional modularity over Q remains open\ncompeting_approaches: Potential modularity for GSp_4 (Boxer-Calegari-Gee-Pilloni); Taylor-Wiles patching for Siegel modular varieties; explicit genus-2 LMFDB computations"
+}

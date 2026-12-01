@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_047",
+  "title": "Ontology of Art, Authorship & Aesthetic Value in the Era of Generative AI",
+  "statement": "If an AI-generated painting, symphony, or poem is perceptually indistinguishable from a human masterwork in blind tests, why does discovering it had no conscious lived human author routinely collapse viewers' aesthetic valuation—is art fundamentally an artifact of sensory form or an act of communicative human agency?",
+  "field": "Philosophy of Art & Cultural Aesthetics",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "Arthur Danto / Walter Benjamin / Nelson Goodman / Denis Dutton / C. Thi Nguyen"
+  ],
+  "prize": {
+    "label": "Contemporary Philosophy of Art & AI Culture Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 5,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-046",
+    "HUM-042",
+    "ECON-014",
+    "PHIL-005",
+    "PHIL-019"
+  ],
+  "related": [],
+  "notes": "formal_expression: Perceptually Identical Works (W_human ≡_sensory W_AI)  ==>  Asymmetric Aesthetic & Cultural Value (Authorship Problem)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Generative Models Match Blind-Test Human Quality — Ontological Meaning Crisis Open\nregistry_source: British Journal of Aesthetics / Journal of Aesthetics and Art Criticism\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Controlled 2024–2026 blind studies repeatedly found readers and listeners rated AI poetry/art highly until authorship was revealed, triggering sharp value penalties—proving aesthetic appreciation is deeply entangled with beliefs about conscious struggle and communicative intent\ncompeting_approaches: Aesthetic Formalism vs. Contextualist / Historical-Intention Ontology (Danto, Levinson); Aesthetic Effort & Lived-Experience Signaling (Dutton); Relational-Agency Aesthetics (Nguyen); Hybrid Human-AI Co-Authorship Aesthetics"
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_002",
+  "title": "Existence Classification of Absolutely Maximally Entangled States AME(n,d) (OQP #35)",
+  "statement": "For which pairs (n, d) of n parties of local dimension d >= 2 does an Absolutely Maximally Entangled pure state AME(n,d) exist (maximally mixed across every floor(n/2)-party bipartition)?",
+  "field": "Multipartite Entanglement & Quantum MDS Codes",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "Helwig, Cui, Latorre, Riera & Lo (IQOQI OQP #35)"
+  ],
+  "prize": {
+    "label": "IQOQI Open Quantum Problems #35 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:FAULT_TOL_QC",
+    "HUB:HOLOGRAPHY",
+    "HUB:QUANTUM_PCP"
+  ],
+  "related": [],
+  "notes": "formal_expression: rho_A = I_{d^k}/d^k  for all |A| = floor(n/2);  AME(n,d) <-> ((n,1,floor(n/2)+1))_d QECC\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Open Quantum Problems (OpenQuantumProblem35.oqp_35)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: AME(4,6) ('36 entangled officers of Euler') was resolved affirmatively in 2022, leaving infinite composite (n,d) families open in Left to Solve's Lean formalization.\ncompeting_approaches: Quantum orthogonal Latin squares, shadow inequalities, Rains/SDP bounds, stabilizer/graph states, holographic tensor-network codes"
+}

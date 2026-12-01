@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_038",
+  "title": "Infinitude of Wolstenholme Primes",
+  "statement": "Are there infinitely many Wolstenholme primes p ≥ 5 satisfying the supercongruence C(2p - 1, p - 1) ≡ 1 (mod p^4) (equivalently p divides the numerator of Bernoulli number B_{p-3})?",
+  "field": "Elementary & p-adic Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1862,
+  "originators": [
+    "Joseph Wolstenholme (modern conjecture: McIntosh 1995)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 3,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-014",
+    "XNT-039",
+    "XNT-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: |{p ∈ ℙ : C(2p - 1, p - 1) ≡ 1 (mod p^4)}| = ∞ ?   [only 16843 and 2124679 known]\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; only two Wolstenholme primes (16843 and 2124679) are known below 10^{11}\nregistry_source: McIntosh 1995 / OEIS A088164 / Guy UPINT A3\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Wolstenholme's theorem guarantees C(2p-1, p-1) ≡ 1 (mod p^3) for all p ≥ 5; McIntosh & Roettger searched past 10^{11} finding only 16843 and 2124679, consistent with O(log log x) density yet offering zero proof of infinitude\ncompeting_approaches: p-adic harmonic-number supercongruences; Bernoulli-number irregular-prime index distributions; fast FFT polynomial-tree modular evaluation (McIntosh–Roettger)"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XSPEC_001",
+  "title": "Mirror-Life Biosecurity & Chirality-Flipped Pathogen Containment",
+  "statement": "Could a self-replicating mirror-image bacterium (built from D-amino acids and L-nucleic acids) evade innate/adaptive immunity and natural bacteriophages across Earth's biosphere, and can verifiable international technical safeguards and biocontainment firewalls prevent accidental or deliberate release?",
+  "field": "Synthetic Biology & Global Biosecurity",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2024,
+  "originators": [
+    "Katarzyna Adamala, Jack Szostak, George Church & 38-Author Science Consortium (Dec 2024)"
+  ],
+  "prize": {
+    "label": "WHO / Global Biosecurity & Mirror-Life Governance Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XSPEC-010",
+    "HUB:HOMOCHIRALITY",
+    "HUB:ABIOGENESIS",
+    "XSPEC-020"
+  ],
+  "related": [],
+  "notes": "formal_expression: R_0(mirror pathogen | zero natural phage/immune clearance) ≫ 1;  design provable auxotrophic & treaty containment\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No technical containment proof; Dec 2024 Science policy report catalyzed international 2025–2026 moratoria discussions on full mirror-bacteria synthesis\nregistry_source: Science Policy Forum (Dec 2024) / Global Biosecurity Frontiers 2026\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Following the landmark Dec 2024 300-page Technical Report and Science call to halt mirror-bacteria creation, biosecurity consortia in 2025–2026 drafted nucleic-acid and peptide screening protocols separating safe non-replicating mirror-biopolymer therapeutics from existential self-replicating mirror cells\ncompeting_approaches: International synthesis-screening governance & moratorium treaties; irreversible metabolic auxotrophy for non-natural achiral nutrients; orthogonal mirror-immune therapeutic countermeasures"
+}

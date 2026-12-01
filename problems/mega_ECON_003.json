@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_003",
+  "title": "Global Collective Action & Tragedy of the Commons Without a World Sovereign",
+  "statement": "How can ~200 sovereign, geopolitically rivalrous nations enforce binding cooperation on planetary public goods (climate stability, biosecurity, frontier AI safety, orbital debris, high-seas biodiversity) without a central global enforcer?",
+  "field": "International Political Economy & Game Theory",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1968,
+  "originators": [
+    "Garrett Hardin / Mancur Olson / Elinor Ostrom / William Nordhaus (Climate Clubs)"
+  ],
+  "prize": {
+    "label": "UN Global Commons & Nobel Economics Lineage",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-010",
+    "ECON-053",
+    "PHIL-051",
+    "HUB:TIPPING_POINTS",
+    "HUB:AI_ALIGNMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: Global Public Good (Free-Rider Nash Defection)  vs.  Self-Enforcing Incentive-Compatible Treaties (Clubs)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Not Applicable (Geopolitical & Game-Theoretic Commons Dilemma)\nregistry_source: UN Global Commons / Nobel Economics Lineage (Ostrom, Nordhaus)\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: The Montreal Protocol succeeded where cheap substitutes existed, while Paris Agreement pledges lag 1.5–2 °C targets and frontier AI / pandemic-pathogen treaties confront intense strategic great-power race dynamics\ncompeting_approaches: Nordhaus Tariff-Enforced Climate Clubs (CBAM); Hardware/Cryptographic Compute-Governance Verification; Ostrom Nested Polycentric Bottom-Up Governance; Technological Cost-Inversion (making clean energy cheaper than fossil fuels)"
+}

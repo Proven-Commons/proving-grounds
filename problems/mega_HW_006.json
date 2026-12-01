@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_006",
+  "title": "True Universal Non-Volatile Memory (Simultaneously Beating SRAM, DRAM & NAND Flash)",
+  "statement": "Can a single scalable solid-state memory device simultaneously deliver sub-nanosecond latency (SRAM), >10^15 write endurance (DRAM), 10-year non-volatility & 3D terabit density (NAND Flash), and sub-femtojoule switching energy?",
+  "field": "Memory Devices & Solid-State Electronics",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1970,
+  "originators": [
+    "Solid-State Memory Physics & Engineering Community"
+  ],
+  "prize": {
+    "label": "Global Semiconductor Memory R&D Race",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-001",
+    "HW-004",
+    "HW-017",
+    "HW-044"
+  ],
+  "related": [],
+  "notes": "formal_expression: Latency < 1 ns  ∧  Endurance > 10^{15}  ∧  Retention > 10 yr  ∧  Cost < $0.10/GB  (Currently Mutually Exclusive)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Open 56-year semiconductor quest; fundamental energy-barrier physics pits fast low-power writing against 10-year non-volatile retention\nregistry_source: IEEE IRDS Emerging Memory Devices Roadmap\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Every emerging memory faces an unforgiving retention-vs-write barrier trade-off: Optane (PCM) exited commercially, MRAM struggles with high write currents and density, FeFET faces dielectric endurance fatigue, and ULTRARAM remains early wafer-scale\ncompeting_approaches: Spin-Orbit Torque MRAM (SOT-MRAM) & Voltage-Controlled Magnetic Anisotropy (VCMA); Hafnia Ferroelectric RAM (FeRAM/FeFET); 3D Phase-Change Memory (PCM); ULTRARAM III-V resonant-tunneling quantum-well memory"
+}

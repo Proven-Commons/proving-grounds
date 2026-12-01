@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_005",
+  "title": "The Perceptual Binding Problem & Temporal Unity of Conscious Experience",
+  "statement": "How does the brain integrate color (V4), motion (MT), shape (IT), sound (A1), and touch (S1)—processed in anatomically separate regions with differing latency delays—into a single seamless, unified object and synchronous conscious moment?",
+  "field": "Cognitive & Computational Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Christoph von der Malsburg / Anne Treisman / Wolf Singer / Jerome Feldman"
+  ],
+  "prize": {
+    "label": "NIH BRAIN Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-002",
+    "NEURO-004",
+    "NEURO-009",
+    "NEURO-025",
+    "NEURO-031"
+  ],
+  "related": [],
+  "notes": "formal_expression: Segregated Modules {V4 color, MT motion, A1 sound, S1 touch} ==> Unified Bound Object + Synchronous Now\nstatus_2026: Completely Open\nai_verification_nov2026: Hybrid Computational-Empirical — Object-centric AI slot-attention mimics visual grouping; how anatomically segregated cortical pathways synthesize a unified subjective moment remains unsolved\nregistry_source: NIH BRAIN Initiative / Classic Open Problems in Neuroscience\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Gamma coherence correlates strongly with selective attention and routing, yet causal proof that oscillatory phase synchrony solves arbitrary combinatorial variable binding—especially cross-modal binding without superposition catastrophe—remains lacking\ncompeting_approaches: Binding-by-Synchrony (40 Hz gamma phase-locking, Singer/Fries); spatial attention spotlight Feature Integration Theory (Treisman); apical dendritic coincidence detection (Larkum); higher-order thalamocortical convergence; vector-symbolic binding"
+}

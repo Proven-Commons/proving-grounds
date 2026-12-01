@@ -1,0 +1,295 @@
+name: verify-problem
+
+# Registry PRs: a problem PR adds problems/<id>.json (+ optionally
+# statements/PGStatements/<id>.lean, problems/index.json, sources.lock.json);
+# a statement PR adds statements/PGStatements/<id>.lean and updates
+# problems/<id>.json (+ index); a proposal PR adds only
+# problems/proposals/<slug>.json (maintainers promote it after review).
+#
+# validate overlays the PR's allowed files onto a base checkout and runs the
+# full registry consistency check. compile-statement / verify-statement run
+# the same two-job pattern as verify-reveal: the PR's statement file is gated
+# by the base-built check-source/check-ast, compiled only inside the sandbox,
+# and a fresh base-only runner re-gates it, checks the artifact hash, and
+# compares the kernel hash of the pinned target with the PR's declared
+# verification.type_sha256.
+
+on:
+  pull_request:
+    paths: ["problems/**", "statements/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  scope:
+    runs-on: ubuntu-latest
+    outputs:
+      kind: ${{ steps.scope.outputs.kind }}
+      pid: ${{ steps.scope.outputs.pid }}
+      has_statement: ${{ steps.scope.outputs.has_statement }}
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Fetch PR head and determine the submission kind
+        id: scope
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin "refs/pull/$PR_NUMBER/head"
+          [ "$(git rev-parse FETCH_HEAD)" = "$HEAD_SHA" ] || { echo "::error::PR head moved"; exit 1; }
+          for kind in proposal problem statement; do
+            if python3 -I -B scripts/verify_attribution.py scope --kind "$kind" \
+                 --base "$BASE_SHA" --head "$HEAD_SHA" > "$RUNNER_TEMP/scope" 2>"$RUNNER_TEMP/scope.err"; then
+              echo "kind=$kind" | tee -a "$GITHUB_OUTPUT"
+              cat "$RUNNER_TEMP/scope" | tee -a "$GITHUB_OUTPUT"
+              pid=$(sed -n 's/^pid=//p' "$RUNNER_TEMP/scope")
+              if [ -n "$pid" ] && git cat-file -e "$HEAD_SHA:statements/PGStatements/$pid.lean" 2>/dev/null; then
+                echo "has_statement=true" >> "$GITHUB_OUTPUT"
+              else
+                echo "has_statement=false" >> "$GITHUB_OUTPUT"
+              fi
+              exit 0
+            fi
+          done
+          # No single-submission kind: treat as a bulk PR (e.g. the initial
+          # corpus ingest or a platform PR). validate still runs the full
+          # registry check on the overlay; the statement compile jobs only run
+          # for single problem/statement PRs. Single-submission discipline is
+          # enforced where it matters (proofs/ and claims/ PRs, via verify-reveal
+          # and verify-prior-art); code-path changes here are caught by branch
+          # protection on .github/, config/, scripts/, tools/, lean/ (see README).
+          non_data=$(git diff --name-only --no-renames "$BASE_SHA...$HEAD_SHA" \
+            | grep -vcE '^(problems|statements|credits|disputes)/' || true)
+          [ "$non_data" = "0" ] || echo "::warning::PR also touches non-registry paths; requires maintainer review of protected paths"
+          # Bulk PRs never bind statement hashes: refuse statement changes here
+          # so every pinned type_sha256 is compiled and compared by a
+          # single-submission problem/statement PR.
+          if git diff --name-only --no-renames "$BASE_SHA...$HEAD_SHA" | grep -q '^statements/'; then
+            echo "::error::bulk PR changes statements/; split pinned statements into single problem/statement PRs"
+            exit 1
+          fi
+          # Compare pinned hashes in the diff itself: any added or removed
+          # 64-hex type_sha256 value means a hash changed, appeared, or vanished.
+          git diff --no-renames "$BASE_SHA...$HEAD_SHA" -- 'problems/*.json' > "$RUNNER_TEMP/bulk.diff" || true
+          added_hashes=$(grep -E '^\+' "$RUNNER_TEMP/bulk.diff" | grep -oE '"type_sha256": "[0-9a-f]{64}"' | sort | uniq -c || true)
+          removed_hashes=$(grep -E '^-' "$RUNNER_TEMP/bulk.diff" | grep -oE '"type_sha256": "[0-9a-f]{64}"' | sort | uniq -c || true)
+          if [ "$added_hashes" != "$removed_hashes" ]; then
+            echo "::error::bulk PR changes a type_sha256; split pinned statements into single problem/statement PRs"
+            exit 1
+          fi
+          echo "kind=bulk" >> "$GITHUB_OUTPUT"
+          echo "has_statement=false" >> "$GITHUB_OUTPUT"
+          echo "bulk PR; registry validation only"
+
+  validate:
+    needs: scope
+    runs-on: ubuntu-latest
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Overlay the PR's registry files onto base and check the registries
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin "refs/pull/$PR_NUMBER/head"
+          [ "$(git rev-parse FETCH_HEAD)" = "$HEAD_SHA" ] || { echo "::error::PR head moved"; exit 1; }
+          overlay="$RUNNER_TEMP/overlay"
+          tools="$RUNNER_TEMP/tools"
+          mkdir -p "$overlay" "$tools" "$RUNNER_TEMP/scripts"
+          for d in problems credits disputes statements; do
+            [ -d "$d" ] && cp -r "$d" "$overlay/"
+          done
+          git diff --name-only --no-renames "$BASE_SHA...$HEAD_SHA" \
+            | grep -E '^(problems|statements|credits|disputes)/' > "$RUNNER_TEMP/changed" || true
+          while IFS= read -r f; do
+            mkdir -p "$overlay/$(dirname "$f")"
+            git show "$HEAD_SHA:$f" > "$overlay/$f"
+          done < "$RUNNER_TEMP/changed"
+          # Run the base branch's checker on the overlaid data whenever the
+          # base has one, so a PR cannot weaken its own registry validation.
+          # The head checker is only a bootstrap fallback for a base without
+          # registry tooling.
+          if git cat-file -e "$BASE_SHA:tools/check_registry.py" 2>/dev/null; then
+            python3 -I -B tools/check_registry.py --root "$overlay"
+          else
+            echo "::warning::base has no registry checker yet; running the PR's checker (bootstrap)"
+            for f in tools/check_registry.py tools/ingest_problems.py scripts/verify_attribution.py; do
+              mkdir -p "$RUNNER_TEMP/$(dirname "$f")"
+              git show "$HEAD_SHA:$f" > "$RUNNER_TEMP/$f"
+            done
+            python3 -I -B "$tools/check_registry.py" --root "$overlay"
+          fi
+
+  compile-statement:
+    needs: scope
+    if: needs.scope.outputs.has_statement == 'true'
+    runs-on: ubuntu-latest
+    outputs:
+      olean_sha256: ${{ steps.compile.outputs.olean_sha256 }}
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: trusted
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Fetch PR head and check scope
+        id: scope
+        working-directory: trusted
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin "refs/pull/$PR_NUMBER/head"
+          [ "$(git rev-parse FETCH_HEAD)" = "$HEAD_SHA" ] || { echo "::error::PR head moved"; exit 1; }
+          for kind in problem statement; do
+            if python3 -I -B scripts/verify_attribution.py scope --kind "$kind" \
+                 --base "$BASE_SHA" --head "$HEAD_SHA" > "$RUNNER_TEMP/scope" 2>/dev/null; then
+              echo "kind=$kind"; cat "$RUNNER_TEMP/scope"; exit 0
+            fi
+          done
+          echo "::error::no statement-bearing submission kind"; exit 1
+      - name: Install elan (toolchain from base lean-toolchain)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Gate the statement source, delete the checkout, compile in the sandbox
+        id: prep
+        env:
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PID: ${{ needs.scope.outputs.pid }}
+        run: |
+          set -euo pipefail
+          sandbox=$(mktemp -d /tmp/pg-stmt.XXXXXX)
+          # A problem PR may carry its statement; a statement PR's file is the submission.
+          if git -C trusted cat-file -e "$HEAD_SHA:statements/PGStatements/$PID.lean" 2>/dev/null; then
+            git -C trusted show "$HEAD_SHA:statements/PGStatements/$PID.lean" > "$sandbox/Stmt_$PID.lean"
+          else
+            echo "::error::no statements/PGStatements/$PID.lean in the PR"; exit 1
+          fi
+          cp trusted/lean-toolchain "$sandbox/"
+          python3 -I -B trusted/scripts/verify_attribution.py check-source --file "$sandbox/Stmt_$PID.lean"
+          (cd trusted && lake build check-ast)
+          mkdir -p "$RUNNER_TEMP/bin"
+          cp trusted/tools/sandbox_compile.sh trusted/.lake/build/bin/check-ast "$RUNNER_TEMP/bin/"
+          rm -rf trusted
+          (cd "$sandbox" && "$RUNNER_TEMP/bin/check-ast" "$sandbox/Stmt_$PID.lean")
+          echo "dir=$sandbox" >> "$GITHUB_OUTPUT"
+      - name: Compile the untrusted statement in the sandbox
+        id: compile
+        env:
+          SANDBOX: ${{ steps.prep.outputs.dir }}
+          PID: ${{ needs.scope.outputs.pid }}
+        run: |
+          set -euo pipefail
+          stop=$(od -An -N16 -tx1 /dev/urandom | tr -d ' \n')
+          echo "::stop-commands::$stop"
+          sha=$("$RUNNER_TEMP/bin/sandbox_compile.sh" "$SANDBOX" "Stmt_$PID")
+          echo "::$stop::"
+          [[ $sha =~ ^[0-9a-f]{64}$ ]] || { echo "::error::bad olean hash"; exit 1; }
+          echo "olean_sha256=$sha" | tee -a "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: statement-olean
+          path: ${{ steps.prep.outputs.dir }}/Stmt_${{ needs.scope.outputs.pid }}.olean
+          if-no-files-found: error
+          retention-days: 1
+
+  verify-statement:
+    needs: [scope, validate, compile-statement]
+    if: needs.scope.outputs.has_statement == 'true'
+    runs-on: ubuntu-latest
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Install elan (toolchain from base lean-toolchain)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Re-derive the statement source and gate it again
+        id: gate
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PID: ${{ needs.scope.outputs.pid }}
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin "refs/pull/$PR_NUMBER/head"
+          [ "$(git rev-parse FETCH_HEAD)" = "$HEAD_SHA" ] || { echo "::error::PR head moved"; exit 1; }
+          git show "$HEAD_SHA:statements/PGStatements/$PID.lean" > "$RUNNER_TEMP/Stmt_$PID.lean"
+          python3 -I -B scripts/verify_attribution.py check-source --file "$RUNNER_TEMP/Stmt_$PID.lean"
+          lake build check-ast
+          lake exe check-ast "$RUNNER_TEMP/Stmt_$PID.lean"
+      - uses: actions/download-artifact@v4
+        with:
+          name: statement-olean
+          path: ${{ runner.temp }}/artifact
+      - name: Verify the artifact and compute the pinned type hash
+        id: thash
+        env:
+          PID: ${{ needs.scope.outputs.pid }}
+          WANT: ${{ needs.compile-statement.outputs.olean_sha256 }}
+        run: |
+          set -euo pipefail
+          [[ $WANT =~ ^[0-9a-f]{64}$ ]] || { echo "::error::missing olean_sha256 job output"; exit 1; }
+          got=$(sha256sum "$RUNNER_TEMP/artifact/Stmt_$PID.olean" | cut -d' ' -f1)
+          [ "$got" = "$WANT" ] || { echo "::error::artifact hash $got does not match $WANT"; exit 1; }
+          mkdir -p "$RUNNER_TEMP/olean"
+          cp "$RUNNER_TEMP/artifact/Stmt_$PID.olean" "$RUNNER_TEMP/olean/"
+          lake build kernel-hash
+          stop=$(od -An -N16 -tx1 /dev/urandom | tr -d ' \n')
+          echo "::stop-commands::$stop"
+          # shellcheck disable=SC2016
+          env -u GITHUB_OUTPUT -u GITHUB_ENV -u GITHUB_PATH -u GITHUB_STEP_SUMMARY -u GITHUB_STATE \
+            bash -euo pipefail -c '
+              lake exe kernel-hash --path "$1" "$2" "$3" | sha256sum | cut -d" " -f1 > "$4"
+            ' bash "$RUNNER_TEMP/olean" "Stmt_$PID" "${PID}_target" "$RUNNER_TEMP/type_hash"
+          echo "::$stop::"
+          th=$(cat "$RUNNER_TEMP/type_hash")
+          [[ $th =~ ^[0-9a-f]{64}$ ]] || { echo "::error::bad type hash"; exit 1; }
+          echo "type_hash=$th" | tee -a "$GITHUB_OUTPUT"
+      - name: Compare with the PR's declared type_sha256
+        env:
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PID: ${{ needs.scope.outputs.pid }}
+          TH: ${{ steps.thash.outputs.type_hash }}
+        run: |
+          set -euo pipefail
+          want=$(git show "$HEAD_SHA:problems/$PID.json" | python3 -I -c '
+          import json, sys
+          d = json.load(sys.stdin)
+          v = d["verification"]
+          assert v["mode"] == "pinned-statement", "mode must be pinned-statement"
+          assert v["statement_decl"] == sys.argv[1] + "_target", "statement_decl must be <id>_target"
+          print(v["type_sha256"])' "$PID")
+          [ "$want" = "$TH" ] || { echo "::error::declared type_sha256 $want does not match the compiled statement ($TH)"; exit 1; }
+          echo "pinned type hash matches: $TH"

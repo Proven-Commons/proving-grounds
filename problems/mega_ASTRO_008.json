@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_008",
+  "title": "Large-Angle CMB Anomalies (Axis of Evil, Cold Spot & Hemispheric Asymmetry)",
+  "statement": "Are the aligned CMB quadrupole and octupole ('Axis of Evil'), the 7% hemispherical power asymmetry, the low large-angle correlation, and the Eridanus Cold Spot mere cosmic-variance flukes or imprints of pre-inflationary/topological physics?",
+  "field": "Cosmic Microwave Background Cosmology",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2003,
+  "originators": [
+    "WMAP & Planck Collaborations / Kate Land & João Magueijo"
+  ],
+  "prize": {
+    "label": "ESA/JAXA LiteBIRD / Planck Legacy",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-005",
+    "ASTRO-007",
+    "ASTRO-009",
+    "GR-065"
+  ],
+  "related": [],
+  "notes": "formal_expression: S_{1/2} = ∫_{-1}^{1/2} [C(θ)]^2 d(cos θ)  unusually low;   ΔT_{Cold Spot} ≈ -150 μK across ~10°\nstatus_2026: Completely Open\nai_verification_nov2026: No AI resolution; cosmic variance limits temperature modes, requiring large-angle E-mode polarization and 21-cm tomography\nregistry_source: Planck Legacy Isotropy & Statistics Papers / LiteBIRD Science Case\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Planck confirmed every WMAP large-angle anomaly to high instrumental precision while ruling out simple foreground artifacts; DES/Euclid found a supervoid along the Cold Spot that explains only part of its depth, leaving full origin open\ncompeting_approaches: Full-sky large-angle CMB E-mode polarization (LiteBIRD) providing independent cross-checks beyond T-mode cosmic variance; Eridanus supervoid Integrated Sachs–Wolfe mapping (DES/Euclid); compact cosmic topology & pre-inflationary models"
+}

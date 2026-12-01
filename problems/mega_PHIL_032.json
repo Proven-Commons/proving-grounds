@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_032",
+  "title": "Epistemic Utility, Subjectivity of Priors & the Problem of Unconceived Alternatives",
+  "statement": "Because scientists repeatedly failed to conceive superior rival theories that fit all existing evidence (e.g., Newton before Relativity, pre-quantum mechanics), how can Bayesian inference rationally handle the 'catch-all' hypothesis of unconceived theories without arbitrary priors?",
+  "field": "Philosophy of Science & Formal Epistemology",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "P. Kyle Stanford ('Exceeding Our Grasp') / Abner Shimony / Wesley Salmon"
+  ],
+  "prize": {
+    "label": "Core Philosophy of Science Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 3,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-002",
+    "PHIL-021",
+    "PHIL-031",
+    "ECON-025"
+  ],
+  "related": [],
+  "notes": "formal_expression: P(H_catch-all) > 0  with Unknown Likelihood P(E | H_unconceived)  ==>  Breakdown of Likelihood Ratios\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Philosophy of Science)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / Philosophy of Science\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Imprecise-probability and awareness-growth frameworks model expanding hypothesis spaces formally, yet estimating the true likelihood of unknown future paradigms remains fundamentally intractable—especially for tail risks like novel AI or climate regimes\ncompeting_approaches: Tempered Personalism & Catch-All Estimation (Shimony, Wenmackers-Romeijn); Structural Preservationism (Psillos, Chakravartty); Imprecise Probabilities / Credal Sets (Levi, Joyce); AI-assisted hypothesis space exploration"
+}

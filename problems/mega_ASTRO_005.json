@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_005",
+  "title": "Mechanism of Cosmic Inflation, Primordial B-Modes (r) & Pre-Big-Bang Origin",
+  "statement": "Did an exponential inflationary epoch driven by a specific inflaton potential V(φ) generate detectable primordial gravitational waves (tensor-to-scalar ratio r > 0), or did a bouncing/ekpyrotic cosmology precede the hot Big Bang?",
+  "field": "Early Universe Cosmology",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "Alan Guth, Alexei Starobinsky, Andrei Linde & Paul Steinhardt"
+  ],
+  "prize": {
+    "label": "Simons Observatory / JAXA-ESA LiteBIRD / BICEP Array",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-018",
+    "GR-040",
+    "ASTRO-018",
+    "ASTRO-008",
+    "QM-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: r = P_T / P_S < 0.036  (BICEP/Keck 95% CL);   n_s = 0.9649 ± 0.0042  (Starobinsky R^2 predicts r ≈ 0.003)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI discovery; Simons Observatory, BICEP Array, and LiteBIRD directly hunt primordial tensor B-modes\nregistry_source: CMB-S4 / LiteBIRD / Simons Observatory Science Books\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Simons Observatory began deep Chilean microwave polarization observations aiming for σ(r) ~ 0.003; ruling out or detecting r ~ 0.001–0.01 with LiteBIRD will decisively test Starobinsky and natural inflation\ncompeting_approaches: Starobinsky R^2 & α-attractor inflation; Higgs inflation; Eternal Inflation; Ekpyrotic/Cyclic bouncing cosmologies (Steinhardt–Ijjas); Simons Observatory, BICEP Array, LiteBIRD (2032), and SPHEREx non-Gaussianity f_NL"
+}

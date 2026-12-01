@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_037",
+  "title": "Strongly Polynomial-Time Linear Programming (Smale's 9th Problem & Polytope Diameter)",
+  "statement": "Does there exist a strongly polynomial-time algorithm for Linear Programming—whose arithmetic operation count depends purely on the number of variables n and constraints m, independent of bit-lengths of numeric entries—and is the combinatorial diameter of every d-dimensional polytope with f facets bounded by poly(d, f)?",
+  "field": "Combinatorial & Continuous Optimization",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1947,
+  "originators": [
+    "George Dantzig / Warren Hirsch / Stephen Smale (1998, Problem #9) / Éva Tardos"
+  ],
+  "prize": {
+    "label": "Smale's 9th Problem",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-038",
+    "CS-039",
+    "STAT-033",
+    "CS-040"
+  ],
+  "related": [],
+  "notes": "formal_expression: LP(min c^⊤ x : Ax ≤ b) ∈? O(poly(n, m)) arithmetic ops;   diam(P_{d,f}) ≤? poly(d, f)   (Santos 2010 disproved exact f − d!)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active optimization frontier (Dadush–Huiberts–Natura–Végh circuit-imbalance & shadow-simplex progress 2020–2025)\nregistry_source: Smale's 18 Problems (#9) / Mathematical Optimization Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Tropical geometry proved standard log-barrier interior point methods cannot be strongly polynomial, Santos disproved the exact Hirsch conjecture (f − d), and circuit-imbalance IPMs advanced Tardos's framework—yet both Polynomial Hirsch and Smale's 9th Problem remain open\ncompeting_approaches: Allamigeon–Benchimol–Gaubert–Joswig tropical-geometry refutation of log-barrier interior-point strong polynomiality (2018); Dadush–Huiberts–Natura–Végh layered least-squares & circuit-imbalance LP algorithms (2020–2025); Sukegawa / Todd quasi-polynomial polytope diameter bounds"
+}

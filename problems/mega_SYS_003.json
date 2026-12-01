@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_003",
+  "title": "Predicting & Preventing Cascading Failures in Coupled Critical Infrastructure Networks",
+  "statement": "Why do tightly coupled power grids, fiber telecoms, GPS timing, water, cloud software, and financial clearing systems exhibit abrupt first-order cascading blackouts—and what minimal distributed architecture guarantees anti-fragile self-islanding recovery?",
+  "field": "Complex Systems Engineering & Network Science",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "Albert-László Barabási, Shlomo Havlin, Charles Perrow ('Normal Accidents')"
+  ],
+  "prize": {
+    "label": "DHS / EU Critical Infrastructure Resilience Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-007",
+    "SYS-024",
+    "SYS-043",
+    "HUB:PERCOLATION",
+    "HUB:MACRO_ECON"
+  ],
+  "related": [],
+  "notes": "formal_expression: Interdependent Multilayer Networks (G_1,...,G_k)  ==>  Abrupt Percolation Collapse p_c^{coupled} ≫ p_c^{single}\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active systemic-risk frontier; multilayer network collapses are abrupt first-order transitions defying static N-1 contingency stress tests\nregistry_source: Critical Infrastructure Resilience & Multilayer Network Science Frontier\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Global IT software outages (CrowdStrike-scale events), regional grid collapses, and semiconductor supply shocks continually reveal hidden cross-sector failure paths faster than deterministic N-k contingency simulators can enumerate them\ncompeting_approaches: Interdependent network percolation theory (Buldyrev-Havlin); real-time synchrophasor autonomous microgrid islanding; zero-trust modular decoupling & diversity; early-warning critical-slowing-down telemetry"
+}

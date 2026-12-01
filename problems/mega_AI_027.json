@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_027",
+  "title": "Sample-Efficient Biological-Scale Pretraining (Matching Human Child 100M-Word Acquisition)",
+  "statement": "Why do frontier language models require 10–100 trillion tokens—roughly 100,000× more linguistic input than a 13-year-old human hears—to achieve comparable reasoning and grammar, and what embodied/architectural inductive biases close this data-efficiency gap?",
+  "field": "Cognitive Modeling & Efficient Learning",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2023,
+  "originators": [
+    "BabyLM Challenge / Cognitive Science & Developmental AI Community"
+  ],
+  "prize": {
+    "label": "BabyLM Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-002",
+    "AI-012",
+    "AI-053",
+    "HUB:ORIGIN_LANGUAGE",
+    "HUB:NEURAL_CODE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Data Efficiency Ratio:  Human ~ 10^8 words (20 W)  vs.  Frontier LLM ~ 10^{13} tokens (10^7 W)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Open 100,000× sample-efficiency chasm between modern LLM pretraining (~10^13 tokens) and human childhood (~10^8 words)\nregistry_source: BabyLM Challenge / CoNLL Developmental AI Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: BabyLM models trained on 100M words master basic syntax cleanly, yet lag wildly behind trillion-token models on world knowledge, pragmatics, and abstract reasoning—demonstrating we still miss core biological learning priors\ncompeting_approaches: Multimodal grounded child-perspective video+speech pretraining (SAYCam); curriculum & active curiosity-driven learning; hierarchical predictive coding; world-model grounded language acquisition"
+}

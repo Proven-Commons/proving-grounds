@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_041",
+  "title": "Universal Broadly Protective Vaccines Against Rapidly Mutating Influenza, Coronaviruses & Malaria",
+  "statement": "Can structure-guided vaccinology overcome antigenic drift, immune imprinting, glycan shielding, and multi-stage parasite complexity to create durable single-regimen universal vaccines for all influenza subtypes, pan-sarbecoviruses, HIV, and >90%-efficacious malaria?",
+  "field": "Vaccinology & Structural Immunology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1984,
+  "originators": [
+    "Anthony Fauci / Barney Graham / Peter Kwong / Pamela Bjorkman / Drew Weissman / Adrian Hill"
+  ],
+  "prize": {
+    "label": "CEPI ($3.5B) / NIH NIAID CIVICs / Gates Foundation",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-025",
+    "BIO-067",
+    "MED-045",
+    "MED-012",
+    "MED-033"
+  ],
+  "related": [],
+  "notes": "formal_expression: Conserved Cryptic Epitopes + Mucosal IgA + Germinal-Center Steering ==> Variant-Proof Sterilizing Durability\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Structure-guided mosaic nanoparticles & germline-targeting immunogens reach human trials; overcoming immune imprinting ('original antigenic sin') and inducing durable sterilizing mucosal IgA remains unsolved\nregistry_source: CEPI / NIH NIAID Universal Flu & Pan-Coronavirus Initiatives / WHO Malaria\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: R21/Matrix-M malaria vaccine rolled out across Africa (~75% seasonal efficacy) and HIV germline-targeting mRNA trials reliably primed rare bNAb precursors in humans—yet defeating respiratory mucosal waning (~6 months) and achieving true lifetime pan-flu/pan-CoV/HIV protection remains open\ncompeting_approaches: Mosaic-8 nanoparticle pan-coronavirus vaccines (Bjorkman); 20-subtype multivalent mRNA universal influenza vaccines (Hensley/Weissman); sequential germline-targeting HIV bNAb priming (Schief clinical trials 2024–2026); intranasal mucosal vaccines; multi-stage malaria sporozoite+blood+transmission vaccines"
+}

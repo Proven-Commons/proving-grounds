@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_016",
+  "title": "Non-Commutative Geometry, Spectral Action & Planck-Scale Spacetime Granularity",
+  "statement": "Is spacetime at the Planck scale a non-commutative spectral geometry ([x^μ, x^ν] ≠ 0) whose Dirac-operator Spectral Action uniquely derives both General Relativity and the exact Standard Model gauge/Higgs structure?",
+  "field": "Mathematical Physics & Quantum Geometry",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1994,
+  "originators": [
+    "Alain Connes, Ali Chamseddine, Sergio Doplicher, Klaus Fredenhagen & John Roberts"
+  ],
+  "prize": {
+    "label": "Non-Commutative Geometry & Mathematical Physics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-001",
+    "QM-037",
+    "QM-065",
+    "GR-043"
+  ],
+  "related": [],
+  "notes": "formal_expression: S = Tr f(D / Λ) + ⟨J ψ, D ψ⟩;   [x^μ, x^ν] = i θ^{μν}  (Spectral Triple (𝒜, ℋ, D))\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI closure; quantizing spectral triples and reconciling Higgs-mass/Pati–Salam predictions remains open\nregistry_source: Connes Non-Commutative Geometry / Spectral Standard Model\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Spectral actions elegantly unify Euclidean Einstein–Hilbert gravity with the Standard Model Lagrangian on a discrete internal fiber, yet Lorentzian quantization and the observed 125 GeV Higgs mass require extra scalar fields\ncompeting_approaches: Almost-commutative spectral triples (Chamseddine–Connes–van Suijlekom); Lorentzian Krein-space spectral triples; fuzzy-space path integrals; Pati–Salam extended spectral models"
+}

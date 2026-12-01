@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_030",
+  "title": "Optimal Quantum Metrology & Heisenberg-Limited Sensing Under Realistic Dephasing & Photon Loss",
+  "statement": "Since uncorrelated environmental noise generically destroys fragile GHZ/squeezed states and collapses Heisenberg precision (1/N) back to the classical Standard Quantum Limit (1/√N), how can error-corrected quantum sensors achieve robust Heisenberg advantage in real-world clocks, gravimeters, and magnetometers?",
+  "field": "Quantum Sensing & Metrology",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2011,
+  "originators": [
+    "Vittorio Giovannetti, Seth Lloyd, Lorenzo Maccone, Rafał Demkowicz-Dobrzański, Mikhail Lukin"
+  ],
+  "prize": {
+    "label": "Quantum Sensing & Metrology National Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-003",
+    "QC-009",
+    "HW-024",
+    "HUB:QM_MEASUREMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: SQL Δφ ~ 1/√N  vs.  Heisenberg Δφ ~ 1/N  (Noisy Asymptotic Collapse unless Hamiltonian-Not-In-Kraus-Span QEC!)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No-go theorems prove generic uncorrelated noise collapses Heisenberg 1/N scaling back to 1/√N; QEC-protected sensing remains experimentally tiny\nregistry_source: Quantum Metrology & Quantum-Enhanced Sensing Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: LIGO achieves >6 dB quantum squeezing operationally and optical-clock spin squeezing beat SQL in laboratories, yet scaling active QEC-assisted Heisenberg metrology to 100+ entangled probes in noisy field environments remains unsolved\ncompeting_approaches: Quantum error-corrected metrology (Zhou-Zhang-Preskill-Jiang HNLS condition); spin-squeezed optical lattice clocks & atom interferometers; LIGO frequency-dependent quantum squeezing; non-Markovian short-time Zeno metrology"
+}

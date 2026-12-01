@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_025",
+  "title": "De Novo Pandemic Spillover & Host-Tropism Prediction from Viral Sequence Alone",
+  "statement": "Can we predict before human emergence which uncharacterized wildlife viruses possess the combined receptor-binding affinity, polymerase adaptation, immune evasion, and aerosol transmissibility needed to trigger a human pandemic?",
+  "field": "Zoonotic Virology & Pandemic Preparedness",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2003,
+  "originators": [
+    "Nathan Wolfe / Kristian Andersen / Jesse Bloom"
+  ],
+  "prize": {
+    "label": "WHO / CEPI / DARPA PREEMPT",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:PROTEIN_DYNAMICS",
+    "HUB:DRUG_DESIGN",
+    "HUB:CAUSAL_INFERENCE",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: P(Pandemic Spillover | Viral Genome G, Host Ecology E)   (High-Dim Epistatic Fitness Landscape)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; protein language models (EVEscape/AlphaFold3) improving escape prediction, not full spillover.\nregistry_source: WHO Pandemic Preparedness / CEPI 100-Days Mission\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: EVEscape anticipates antibody-escape mutations in known pathogens like SARS-CoV-2, yet predicting de novo aerosol transmissibility and virulence in novel zoonotic families remains far beyond current models.\ncompeting_approaches: Deep mutational scanning (DMS), viral protein language models (EVEscape), wastewater metagenomic surveillance, ecological host-interface modeling"
+}

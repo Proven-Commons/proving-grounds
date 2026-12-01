@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_027",
+  "title": "Multiple Independent Origins of Agriculture (Neolithic Revolution): Climate vs. Demographic Trigger",
+  "statement": "Why—after ~290,000 years of exclusive foraging—did humans independently domesticate plants and animals in at least 11–14 distinct regions worldwide within a narrow ~6,000-year Holocene window (~10,000–4,000 BCE), despite early farming initially worsening stature, dental health, and labor hours?",
+  "field": "Archaeology, Paleoecology & Cultural Evolution",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1936,
+  "originators": [
+    "V. Gordon Childe / Ester Boserup / Jared Diamond / Melinda Zeder & Dorian Fuller"
+  ],
+  "prize": {
+    "label": "Neolithic Transition & Archaeobotany Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-026",
+    "HUM-007",
+    "HUM-033",
+    "ECON-010",
+    "HUB:CLIMATE_ECS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Synchronized Independent Origins Across Levant, China, Mesoamerica, Andes, New Guinea, Africa  ==>  Holocene Climate vs. Population?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Not Applicable (Paleobotanical & Paleoclimate Synthesis)\nregistry_source: PNAS / Science / Philosophical Transactions of the Royal Society B\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Archaeobotany and ancient plant DNA proved domestication was a slow ~2,000–4,000-year co-evolutionary process rather than a single invention, yet explaining why early farmers persisted through initial health/work penalties remains a classic interdisciplinary debate\ncompeting_approaches: Richerson-Boyd-Bettinger Holocene Climate Stability Hypothesis ('impossible in Pleistocene, mandatory in Holocene'); Niche-Construction & Co-Evolutionary Gradualism (Zeder, Fuller); Bowles-Choi Private-Property Institutional Trigger; Ancient Crop-Genomics"
+}

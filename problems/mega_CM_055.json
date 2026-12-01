@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_055",
+  "title": "First-Principles Prediction of Polymer Entanglement, Reptation & Nonlinear Viscoelastic Rheology",
+  "statement": "What molecular constitutive theory quantitatively predicts nonlinear extensional thickening/thinning, shear banding, wall slip, and fracture of entangled polymer melts and vitrimers directly from chain chemistry and architecture?",
+  "field": "Polymer Physics & Soft Solids",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "Pierre-Gilles de Gennes, Masao Doi & Sam Edwards"
+  ],
+  "prize": {
+    "label": "Polymer Rheology Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-002",
+    "FLD-024",
+    "FLD-025",
+    "CHEM-048",
+    "CHEM-049"
+  ],
+  "related": [],
+  "notes": "formal_expression: τ_{rep} ~ N^{3.4} (vs. pure reptation N^3);  Nonlinear Rolie-Poly / GLaMM tube breakdown under Wi ≫ 1\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; coarse-grained ML force fields & slip-link simulations tackle nonlinear melt flows\nregistry_source: Nobel Legacy (de Gennes 1991) / Polymer Physics & Rheology Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Linear viscoelasticity is well described by tube models, yet high-Weissenberg extensional flow anomalies (opposite scaling in melts vs. solutions of identical entanglement number) and predictive constitutive equations for branched/industrial resins remain unresolved\ncompeting_approaches: Contour-length fluctuation & convective constraint release (CCR) tube models; microscopic slip-link networks; monomer-level friction reduction under fast stretching; neutron spin-echo single-chain tracking"
+}

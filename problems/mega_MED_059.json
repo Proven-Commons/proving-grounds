@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_059",
+  "title": "Precision Pharmacogenomics & Individualized N-of-1 Drug Dosing Accounting for Microbiome & Epigenetic Variation",
+  "statement": "Standard one-size-fits-all drug doses cause >100,000 adverse-event deaths/year and fail to work in 30–60% of patients—how can we integrate whole-genome rare variants, gut microbial drug metabolism (pharmacomicrobiomics), organ aging, and circadian timing into automated real-time N-of-1 precision dosing?",
+  "field": "Clinical Pharmacology & Precision Medicine",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1959,
+  "originators": [
+    "Friedrich Vogel / Mary Relling / Russ Altman / Michael Snyder / Peter Turnbaugh"
+  ],
+  "prize": {
+    "label": "NIH All of Us ($1.5B+) / Clinical Pharmacogenetics Implementation Consortium",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-004",
+    "BIO-051",
+    "MED-022",
+    "MED-025",
+    "MED-047"
+  ],
+  "related": [],
+  "notes": "formal_expression: Patient Genome + Gut Microbiome Enzymes + Organ PK/PD + Circadian Phase ==> Exact Optimal N-of-1 Dose D*(t)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Preemptive 12-gene pharmacogenomic panels cut adverse reactions ~30% (PREPARE Lancet 2023); predicting individual drug metabolism jointly across rare variants, gut-bacterial biotransformation, circadian phase, and polypharmacy remains unsolved\nregistry_source: CPIC / NIH All of Us Research Program / Pharmacogenomics Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: The European PREPARE trial proved a 12-gene panel cut clinically relevant adverse drug reactions by 30%, and pharmacomicrobiomics revealed gut microbes chemically inactivate or toxify dozens of drugs—yet integrating multi-omic non-genetic variance into routine clinical prescribing remains largely unbuilt\ncompeting_approaches: Preemptive population-scale pharmacogenomic EHR integration (PREPARE trial); systematic mapping of gut-bacterial chemical modification of >300 human drugs (Turnbaugh/Zimmermann); patient-specific digital-twin PBPK models; closed-loop wearable therapeutic drug monitoring"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_033",
+  "title": "Universal Personalized Neoantigen & Off-the-Shelf Shared-Antigen Therapeutic Cancer Vaccines",
+  "statement": "Can we reliably predict which tumor-specific neoantigens (including cryptic non-canonical dark-proteome ORFs and shared frameshift/driver mutations) elicit durable cytotoxic T-cell memory capable of eradicating established metastatic cancer—and prevent cancer altogether in high-risk carriers?",
+  "field": "Immuno-Oncology & Vaccine Bioengineering",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1891,
+  "originators": [
+    "William Coley / Robert Schreiber / Ugur Sahin / Catherine Wu / Nina Bhardwaj"
+  ],
+  "prize": {
+    "label": "Cancer Moonshot / UK-BioNTech Cancer Vaccine Launch Pad",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-025",
+    "BIO-032",
+    "MED-031",
+    "MED-034",
+    "MED-041"
+  ],
+  "related": [],
+  "notes": "formal_expression: Tumor Exome/Transcriptome --> AI Immunogenic Neoantigen Selection --> mRNA/Peptide Vaccine ==> Durable Eradication\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — AI MHC-presentation predictors select top ~20–34 patient neoantigens for mRNA vaccines (Phase III melanoma/NSCLC 2024–2026); overcoming antigen loss, low-mutation 'cold' tumors & bespoke cost/turnaround remains open\nregistry_source: Phase III Individualized mRNA Cancer Vaccine Trials / NCI\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Individualized mRNA cancer vaccines reached global Phase III readouts across melanoma, lung, renal, and pancreatic adjuvant settings (2024–2026), yet predicting which neoantigens truly drive tumor killing vs. immune escape and extending efficacy to bulky advanced disease remains unsolved\ncompeting_approaches: Individualized mRNA neoantigen vaccines + PD-1 blockade (intismeran/mRNA-4157 Phase III melanoma showing ~49% recurrence/death drop in Phase IIb!); off-the-shelf shared KRAS-amphiphile & dark-proteome/frameshift vaccines; preventive interception vaccines for Lynch/BRCA carriers"
+}

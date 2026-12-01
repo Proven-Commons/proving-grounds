@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_013",
+  "title": "Conformal Embedding Convergence of Uniform Random Planar Maps to LQG",
+  "statement": "When a uniform random planar triangulation or quadrangulation is embedded into the Riemann sphere via circle packing or Riemann uniformization, does the pushforward counting measure converge rigorously to √(8/3)-Liouville Quantum Gravity?",
+  "field": "Random Planar Maps & Conformal Probability",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "Scott Sheffield / Jean-François Le Gall / Grégory Miermont / Oded Schramm"
+  ],
+  "prize": {
+    "label": "Fields Medal Lineage (Sheffield / Le Gall / Miller)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-012",
+    "STAT-007",
+    "STAT-009",
+    "STAT-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: μ_n^{CirclePack}(M_n)  ──[n→∞]──▶  μ_{√(8/3)-LQG}   (Open for uniform triangulations/quadrangulations!)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active conformal-embedding probability frontier\nregistry_source: Random Planar Maps & LQG Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Holden & Sun (2023) achieved a breakthrough proving convergence under the Cardy embedding for uniform triangulations, while proving convergence under classical circle packing and Riemann/Tutte embeddings for uniform planar maps remains open\ncompeting_approaches: Gwynne–Miller–Sheffield Tutte embedding proof for mated-CRT maps (2021); Holden–Sun Cardy embedding convergence for uniform triangulations (2023!); discrete conformal modulus distortion bounds for circle packing"
+}

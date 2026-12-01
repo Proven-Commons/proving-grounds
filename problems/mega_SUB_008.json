@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_008",
+  "title": "Biologically Plausible Credit Assignment: Predictive Coding vs. Backpropagation Scaling",
+  "statement": "Can strictly local, weight-transport-free cortical learning algorithms (predictive coding, equilibrium propagation, forward-forward) match or surpass global backpropagation in accuracy, convergence speed, and energy efficiency at frontier AI scale?",
+  "field": "Neuro-AI & Local Learning Rules",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1999,
+  "originators": [
+    "Rajesh Rao & Dana Ballard / Geoffrey Hinton"
+  ],
+  "prize": {
+    "label": "NeurIPS / DARPA Neuromorphic",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:NEURAL_CODE",
+    "HUB:POST_MOORE",
+    "HUB:OOD_AGI",
+    "SUB-007"
+  ],
+  "related": [],
+  "notes": "formal_expression: ΔW_ij = η · ε_i · f'(h_j)   (Local Prediction-Error Plasticity vs. Global Chain-Rule Backprop)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; active frontier in local Hebbian/predictive-coding scaling to billion-parameter models.\nregistry_source: NeurIPS / ICML Neuro-AI Grand Challenges\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Predictive coding approximates backprop under weak-nudging limits on medium vision/language benchmarks, yet still lags backprop in stability and wall-clock scaling on deep transformers.\ncompeting_approaches: Equilibrium propagation on analog/neuromorphic chips, deep predictive-coding networks, dendritic burst-dependent credit assignment, BurstProp"
+}

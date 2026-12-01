@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_016",
+  "title": "Strong Emergence vs. Microphysical Reductionism & Downward Causation",
+  "statement": "Beyond merely unexpected weak emergence (computable in principle from micro-laws), does nature contain genuine ontological Strong Emergence—macroscopic phenomena like consciousness, life, or quantum phases exercising irreducible downward causal constraints?",
+  "field": "Philosophy of Science & Metaphysics",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1925,
+  "originators": [
+    "C. D. Broad / Philip W. Anderson ('More Is Different', 1972) / David Chalmers"
+  ],
+  "prize": {
+    "label": "Core Philosophy of Complex Systems",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-001",
+    "PHIL-014",
+    "HUB:CONSCIOUSNESS",
+    "HUB:GLASS_TRANSITION",
+    "HUB:WHOLE_CELL"
+  ],
+  "related": [],
+  "notes": "formal_expression: Weak Emergence (Deducible in Principle from Micro-State)  vs.  Strong Emergence (Fundamentally New Macro Laws)\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Foundational Philosophy of Science)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / Santa Fe Institute\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Partial Information Decomposition (PID) and Effective Information metrics quantified synergistic macro-variables in brains and neural networks (2023–2026), yet critics dispute whether informational synergy equals genuine ontological strong emergence\ncompeting_approaches: Weak Emergence & Computational Irreducibility (Bedau, Wolfram); Information-Theoretic Causal Emergence & Integrated Information (Hoel, Rosas, Mediano); Top-Down Boundary Causation (George Ellis); Ontological Reductionism (Weinberg)"
+}

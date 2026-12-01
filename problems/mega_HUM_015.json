@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_015",
+  "title": "Language Endangerment Dynamics & Optimal Revitalization of ~3,000 Threatened Languages",
+  "statement": "With ~40% of Earth's ~7,000 languages endangered and projected to lose 1,500+ tongues this century, what socioeconomic, educational, and sovereign AI-technology interventions genuinely reverse intergenerational transmission collapse rather than merely archiving dead corpora?",
+  "field": "Documentary Linguistics & Cultural Ecology",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1992,
+  "originators": [
+    "Michael Krauss / Daniel Abrams & Steven Strogatz (2003) / UNESCO / Bromham et al. (2022)"
+  ],
+  "prize": {
+    "label": "UNESCO International Decade of Indigenous Languages (2022–2032)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-005",
+    "HUM-010",
+    "ECON-047",
+    "ECON-043"
+  ],
+  "related": [],
+  "notes": "formal_expression: Abrams-Strogatz Speaker Competition dx/dt = c·[(1-x)x^a·s - x(1-x)^a·(1-s)]  ==>  Monolingual Extinction Fixed Point\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Ultra-Low-Resource Speech/LLM Tools Active — Intergenerational Transmission Crisis Unsolved\nregistry_source: Nature Ecology & Evolution (Bromham et al.) / UNESCO Atlas of Languages\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Global modeling (Bromham et al.) showed road density and schooling-language exclusivity predict extinction more strongly than contact alone; low-resource multilingual AI aids documentation, yet without community data sovereignty and home-use revival it cannot save living languages\ncompeting_approaches: Immersion Language Nests (Māori Kōhanga Reo, Hawaiian Pūnana Leo); Indigenous-Sovereign Zero-Shot Speech/NLP Tools (Te Hiku Media, Masakhane); Economic Prestige & Media Ecosystem Revitalization; High-Resolution Documentation Before Last-Speaker Loss"
+}

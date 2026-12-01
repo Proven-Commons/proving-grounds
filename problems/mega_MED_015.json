@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_015",
+  "title": "Safe, Universal Non-Invasive Blood–Brain Barrier (BBB) Targeted Drug & Gene Delivery",
+  "statement": "How can large therapeutic biologics, antisense RNAs, and multi-kilobase CRISPR gene editors traverse the tight-junction human Blood-Brain Barrier efficiently, uniformly across deep brain regions, and repeatably with zero neurovascular toxicity or anemia?",
+  "field": "Drug Delivery, Nanomedicine & Neuropharmacology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1885,
+  "originators": [
+    "Paul Ehrlich / William Pardridge / Ryan Watts / Viviana Gradinaru / Kullervo Hynynen"
+  ],
+  "prize": {
+    "label": "NIH Somatic Cell Genome Editing / Focused Ultrasound Foundation",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-001",
+    "MED-016",
+    "MED-018",
+    "MED-030",
+    "NEURO-055"
+  ],
+  "related": [],
+  "notes": "formal_expression: >98% Small Molecules & ~100% Large Biologics Blocked by Endothelial BBB ==> Safe Receptor/Ultrasound Shuttling\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Machine-learning capsid engineering (BI-hTFR1 Science 2024) & TfR1 brain shuttles achieve 10–50× higher brain uptake; uniform non-toxic systemic CNS delivery of large CRISPR editors remains open\nregistry_source: NIH SCGE / CNS Biopharma Delivery Grand Challenge\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: TfR1-shuttled trontinemab achieved rapid amyloid clearance with markedly reduced ARIA hemorrhage in clinical trials and engineered AAVs directly bound human TfR1 in 2024–2025—yet safe repeat non-viral delivery of large gene-editing payloads across the entire human brain remains unsolved\ncompeting_approaches: Transferrin-receptor (TfR1) & CD98hc antibody brain shuttles (trontinemab clearing amyloid rapidly with low ARIA in 2024–2025 trials!); human-TfR1 binding engineered AAVs (Science 2024); focused ultrasound microbubble transient BBB opening; brain-tropic LNPs"
+}

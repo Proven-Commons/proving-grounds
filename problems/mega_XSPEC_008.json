@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XSPEC_008",
+  "title": "Spatial Psychoacoustics, Timbre Perception Physics & Neural Auditory Scene Synthesis",
+  "statement": "Can a unified quantitative biophysical and neural model predict human perception of musical timbre, consonance/dissonance across cultures, and real-time 3D cocktail-party auditory scene segregation directly from binaural acoustic pressure fields?",
+  "field": "Music Acoustics, Psychoacoustics & Auditory Neuroscience",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1863,
+  "originators": [
+    "Hermann von Helmholtz (modern computational psychoacoustics: Bregman, McAdams, Blauert)"
+  ],
+  "prize": {
+    "label": "Academic & Spatial-Audio Industry Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:NEURAL_CODE",
+    "HUB:CONSCIOUSNESS",
+    "XSPEC-025"
+  ],
+  "related": [],
+  "notes": "formal_expression: Map (p_L(t), p_R(t), HRTF) → perceptual timbre manifold T & segregated stream set {S_1,...,S_k}\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No unified first-principles psychophysical law linking acoustic waveforms, pinna-specific spatial cues, and multidimensional timbre/emotion perception\nregistry_source: Acoustical Society of America / Auditory Scene Analysis Canon\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Marjieh et al. (Nature Communications 2024) demonstrated timbre spectral shape directly shifts perceived musical consonance away from pure integer ratios, overturning strict Pythagorean universality; individualized real-time spatial externalization without head-tracking artifacts remains unsolved\ncompeting_approaches: Individualized neural HRTF synthesis from ear scans; cochlear nonlinear basilar-membrane filterbanks + cortical modulation spectrograms; cross-cultural harmonicity & inharmonic-timbre consonance experiments (Marjieh–Harrison–Jacoby 2024)"
+}

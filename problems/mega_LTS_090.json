@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_090",
+  "title": "Symbol Length Problem in Mod-p Milnor K-Theory & Brauer Groups (Krashen / Becher–Hoffmann)",
+  "statement": "What is the exact symbol length (minimum number of pure symbols {a_1,...,a_n} needed to express any class) in mod-p Milnor K-theory K_n^M(C(x_1,...,x_m))/p as a function of m, n, and prime p (and is it uniform in p)?",
+  "field": "Galois Cohomology & Milnor K-Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2004,
+  "originators": [
+    "Daniel Krashen / Karim Johannes Becher & Detlev Hoffmann"
+  ],
+  "prize": {
+    "label": "Krashen (2024) / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:HODGE",
+    "HUB:LANGLANDS",
+    "HUB:BSD"
+  ],
+  "related": [],
+  "notes": "formal_expression: sym_len(K_n^M(C(x_1,...,x_m))/p) = ?  (Becher-Hoffmann: is n=2 length exactly m - 1?)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Other (SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Period-index bounds give upper estimates, yet exact symbol lengths and prime-independence remain major open invariants in Galois cohomology.\ncompeting_approaches: Voevodsky norm-residue isomorphism (Bloch-Kato), Matzri-Chapman / Saltman period-index bounds on Brauer groups, quadratic-form u-invariant"
+}

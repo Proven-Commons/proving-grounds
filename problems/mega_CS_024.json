@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_024",
+  "title": "Direct Sum & Direct Product Conjectures in Communication and Information Complexity",
+  "statement": "Does solving k independent instances of a communication problem f require Ω(k) times the randomized communication complexity of one instance (Direct Sum), and can every interactive protocol of internal information cost I be compressed to O(I) communication bits?",
+  "field": "Communication & Information Complexity",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Mauricio Karchmer, Ran Raz & Avi Wigderson / Mark Braverman & Anup Rao"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-023",
+    "CS-014",
+    "CS-048",
+    "CS-054"
+  ],
+  "related": [],
+  "notes": "formal_expression: R(f^{⊗k}) =? Ω(k · R(f));   Compress(Interactive Protocol Π) ≤? O(IC(Π))   (Ganor–Kol–Raz 2014 disproved exact O(I) compression!)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — central information-theoretic complexity frontier\nregistry_source: Braverman Information Complexity Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Ganor, Kol & Raz proved that internal information cost can be exponentially smaller than randomized communication complexity—refuting the strongest compression route to Direct Sum!—leaving the randomized Direct Sum conjecture itself completely open\ncompeting_approaches: Braverman–Rao interactive protocol compression (2^{O(IC)} and √(IC · CC)); Ganor–Kol–Raz exponential separation between communication and internal information cost (2014); Pankratov / Rao–Sinha direct-sum progress for bounded-round protocols"
+}

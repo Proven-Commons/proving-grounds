@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_045",
+  "title": "Ultrafast High-Strain-Rate Ballistic & Hypervelocity Micrometeoroid Impact Mechanics (>10 km/s)",
+  "statement": "Orbital debris strikes at 7-15 km/s—faster than light-gas guns can fire macroscopic projectiles—causing shock-induced vaporization, plasma electromagnetic pulses, and spallation; how do we predict failure and build ultralight shields above the 7 km/s lab testing gap?",
+  "field": "Impact Mechanics & Space Protection Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1947,
+  "originators": [
+    "Fred Whipple / Hypervelocity Impact Symposium Community"
+  ],
+  "prize": {
+    "label": "NASA Hypervelocity Impact Technology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-012",
+    "ENG-024",
+    "ENG-030",
+    "ENG-007",
+    "HUB:FRACTURE"
+  ],
+  "related": [],
+  "notes": "formal_expression: v_imp = 10-70 km/s: Shock Hugoniot Phase Vaporization + Whipple Multi-Bumper Fragment Cloud Dispersion\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — Extreme-State Shock Physics Frontier\nregistry_source: NASA Orbital Debris / Hypervelocity Impact Society\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: Two-stage light-gas guns max out near ~7-8 km/s for gram-scale projectiles, leaving the critical 9-15 km/s LEO impact regime reliant on imperfectly validated hydrocode extrapolations for crewed spacecraft\ncompeting_approaches: Stuffed Kevlar/Nextel/metallic-glass multi-wall Whipple shields; self-healing elastomer/shear-thickening space-suit & habitat walls; electromagnetic rail/laser-flyer launchers; SPH/Eulerian hydrocode equations of state"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_049",
+  "title": "Zero-Error Shannon Capacity of Graphs (Exact Capacity of C₇ & Computability)",
+  "statement": "What is the exact zero-error Shannon capacity Θ(C₇) of the simple 7-vertex cycle graph—and is the Shannon capacity function Θ(G) even Turing-computable for general finite graphs?",
+  "field": "Information Theory & Extremal Combinatorics",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1956,
+  "originators": [
+    "Claude Shannon / László Lovász (1979) / Jeroen Zuiddam"
+  ],
+  "prize": {
+    "label": "Shannon Classical Open Problem",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-048",
+    "CS-004",
+    "HUB:HADWIGER",
+    "HUB:RAMSEY"
+  ],
+  "related": [],
+  "notes": "formal_expression: Θ(G) = sup_k α(G^{⊠k})^{1/k};   Θ(C_5) = √5 (Lovász 1979),   yet   3.2578 ≤ Θ(C_7) ≤ 3.3177  (OPEN since 1956!)\nstatus_2026: Completely Open\nai_verification_nov2026: None — 70-year-old Shannon open problem even for the tiny 7-vertex cycle graph\nregistry_source: Shannon Zero-Error Information Theory Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: After 70 years, even the tiny 7-cycle C₇ sits trapped between 3.2578 (from α(C₇^{⊠5}) ≥ 367) and Lovász's θ(C₇) ≈ 3.3177, and Alon–Lubetzky showed Shannon capacity behaves wildly under disjoint unions and products—leaving exact value and computability completely open\ncompeting_approaches: Lovász θ-function SDP upper bound (3.3177 for C₇); Haemers rank bound; Zuiddam's asymptotic spectrum of graphs (Strassen duality linking Θ(G) to matrix multiplication ω!); Polak–Schrijver & SAT/ILP independent-set searches in strong powers C₇^{⊠k}"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_012",
+  "title": "Neural & Computational Mechanisms of Psychedelic Ego Dissolution & Entropic Brain States",
+  "statement": "How does 5-HT2A receptor agonism (psilocybin, LSD, DMT) acutely desynchronize the Default Mode Network, dissolve the felt boundary of self, reopen social-learning critical periods, and—crucially—is the subjective hallucination required for rapid antidepressant efficacy?",
+  "field": "Neuropsychopharmacology & Consciousness",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1943,
+  "originators": [
+    "Albert Hofmann / Robin Carhart-Harris / Karl Friston / Gül Dölen"
+  ],
+  "prize": {
+    "label": "Johns Hopkins / Imperial / NIH Psychedelic Therapeutics Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-004",
+    "NEURO-016",
+    "NEURO-039",
+    "NEURO-042",
+    "NEURO-055"
+  ],
+  "related": [],
+  "notes": "formal_expression: 5-HT2A Agonism + Intracellular TrkB Binding --> Desynchronized DMN / REBUS Prior Relaxation + Structural Plasticity\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Precision 7T fMRI (Nature 2024 psilocybin desynchronization) maps network collapse; causal link between mystical ego dissolution and durable therapeutic plasticity remains contested\nregistry_source: Psychedelic Neuroscience & Critical Period Plasticity Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Nature 2024 longitudinal fMRI proved psilocybin massively desynchronizes brain functional connectivity (>3× methylphenidate) and alters anterior hippocampus-DMN links for weeks, while non-hallucinogenic 5-HT2A analogs entered clinical trials to test if qualia matter therapeutically\ncompeting_approaches: REBUS (Relaxed Beliefs Under Psychedelics) predictive-processing model; precision longitudinal fMRI (Siegel-Dosenbach Nature 2024); non-hallucinogenic psychoplastogens (Olson) testing whether subjective trip is dispensable; Dölen critical-period reopening"
+}

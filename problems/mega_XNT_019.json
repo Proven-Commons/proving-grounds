@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_019",
+  "title": "Oppermann's Conjecture on Primes Between Squares and Oblongs",
+  "statement": "For every integer x > 1, is there at least one prime strictly between x(x-1) and x^2, and at least one prime strictly between x^2 and x(x+1)?",
+  "field": "Analytic Number Theory & Prime Distribution",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1882,
+  "originators": [
+    "Ludvig Oppermann"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 3,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-018",
+    "XNT-020",
+    "XNT-041",
+    "HUB:RIEMANN"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀x > 1:  π(x^2) - π(x^2 - x) ≥ 1  ∧  π(x^2 + x) - π(x^2) ≥ 1\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; implies both Legendre's and Brocard's prime conjectures, remaining out of reach even assuming the Riemann Hypothesis\nregistry_source: Prime Gap Canon / Wikipedia Unsolved Math\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Even assuming the full Riemann Hypothesis yields gaps O(√x log x), missing the O(√x) Oppermann window by a logarithmic factor; verified computationally past x = 10^9\ncompeting_approaches: Zero-density estimates for ζ(s) (Guth–Maynard 2024); explicit Riemann–von Mangoldt formulas; Selberg mean-value theorems for short intervals"
+}

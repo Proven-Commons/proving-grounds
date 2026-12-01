@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_050",
+  "title": "Optimal Antitrust & Competition Policy in Zero-Price Two-Sided Digital & AI Foundation Markets",
+  "statement": "When dominant digital ecosystems and foundation-AI providers offer zero-price consumer services powered by massive network effects, proprietary data flywheels, and $10B+ compute clusters, classic consumer-price antitrust breaks down—what competition framework preserves both scale-driven innovation and open contestability?",
+  "field": "Industrial Organization & Law and Economics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2003,
+  "originators": [
+    "Jean Tirole & Jean-Charles Rochet / Fiona Scott Morton / Lina Khan / Herbert Hovenkamp"
+  ],
+  "prize": {
+    "label": "Nobel Economics Lineage (Tirole 2014) & Digital Competition Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-024",
+    "ECON-028",
+    "ECON-043",
+    "ECON-054",
+    "HUM-042"
+  ],
+  "related": [],
+  "notes": "formal_expression: Consumer-Welfare Price Test (p = 0) Fails  ==>  Dynamic Competition Under Network Lock-In, Data Moats & Compute Scale\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Not Applicable (Competition Economics & Platform Regulation)\nregistry_source: Nobel Economics Lineage (Tirole 2014) / FTC / European Commission DMA\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Landmark antitrust rulings on search, app stores, and cloud-AI partnerships in 2024–2026 exposed deep economic disagreement on whether breaking up vertically integrated platforms helps consumers or forfeits vital technical scale and security\ncompeting_approaches: Ex-Ante Interoperability & Data Portability Mandates (EU DMA); Neo-Brandeisian Structural Separation vs. Neo-Schumpeterian Scale-Efficiency Defense; Public Compute Commons & Open-Weight AI Ecosystems; Multi-Sided Market Economics (Rochet-Tirole)"
+}

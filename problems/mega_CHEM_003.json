@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_003",
+  "title": "Ambient-Condition Catalytic Nitrogen Fixation (Artificial Nitrogenase)",
+  "statement": "How does the FeMoco iron-molybdenum-sulfur cofactor of nitrogenase cleave the 945 kJ/mol N≡N triple bond at ambient temperature and pressure—and can a durable, low-overpotential industrial catalyst replace the Haber–Bosch process (~2% of global CO2)?",
+  "field": "Inorganic Chemistry & Catalysis",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1913,
+  "originators": [
+    "Fritz Haber, Carl Bosch, Richard Schrock & Biological Nitrogenase Pioneers"
+  ],
+  "prize": {
+    "label": "DOE Clean Ammonia / Global Decarbonization Imperative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-001",
+    "CHEM-006",
+    "CHEM-025",
+    "FLD-053",
+    "HUB:CARBON_CAPTURE"
+  ],
+  "related": [],
+  "notes": "formal_expression: N_2 + 6 H^+ + 6 e^-  →  2 NH_3  at 298 K, 1 atm  (vs. Haber–Bosch 700 K, 200 atm; E_{N≡N} = 945 kJ/mol)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; ML catalyst screening & quantum chemistry target FeMoco-inspired ambient N2 cleavage\nregistry_source: DOE Clean Ammonia / ACS & Nature Grand Challenges in Sustainable Chemistry\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Continuous-flow lithium-mediated electrochemical cells achieved near-100% Faradaic efficiency with ethanol/phosphonium proton shuttles, yet high cell voltages (~3.5–4 V, <30% energy efficiency) and multi-thousand-hour stability still prevent beating green Haber–Bosch at megaton scale\ncompeting_approaches: Lithium-mediated continuous-flow electrochemical NH3 synthesis (Chorkendorff–Nørskov); biomimetic synthetic Fe-Mo-S & pincer-Mo molecular catalysts; non-thermal plasma-catalysis; photocatalytic & mechanochemical nitrogen reduction"
+}

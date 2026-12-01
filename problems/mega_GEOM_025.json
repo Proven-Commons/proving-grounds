@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_025",
+  "title": "Chern's Conjecture on Minimal Hypersurfaces with Constant Scalar Curvature in Spheres",
+  "statement": "For closed minimal hypersurfaces M^n ⊂ S^{n+1} with constant scalar curvature (constant squared norm S = |A|² of the second fundamental form), is the set of possible values of S discrete—and must every such hypersurface be isoparametric?",
+  "field": "Submanifold Differential Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1968,
+  "originators": [
+    "Shiing-Shen Chern / Manfredo do Carmo / Shoshichi Kobayashi"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Yau Problem #105)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-021",
+    "GEOM-024",
+    "ANL-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: M^n ⊂ S^{n+1} closed minimal, |A|² = S = const  ==>  S ∈ {0, n, 2n, 3n, 5n} (isoparametric)?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; Simons-type integral identities remain analytically open in general dimensions.\nregistry_source: Chern (1968) Minimal Submanifolds in a Riemannian Manifold / Yau Problem 105\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Completely proved for n=3 (Chang 1993) and first gap (0, n) (Chern-do Carmo-Kobayashi) plus partial second gap [n, n + c_n]; full isoparametric classification for n ≥ 4 stays open.\ncompeting_approaches: Simons identity & maximum principle (Peng-Terng, Yang-Cheng); Chang (1993) proof for n=3; Tang-Yan isoparametric classification; Münzner's theorem on number of principal curvatures g ∈ {1,2,3,4,6}"
+}

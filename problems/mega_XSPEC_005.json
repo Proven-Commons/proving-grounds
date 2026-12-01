@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XSPEC_005",
+  "title": "Ultimate Physiological Limits of Human Endurance (Unsupported Sub-2-Hour Marathon & Oxygen Kinetics)",
+  "statement": "What are the true biophysical upper bounds on sustained human aerobic power output (VO2max, fractional utilization, mitochondrial fat/carbohydrate flux, neuromuscular fatigue, and elastic-energy return), and how far below 2 hours can an unaided human run a record-eligible marathon?",
+  "field": "Exercise Physiology & Human Bioenergetics",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1991,
+  "originators": [
+    "Michael J. Joyner (1991 physiological model: VO2max × lactate threshold × running economy)"
+  ],
+  "prize": {
+    "label": "Academic & Athletic Milestone (Official Record-Eligible Sub-2-Hour Barrier)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:AGING",
+    "HUB:ERGONOMICS",
+    "XSPEC-009"
+  ],
+  "related": [],
+  "notes": "formal_expression: v_{marathon} = (VO_{2max} · F_{sustained} · η_{mech}) / C_{running}  under thermal & glycogen constraints\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No formal resolution; Kelvin Kiptum's 2:00:35 official record (Oct 2023) brought record-eligible marathoning within 36 seconds of 2:00:00, challenging classic VO2max–economy trade-off limits\nregistry_source: Joyner 1991 Model / World Athletics & Sports Biomechanics Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Eliud Kipchoge ran 1:59:40 in paced exhibition (2019) and Kelvin Kiptum ran 2:00:35 officially (2023); whether physiological 'durability' (resistance to late-race economy drift) enables sub-1:58 official performance without pharmacological doping remains an active scientific frontier\ncompeting_approaches: Continuous interstitial lactate/glucose biosensors & high-carb gut absorption (>120 g/hr); tendon elasticity & carbon-plated footwear biomechanics; mitochondrial plasticity & central-governor neurofatigue modeling"
+}

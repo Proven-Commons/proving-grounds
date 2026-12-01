@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_051",
+  "title": "Wall's D(2) Problem for Finite 2-Complexes",
+  "statement": "Is every finite 3-dimensional CW complex X that is cohomologically 2-dimensional (H³(X; M) = 0 for every ℤ[π₁(X)]-module M) necessarily homotopy equivalent to a finite 2-dimensional CW complex?",
+  "field": "Algebraic & Geometric Topology",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "C. T. C. Wall"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-049",
+    "GEOM-050",
+    "GEOM-047",
+    "GEOM-048"
+  ],
+  "related": [],
+  "notes": "formal_expression: X finite 3-complex, H^k(X; M) = 0 ∀k ≥ 3, ∀M  ==>  X ≃ finite 2-complex?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; algebraic module-cancellation obstructions over ℤ[π] remain human-driven.\nregistry_source: Wall (1965) Finiteness Conditions for CW-Complexes\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: True in all dimensions n ≠ 2 (Wall 1965); for n=2, proved for finite cyclic, dihedral, and many small groups (Johnson, Nicholson 2021-2024), while general finite groups like A_5 or S_n remain open.\ncompeting_approaches: F. E. A. Johnson algebraic cancellation theory over ℤ[G]; Nicholson (2021-2024) stable/unstable Swan-module invariants; dihedral/finite-group verifications; Bridges-Edwards methods"
+}

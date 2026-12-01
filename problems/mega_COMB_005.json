@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_005",
+  "title": "List Edge-Coloring Conjecture (Vizing / Bollobás–Harris)",
+  "statement": "For EVERY finite multigraph G, is the list chromatic index χ'_l(G) (edge choosability) always strictly equal to the ordinary chromatic index χ'(G)?",
+  "field": "Graph Coloring",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "Vadim G. Vizing / Béla Bollobás & Andrew Harris"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-004",
+    "COMB-007",
+    "COMB-059",
+    "COMB-042"
+  ],
+  "related": [],
+  "notes": "formal_expression: χ'_l(G) = χ'(G)   for every finite loopless multigraph G ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; Kahn's asymptotic proof and Galvin's bipartite proof remain ungeneralized to exact equality for general graphs.\nregistry_source: Jensen-Toft Graph Coloring Problems (Problem 12.20)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all bipartite multigraphs (Galvin 1995), asymptotically for all graphs (Kahn 1996), and for K_n when n is odd or p+1 (Häggkvist-Janssen, Schauz); exact equality for arbitrary non-bipartite graphs (even planar cubic graphs!) remains open after 50 years.\ncompeting_approaches: Galvin (1995) stable-matching proof for ALL bipartite multigraphs; Kahn (1996, 2000) asymptotic proof χ'_l(G) = (1 + o(1))χ'(G); Häggkvist-Janssen proof for K_n (n odd) & Schauz algebraic proof for K_{p+1} (p prime); Alon-Tarsi Combinatorial Nullstellensatz"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_041",
+  "title": "Automated Precision Micromanipulation & High-Throughput Robotic Wet-Lab Synthesis Under Variable Viscosity",
+  "statement": "How can modular, general-purpose mobile laboratory robots manipulate sticky powders, air-sensitive pyrophoric reagents, variable-viscosity droplets, fragile glassware, and multi-instrument characterization autonomously—closing the 1,000× physical throughput gap behind AI discovery?",
+  "field": "Laboratory Automation & Bio-Mechatronics",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2018,
+  "originators": [
+    "Andy Cooper, Alán Aspuru-Guzik, Gerbrand Ceder (A-Lab) & Self-Driving Lab Community"
+  ],
+  "prize": {
+    "label": "Acceleration Consortium ($200M+) / Self-Driving Labs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-014",
+    "AI-052",
+    "SYS-004",
+    "HUB:DRUG_DESIGN"
+  ],
+  "related": [],
+  "notes": "formal_expression: Generalist Closed-Loop Physical Lab Synthesis + Automated Analytical Verification across Arbitrary Solid/Liquid Chemistry\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Major physical bottleneck of AI-for-Science: AI predicts 10^6 candidate molecules/crystals/day, while robotic wet labs choke on sticky powders, bubbles, viscous fluids & glassware handling\nregistry_source: Acceleration Consortium / Self-Driving Laboratories Roadmap\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Pioneering autonomous labs (A-Lab, Liverpool mobile chemist) ran hundreds of solid-state and photocatalytic reactions unattended, yet handling sticky/hygroscopic solids, purifying complex organic multi-step syntheses, and verifying ambiguous XRD/NMR spectra still require human chemists\ncompeting_approaches: Mobile bimanual bench-sharing lab robots (Liverpool/Cooper); closed-loop microfluidics & droplet electro-wetting chips; tactile + optical meniscus/bubble closed-loop pipetting; standardized modular instrument APIs (SiLA 2)"
+}

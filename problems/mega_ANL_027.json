@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_027",
+  "title": "Fuglede's Spectral Set Conjecture in Dimensions 1 and 2",
+  "statement": "In dimension d = 1 or d = 2, does a bounded measurable set Ω ⊂ ℝ^d admit an orthogonal basis of complex exponentials {e^{2πi λ·x} : λ ∈ Λ} in L²(Ω) if and only if Ω tiles ℝ^d by translations?",
+  "field": "Harmonic Analysis & Tiling Theory",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1974,
+  "originators": [
+    "Bent Fuglede"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-024",
+    "GEOM-003",
+    "ANL-022",
+    "COMB-040"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ω ⊂ ℝ^d (d ∈ {1, 2}):  L²(Ω) has exponential ONB  <==>  Ω tiles ℝ^d by translation ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; Lev & Matolcsi's 2022 proof for all convex bodies in all dimensions left general measurable sets in ℝ¹ and ℝ² as the final open arena.\nregistry_source: Fuglede (1974) / Tao-Kolountzakis-Lev-Matolcsi Spectral Tiling Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Disproved for general sets in d ≥ 3 (Tao 2004, Farkas-Matolcsi-Móra 2006) and PROVED for all convex bodies in all dimensions (Lev-Matolcsi 2022); general measurable/union-of-intervals sets in ℝ¹ and ℝ² remain famously open (linked to Coven-Meyerowitz tiling conjecture)!\ncompeting_approaches: Tao (2004) & Kolountzakis-Matolcsi disproof in all d ≥ 3 via finite-group counterexamples; Lev-Matolcsi (2022, Annals of Math) proof for ALL convex bodies in ALL dimensions; Coven-Meyerowitz cyclotomic-polynomial condition in ℝ¹"
+}

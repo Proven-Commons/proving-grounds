@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_039",
+  "title": "Computationally Efficient Minimax Estimation Under Adversarial Huber Contamination & Heavy Tails",
+  "statement": "For general high-dimensional regression, mixture modeling, and covariance estimation under adversarial ε-Huber corruption and heavy-tailed distributions with only bounded 2nd/4th moments, can we eliminate statistical-computational gaps and achieve optimal O(ε) error in near-linear time?",
+  "field": "Robust High-Dimensional Statistics",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "Peter Huber / John Tukey / Ilias Diakonikolas, Daniel Kane, Jerry Li & Ankur Moitra"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-037",
+    "STAT-051",
+    "STAT-047",
+    "CS-047"
+  ],
+  "related": [],
+  "notes": "formal_expression: min_{poly-time θ̂} sup_{ε-corrupted P} ‖θ̂ − θ(P)‖   =?   Information-theoretic minimax rate Ω(ε + √(d/n))\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active algorithmic robust-statistics frontier\nregistry_source: Algorithmic Robust Statistics Canon (Diakonikolas–Kane)\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Near-linear-time optimal estimators now exist for robust mean and sub-Gaussian heavy-tailed mean estimation, yet optimal polynomial-time robust covariance estimation, linear regression without certifiable hypercontractivity, and list-decodable mixture learning still exhibit stubborn gaps\ncompeting_approaches: Iterative filtering & quantum-entropy scoring (Diakonikolas–Kane–Li–Steinhardt); Lugosi–Mendelson median-of-means tournaments & Hopkins SoS polynomial-time sub-Gaussian mean estimators; SQ lower bounds showing unavoidable gaps for Gaussian mixtures"
+}

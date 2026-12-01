@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_002",
+  "title": "The Symbol Grounding Problem & Formal Theory of Semantic Meaning & Pragmatics",
+  "statement": "How do arbitrary symbols (words, neural vector embeddings) acquire genuine intrinsic reference and Gricean communicative intent about the external world rather than mere circular symbol-to-symbol statistical associations?",
+  "field": "Semantics, Semiotics & Philosophy of Language",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1990,
+  "originators": [
+    "Stevan Harnad / John Searle (Chinese Room 1980) / Ludwig Wittgenstein / Paul Grice"
+  ],
+  "prize": {
+    "label": "Cognitive Science & AI Semantics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:CONSCIOUSNESS",
+    "HUB:OOD_AGI",
+    "PHIL-027",
+    "HUM-009",
+    "HUM-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: Distributional Text Co-Occurrence Geometry  =?=>  Genuine External Reference & Gricean Pragmatic Intent\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Multimodal World-Model Probes Active — Genuine Intentional Grounding Debated\nregistry_source: Cognitive Science / SEP Meaning & Symbol Grounding / ACL Linguistics\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Probing studies demonstrate LLMs build coherent internal geographic, color, and causal-state maps from pure text and multimodal streams, yet philosophers and roboticists still dispute whether unembodied statistical representations achieve authentic real-world reference\ncompeting_approaches: Embodied Sensorimotor Grounding (Harnad, Barsalou); Conceptual-Role Vector Grounding (Piantadosi-Hill arguing LLMs capture relational conceptual structure); Rational Speech Acts (RSA) Bayesian Pragmatics (Frank-Goodman); Wittgensteinian Social-Use Theory"
+}

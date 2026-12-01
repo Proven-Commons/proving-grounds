@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_019",
+  "title": "Passive & Active Aero-Thermal Icephobic Coatings Eliminating Aircraft & Wind-Turbine Icing",
+  "statement": "Can we engineer durable, rain-erosion-resistant passive surfaces with ultra-low ice adhesion (<10 kPa) that prevent supercooled large droplet (SLD) accretion on wings, rotors, and power lines without energy-hungry electro-thermal heating?",
+  "field": "Surface Engineering & Aerospace Safety",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1940,
+  "originators": [
+    "NACA Icing Research Community / Modern Surface Physicists"
+  ],
+  "prize": {
+    "label": "NASA Icing Research / Clean Aviation",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-008",
+    "ENG-011",
+    "ENG-028",
+    "GEO-035",
+    "ENG-043"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ice Adhesion tau_ice < 10 kPa + Rain Impact Survival (>200 m/s) + SLD Impact Anti-Freezing\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Surface Materials Frontier\nregistry_source: FAA/NASA Icing Research / Cold-Climate Wind Energy\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Lab superhydrophobic and LIT surfaces shed ice easily when pristine, yet high-speed rain impact, UV weathering, and frost condensation inside nanotextures rapidly destroy icephobicity in real aviation and wind-turbine service\ncompeting_approaches: Low-interfacial-toughness (LIT) fracture-driven ice-shedding polymers; lubricant-infused slippery porous surfaces (SLIPS); hybrid ultrasonic/piezo low-power de-icing; anti-freeze protein biomimetic coatings"
+}

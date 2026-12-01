@@ -1,0 +1,58 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_navier_stokes_smoothness",
+  "title": "Navier–Stokes Existence and Smoothness",
+  "statement": "In three dimensions, do smooth, globally defined solutions to the incompressible Navier–Stokes equations always exist (and stay smooth)?",
+  "field": "Partial Differential Equations",
+  "subfields": [
+    "Fluid Dynamics",
+    "Analysis",
+    "Harmonic Analysis"
+  ],
+  "tags": [
+    "fluids",
+    "PDE",
+    "regularity",
+    "turbulence"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "Charles Fefferman (formulation)",
+    "Claude-Louis Navier",
+    "George Gabriel Stokes"
+  ],
+  "prize": {
+    "label": "Clay Millennium Prize",
+    "amount_usd": 1000000,
+    "offered_by": "Clay Mathematics Institute",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 95,
+    "centrality": 88,
+    "tractability": 14,
+    "css": 74.733,
+    "rank": 16,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/navier-stokes-smoothness",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": null
+}

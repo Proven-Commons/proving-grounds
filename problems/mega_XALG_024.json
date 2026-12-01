@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XALG_024",
+  "title": "Linearization Problem for ℂ*-Actions on Affine Space ℂ^n (n ≥ 4)",
+  "statement": "Is every algebraic action of the multiplicative group ℂ* (or a torus (ℂ*)^r) on complex affine space ℂ^n for n ≥ 4 conjugate inside Aut(ℂ^n) to a LINEAR diagonal action?",
+  "field": "Affine Invariant Theory & Transformation Groups",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1979,
+  "originators": [
+    "Tatsuji Kambayashi (post-Schwarz 1989 & Koras–Russell 1997)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XALG-023",
+    "XALG-018",
+    "XALG-025"
+  ],
+  "related": [],
+  "notes": "formal_expression: Algebraic action ℂ* ↷ ℂ^n (n ≥ 4)  ==>  ∃Φ ∈ Aut(ℂ^n) conjugating action to linear diagonal weights ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for n ≥ 4; Koras–Russell (1997) famously solved ℂ* on ℂ^3, while Schwarz disproved non-abelian reductive groups in dim ≥ 4, leaving abelian ℂ*-actions on ℂ^4 wide open\nregistry_source: Kraft–Schwarz / Koras–Russell 1997 / Affine Geometry Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Solved affirmatively for ℂ* on ℂ^n for n ≤ 3 (Gutwirth, Koras–Russell 1997) and for high-rank tori (ℂ*)^{n-1} (Białynicki-Birula); Schwarz (1989) built non-linearizable O_2-actions on ℂ^4, yet whether ANY non-linearizable algebraic ℂ*-action exists on ℂ^4 remains completely open\ncompeting_approaches: Koras–Russell (1997) minimal-model & quotient-singularity proof for ℂ^3; Knop–Schwarz counterexamples for O_2, SL_2 on ℂ^4 (non-abelian equivariant vector bundles); Białynicki-Birula fixed-point quotients & Makar-Limanov invariants"
+}

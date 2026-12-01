@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_005",
+  "title": "Organoid Intelligence (OI) & Wetware Biological Computing Plasticity Limits",
+  "statement": "Can vascularized 3D human brain organoids interfaced with high-density CMOS microelectrode arrays sustain stable, generalizable, multi-task learning orders of magnitude more energy-efficient than silicon—and where is the ethical sentience threshold?",
+  "field": "Biocomputing & Neural Organoids",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2022,
+  "originators": [
+    "Thomas Hartung / Brett Kagan"
+  ],
+  "prize": {
+    "label": "Johns Hopkins OI Consortium / NIH",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:POST_MOORE",
+    "HUB:LANDAUER",
+    "HUB:SENTIENCE",
+    "HUB:DIGITAL_MINDS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Energy/Op: E_wetware (~10⁻¹⁵ J/synapse) vs. E_CMOS  subject to Sentience Margin S(t) < S_crit\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; nascent experimental wetware and neuroethics frontier.\nregistry_source: Organoid Intelligence Roadmap / Neuroethics Open Problems\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Cortical organoids demonstrated rudimentary closed-loop game feedback and speech-feature separation, yet lack long-term memory consolidation, vascular scalability, and any consensus diagnostic for organoid sentience.\ncompeting_approaches: Closed-loop MEA electrophysiology (DishBrain/Brainoware), microfluidic perfusion vascularization, synaptic plasticity decoders, moral-status neuroethics"
+}

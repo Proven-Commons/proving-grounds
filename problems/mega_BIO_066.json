@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_066",
+  "title": "Invasion Biology Predictability: Why Rare Introduced Species Trigger Catastrophic Ecological Takeovers",
+  "statement": "Why do ~99% of introduced non-native species fail or remain benign while ~1% erupt—often after decades of quiet 'sleeper' lag phases—to devastate native biodiversity and cost >$400B/year globally?",
+  "field": "Invasion Ecology & Biogeography",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1958,
+  "originators": [
+    "Charles Elton / Mark Williamson / Daniel Simberloff"
+  ],
+  "prize": {
+    "label": "IPBES / USDA & Global Biosecurity Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-058",
+    "BIO-060",
+    "BIO-065",
+    "BIO-067"
+  ],
+  "related": [],
+  "notes": "formal_expression: Introduced Propagule P_0 --> Decades-Long Lag Phase --> Sudden Exponential Invasion & Native Collapse?\nstatus_2026: Completely Open\nai_verification_nov2026: Empirical / Non-Formalizable — Ecological niche ML screens high-risk taxa; predicting sudden lag-phase explosions decades after benign introduction remains unreliable\nregistry_source: IPBES Invasive Alien Species Assessment (2023–2026)\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: IPBES documented >37,000 alien species globally driving 60% of recorded extinctions, yet forecasting which benign introduced species will undergo rapid adaptive shift or climate-triggered breakout remains highly inaccurate\ncompeting_approaches: Enemy-release & novel-weapons biochemical hypotheses; rapid post-introduction evolutionary hybridization & epigenetic plasticity; climate-threshold awakening of sleeper populations; gene-drive containment ethics"
+}

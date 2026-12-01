@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_055",
+  "title": "Kissing Number Problem in General Dimensions (d ≥ 5, d ≠ 8, 24)",
+  "statement": "What is the exact maximum number τ(d) of non-overlapping unit spheres in ℝ^d that can simultaneously touch a single central unit sphere for d ≥ 5 (other than the magic dimensions 8 and 24)?",
+  "field": "Discrete & Metric Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1694,
+  "originators": [
+    "Isaac Newton & David Gregory"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-003",
+    "GEOM-058",
+    "COMB-040",
+    "HUB:CRYPTO_OWF"
+  ],
+  "related": [],
+  "notes": "formal_expression: τ(d) = max { |X| : X ⊂ S^{d-1}, ⟨x, y⟩ ≤ 1/2 ∀x ≠ y }\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No general proof; evolutionary & AI-guided spherical code optimizers (including AlphaEvolve-style search in 2025-2026) nudged lower bounds in intermediate dimensions (e.g., d=11..14) while exact τ(5) remains open.\nregistry_source: Brass-Moser-Pach Research Problems in Discrete Geometry\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Exact values known ONLY for d=1(2), 2(6), 3(12), 4(24), 8(240), and 24(196560); in d=5 bounds remain 40 ≤ τ(5) ≤ 44 despite massive semidefinite-programming hierarchies.\ncompeting_approaches: Delsarte Gegenbauer polynomial LP bounds; Bachoc-Vallentin 3-point & Cohn-de Laat-Salmon 4-point SDP hierarchies; Musin polynomial extension (solved d=4: τ(4)=24); Jenssen-Joos-Perkins high-dim lower bounds"
+}

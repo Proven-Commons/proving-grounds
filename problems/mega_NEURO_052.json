@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_052",
+  "title": "Visual Scene Understanding & Invariant Object Recognition Under Occlusion & Adversarial Shift",
+  "statement": "How does the primate ventral visual stream (V1–V2–V4–IT) combine rapid ~100 ms feedforward sweeps with horizontal and top-down recurrent feedback loops to recognize heavily occluded, novel-viewpoint objects seamlessly while staying immune to pixel-level adversarial illusions?",
+  "field": "Visual & Computational Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "David Marr / James DiCarlo / Gabriel Kreiman / Nikolaus Kriegeskorte / Doris Tsao"
+  ],
+  "prize": {
+    "label": "MIT Quest for Intelligence / Brain-Score / NIH NEI",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-005",
+    "NEURO-024",
+    "NEURO-019",
+    "NEURO-053",
+    "HUB:OOD_AGI"
+  ],
+  "related": [],
+  "notes": "formal_expression: Retinal Image I(x, y) --> Feedforward V1–IT + Top-Down Recurrent Inference ==> Robust 3D Scene Graph\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Feedforward CNNs/ViTs match rapid ~100 ms ventral-stream core recognition; matching human recurrent robustness under heavy occlusion, low light, and adversarial perturbations remains unsolved\nregistry_source: Brain-Score Benchmark / Visual Neuroscience Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Macaque IT recordings proved late recurrent feedback (~130–200 ms) is strictly necessary for challenging occluded objects where pure feedforward models fail, and Brain-Score showed human-aligned robustness improves via V1-like stochastic bottlenecks—yet true 3D physical scene understanding lags human infants\ncompeting_approaches: Recurrent predictive-vision & generative analysis-by-synthesis models (Yuille/Kriegeskorte); Brain-Score primate-vs-AI neural alignment benchmarks (DiCarlo); macaque face-patch 3D axis-coding deciphering (Tsao); saccadic active-vision foveated sampling"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_006",
+  "title": "Acoustical Metamaterials & Passive Thermal Microclimate Mastery in Dense Architecture",
+  "statement": "How can ultra-thin, naturally ventilated architectural panels simultaneously block low-frequency urban traffic/HVAC noise (<200 Hz, beating the acoustic mass law) and deliver passive radiative sky-cooling without energy-intensive air conditioning?",
+  "field": "Building Physics, Acoustics & Environmental Design",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1900,
+  "originators": [
+    "Wallace Clement Sabine / Building Physics & Radiative Cooling Community"
+  ],
+  "prize": {
+    "label": "Global Cooling Prize / Passive House Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-013",
+    "ARC-020",
+    "ENG-030",
+    "ENG-006",
+    "ENR-037"
+  ],
+  "related": [],
+  "notes": "formal_expression: Beat Mass Law TL ~ 20 log(m f) at <200 Hz with Breathable Panels + Passive Daytime ΔT < -10 C Sky Cooling\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Building Metamaterials Engineering Frontier\nregistry_source: Global Cooling Prize / Passive House / Acoustical Society of America\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Daytime radiative-cooling roofs perform strongly under dry clear skies but lose cooling power in humid, overcast tropical megacities, while thin ventilated acoustic metamaterials remain narrowband rather than broadband across urban spectra\ncompeting_approaches: Space-coiling and Helmholtz ventilated acoustic metamaterial windows; daytime radiative-cooling coatings (8-13 um atmospheric window); phase-change thermal walls; switchable dynamic-emissivity facades"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_026",
+  "title": "Sustainable, Antibiotic-Free, Zero-Pollution Open-Ocean & Closed-Loop Recirculating Aquaculture",
+  "statement": "Aquaculture already supplies >50% of human seafood yet relies heavily on wild-caught forage fishmeal, spreads sea lice and antimicrobial resistance into wild stocks, and pollutes coastal bays; how can fishmeal-free insect/microalgae feeds, integrated multi-trophic systems, and low-energy RAS scale clean protein globally?",
+  "field": "Blue Food Systems & Marine Environmental Engineering",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1990,
+  "originators": [
+    "Blue Food Assessment / Rosamond Naylor / Sustainable Aquaculture Community"
+  ],
+  "prize": {
+    "label": "Blue Food Assessment / FAO Blue Transformation",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-012",
+    "GEO-046",
+    "ENR-013",
+    "ENR-014",
+    "ENR-028"
+  ],
+  "related": [],
+  "notes": "formal_expression: Fish-In:Fish-Out Ratio -> 0 + Zero Sea-Lice/Nutrient Effluent + Competitive Land-Based RAS Energy Cost\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Ecological & Bioprocess Engineering Frontier\nregistry_source: FAO Blue Transformation / Blue Food Assessment / UN Ocean Decade\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Land-based Recirculating Aquaculture Systems (RAS) suffered high energy bills and mass-mortality mechanical failures in 2023-2025, while replacing marine fish oil omega-3s affordably at million-ton scale remains key to protecting wild ocean food webs\ncompeting_approaches: Microalgal omega-3 DHA/EPA & black-soldier-fly/single-cell-protein feeds; Integrated Multi-Trophic Aquaculture (IMTA — finfish + bivalves + kelp); computer-vision laser sea-lice removal; submersible offshore typhoon-proof cages"
+}

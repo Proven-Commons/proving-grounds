@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_020",
+  "title": "Decipherment of Proto-Elamite & Linear Elamite Verification Frontier",
+  "statement": "Can François Desset et al.'s celebrated 2022 phonetic decipherment of Bronze Age Linear Elamite (~2300–1850 BCE) withstand independent verification across unstudied silver vessels—and can its much older ~1,600-tablet predecessor, Proto-Elamite (~3100–2900 BCE), finally be linguistically deciphered?",
+  "field": "Ancient Near Eastern Epigraphy & Assyriology",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1900,
+  "originators": [
+    "Vincent Scheil / Jacob Dahl / François Desset (2022 Linear Elamite Proposal)"
+  ],
+  "prize": {
+    "label": "CDLI / Ancient Near Eastern Epigraphy Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-016",
+    "HUM-017",
+    "HUM-028",
+    "HUM-006"
+  ],
+  "related": [],
+  "notes": "formal_expression: Proto-Elamite (~1,600 Administrative Tablets, >1,000 Signs, 3100 BCE)  ==>  Numerical Systems Known, Language Unread\nstatus_2026: Disputed Human Claim / Under Peer Review\nai_verification_nov2026: Not Applicable (Epigraphic Corpus Verification & Philology)\nregistry_source: Zeitschrift für Assyriologie (Desset et al. 2022) / CDLI Proto-Elamite\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Desset's Linear Elamite decipherment attracted major praise alongside scholarly caution over unprovenanced silver gunagi beakers and disputed sign values, while the far older Proto-Elamite script (~3100 BCE) remains completely unread linguistically\ncompeting_approaches: CDLI High-Resolution RTI Imaging of Proto-Elamite Tablets (Dahl Oxford); Independent Validation of Desset's Linear Elamite Abugida/Alphasyllabary via New Provenanced Excavations; Structural Administrative Accounting Analysis"
+}

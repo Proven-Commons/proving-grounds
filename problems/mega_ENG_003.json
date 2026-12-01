@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_003",
+  "title": "Carbon-Negative, Self-Healing, 500-Year Durable Civil Infrastructure Materials (Beyond Portland Cement)",
+  "statement": "Can we replace Portland cement (~8% of global CO2, degrading in 50-100 years via rebar corrosion) with an abundant, low-cost, carbon-sequestering, autonomously crack-healing structural binder lasting centuries like Roman marine concrete?",
+  "field": "Civil & Materials Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1824,
+  "originators": [
+    "Joseph Aspdin / Admir Masic / Sustainable Construction Community"
+  ],
+  "prize": {
+    "label": "GCCA Net-Zero Concrete 2050 / DOE Industrial Decarbonization",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-003",
+    "ARC-002",
+    "ARC-007",
+    "ENG-001",
+    "ENR-009"
+  ],
+  "related": [],
+  "notes": "formal_expression: CaCO3 -> CaO + CO2 (~4 Gt/yr cement)  ==>  Carbon-Negative Binder + Self-Healing + 500-yr Rebar Immunity\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Materials Engineering Frontier (AI binder formulation active)\nregistry_source: GCCA Net-Zero Concrete 2050 / ASCE / RILEM\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Roman concrete's hot-mixed lime-clast self-healing chemistry was elucidated and electrochemical cement pilots scaled toward commercial plants, yet transitioning trillion-dollar global structural codes at <$100/ton remains unsolved\ncompeting_approaches: Electrochemical zero-carbon lime (Sublime Systems); magnesium-silicate & LC3 calcined-clay geopolymers; hot-mixed lime-clast Roman-inspired self-healing concrete; basalt/CFRP non-corroding reinforcement"
+}

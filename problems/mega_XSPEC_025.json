@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XSPEC_025",
+  "title": "Universal Inter-Species Bioacoustic Decoding & Semantic Structure of Cetacean Communication",
+  "statement": "Do cetacean vocalization systems (sperm whale click codas, humpback songs, dolphin signature whistles) encode compositional syntax, referential semantics, or cultural narratives — and can unsupervised multimodal AI + ethological grounding rigorously decode them without anthropocentric hallucination?",
+  "field": "Bioacoustics, Comparative Cognition & Computational Linguistics",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "Roger Payne & Scott McVay (modern AI bioacoustics: Project CETI / Shane Gero / Earth Species Project)"
+  ],
+  "prize": {
+    "label": "Coller Dolittle Challenge for Interspecies Two-Way Communication ($10M)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:ORIGIN_LANGUAGE",
+    "HUB:SYMBOL_GROUNDING",
+    "HUB:SENTIENCE",
+    "XSPEC-008"
+  ],
+  "related": [],
+  "notes": "formal_expression: Infer latent grounded semantic mapping f: Acoustic_Codas × Behavioral_Context → Meaning_Space (falsifiable playback)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Sharma–Gero–Andreas–Gruber (Nature Communications May 2024) uncovered a combinatorial 'sperm whale phonetic alphabet' (rhythm, tempo, rubato, ornamentation), yet semantic meaning and interactive two-way translation remain completely open\nregistry_source: Project CETI / Earth Species Project / Nature Communications 2024–2026 Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Project CETI (May 2024) demonstrated context-sensitive combinatorial structure across >8,700 sperm whale codas (156+ distinct coda types built from rhythm, tempo, rubato, and ornamentation), and 2025–2026 dolphin/humpback AI models achieved individual vocal clustering; bridging statistical syntax to verified referential semantics and ethical contact protocols remains completely open\ncompeting_approaches: Autonomous multi-hydrophone deep-ocean arrays & suction-cup bio-logging tags (Project CETI Dominica); self-supervised bioacoustic foundation models; controlled interactive acoustic playback & behavioral grounding protocols"
+}

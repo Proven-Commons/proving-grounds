@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_043",
+  "title": "Large-Scale Offshore Floating Wind Turbine Coupled Hydro-Aero-Servo-Elastic Mooring Mechanics",
+  "statement": "80% of global offshore wind potential lies in water >60 m deep requiring floating platforms; how can 20-MW+ floating turbines with 300-m rotors avoid negative aerodynamic pitch damping, extreme rogue-wave mooring snap loads, and prohibitive LCOE?",
+  "field": "Offshore Marine & Wind Structural Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2002,
+  "originators": [
+    "Paul Sclavounos / Walt Musial / Offshore Wind Engineering Community"
+  ],
+  "prize": {
+    "label": "DOE Floating Offshore Wind Shot ($45/MWh by 2035)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-016",
+    "ENG-033",
+    "ENR-015",
+    "ENR-040",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: 6-DOF Coupled Wave-Mooring-Tower-Blade Aero-Hydro-Servo-Elastic Instability in Typhoon/Hurricane Seas\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Multiphysics Offshore Engineering Frontier\nregistry_source: DOE Floating Offshore Wind Shot / IEA Wind\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Pre-commercial floating arrays (Hywind Tampen) proved technical feasibility, yet floating wind LCOE remains >$120-180/MWh—nearly triple the DOE $45/MWh target—due to heavy steel floaters, dynamic cable fatigue, and port-assembly limits\ncompeting_approaches: Active collective/individual blade-pitch damping controllers; synthetic-fiber taut/shared-anchor mooring arrays; tension-leg & modular concrete semi-submersible hulls; dynamic high-voltage subsea export cables"
+}

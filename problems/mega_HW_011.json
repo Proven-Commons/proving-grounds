@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_011",
+  "title": "Scalable Ultra-Low-Power Cryogenic CMOS (Cryo-CMOS) Control Electronics at 4 K and Millikelvin Stages",
+  "statement": "How can cryogenic CMOS control, multiplexing, and syndrome-decoding ASICs operate reliably at 4 K down to 100 mK—beating carrier freeze-out, threshold-voltage shifts, and self-heating—while burning <1 μW/qubit to eliminate bulky room-temperature coaxial bundles?",
+  "field": "Cryogenic Electronics & Quantum Interfaces",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2016,
+  "originators": [
+    "Edoardo Charbon, Lieven Vandersypen, David Reilly, Intel Horse Ridge & QuTech Teams"
+  ],
+  "prize": {
+    "label": "Cryo-CMOS & Scalable Quantum Control Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-001",
+    "QC-004",
+    "QC-044",
+    "HW-021"
+  ],
+  "related": [],
+  "notes": "formal_expression: Control Power < 1 μW/Qubit at 100 mK (or < 1 mW/Qubit at 4 K)  with  Gate Fidelity > 99.99% & Zero Thermal Crosstalk\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Critical quantum-scaling bottleneck; room-temp coaxial wiring fails above ~1,000 qubits, yet dilution fridge cooling power at 10 mK is only ~10 μW!\nregistry_source: IEEE ISSCC Cryo-CMOS & Quantum Control Roadmap\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: 4 K cryo-CMOS chips (Horse Ridge II, Gooseberry) successfully drive small spin and transmon registers at ~99.5% fidelity, yet scaling to 10^5+ qubits hits tight 1–2 W cooling ceilings at 4 K and microwatt ceilings below 100 mK\ncompeting_approaches: FD-SOI & FinFET cryogenic compact transistor models (4 K–10 mK); superconducting SFQ-to-Cryo-CMOS hybrid interfaces; photonic fiber-to-cryo-photodiode control links; ultra-low-power cryo-ADC/DAC & multiplexed crossbar decoders"
+}

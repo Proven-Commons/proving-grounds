@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_063",
+  "title": "Unconventional Chemical Bonding: High-Pressure Noble-Gas Compounds, Electrides & Subvalent Clusters",
+  "statement": "What unified quantum-chemical bonding principles govern exotic pressure- and cluster-stabilized states—including helium compounds (Na2He), core-electron chemistry (CsF_n), interstitial-electron electrides, and forbidden stoichiometries (NaCl3, Na3Cl)—and can any be kinetically quenched to ambient pressure?",
+  "field": "Inorganic Bonding Theory & Extreme Chemistry",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1962,
+  "originators": [
+    "Neil Bartlett, James L. Dye, Roald Hoffmann, Artem R. Oganov & Maosheng Miao"
+  ],
+  "prize": {
+    "label": "Extreme Inorganic Bonding Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-007",
+    "CHEM-054",
+    "CM-062",
+    "CM-063"
+  ],
+  "related": [],
+  "notes": "formal_expression: Na_2He (>113 GPa, interstitial 2e^- electride);  NaCl_3, FeO_2H_x  violating classic octet & Pauling electronegativity\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; evolutionary crystal search (USPEX/CALYPSO) + DAC X-ray diffraction discover forbidden stoichiometries\nregistry_source: Nature Chemistry / Chemical Reviews (Miao–Sun–Zurek–Lin 2020 High-Pressure Chemistry)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: Na2He proved even closed-shell helium forms stable crystals above 113 GPa via Madelung stabilization of interstitial localized electron pairs, and ambient electrides (Ca2N, Y5Si3) enhance ammonia catalysis; yet a unified periodic-table bonding theory valid from 1 bar to 1 TPa and ambient quenching of exotic high-P phases remain open\ncompeting_approaches: Diamond-anvil-cell synchrotron XRD & Raman discovery of Na2He, Xe-Fe/Ni oxides, and superionic ices; interstitial quasi-atom (ISQ) electride bonding theory (Miao–Hoffmann); ambient-stable 2D/cage electrides (Ca2N, C12A7:e-) for catalysis & low-work-function electronics"
+}

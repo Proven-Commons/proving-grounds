@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_024",
+  "title": "Predictive Constitutive Modeling of Delamination & Impact Crashworthiness in Woven Fiber Composites",
+  "statement": "Modern aircraft and EVs rely on carbon-fiber composites, yet invisible barely-visible impact damage (BVID) causes catastrophic hidden delamination; why do leading failure theories still disagree by >100% on 3D multiaxial composite failure?",
+  "field": "Composite Structures & Solid Mechanics",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "Stephen Tsai / Edward Wu / World-Wide Failure Exercise (WWFE)"
+  ],
+  "prize": {
+    "label": "World-Wide Failure Exercise (WWFE) / NASA Advanced Composites",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-001",
+    "HUB:FRACTURE",
+    "ENG-009",
+    "ENG-039",
+    "ARC-007"
+  ],
+  "related": [],
+  "notes": "formal_expression: Anisotropic Multi-Mode Failure: Fiber Kinking + Matrix Cracking + Interlaminar Delamination Under 3D Stress\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — Composite Mechanics Frontier (AI meso-scale surrogates active)\nregistry_source: WWFE Composite Failure Benchmarks / FAA / Composite Structures\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Three World-Wide Failure Exercises revealed no single theoretical criterion predicts all triaxial composite failure modes accurately, forcing aerospace engineers into expensive full-scale building-block physical crash testing\ncompeting_approaches: 3D woven Z-pinned toughened laminates; multiscale cohesive-zone & discrete-crack finite elements; self-sensing carbon-nanotube piezoresistive plies; thermoplastic recyclable vitrimer matrices"
+}

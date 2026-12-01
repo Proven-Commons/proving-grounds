@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_009",
+  "title": "Macroscale Ultra-High-Strength Defect-Free Nanomaterials (Carbon Nanotube & Graphene Cables)",
+  "statement": "Single carbon nanotubes exceed 100 GPa tensile strength, yet macroscopic CNT yarns plateau near 5-15 GPa; can we eliminate atomic vacancies and weak inter-tube shear slippage to manufacture >60 GPa kilometer-scale structural cables?",
+  "field": "Structural Nanomaterials Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1991,
+  "originators": [
+    "Sumio Iijima / Andre Geim & Konstantin Novoselov"
+  ],
+  "prize": {
+    "label": "Aerospace Ultra-Light Composite Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:FRACTURE",
+    "ENG-002",
+    "ENG-020",
+    "ENG-024",
+    "ARC-009"
+  ],
+  "related": [],
+  "notes": "formal_expression: Single CNT sigma_UTS ~ 100 GPa vs. Macro Bundle sigma_UTS ~ 5-15 GPa (Weibull Defect & Shear Collapse)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Nanomanufacturing Materials Frontier\nregistry_source: NAE / NASA Ultralight Structural Materials\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Continuous CNT fibers surpassed Kevlar and carbon fiber (~10-14 GPa locally), yet scaling atomic perfection over kilometers without a single Stone-Wales vacancy initiating brittle fracture remains unsolved\ncompeting_approaches: Meter-long defect-free single-chirality CVD growth; covalent inter-tube cross-linking; hexagonal boron nitride and diamond nanothreads; superacid liquid-crystalline wet-spinning alignment"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_040",
+  "title": "Earthquake Ground-Motion Prediction Beyond Ergodic GMPEs: Near-Fault Directivity & Basin Resonance",
+  "statement": "Standard seismic building-code hazard equations average shaking globally ('ergodic assumption'), missing lethal 3-5x local amplifications from rupture directivity pulses, supershear shock cones, and 3D sedimentary basin trapping (as in Mexico City, Los Angeles, and Kahramanmaraş 2023); how can non-ergodic 3D physics predict exact site shaking up to 10 Hz?",
+  "field": "Engineering Seismology & Wave Propagation",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1978,
+  "originators": [
+    "Keiiti Aki / Norman Abrahamson / SCEC CyberShake Community"
+  ],
+  "prize": {
+    "label": "SCEC CyberShake / USGS NSHM",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-001",
+    "ENG-005",
+    "ENG-010",
+    "ENG-038",
+    "GEO-017"
+  ],
+  "related": [],
+  "notes": "formal_expression: 3D Anelastic Nonlinear Soil + Dynamic Rupture Wavefield Simulation up to f = 10 Hz Over 100-km Urban Basins\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — 3D Exascale Wavefield Simulation Frontier\nregistry_source: SCEC CyberShake / USGS National Seismic Hazard Model\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: The 2023 M7.8 Turkey-Syria doublet produced extreme near-fault velocities exceeding code design spectra in sedimentary valleys; pushing physics-based 3D basin simulations from 1 Hz up to building-damaging 5-10 Hz requires vastly better shallow-crust 3D velocity maps\ncompeting_approaches: Exascale 3D physics-based dynamic rupture + wave propagation (SCEC CyberShake); dense urban nodal & fiber-optic DAS site-response tomography; non-ergodic spatially varying neural/Gaussian-process GMPEs"
+}

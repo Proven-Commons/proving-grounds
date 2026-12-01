@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_001",
+  "title": "Quantum Gravity (Unification of General Relativity & Quantum Mechanics)",
+  "statement": "What consistent, background-independent, empirically testable microscopic theory unifies Einstein's dynamical curved spacetime with quantum field theory across the Planck scale (10^-35 m, 10^19 GeV)?",
+  "field": "Quantum Gravity & High-Energy Theory",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1930,
+  "originators": [
+    "Léon Rosenfeld, Matvei Bronstein, Albert Einstein & Bryce DeWitt"
+  ],
+  "prize": {
+    "label": "Breakthrough Prize / Nobel Prize Horizon",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-001",
+    "GR-002",
+    "GR-003",
+    "GR-013",
+    "ASTRO-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: G_μν + Λ g_μν = (8πG/c^4) T_μν (non-renormalizable)  +  [x̂, p̂] = iℏ\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof or unification; empirically testable Planck-scale microphysics remains open\nregistry_source: Breakthrough Physics Canon / Wikipedia List of Unsolved Problems in Physics\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: AdS/CFT quantum extremal surfaces resolved semiclassical Page-curve entropy in negatively curved universes, while tabletop gravitationally induced entanglement (BMV) experiments are advancing toward testing quantum gravity in the 2030s\ncompeting_approaches: String Theory / M-Theory & Holography; Loop Quantum Gravity & Spin Foams; Asymptotic Safety; Causal Set Theory; Causal Dynamical Triangulations; Post-Quantum Classical Gravity (Oppenheim)"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_056",
+  "title": "Giant-Planet Interior Physics: Jupiter's Diluted Core, Saturn's Helium Rain & Ice-Giant Dichotomy",
+  "statement": "Why do Jupiter and Saturn possess fuzzy, radially diluted heavy-element cores extending to ~50% of their radius—and why does Neptune radiate 2.6× more heat than it receives while nearly identical twin Uranus emits almost zero internal heat?",
+  "field": "Planetary Interiors & High-Pressure Physics",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2017,
+  "originators": [
+    "NASA Juno & Cassini Teams / Uranus & Neptune Voyager 2 Flybys"
+  ],
+  "prize": {
+    "label": "NASA Uranus Orbiter & Probe / Juno / NIF",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-053",
+    "ASTRO-063",
+    "ASTRO-051",
+    "HUB:QUANTUM_CHEM"
+  ],
+  "related": [],
+  "notes": "formal_expression: F_{int}/F_{abs}(Neptune) ≈ 2.6  vs.  Uranus ≈ 1.06;   Juno J_4, J_6 & Cassini ring seismology fuzzy cores\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; requires laboratory megabar H–He–H2O equation-of-state experiments and a flagship Uranus Orbiter\nregistry_source: NASEM Planetary Science Decadal Survey (2023–2032 Uranus Orbiter Priority)\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Juno gravity harmonics and Cassini Saturn ring-seismology proved both gas giants have extended fuzzy cores defying textbook core-accretion layers, while lab experiments confirmed superionic hot black water-ice phases likely governing Uranus/Neptune's bizarre off-center magnetic fields\ncompeting_approaches: Giant-impact core-shattering vs. layered double-diffusive convection; NIF/SLAC laser-shock megabar metallic-hydrogen & superionic-water ice experiments; NASA Uranus Orbiter and Probe flagship (top Decadal priority)"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_014",
+  "title": "Post-Quantum Classical Gravity (Hybrid Classical-Quantum Consistency)",
+  "statement": "Can spacetime remain fundamentally classical while coupling consistently to quantum matter via stochastic decoherence-diffusion trade-offs—and do precision balance and interferometry measurements already rule out its required gravitational noise?",
+  "field": "Quantum Gravity Alternatives",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2018,
+  "originators": [
+    "Jonathan Oppenheim / Lajos Diósi / Antoine Tilloy"
+  ],
+  "prize": {
+    "label": "Fundamental Physics Experimental Tests",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-001",
+    "GR-013",
+    "QM-010",
+    "GR-039"
+  ],
+  "related": [],
+  "notes": "formal_expression: D_0 · D_2 ≥ ℏ^2/4  (decoherence–gravitational-diffusion trade-off in hybrid master equation)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; diffeomorphism-invariant relativistic consistency and precision mass-diffusion experiments are active tests\nregistry_source: PRX Post-Quantum Gravity / Experimental Diffusion Bounds\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Classical-quantum hybrid dynamics avoided earlier no-go theorems via stochastic noise, creating sharp falsifiable predictions: detecting BMV entanglement or bounding gravitational diffusion below the trade-off floor will decisively test it\ncompeting_approaches: Precision test-mass weight fluctuation & torsion-balance noise bounds (Oppenheim–Sparaciari–Šoda–Weller-Davies); relativistic path-integral hybrid gravity; BMV entanglement falsification test"
+}

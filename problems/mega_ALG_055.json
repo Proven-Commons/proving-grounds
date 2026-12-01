@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_055",
+  "title": "Modular Character Formulas for Reductive Groups in Small Characteristics (p < h)",
+  "statement": "Determine explicit, computable character formulas for irreducible rational representations and tilting modules of reductive algebraic groups over fields of small prime characteristic p (below the Coxeter number h and Williamson's exponential torsion threshold).",
+  "field": "Representation Theory & Lie Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "George Lusztig / Geordie Williamson & Simon Riche (2017)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-056",
+    "ALG-057",
+    "ALG-013",
+    "ALG-010"
+  ],
+  "related": [],
+  "notes": "formal_expression: Compute exact decomposition  [L(λ)] = ∑ c_{λ,μ}(p) [Δ(μ)]  for reductive G over 𝔽̄_p\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Post-Lusztig Modular Representation Frontier (Riche-Williamson); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Geordie Williamson (2013/2017) discovered counterexamples to Lusztig's original p >= h bound (showing torsion grows exponentially in rank!); Riche & Williamson proved a tilting-character formula via p-canonical bases for p > h (type A), yet computing p-canonical bases and irreducible characters in small characteristics p < h remains wide open\ncompeting_approaches: Riche-Williamson p-canonical basis & diagrammatic Hecke categories (Soergel bimodules); Humphreys-Verma & Smith-Treumann linkage; Elias-Williamson Hodge theory of Soergel bimodules"
+}

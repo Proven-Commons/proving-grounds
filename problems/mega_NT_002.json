@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_002",
+  "title": "Generalized & Grand Riemann Hypotheses (GRH)",
+  "statement": "Do all non-trivial zeros of every Dirichlet L-function, Dedekind zeta function, and global automorphic L-function lie on the critical line Re(s) = 1/2?",
+  "field": "Analytic Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1884,
+  "originators": [
+    "Adolf Piltz / Extended to Automorphic L-functions"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Subsumes Clay RH)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 5,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-001",
+    "NT-008",
+    "NT-010",
+    "NT-060",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: L(s, π) = 0, 0 < Re(s) < 1  ==>  Re(s) = 1/2\nstatus_2026: AI Proof Claim (Fall/Nov 2026) — Under Verification\nai_verification_nov2026: Nov 20–25, 2026: Dirichlet-L GRH covered in Alpöge/Claude ~17M-line Lean 4 archive (175,187 files; Nov 21 certified by Lean FRO & independently checked by M. Rubinstein at math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/; no complete human paper yet) & rival Masullo 940-page human draft (under gap critique); Grand Automorphic RH & formal peer consensus pending\nregistry_source: Hilbert #8 Extension; Langlands Program; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for function fields over finite fields (Weil/Deligne); conditional deterministic primality & class-group algorithms depend on GRH; Nov 20–25, 2026: Alpöge/Claude Lean 4 archive (175,187 files, ~17M lines; compact rewrite Nov 25) covers Dirichlet L-function GRH and passed Nov 21 Lean FRO / Mathlib and M. Rubinstein independent kernel checks (math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) w…\ncompeting_approaches: Langlands functoriality + Arthur-Selberg trace formula; motivic L-functions; Siegel zero elimination; AI-assisted formal proof synthesis in Lean 4"
+}

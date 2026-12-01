@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_001",
+  "title": "Bioelectric Pattern Memory & Anatomical Target-Morphology Encoding in Planarian Regeneration",
+  "statement": "How do non-neural somatic tissues store, read, error-correct, and stably rewrite whole-body anatomical setpoints (e.g., permanent two-headed planaria without DNA edits) via gap-junction bioelectric voltage gradients?",
+  "field": "Bioelectricity & Basal Morphogenesis",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1901,
+  "originators": [
+    "Thomas Hunt Morgan / Michael Levin"
+  ],
+  "prize": {
+    "label": "Allen Discovery Center / DARPA Bio-Design",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:WHOLE_CELL",
+    "HUB:GENOTYPE_PHENO",
+    "HUB:CONSCIOUSNESS",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: V_mem(x,t) -> Anatomical Setpoint M*  (Persistent Non-Genomic Attractor in Gap-Junction Networks)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; empirical voltage-reporter and ion-channel perturbation experiments drive frontier.\nregistry_source: Allen Discovery Center / Developmental Bioelectricity Open Problems\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Brief gap-junction modulation induces permanently heritable two-headed regeneration across amputations, yet the exact neural-like code mapping V_mem patterns to morphogenetic gene-regulatory networks remains undeciphered.\ncompeting_approaches: Voltage-sensitive fluorescent imaging, optogenetic ion-channel control, reaction-diffusion + bioelectric PDEs, basal active-inference models"
+}

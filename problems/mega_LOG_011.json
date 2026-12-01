@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_011",
+  "title": "Classification of Countable Borel Equivalence Relations (Treeability & Hyperfiniteness)",
+  "statement": "Is every increasing union of hyperfinite Borel equivalence relations hyperfinite (the Union Problem), is every orbit equivalence relation of a Borel action of an amenable group hyperfinite (Weiss's Question), and what is the exact Borel reducibility order below E_∞?",
+  "field": "Descriptive Set Theory & Ergodic Theory",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1990,
+  "originators": [
+    "Alexander Kechris, Greg Hjorth, Randall Dougherty & Stephen Jackson"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-012",
+    "LOG-051",
+    "CS-055",
+    "STAT-028"
+  ],
+  "related": [],
+  "notes": "formal_expression: E_0 ≤_B E_1 ≤_B … ≤_B E_∞;   (∀n E_n hyperfinite)  ==>  ⋃_n E_n hyperfinite ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active descriptive set theory & measurable combinatorics frontier\nregistry_source: Kechris–Hjorth Borel Reducibility Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Conley–Jackson–Marks–Seward–Tucker-Drob proved hyperfiniteness for nilpotent/polycyclic actions and Bernshteyn linked Borel combinatorics to distributed CS algorithms, yet the general Union Problem and Weiss's Question for all amenable groups remain open\ncompeting_approaches: Marks's Borel determinacy game methods; Bernshteyn's bridge between LOCAL distributed algorithms and descriptive combinatorics; Connes–Feldman–Weiss ergodic methods; Gaboriau cost theory"
+}

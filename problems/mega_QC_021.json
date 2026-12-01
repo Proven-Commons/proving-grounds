@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_021",
+  "title": "Unconditional Device-Independent Quantum Key Distribution (DI-QKD) at Metropolitan Practical Rates",
+  "statement": "Can untrusted black-box quantum devices certified solely via loophole-free Bell-inequality violation generate composable secret keys over >50 km of standard telecom fiber at kilobit-to-megabit practical speeds?",
+  "field": "Quantum Cryptography",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Dominic Mayers & Andrew Yao / Artur Ekert / Antonio Acín / Harald Weinfurter"
+  ],
+  "prize": {
+    "label": "EU Quantum Flagship / DI-QKD Engineering Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-008",
+    "QC-022",
+    "QC-031",
+    "HUB:CRYPTO_OWF"
+  ],
+  "related": [],
+  "notes": "formal_expression: Loophole-Free CHSH Violation S > 2  ∧  Detection Efficiency η > 82.8%  over L > 50 km Fiber at ≥ 1 kbps\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Proof-of-principle DI-QKD achieved over hundreds of meters (2022-2025), yet metropolitan >50 km rates remain orders of magnitude too slow\nregistry_source: Quantum Cryptography & Bell-Nonlocality Security Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Laboratory DI-QKD achieved positive finite-size secret keys across ~400 m using trapped atoms/ions and superconducting detectors, yet beating the detection-efficiency loophole over lossy metropolitan fiber at practical bitrates stays an open hardware challenge\ncompeting_approaches: Heralded spin-photon entanglement swapping (trapped ions / neutral atoms / color centers); routed Bell tests & local Bell-test amplifiers; entropy accumulation theorem (EAT) tighter finite-size proofs"
+}

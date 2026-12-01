@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_010",
+  "title": "Heavy-Fermion Kondo Lattice Breakdown & Local Quantum Criticality",
+  "statement": "At an antiferromagnetic quantum critical point in Kondo lattices (e.g., YbRh2Si2, CeCu6-xAux), does the Fermi surface jump discontinuously via complete Kondo-entanglement destruction rather than conventional Hertz–Millis spin-density-wave criticality?",
+  "field": "Strongly Correlated Quantum Matter",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1977,
+  "originators": [
+    "Sebastian Doniach / Qimiao Si / Piers Coleman / Frank Steglich"
+  ],
+  "prize": {
+    "label": "Strongly Correlated Quantum Matter Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-004",
+    "CM-005",
+    "CM-007",
+    "CM-009"
+  ],
+  "related": [],
+  "notes": "formal_expression: T_K ~ D e^{-1/(Jρ)}  vs.  T_{RKKY} ~ J^2 ρ   ⇒   Large-to-Small Fermi Volume Jump ΔV_{FS}?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; EDMFT and large-N tensor methods investigate Kondo-destruction QCPs\nregistry_source: APS Condensed Matter / Heavy-Fermion Quantum Criticality Literature\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: THz spectroscopy in YbRh2Si2 confirmed ω/T dynamical scaling consistent with Kondo destruction, yet rigorous theoretical control beyond large-N limits and reconciliation with spin-density-wave scenarios remain open\ncompeting_approaches: Extended DMFT (local quantum criticality); fractionalized Fermi liquid (FL*) gauge theory; terahertz optical conductivity ω/T scaling; Hall-effect crossover & ARPES across magnetic-field-tuned QCPs"
+}

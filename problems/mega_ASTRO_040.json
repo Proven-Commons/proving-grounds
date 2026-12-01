@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_040",
+  "title": "Astrophysical Sites of Rapid Neutron-Capture (r-Process) Heavy Element Nucleosynthesis",
+  "statement": "While neutron star merger GW170817 confirmed kilonovae forge heavy r-process elements (gold, platinum, actinides), what fraction comes instead from prompt magnetorotational supernovae, collapsars, or magnetar giant flares needed to enrich the earliest stars?",
+  "field": "Nuclear Astrophysics & Chemical Evolution",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "Margaret Burbidge, Geoffrey Burbidge, William Fowler & Fred Hoyle (B^2FH)"
+  ],
+  "prize": {
+    "label": "MSU FRIB / JWST / LVK / Rubin LSST",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-045",
+    "QM-046",
+    "ASTRO-026",
+    "ASTRO-038",
+    "ASTRO-044"
+  ],
+  "related": [],
+  "notes": "formal_expression: n-capture rate λ_{nγ} ≫ β-decay rate λ_β  at  n_n > 10^{20} cm^{-3},  Y_e < 0.25  (actinide boost & 3rd peak)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; FRIB rare-isotope masses + JWST kilonova/GRB spectra are quantifying merger vs. collapsar shares\nregistry_source: NSAC Nuclear Astrophysics / FRIB & Rubin-LVK Kilonova Science Case\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: JWST detected heavy tellurium in long-GRB kilonova GRB 230307A, while ancient ultra-metal-poor stars show fast r-process enrichment seemingly too rapid for delayed binary mergers alone—leaving the cosmic budget split actively open\ncompeting_approaches: FRIB (Michigan State) & RIKEN measurements of neutron-drip-line masses, half-lives & fission cycling; JWST infrared tellurium/lanthanide spectroscopy of kilonovae (GRB 230307A) and collapsars; metal-poor dwarf-galaxy abundance archaeology (Reticulum II)"
+}

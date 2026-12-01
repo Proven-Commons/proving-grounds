@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_020",
+  "title": "Acoustic Privacy, Reverberation & Psychoacoustic Comfort in Open-Plan Workplaces and Dense Housing",
+  "statement": "Irrelevant speech noise is the #1 productivity and well-being complaint in open-plan offices, schools, and dense timber/concrete apartments; how can spatial geometry, bio-based micro-perforated absorbers, and adaptive sound-masking achieve both speech intelligibility locally and speech privacy two meters away?",
+  "field": "Architectural Acoustics & Psychoacoustics",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1960,
+  "originators": [
+    "Quickborner Team / John Bradley / Architectural Psychoacoustics Community"
+  ],
+  "prize": {
+    "label": "ISO 3382 / Acoustical Society of America",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-006",
+    "ARC-011",
+    "ARC-012",
+    "ARC-040",
+    "ARC-003"
+  ],
+  "related": [],
+  "notes": "formal_expression: Local STI > 0.75 (Clarity)  AND  Adjacent Distraction Radius r_D < 3 m (Privacy) in Open/Dense Interiors\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — Spatial Psychoacoustics Frontier\nregistry_source: ISO 3382-3 / Acoustical Society of America / WELL Acoustics\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Low-frequency bass/footfall rumble in lightweight apartments and cocktail-party speech bleed in open offices remain stubbornly unresolved without solid floor-to-ceiling enclosed rooms\ncompeting_approaches: Local active noise-canceling directional acoustic zones; broadband micro-perforated & metamaterial ceiling baffles; biophilic nature-sound adaptive masking; acoustic isolation mounts for mass-timber floors"
+}

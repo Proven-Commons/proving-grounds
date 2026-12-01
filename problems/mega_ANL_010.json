@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_010",
+  "title": "Soliton Resolution Conjecture for Nonlinear Dispersive and Wave Equations",
+  "statement": "Does every generic global bounded solution of a canonical non-integrable dispersive PDE (focusing NLS, non-radial NLW, wave maps, Yang–Mills) decompose asymptotically into a finite sum of decoupled rescaled solitons plus a linear radiative scattering term?",
+  "field": "Dispersive PDEs & Mathematical Physics",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1970,
+  "originators": [
+    "Martin Kruskal & Norman Zabusky / Carlos Kenig & Frank Merle"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-009",
+    "ANL-013",
+    "ANL-019",
+    "HUB:YANG_MILLS"
+  ],
+  "related": [],
+  "notes": "formal_expression: u(t) = ∑_{j=1}^J λ_j(t)^{-α} Q_j((x - x_j(t))/λ_j(t)) + S_{lin}(t) v_+ + o_{E}(1)  as t → ∞ ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; channel-of-energy methods (Duyckaerts-Kenig-Merle) drove historic 2023 radial proofs while non-radial general models remain open.\nregistry_source: Kenig-Merle Dispersive PDE Program / ICM Plenaries\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved along ALL times for radial energy-critical focusing NLW in all odd dimensions (Duyckaerts-Kenig-Merle 2023) and equivariant wave maps (Jendrej-Lawrie 2023); non-radial NLW, general focusing NLS, and higher-dim Yang-Mills remain open.\ncompeting_approaches: Duyckaerts-Kenig-Merle (2013-2023) channels of energy (proved radial energy-critical focusing NLW in ALL odd dimensions!); Jendrej-Lawrie equivariant wave maps; Collot-Duyckaerts-Kenig-Merle; inverse scattering for integrable KdV/1D cubic NLS"
+}

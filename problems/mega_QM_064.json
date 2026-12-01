@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_064",
+  "title": "Strong-Field QED Vacuum Breakdown & Non-Perturbative Schwinger Pair Production",
+  "statement": "How does the QED vacuum behave non-perturbatively near and beyond the Schwinger critical field E_S = 1.3×10^18 V/m (α χ^{2/3} ≥ 1), where standard Furry-picture perturbation theory breaks down (Ritus–Narozhny conjecture)?",
+  "field": "Strong-Field Quantum Electrodynamics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1951,
+  "originators": [
+    "Fritz Sauter, Werner Heisenberg, Hans Euler & Julian Schwinger"
+  ],
+  "prize": {
+    "label": "EU ELI / DESY LUXE / SLAC FACET-II",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-031",
+    "QM-045",
+    "ASTRO-027",
+    "ASTRO-028"
+  ],
+  "related": [],
+  "notes": "formal_expression: E_S = m_e^2 c^3 / (e ℏ) ≈ 1.32 × 10^{18} V/m;   Γ_{pair} ∝ exp(-π E_S / E);   α χ^{2/3} ≳ 1 ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; multi-petawatt lasers (ELI, LUXE, E-320) are pushing toward the χ ≥ 1 non-perturbative regime\nregistry_source: ELI / DESY LUXE / SLAC FACET-II Strong-Field QED Roadmap\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: ATLAS/STAR observed linear Breit–Wheeler pair creation in heavy-ion peripheral collisions and IXPE detected X-ray polarization hints from magnetars, while direct spontaneous Schwinger breakdown and α χ^{2/3} ~ 1 breakdown remain untested\ncompeting_approaches: Multi-petawatt laser + GeV electron-beam collisions (SLAC E-320, DESY LUXE, ELI-NP); ultraperipheral heavy-ion collisions at LHC/RHIC; magnetar-atmosphere QED birefringence (IXPE)"
+}

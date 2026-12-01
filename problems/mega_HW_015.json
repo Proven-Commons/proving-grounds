@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_015",
+  "title": "Sub-Nanometer Lithography Economics, Stochastic Shot-Noise Defects & Beyond-High-NA EUV Patterning",
+  "statement": "As feature pitches drop below 16 nm where each 13.5 nm EUV photon carries 92 eV (yielding far fewer photons per dose), how can lithography defeat Poissonian photon shot-noise stochastic defects without exploding wafer cost or transitioning to ultra-difficult Hyper-NA / 6.7 nm BEUV?",
+  "field": "Semiconductor Lithography & Manufacturing",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "ASML, IMEC, ZEISS & Lithography Physics Community"
+  ],
+  "prize": {
+    "label": "SPIE / IMEC Advanced Patterning Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-001",
+    "HW-041",
+    "HW-045",
+    "HW-013"
+  ],
+  "related": [],
+  "notes": "formal_expression: Photon Shot Noise σ_N / N = 1/√N ↑↑ as Pitch → 10 nm  ==>  Stochastic Bridge / Open Yield Cliff (RLSM Tradeoff)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active $400M/tool High-NA EUV frontier; 13.5 nm photon shot noise induces stochastic line-edge roughness & missing-via bridges at <16 nm pitch\nregistry_source: SPIE Advanced Lithography / IEEE IRDS Patterning Roadmap\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: ASML's first 0.55 High-NA EUV tools entered pilot production in 2025-2026 printing 8 nm lines, yet photoresist sensitivity-resolution-roughness (RLS) shot-noise tradeoffs, pellicle thermal survival at >600 W source power, and soaring fab capital costs ($30B+) constrain scaling\ncompeting_approaches: High-NA (0.55 NA) EUV & Hyper-NA (0.75 NA) anamorphic optics; metal-oxide high-absorption photoresists (MOR); directed self-assembly (DSA) block-copolymer pitch multiplication; free-electron laser (FEL) or 6.7 nm Beyond-EUV sources"
+}

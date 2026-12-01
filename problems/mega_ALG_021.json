@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_021",
+  "title": "Huppert's rho-sigma Conjecture & Character Degree Recognition of Simple Groups",
+  "statement": "Does the number of primes dividing complex irreducible character degrees of a finite group satisfy |ρ(G)| <= 2σ(G) (solvable) and |ρ(G)| <= 3σ(G) (general), and is every finite non-abelian simple group uniquely determined up to abelian direct factors by its set of character degrees cd(G)?",
+  "field": "Finite Group Theory & Character Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "Bertram Huppert (1967 & 1998)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-014",
+    "ALG-016",
+    "ALG-019",
+    "ALG-010"
+  ],
+  "related": [],
+  "notes": "formal_expression: |ρ(G)| ≤ 2σ(G) (solvable), ≤ 3σ(G) (all G);   cd(G) = cd(S) ==> G ≅ S × A (S simple)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Huppert's Conjectures; Kourovka Notebook; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Best solvable bound is |ρ(G)| <= 3σ(G) + 2 (Moretó-Wolf) and for general groups quadratic/linear refinements (Casolo-Dolfi); Huppert's simple-group recognition conjecture has been verified for sporadic groups, A_n, PSL_2(q), PSL_3(q), and many low-rank Lie-type families, remaining open for general high-rank simple groups\ncompeting_approaches: Isaacs-Gluck-Manz-Moretó-Wolf solvable character degree bounds; CFSG prime-graph analysis (Zsigmondy primes); Tong-Viet & Wakefield character-degree recognition for Lie-type groups"
+}

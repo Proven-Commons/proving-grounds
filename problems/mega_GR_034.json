@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_034",
+  "title": "Indefinite Causal Order, Quantum Switch & Superpositions of Causal Structure",
+  "statement": "When a massive body is placed in a quantum spatial superposition, can the spacetime causal order between events A and B genuinely exist in a superposition ('A before B' + 'B before A') violating causal inequalities?",
+  "field": "Quantum Causality & Spacetime Foundations",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2007,
+  "originators": [
+    "Lucien Hardy, Ognyan Oreshkov, Fabio Costa & Časlav Brukner"
+  ],
+  "prize": {
+    "label": "FQXi / European Quantum Causality Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-001",
+    "GR-013",
+    "GR-033",
+    "GR-042",
+    "HUB:CAUSAL_INFERENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: W ∈ Process Matrix:  |c⟩(A∘B + B∘A)  vs.  Causal Inequality bound p_{succ} ≤ 3/4 (Oreshkov–Costa–Brukner)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; physical realizability of genuine gravitational indefinite causal order beyond photonic simulations remains open\nregistry_source: Process Matrix Formalism / Quantum Gravity Causal Structure Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Photonic quantum-switch experiments demonstrated communication advantages of indefinite causal order, while theoretical debate persists over whether any physically realizable process in quantum gravity can actually violate a causal inequality\ncompeting_approaches: Process-matrix causal inequality classification (Wechs–Dourdent–Abbott–Branciard); gravitational quantum switch gedankenexperiments (Zych–Costa–Pikovski–Brukner); photonic indefinite-causal-order simulators"
+}

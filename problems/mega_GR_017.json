@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_017",
+  "title": "Experimental Detectability of Single Gravitons & Dyson's Limit",
+  "statement": "Is detecting an individual graviton physically impossible in our universe (Dyson's Jupiter-sized detector collapse bound), or can macroscopic ground-state acoustic resonators detect single-graviton quantum jumps during nearby neutron-star mergers?",
+  "field": "Experimental Quantum Gravity & Gravitational Waves",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2004,
+  "originators": [
+    "Freeman Dyson / Tony Rothman & Stephen Boughn / Igor Pikovski et al. (2024)"
+  ],
+  "prize": {
+    "label": "Quantum Gravitational Metrology Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-001",
+    "GR-013",
+    "GR-014",
+    "ASTRO-019"
+  ],
+  "related": [],
+  "notes": "formal_expression: ΔE_{res} = ℏ ω_{GW}  (1 graviton)  vs.  Dyson bound: M_{det} R_{det}^{-1} > c^2/(2G) → black hole?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI discovery; quantum acoustic resonators opened fresh single-graviton absorption protocols under scrutiny\nregistry_source: Nature Communications 2024 Single-Graviton Detection / Dyson Limit Literature\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: 2024–2025 proposals showed a 15-kg cryogenic acoustic resonator correlated with LIGO triggers could in principle register a single-graviton absorption transition, though proving it was strictly quantum vs. classical wave absorption remains debated\ncompeting_approaches: Ground-state superfluid/beryllium kg-to-ton acoustic bar resonators with single-phonon readout (Tobar–Manikandan–Beitel–Pikovski); primordial squeezed-graviton noise in next-gen interferometers; quantum-optics Hanbury Brown–Twiss graviton correlation tests"
+}

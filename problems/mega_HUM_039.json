@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_039",
+  "title": "Long-Term Persistence of Historical Shocks, Cultural Memory & Archival Selection Bias",
+  "statement": "How much of modern economic and cultural variation truly stems from centuries-old historical shocks (slave trades, colonial borders, medieval plagues) versus spurious spatial autocorrelation artifacts (Kelly)—and how do we correct for severe elite/victor survivorship bias in fragmentary historical archives?",
+  "field": "Historical Persistence, Archival Science & Memory Studies",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "Nathan Nunn / Morgan Kelly (2019 Spatial Autocorrelation Critique) / Jan & Aleida Assmann / Michel-Rolph Trouillot"
+  ],
+  "prize": {
+    "label": "Historical Persistence & Digital Archival Science Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-032",
+    "HUM-033",
+    "ECON-044",
+    "ECON-055",
+    "ECON-010"
+  ],
+  "related": [],
+  "notes": "formal_expression: Observed Archive A_surviving ≪ Total History H;   Spatial Noise Correlation Mimics Long-Term Historical Persistence\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: AI OCR & Multilingual Archival Digitization Active — Survivorship Bias Unresolved\nregistry_source: Annual Review of Economics (Voth / Nunn) / Spatial Econometrics Critique (Kelly)\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Morgan Kelly's spatial-noise critique invalidated naive persistence regressions lacking spatial controls, while AI HTR pipelines are rapidly digitizing millions of neglected non-elite parish, merchant, and judicial archives—partially correcting elite narrative bias\ncompeting_approaches: Spatial-Autocorrelation & Conley Standard-Error Audits (Kelly); Multi-Channel Transmission Mechanisms (family norms, institutions, infrastructure); AI Handwritten-Text Recognition (HTR) Unlocking Non-Elite Tax/Court Archives; Quantitative Cultural Memory Modeling"
+}

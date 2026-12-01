@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_054",
+  "title": "Gromov's Surface Subgroup Conjecture for Hyperbolic Groups",
+  "statement": "Does every one-ended Gromov hyperbolic group that is not virtually a free group contain a subgroup isomorphic to the fundamental group of a closed orientable surface of genus g ≥ 2?",
+  "field": "Geometric Group Theory & Hyperbolic Topology",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Mikhail Gromov"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-048",
+    "GEOM-033",
+    "GEOM-028",
+    "ANL-063"
+  ],
+  "related": [],
+  "notes": "formal_expression: G one-ended Gromov hyperbolic  ==>  ∃ Σ_g (g ≥ 2) with π₁(Σ_g) ↪ G ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; building quasi-convex pants decompositions in general hyperbolic groups lacks analytic dynamics.\nregistry_source: Gromov (1987) Hyperbolic Groups / Bestvina Questions in Geometric Group Theory\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Solved for closed hyperbolic 3-manifolds (Kahn-Markovic 2012, enabling Agol's Virtual Haken proof), higher-dim hyperbolic manifolds (Kahn-Wright), and Coxeter/cubulated classes; general one-ended hyperbolic groups (e.g., Gromov boundary Menger curve) remain open.\ncompeting_approaches: Kahn-Markovic good-pants construction (solved for closed hyperbolic 3-manifolds, 2012); Hamenstädt & Kahn-Wright higher-rank/higher-dim hyperbolic manifolds; Wilton & Calegari-Walker random groups; cubulated hyperbolic groups"
+}

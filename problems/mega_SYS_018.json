@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_018",
+  "title": "Autonomous Resilient Planetary & Deep-Sea Exploration Under Extreme Communication Latency & Darkness",
+  "statement": "How can space and abyssal sub-ice robots independently navigate treacherous unknown terrains, diagnose and recover from unforeseen hardware faults, prioritize unexpected astrobiological discoveries, and survive years without real-time human intervention?",
+  "field": "Field & Space Robotics",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1997,
+  "originators": [
+    "NASA JPL / Woods Hole Oceanographic Institution / Planetary Autonomy Community"
+  ],
+  "prize": {
+    "label": "NASA Europa/Titan/Lunar Autonomy Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-012",
+    "SYS-019",
+    "SYS-042",
+    "HW-023",
+    "HUB:SPACE_PROPULSION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Round-Trip Latency τ > 1 hr (or Zero Link under 20 km Ice)  ==>  Years-Long Self-Healing Scientific Autonomy\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active space/ocean frontier; 40–90 min round-trip light delay (Europa/Titan) or opaque ocean ice sheets forbid human teleoperation, requiring years-long self-reliant science autonomy\nregistry_source: NASA Space Technology Roadmaps (TX04 Robotics & Autonomous Systems)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Mars Perseverance AutoNav and Ingenuity helicopter proved bounded local driving/flight autonomy, yet multi-month independent scientific reasoning, complex fault recovery, and deep sub-glacial ocean survival remain largely human-in-the-loop\ncompeting_approaches: Onboard radiation-hardened AI science-triage & hazard-avoidance planning (AutoNav / Dragonfly); model-based fault detection, isolation & recovery (FDIR); cryo-drilling melt probes & acoustic relay chains for Europa/Enceladus oceans"
+}

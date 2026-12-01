@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_041",
+  "title": "Emergence of Exact Lorentz Invariance & Universal Speed Limit c from Discrete Microphysics",
+  "statement": "If spacetime is fundamentally discrete at the Planck scale (lattices, spin networks, qubits), why do quantum loop corrections not generate O(1) species-dependent speed-of-light differences at low energy (already ruled out to 10^-20)?",
+  "field": "Emergent Spacetime & Symmetries",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1978,
+  "originators": [
+    "Holger Bech Nielsen, Chadha, Ted Jacobson, John Collins & Alejandro Perez"
+  ],
+  "prize": {
+    "label": "Quantum Gravity Phenomenology Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-065",
+    "GR-008",
+    "GR-010",
+    "GR-043"
+  ],
+  "related": [],
+  "notes": "formal_expression: δc_i / c = c_{matter} - c_{photon} < 10^{-20}   vs.   naive loop radiative leak ~ O(α)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; preventing Planck-scale discreteness from leaking O(1) Lorentz violations into low-energy loop corrections remains open\nregistry_source: Collins–Perez–Sudarsky–Urrutia–Vucetich Fine-Tuning Problem / Emergent Gravity\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Precision clock-comparison and astrophysical synchrotron/GRB constraints rule out generic unprotected discrete lattices to >10^-20, placing severe naturalness barriers on naive discrete spacetime models\ncompeting_approaches: Exact Lorentz-invariant Poisson sprinkling (Causal Sets); custodial supersymmetry or IR attractive Lorentz fixed points (Nielsen–Ninomiya); fundamental non-discrete holographic emergence; doubly special relativity (DSR)"
+}

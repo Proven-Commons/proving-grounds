@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_039",
+  "title": "Ultra-High-Frequency Structural Ultrasound & Non-Destructive Imaging Through Coarse-Grained Welds and Concrete",
+  "statement": "Multiple elastic-wave scattering inside austenitic steel welds, woven composites, and rebar-congested concrete blinds conventional ultrasound; can full-matrix-capture time-reversal acoustics or muon/X-ray tomography resolve sub-millimeter internal cracks reliably in the field?",
+  "field": "Non-Destructive Evaluation & Acoustic Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "NDT & Ultrasonic Elastodynamics Community"
+  ],
+  "prize": {
+    "label": "EPRI / FAA Non-Destructive Inspection Grand Challenges",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-001",
+    "ENG-014",
+    "ENG-024",
+    "ENG-027",
+    "ENG-010"
+  ],
+  "related": [],
+  "notes": "formal_expression: Anisotropic Elastic Wave Scattering in Heterogeneous Grains (lambda ~ d_grain) -> Sub-mm Flaw Resolution\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Inverse Wave-Scattering Frontier (AI beamforming active)\nregistry_source: ASNT / EPRI Nuclear & Civil NDE Frontiers\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Phased-array TFM improved weld inspection significantly, yet thick heterogeneous nuclear reactor welds, prestressed concrete bridge tendons, and multi-layered aerospace composites still hide fatigue cracks until dangerously large\ncompeting_approaches: Total Focusing Method (TFM) phased-array ultrasound; time-reversal multiple-scattering cancellation; portable betatron/muon radiography; laser-ultrasonic non-contact inspection"
+}

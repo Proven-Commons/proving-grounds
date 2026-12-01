@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_023",
+  "title": "Gromov's Sharp Betti Number Conjecture for Nonnegatively Curved Manifolds",
+  "statement": "Is the sum of the Betti numbers (over any field F) of every closed connected n-dimensional Riemannian manifold of nonnegative sectional curvature bounded above by 2^n (attained by the flat n-torus T^n)?",
+  "field": "Riemannian Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Mikhail Gromov"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-018",
+    "GEOM-019",
+    "GEOM-022",
+    "GEOM-053"
+  ],
+  "related": [],
+  "notes": "formal_expression: sec_g ≥ 0 on closed M^n  ==>  ∑_{i=0}^n b_i(M^n; F) ≤ 2^n ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; Gromov's Morse-theoretic constant remains vastly super-exponential compared to 2^n.\nregistry_source: Gromov (1981) Curvature, Diameter and Betti Numbers\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Gromov (1981) proved a uniform bound C(n) ≈ 10^{10 n^2}, refined by Abresch and Wilking, but closing the astronomical gap down to the sharp torus bound 2^n remains open for all n ≥ 4.\ncompeting_approaches: Gromov critical-point theory for distance functions; Cheeger-Colding collapse & Alexandrov spaces; Bott rational ellipticity implications; equivariant cohomology"
+}

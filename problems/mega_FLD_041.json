@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_041",
+  "title": "Acoustic Streaming, Thermoacoustic Instabilities & Nonlinear Wave Steepening in Cavities",
+  "statement": "Can we predict the exact nonlinear triggering threshold, limit-cycle amplitude, and multifractal intermittency precursors of destructive thermoacoustic combustion instabilities in rocket engines and low-NOx gas turbines from first principles before hardware testing?",
+  "field": "Nonlinear Acoustics & Thermofluid Dynamics",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1878,
+  "originators": [
+    "Lord Rayleigh (Rayleigh Criterion), Nikolaus Rott & Tim Lieuwen"
+  ],
+  "prize": {
+    "label": "Rocket & Gas-Turbine Combustion Stability Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-012",
+    "FLD-036",
+    "FLD-037",
+    "FLD-059"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∮ p'(t) q̇'(t) dt > Acoustic Losses  (Rayleigh Criterion)  with subcritical bifurcations & chaotic flame transfer\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; complex-network recurrence diagnostics & ML early-warning predictors anticipate rumble onset\nregistry_source: Annual Review of Fluid Mechanics (Juniper–Sujith 2018) / Propulsion Thermoacoustics\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Intermittency and complex-network indicators detect impending thermoacoustic blowout seconds ahead in lab combustors, yet first-principles prediction of full-scale F-1-class rocket engine combustion instability without full-pressure hot-fire trials remains unsolved\ncompeting_approaches: Adjoint sensitivity & Helmholtz nonlinear flame-describing functions; complex-systems intermittent precursor analysis (Sujith); acoustic metamaterial Helmholtz dampers; microscale fast-streaming Rayleigh/Eckart acoustics"
+}

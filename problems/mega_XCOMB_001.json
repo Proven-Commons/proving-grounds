@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_001",
+  "title": "Erdős–Faber–Lovász Conjecture for All Finite Orders (n < n_0)",
+  "statement": "For EVERY positive integer n (closing the huge non-effective threshold below Kang–Kelly–Kühn–Methuku–Osthus's n_0), if n complete graphs K_n share at most one vertex pairwise, is the chromatic number of their union ALWAYS at most n?",
+  "field": "Graph & Hypergraph Coloring",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1972,
+  "originators": [
+    "Paul Erdős, Vance Faber & László Lovász (post-KKMO 2021)"
+  ],
+  "prize": {
+    "label": "Erdős Cash Prize ($500 historical; asymptotic claimed 2021, full all-n open)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XCOMB-002",
+    "XCOMB-003",
+    "HUB:HADWIGER"
+  ],
+  "related": [],
+  "notes": "formal_expression: G = ⋃_{i=1}^n K_n^{(i)}, |V(K_n^{(i)}) ∩ V(K_n^{(j)})| ≤ 1  ==>  χ(G) ≤ n   (for ALL n ≥ 1)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for remaining finite n < n_0; Kang–Kelly–Kühn–Methuku–Osthus (2021) proved the asymptotic conjecture for all sufficiently large n ≥ n_0, leaving small/intermediate finite n open\nregistry_source: Erdős Problems Database ($500) / KKMO 2021 Breakthrough\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Kang, Kelly, Kühn, Methuku & Osthus (2021) triumphantly solved Erdős–Faber–Lovász for all sufficiently large n ≥ n_0, yet their probabilistic absorption constant n_0 is astronomical while direct exact verification stops near n ≤ 12, leaving a conceptual all-n proof open\ncompeting_approaches: Kang–Kelly–Kühn–Methuku–Osthus (2021, Annals) probabilistic absorption + Rödl nibble (solved n ≥ n_0 with huge non-explicit n_0); Romero–Sánchez-Arroyo structural bounds (verified n ≤ 12); Kahn (1992) asymptotic (1 + o(1))n"
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_erdos_sidon_sets_problem_30",
+  "title": "The Erdős–Turán Sidon Set Conjecture (Erdős Problem 30)",
+  "statement": "Let h(N) be the maximum size of a Sidon set (a set with all pairwise sums a + b, a <= b, distinct) contained in {1, 2, ..., N}. Prove (or disprove) that h(N) = N^{1/2} + O_eps(N^eps) for every eps > 0 (and, in the strongest form, whether h(N) = N^{1/2} + O(1)).",
+  "field": "Combinatorics",
+  "subfields": [
+    "Additive Combinatorics",
+    "Extremal Number Theory",
+    "Finite Projective Geometry"
+  ],
+  "tags": [
+    "Erdos-prize",
+    "Sidon-sets",
+    "B2-sequences",
+    "additive-combinatorics",
+    "projective-planes"
+  ],
+  "year_posed": 1941,
+  "originators": [
+    "Paul Erdős",
+    "Pál Turán"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 84,
+    "centrality": 62,
+    "tractability": 25,
+    "css": 65.367,
+    "rank": 46,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/erdos-sidon-sets-problem-30",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": "Source atlas status: active-progress."
+}

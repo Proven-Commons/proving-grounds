@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_046",
+  "title": "Parameterized Complexity: Polynomial Kernelization Dichotomies & Treewidth Barriers",
+  "statement": "Can we achieve a complete structural dichotomy classifying which fixed-parameter tractable (FPT) graph modification, deletion, and CSP problems admit polynomial-size preprocessing kernels—and resolve whether iconic problems like Directed Feedback Vertex Set admit a polynomial kernel?",
+  "field": "Parameterized Complexity (FPT)",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1999,
+  "originators": [
+    "Rod Downey & Michael Fellows / Hans Bodlaender, Daniel Lokshtanov & Saket Saurabh"
+  ],
+  "prize": {
+    "label": "PACE / Parameterized Complexity Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-018",
+    "CS-062",
+    "LOG-043",
+    "HUB:HADWIGER"
+  ],
+  "related": [],
+  "notes": "formal_expression: DFVS(G, k) ∈? PolyKernel;   Exact SETH-tight c^{tw(G)} bases for treewidth dynamic programming ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active parameterized-algorithms frontier\nregistry_source: Parameterized Complexity Open Problems (Cygan et al. / Marx)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Polynomial kernels were resolved for Undirected Feedback Vertex Set and Odd Cycle Transversal (Kratsch–Wahlström via matroid representation!), yet Directed Feedback Vertex Set (DFVS) polynomial kernelization remains one of FPT's top open problems after 20+ years\ncompeting_approaches: Bodlaender–Downey–Fellows–Hermelin & Fortnow–Santhanam cross-composition kernel lower bounds (unless coNP ⊆ NP/poly); Cut & Count / rank-based dynamic programming over treewidth; Korhonen–Lokshtanov–Saurabh (2022–2025) optimal 2-approximation & exact treewidth algorithms"
+}

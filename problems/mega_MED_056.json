@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_056",
+  "title": "Mechanism & Effective Pharmacological Reversal of Heart Failure With Preserved Ejection Fraction (HFpEF)",
+  "statement": "Accounting for >50% of all heart failure cases (~32M+ patients), why does the heart muscle become pathologically stiff and unable to relax properly despite normal pumping ejection fraction—and why have virtually all traditional systolic heart-failure drugs failed in non-obese HFpEF?",
+  "field": "Cardiology & Systemic Metabolic Medicine",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1984,
+  "originators": [
+    "Sanjiv Shah / Barry Borlaug / Milton Packer / Joseph Hill"
+  ],
+  "prize": {
+    "label": "NIH NHLBI HeartShare HFpEF Deep-Phenotyping Consortium",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-008",
+    "MED-009",
+    "MED-051",
+    "MED-052"
+  ],
+  "related": [],
+  "notes": "formal_expression: Systemic Microvascular Inflammation + Nitrosative Stress (iNOS/XBP1s) + Titin Stiffening ==> Diastolic Failure (EF ≥ 50%)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — SGLT2 inhibitors & GLP-1/GIP agonists (SUMMIT NEJM 2024) improved symptoms in obesity-HFpEF; reversing myocardial titin stiffening, microvascular inflammation & non-obese fibrotic HFpEF remains unsolved\nregistry_source: AHA / ESC Heart Failure Grand Challenges (~50% of All Heart Failure)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: SGLT2 inhibitors, finerenone (FINEARTS-HF NEJM 2024), and tirzepatide finally broke decades of zero positive trials in HFpEF, yet mortality remains brutally high and reversing intrinsic cardiomyocyte stiffness and fibrosis in lean/elderly HFpEF patients remains unsolved\ncompeting_approaches: Phenomapping distinct HFpEF clinical sub-phenotypes (Shah); SGLT2i + tirzepatide/semaglutide metabolic unloading (SUMMIT NEJM 2024); targeted titin-phosphorylation / PDE9 / sGC myocardial relaxation enhancers; resolving coronary microvascular endothelial dysfunction"
+}

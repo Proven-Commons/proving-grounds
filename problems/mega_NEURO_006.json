@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_006",
+  "title": "Exact Biophysical Mechanism of General Anesthesia (Reversible Extinction of Consciousness)",
+  "statement": "How do structurally unrelated agents—from monatomic noble gas xenon to intravenous propofol and inhaled sevoflurane—universally and reversibly extinguish consciousness across all animals and even halt action potentials in plants?",
+  "field": "Neuropharmacology & Consciousness Science",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1846,
+  "originators": [
+    "William T. G. Morton / Hans Meyer & Charles Overton (1899) / Emery Brown / George Mashour"
+  ],
+  "prize": {
+    "label": "Foundation for Anesthesia Education and Research / NIH NIGMS",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-004",
+    "NEURO-001",
+    "NEURO-033",
+    "MED-050"
+  ],
+  "related": [],
+  "notes": "formal_expression: Diverse Agents (Xe, N_2O, Propofol, Sevoflurane) ==> Universal Loss of Cortical Integration & Arousal\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Cryo-EM maps propofol-GABA_A binding and EEG tracks cortical fragmentation; why chemically inert single xenon atoms abolish consciousness identically remains open\nregistry_source: Science 125 Unsolved Questions / Anesthesiology Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Emery Brown's closed-loop EEG signatures demonstrated distinct drug-specific slow-wave patterns disrupting cortical stability (2024–2025 Neuron criticality analyses), yet a unified biophysical law explaining Meyer-Overton universality from xenon to steroids remains open\ncompeting_approaches: GABA_A / NMDA / TREK-1 potassium channel receptor binding; lipid-raft membrane disordering releasing PLD2 (Lerner 2020); thalamocortical & frontoparietal feedback disconnection (Brown/Mashour); microtubule/spin disruption hypotheses (contested)"
+}

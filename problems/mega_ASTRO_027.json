@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_027",
+  "title": "Neutron Star Glitch Mechanics, Superfluid Vortex Pinning & Magnetar Crust Quakes",
+  "statement": "What exact catastrophic avalanche trigger unpins ~10^15 quantized neutron-superfluid vortices simultaneously inside a neutron star's inner crust or outer core to produce sudden pulsar spin-up glitches (and rare anti-glitches in magnetars)?",
+  "field": "Compact Object Interiors & Superfluidity",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1969,
+  "originators": [
+    "V. Radhakrishnan & R. N. Manchester (Vela Glitch) / Philip Anderson & Naoki Itoh"
+  ],
+  "prize": {
+    "label": "MeerKAT / SKA / NICER",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-026",
+    "ASTRO-028",
+    "ASTRO-037",
+    "HUB:SUPERCONDUCTIVITY"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δν / ν ~ 10^{-11}–10^{-5} in < 12 s  (Vela);   I_{sf} ΔΩ_{sf} = I_{crust} ΔΩ_{obs}  (entrainment puzzle)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; requires bridging microscopic nuclear-pasta vortex pinning to macroscopic sudden spin-up avalanches\nregistry_source: Pulsar Timing & Magnetar High-Energy Astrophysics Frontier\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Single-pulse observations of the Vela pulsar caught a glitch in real time (<12 s rise with brief overshoot), and strong crustal entrainment calculations proved the inner crust alone lacks sufficient angular momentum—forcing core-superfluid involvement\ncompeting_approaches: Gross–Pitaevskii quantized vortex-avalanche simulations; nuclear-pasta entrainment calculations (Chamel crustal entrainment challenge); high-cadence single-pulse Vela monitoring (Mt. Pleasant/MeerKAT/SKA); continuous GW glitch bursts"
+}

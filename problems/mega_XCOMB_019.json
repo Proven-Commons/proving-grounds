@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_019",
+  "title": "Existence of Costas Arrays of Order n = 32, n = 33, and Arbitrary Orders",
+  "statement": "Does a Costas array (an n × n permutation matrix whose pairwise displacement vectors between all 1s are completely distinct) exist for order n = 32, order n = 33, and for EVERY positive integer n?",
+  "field": "Combinatorial Design Theory & Signal Coding",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "John P. Costas (formalized by Solomon W. Golomb & Herbert Taylor 1984)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XCOMB-020",
+    "XNT-036",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ permutation π ∈ S_n (especially n = 32, 33):  {(i - j, π(i) - π(j)) : i < j} has all C(n, 2) vectors distinct ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof or construction; exhaustive search reached n = 29, algebraic Welch/Golomb constructions skip n = 32 and n = 33, leaving existence for n = 32, 33 and infinitely many n completely open\nregistry_source: Golomb–Taylor 1984 / Drakakis Costas Array Survey / OEIS A008404\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Exhaustive enumeration through n = 29 revealed a bizarre desert of sporadic Costas arrays (ONLY 164 exist at n = 27 and ALL known examples for n ≥ 30 come from Welch/Lempel–Golomb finite-field formulas, which miss n = 32, 33, 43, 48, 49, ...); whether ANY Costas array exists for n = 32 remains completely open after 60 years\ncompeting_approaches: Welch (p - 1) & Lempel–Golomb (q - 2) finite-field primitive-root constructions; Drakakis–Rickard–Beard exhaustive backtracking up to n = 29 (showing sporadic non-algebraic Costas arrays vanish sharply above n = 24!); SAT & GPU parallel search for n = 32"
+}

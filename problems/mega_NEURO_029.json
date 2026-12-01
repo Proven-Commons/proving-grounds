@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_029",
+  "title": "Cerebellar Computation Beyond Motor Control: Unified Internal-Model Role in Cognition & Language",
+  "statement": "Holding ~80% of all human brain neurons (~69 billion) in an extraordinarily regular crystalline circuit, how does the cerebellum extend classical motor forward-model error correction to language, social cognition, working memory, and autism?",
+  "field": "Systems Neuroscience & Motor-Cognitive Control",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1969,
+  "originators": [
+    "David Marr / James Albus / Masao Ito / Jeremy Schmahmann / Richard Ivry"
+  ],
+  "prize": {
+    "label": "NIH BRAIN / Simons Foundation Autism Research",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-022",
+    "NEURO-040",
+    "NEURO-056",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: ~69 Billion Cerebellar Neurons (80% of Brain) × Universal Microcircuit ==> Cognitive & Linguistic Forward Model?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — High-resolution cerebellar fMRI & closed-loop tracing map non-motor zones; how one crystal-like circuit predicts social/linguistic thoughts remains open\nregistry_source: Systems Neuroscience / Cerebellar Cognition Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Precision individual fMRI revealed fine-grained cerebellar maps mirroring every cerebral association network (language, social, default mode), and mice studies proved cerebellar outputs causally steer cognitive decisions—yet what exact error signal climbing fibers deliver for abstract thought remains unsolved\ncompeting_approaches: Universal Cerebellar Transform (Schmahmann); Marr-Albus supervised climbing-fiber error learning extended to neocortical loops; high-resolution 7T cerebellar-cortical functional mapping (Diedrichsen); optogenetic perturbation during non-motor decision tasks"
+}

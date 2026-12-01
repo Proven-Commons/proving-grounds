@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_064",
+  "title": "Hot Jupiter & Ultra-Short-Period Exoplanet Migration History",
+  "statement": "How did Jupiter-mass gas giants and sub-day Ultra-Short-Period rocky planets reach scorching orbits 10× closer than Mercury—via smooth protoplanetary disk migration, violent high-eccentricity tidal scattering (producing retrograde tilts), or in-situ formation?",
+  "field": "Exoplanet Dynamics & Architecture",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Michel Mayor & Didier Queloz (51 Pegasi b) / Douglas Lin & Frederic Rasio"
+  ],
+  "prize": {
+    "label": "TESS / JWST / ESA Gaia & PLATO",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-053",
+    "ASTRO-054",
+    "ASTRO-051"
+  ],
+  "related": [],
+  "notes": "formal_expression: P_{orb} < 10 d (Hot Jupiters) & P < 1 d (USPs);   projected obliquity λ ∈ [0°, 180°] around hot stars (T_{eff} > 6250 K)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; Rossiter–McLaughlin spin-orbit obliquities and JWST atmospheric C/O/refractory ratios are reconstructing birthplaces\nregistry_source: TESS / JWST / Gaia Exoplanet Dynamics Surveys\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Discovery of warm Jupiters with nearby super-Earth neighbors and misaligned polar/retrograde orbits around hot stars confirms multiple active pathways (both disk migration and violent Kozai–Lidov/planet-planet scattering), yet exact channel weights and tidal Q_p dissipation physics remain open\ncompeting_approaches: Rossiter–McLaughlin stellar spin-orbit obliquity mapping (TESS + Keck/VLT/NEID); JWST C/O and sulfur/refractory-to-volatile ratios pinpointing original snowline birth radius; Gaia astrometric outer giant-planet companions; tidal-dissipation Q_* modeling"
+}

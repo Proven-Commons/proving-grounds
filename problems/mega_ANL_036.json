@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_036",
+  "title": "MLC Conjecture (Local Connectivity of the Mandelbrot Set)",
+  "statement": "Is the Mandelbrot set M = {c ∈ ℂ : the orbit of 0 under z ↦ z² + c stays bounded} locally connected at every point of its boundary?",
+  "field": "Complex Dynamics",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Adrien Douady & John H. Hubbard"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Holy Grail of Complex Dynamics)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-037",
+    "ANL-035",
+    "ANL-030",
+    "ANL-061"
+  ],
+  "related": [],
+  "notes": "formal_expression: M = { c ∈ ℂ : sup_n |Q_c^n(0)| < ∞ }  is locally connected (every c ∈ ∂M has arbitrarily small connected neighborhoods in M)?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; Dudko-Lyubich renormalization advances (2022-2025) are purely deep complex-analytic human work.\nregistry_source: Douady-Hubbard (1982) / Milnor Dynamics in One Complex Variable\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved at all finitely renormalizable points (Yoccoz) and expanding classes of infinitely renormalizable points (Lyubich, Kahn, Dudko-Lyubich 2022-2025); Cremer / high-type infinitely renormalizable satellite parameters remain the last formidable fortress.\ncompeting_approaches: Yoccoz puzzle & parapuzzle (proved MLC for all finitely renormalizable points, 1990); Lyubich-Kahn-Kozlovski-Shen infinitely renormalizable satellite/primitive classes; Dudko-Lyubich (2022-2025) a priori bounds for Feigenbaum & bounded-type parameters"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_002",
+  "title": "Formal Runtime Safety & Zero-Fatality Verification for Learning-Enabled Autonomous Systems",
+  "statement": "How can we mathematically certify—to commercial aviation's 10^-9 catastrophic failures per hour standard—that neural-network-controlled autonomous vehicles, air taxis, and surgical robots remain safe under open-world long-tail edge cases never seen in training?",
+  "field": "Cyber-Physical Systems & Safe Autonomy",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "Sanjit Seshia, Claire Tomlin, Aaron Ames, Shai Shalev-Shwartz"
+  ],
+  "prize": {
+    "label": "DARPA Assured Autonomy / FAA & ISO Autonomy Certification Standards",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-001",
+    "SYS-029",
+    "AI-001",
+    "AI-029",
+    "AI-054"
+  ],
+  "related": [],
+  "notes": "formal_expression: P(Catastrophic Failure | Neural Perception + Open-World Edge Case) < 10^{-9} / hr  (Formal Runtime Certificate?)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Open safety-certification barrier; robotaxis beat human averages statistically yet no formal proof framework certifies neural perception to aviation's 10^-9/hr standard\nregistry_source: DARPA Assured Autonomy / FAA & ISO 21448 (SOTIF) Certification Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Commercial robotaxis surpassed average human crash metrics in geo-fenced cities (2024-2026), yet formal regulators still lack mathematical verification standards capable of certifying black-box vision-language-action stacks in arbitrary weather and rare chaotic scenes\ncompeting_approaches: Control Barrier Functions (CBFs) & Hamilton-Jacobi reachability runtime safety shields; Responsibility-Sensitive Safety (RSS); conformal prediction online uncertainty bounds; hybrid neuro-symbolic perception monitors"
+}

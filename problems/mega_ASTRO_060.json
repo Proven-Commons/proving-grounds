@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_060",
+  "title": "Subsurface Ocean Habitability & Hydrothermal Energy Budgets of Europa, Enceladus & Titan",
+  "statement": "Do the tidally heated global liquid-water oceans beneath the icy shells of Europa, Enceladus, Ganymede, and Titan possess sufficient redox chemical energy and seafloor hydrothermal fluxes to originate and sustain independent microbial ecosystems?",
+  "field": "Ocean Worlds Astrobiology",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1997,
+  "originators": [
+    "Galileo & Cassini Missions / Europa Clipper & Dragonfly Science Teams"
+  ],
+  "prize": {
+    "label": "NASA Europa Clipper ($5B) / ESA JUICE / NASA Dragonfly",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 10,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-004",
+    "ASTRO-059",
+    "ASTRO-062",
+    "HUB:ABIOGENESIS",
+    "HUB:HOMOCHIRALITY"
+  ],
+  "related": [],
+  "notes": "formal_expression: Cassini Enceladus Plume: H_2O + CO_2 + CH_4 + NH_3 + H_2 + PO_4^{3-} (all CHNOPS elements confirmed!)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI discovery; Europa Clipper (launched Oct 2024), ESA JUICE, and NASA Dragonfly will directly test ocean-world habitability\nregistry_source: NASA Ocean Worlds Exploration Program / Planetary Decadal Survey\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Cassini data confirmed bioavailable dissolved phosphates in Enceladus's ocean (completing all six CHNOPS life elements) and Europa Clipper launched successfully in Oct 2024 toward Jupiter—setting up direct 2030s habitability and biosignature sampling\ncompeting_approaches: NASA Europa Clipper (~49 close flybys, ice-penetrating radar & SUDA plume mass spectrometry); ESA JUICE (Ganymede); NASA Dragonfly nuclear rotorcraft on Titan (2028 launch); proposed Enceladus Orbilander direct plume-biosignature mission"
+}

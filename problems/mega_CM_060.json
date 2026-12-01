@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_060",
+  "title": "Mechanical Metamaterials with Extreme Auxeticity, Acoustic Cloaking & Chiral Non-Reciprocity",
+  "statement": "Can broadband, lightweight, 3D-printable mechanical and elastodynamic metamaterials simultaneously achieve theoretical Hashin–Shtrikman stiffness bounds, broadband omnidirectional acoustic/seismic cloaking, and high fracture toughness?",
+  "field": "Mechanical & Acoustic Metamaterials",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "Roderic Lakes, Ping Sheng, Graeme Milton & Martin Wegener"
+  ],
+  "prize": {
+    "label": "DARPA / NSF Architected Materials Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-017",
+    "CM-033",
+    "CM-050",
+    "FLD-003"
+  ],
+  "related": [],
+  "notes": "formal_expression: ν < 0 (Auxetic),  ρ_{eff}(ω) < 0,  B_{eff}(ω) < 0  over broad Δω  without narrow-band resonant loss\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; generative diffusion & topology optimization discover extreme-stiffness lattice geometries\nregistry_source: Nature Reviews Materials / Metamaterials Grand Challenges\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Plate nanolattices approached theoretical stiffness limits at ultralow densities and narrowband pentamode underwater acoustic cloaks worked in labs, yet broadband full-vector elastic cloaking (especially seismic protection) and scalable defect-tolerant manufacturing remain open\ncompeting_approaches: Inverse-designed spinodal & plate nanolattices; transformation elastodynamics (pentamode solids); non-reciprocal Willis-coupling & topological phononic crystals; multi-material nanoscale 3D printing"
+}

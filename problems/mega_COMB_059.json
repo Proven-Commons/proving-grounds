@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_059",
+  "title": "Erdős–Nešetřil Strong Edge-Coloring Conjecture",
+  "statement": "Can the edges of EVERY finite graph G of maximum degree Δ always be partitioned into at most (5/4)Δ² induced matchings (when Δ is even, or (5Δ² - 2Δ + 1)/4 when Δ is odd)—i.e., strong chromatic index χ'_s(G) ≤ 1.25 Δ²?",
+  "field": "Graph Coloring & Wireless Network Scheduling",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Paul Erdős & Jaroslav Nešetřil"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-004",
+    "COMB-005",
+    "COMB-007",
+    "COMB-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: χ'_s(G) ≤ (5/4) Δ(G)²  (Δ even),   ≤ (5Δ² - 2Δ + 1)/4  (Δ odd) ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No sharp (5/4)Δ² proof; Hurley-de Joannis de Verclos-Kang (2022) lowered the asymptotic constant to 1.772 Δ², still far from 1.25 Δ².\nregistry_source: Erdős-Nešetřil (1985) / Jensen-Toft Graph Coloring Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Exact bound proved ONLY for Δ ≤ 3 (Andersen 1992, Horák-Qing-Trotter 1993: ≤ 10); for general Δ, Hurley-de Joannis de Verclos-Kang (2022) pushed the upper bound to 1.772 Δ² (vs. trivial greedy 2Δ² and blown-up C_5 lower bound 1.25 Δ²), leaving even Δ = 4 (≤ 20) open!\ncompeting_approaches: Molloy-Reed (1997) first sub-2 constant 1.998 Δ²; Bruhn-Joos (2018) 1.93 Δ²; Bonamy-Perrett-Postle (2022) 1.835 Δ²; Hurley-de Joannis de Verclos-Kang (2022) 1.772 Δ² via sparse neighborhood coloring; Cranston (Δ=3 proved: ≤ 10); Bruhn-Joos & Mahdian bipartite/C_4-free proofs"
+}

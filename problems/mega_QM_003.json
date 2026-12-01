@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_003",
+  "title": "Strong CP Problem & Existence of Axions",
+  "statement": "Why does Quantum Chromodynamics preserve CP symmetry to better than one part in 10^10 (|θ̄| < 10^-10), despite the Lagrangian permitting an arbitrary topological CP-violating θ-term?",
+  "field": "Particle Physics & QCD",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Gerard 't Hooft, Roberto Peccei & Helen Quinn"
+  ],
+  "prize": {
+    "label": "ADMX / IAXO / nEDM Collaborations",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-001",
+    "QM-005",
+    "QM-022",
+    "QM-049",
+    "GR-021"
+  ],
+  "related": [],
+  "notes": "formal_expression: ℒ_θ = (θ g_s^2 / 32π^2) G^a_μν G̃^{a,μν},   |θ̄| < 10^{-10}  (from nEDM)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI solution; requires laboratory axion or neutron EDM discovery (AI accelerates cavity readout denoising)\nregistry_source: Particle Data Group (PDG) / Snowmass Cosmic & Rare Frontiers\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Neutron EDM bound |d_n| < 1.8×10^-26 e·cm constrains |θ̄| < 10^-10; quantum-squeezed microwave haloscopes actively sweep the canonical DFSZ/KSVZ axion dark-matter parameter space\ncompeting_approaches: Peccei–Quinn symmetry & QCD Axion haloscopes (ADMX, MADMAX, HAYSTAC, ABRACADABRA, CASPEr); helioscopes (IAXO); Nelson–Barr spontaneous CP breaking; massless up-quark (disfavored by lattice QCD)"
+}

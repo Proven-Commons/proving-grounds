@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_034",
+  "title": "Krzyż's Conjecture for Non-Vanishing Bounded Holomorphic Functions",
+  "statement": "For every holomorphic function f(z) = ∑_{n=0}^∞ a_n z^n on the unit disk 𝔻 satisfying 0 < |f(z)| ≤ 1 everywhere in 𝔻, is |a_n| ≤ 2/e ≈ 0.735758... for every n ≥ 1 (attained by exp((z^n - 1)/(z^n + 1)))?",
+  "field": "Complex Analysis",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1968,
+  "originators": [
+    "Jan G. Krzyż"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 3,
+    "interdisciplinarity": 3,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-030",
+    "ANL-031",
+    "ANL-032",
+    "ANL-033"
+  ],
+  "related": [],
+  "notes": "formal_expression: f ∈ H^∞(𝔻), 0 < |f(z)| ≤ 1  ==>  |a_n| ≤ 2/e  ∀n ≥ 1 ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; sharp coefficient bounds past n = 5 resist both symbolic and variational optimization.\nregistry_source: Krzyż (1968) / Clunie-Hayman Complex Analysis Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved ONLY for n = 1, 2, 3, 4, 5! Even n = 6 remains open nearly 60 years after formulation, making Krzyż's conjecture the most stubborn unproved cousin of the resolved Bieberbach conjecture.\ncompeting_approaches: Horowitz (1978) uniform bound |a_n| ≤ 0.99987; Tan (1983) n=4; Samaris (2003) n=5; Martín-Peligry-Siskakis & Kayumov variational extremal-function analysis"
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_006",
+  "title": "Resolution of Singularities in Positive Characteristic (dim ≥ 4)",
+  "statement": "Does every algebraic variety of dimension d ≥ 4 over a field of characteristic p > 0 admit a proper birational morphism from a smooth algebraic variety?",
+  "field": "Algebraic Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1944,
+  "originators": [
+    "Oscar Zariski / Shreeram Abhyankar / Heisuke Hironaka"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Fields Medal Caliber)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-007",
+    "GEOM-012",
+    "GEOM-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀X/k (char k = p > 0, dim X ≥ 4): ∃ proper birational π: X̃ → X with X̃ smooth?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; weighted blow-up algorithms (Abramovich-Temkin-Włodarczyk) are computationally explored but remain unresolved in characteristic p > 0 for dim ≥ 4.\nregistry_source: Abhyankar-Hironaka Program / Classical Algebraic Geometry Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Hironaka solved char 0 (1964); Abhyankar and Cossart-Piltant (2008-2019) resolved dim ≤ 3 in all characteristics; char p > 0 for dim ≥ 4 stays open despite major weighted-blowup advances.\ncompeting_approaches: Weighted/stacky blow-ups (Abramovich-Temkin-Włodarczyk, McQuillan); local uniformization of valuations (Knaf-Kuhlmann, Temkin); de Jong alterations; logarithmic geometry"
+}

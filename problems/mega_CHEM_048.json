@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_048",
+  "title": "Precision Sequence-Controlled Synthetic Polymers Matching Protein Folding & Catalysis",
+  "statement": "Can we develop scalable, ribosome-like catalytic polymerization methods that write arbitrary monomer-by-monomer sequences (molecular weight >100 kDa, dispersity Đ = 1.00) in non-biological synthetic backbones capable of predictable 3D folding, selective catalysis, and ultra-dense molecular data storage?",
+  "field": "Macromolecular & Foldamer Chemistry",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2007,
+  "originators": [
+    "Jean-François Lutz, Ivan Huc, Ronald Zuckermann, Craig Hawker & Samuel Gellman"
+  ],
+  "prize": {
+    "label": "Sequence-Defined Macromolecules Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-035",
+    "CHEM-031",
+    "CHEM-049",
+    "CM-055",
+    "HUB:PROTEIN_DYNAMICS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Synthetic Monomer Alphabet {M_1..M_k}  →  Exact Sequence Length N > 500 (Đ = 1.00)  ⇒  Predictable Fold & Function\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; generative foldamer design & automated solid-phase synthesis face exponential scaling cost\nregistry_source: Nature Reviews Chemistry / NSF Sustainable & Sequence-Defined Polymers Grand Challenge\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Short sequence-defined oligomers (~20–50mers) encode digital bits and fold into simple helices/beta-barrels, yet step-by-step solid-phase chemistry scales terribly past ~100 units with huge solvent waste—still nowhere near biological ribosomes' 20-residue/sec error-corrected synthesis\ncompeting_approaches: Processive synthetic molecular-machine replicators; peptoid & aromatic oligoamide foldamers (Huc, Zuckermann); engineered orthogonal ribosomes incorporating exotic non-peptide monomers (Chin, Suga); iterative automated exponential doubling synthesis"
+}

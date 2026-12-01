@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_036",
+  "title": "Off-Diagonal Ramsey Exponents R(s, t) for s ≥ 5",
+  "statement": "For fixed s ≥ 5 and t → ∞, what is the exact polynomial growth exponent of the off-diagonal Ramsey number R(s, t)—in particular, is R(5, t) = t^{4 - o(1)} matching the Ajtai–Komlós–Szemerédi upper bound O(t⁴ / log³ t)?",
+  "field": "Ramsey Theory & Probabilistic Combinatorics",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1947,
+  "originators": [
+    "Paul Erdős / Ajtai–Komlós–Szemerédi / Jeong Han Kim"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-002",
+    "COMB-035",
+    "COMB-025",
+    "COMB-041"
+  ],
+  "related": [],
+  "notes": "formal_expression: R(s, t) = t^{s - 1 - o(1)}  as t → ∞  for s ≥ 5  (specifically R(5, t) ∈ [Ω̃(t^{3}), Õ(t^{4})])?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No proof for s ≥ 5; Mattheus & Verstraete's June 2023 breakthrough finally determined the polynomial exponent of R(4, t) = Ω(t³/log⁴ t), leaving R(5, t) and all s ≥ 5 wide open.\nregistry_source: Erdős Problems Registry ($250 for R(4,t) [solved 2023] / General R(s,t))\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: R(3, t) = Θ(t² / log t) (Kim 1995) and R(4, t) = t^{3 - o(1)} (Mattheus-Verstraete 2023, shattering a 40-year log-exponent gap!); for s = 5, R(5, t) remains trapped between Ω̃(t³) (Bohman-Keevash) and Õ(t⁴) (AKS), with no algebraic K_5-free construction matching t^{4-o(1)}.\ncompeting_approaches: Kim (1995) & Bohman (2009) triangle-free process for R(3,t) = Θ(t²/log t); Bohman-Keevash K_s-free process Ω(t^{(s+1)/2}/...); Mattheus-Verstraete (2023, Annals of Math) Hermitian-unital pseudorandom sampling for R(4,t) = Ω(t³/log⁴ t); finite-geometry K_5-free graphs"
+}

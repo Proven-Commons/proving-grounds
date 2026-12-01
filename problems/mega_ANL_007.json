@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_007",
+  "title": "Global Classical Solutions of the Full Boltzmann Equation Far from Equilibrium",
+  "statement": "Does the full spatially inhomogeneous 3D Boltzmann equation with arbitrary smooth large initial data (far from Maxwellian equilibrium) admit unique global classical smooth solutions for all time?",
+  "field": "Kinetic Theory & Nonlinear PDEs",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1872,
+  "originators": [
+    "Ludwig Boltzmann / Hilbert (6th Problem)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Hilbert's 6th Problem Core)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-001",
+    "ANL-005",
+    "ANL-008",
+    "HUB:ARROW_OF_TIME",
+    "HUB:TURBULENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂_t f + v·∇_x f = Q(f, f)  on ℝ³_x × ℝ³_v × [0, ∞)  ==>  global smooth f ∈ C^∞ ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; Imbert-Silvestre-Villani conditional regularity and Deng-Hani-Ma Hilbert-6th scaling derivations (2025) are major recent human milestones.\nregistry_source: Hilbert's 6th Problem (Kinetic-to-Hydrodynamic Limit) / Villani ICM Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Guillen & Silvestre (2023) proved global regularity for the homogeneous Landau equation via Fisher information monotonicity, and Deng-Hani-Ma (2025) derived Boltzmann from hard spheres on kinetic-to-fluid scales; unconditional large-data global smooth solutions to spatially inhomogeneous Boltzmann stay open!\ncompeting_approaches: DiPerna-Lions (1989) renormalized weak solutions (uniqueness unknown); Imbert-Silvestre (2022) conditional regularity assuming bounded mass/energy/entropy densities; Guillen-Silvestre (2023) Fisher information monotonicity for Landau equation; Deng-Hani-Ma (2025) long-time hard-sphere derivation"
+}

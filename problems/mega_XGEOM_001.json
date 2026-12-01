@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_001",
+  "title": "Non-2-Torsion in the Smooth Knot Concordance Group (Kirby Problem 1.92)",
+  "statement": "Does the smooth knot concordance group C of knots in S^3 contain ANY element of finite order greater than 2 (in particular, order 4, since negative amphichiral knots yield order 2 and algebraic concordance admits 4-torsion)?",
+  "field": "Knot Theory & 4-Dimensional Topology",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1966,
+  "originators": [
+    "Ralph H. Fox & John Milnor (Kirby Problem 1.92)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Kirby List #1.92)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:SPC4",
+    "XGEOM-004",
+    "XGEOM-007"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ knot K ∈ C:  2 < ord_C([K]) < ∞   (e.g., [K]^4 = 0, [K]^2 ≠ 0 in smooth concordance C) ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; Levine proved algebraic concordance has only 2-torsion and 4-torsion, yet whether the geometric smooth knot concordance group C has ANY finite-order element of order > 2 remains completely open\nregistry_source: Kirby Problem List (#1.92) / Livingston Concordance Survey / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Countless negative amphichiral knots have exact order 2 (e.g., figure-eight knot), while EVERY tested algebraically 4-torsion knot has turned out to have infinite geometric order via Casson–Gordon or Heegaard Floer invariants; existence of any finite order > 2 remains wide open\ncompeting_approaches: Casson–Gordon signatures & Cochran–Orr–Teichner solvable filtration; Livingston–Naik obstructions ruling out algebraic 4-torsion on specific knot families; Heegaard Floer & Khovanov involutive concordance invariants (Hendricks–Manolescu)"
+}

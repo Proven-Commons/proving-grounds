@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_051",
+  "title": "Furstenberg's ×2, ×3 Invariant Measure Conjecture",
+  "statement": "Must every Borel probability measure μ on the circle ℝ/ℤ that is simultaneously invariant and ergodic under both T_2(x) = 2x mod 1 and T_3(x) = 3x mod 1 be either finitely supported on rational points or the uniform Lebesgue measure?",
+  "field": "Ergodic Theory & Homogeneous Dynamics",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "Hillel Furstenberg"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Abel / Fields Lineage)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-062",
+    "ANL-064",
+    "GEOM-066",
+    "HUB:COLLATZ"
+  ],
+  "related": [],
+  "notes": "formal_expression: μ ergodic (×2, ×3)-invariant on 𝕋¹  ==>  μ = Lebesgue  or  μ finitely supported on ℚ/ℤ ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; zero-entropy singular invariant measures resist all known Lindenstrauss/Rudolph entropy techniques.\nregistry_source: Furstenberg (1967) Disjointness in Ergodic Theory / Lindenstrauss ICM Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved by Rudolph (1990) whenever the measure has positive entropy for ×2 or ×3 (and Furstenberg proved the topological orbit-closure version in 1967); ruling out non-atomic ZERO-ENTROPY invariant measures remains one of ergodic theory's deepest open mysteries.\ncompeting_approaches: Rudolph (1990) & Johnson (1992) proof assuming positive entropy h_μ(×2) > 0; Host (1995) & Lindenstrauss (2006) measure rigidity for higher-rank torus actions; Bourgain-Lindenstrauss-Michel-Venkatesh effective bounds; Shmerkin/Wu dimension slicing"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_071",
+  "title": "Irrationality of Odd Zeta Values (zeta(5), zeta(7), ...) & Catalan's Constant",
+  "statement": "Are all odd Riemann zeta values ζ(5), ζ(7), ζ(9), ... and Catalan's constant G = ∑ (-1)^n / (2n+1)^2 irrational, and are 1, π, ζ(3), ζ(5), ... algebraically independent over Q?",
+  "field": "Transcendental Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1735,
+  "originators": [
+    "Leonhard Euler / Roger Apéry (1978) / Eugène Catalan (1865)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-070",
+    "NT-075",
+    "NT-068",
+    "NT-032"
+  ],
+  "related": [],
+  "notes": "formal_expression: ζ(2k+1) ∉ ℚ (∀k ≥ 2),  G = L(2, χ_{-4}) ∉ ℚ,  tr.deg_ℚ ℚ(π, ζ(3), ζ(5),...) = ∞ ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Apéry / Ball-Rivoal / Catalan Constant Frontier; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Apéry proved ζ(3) irrational (1978); Rivoal/Zudilin proved infinitely many odd ζ(2k+1) and at least one of ζ(5), ζ(7), ζ(9), ζ(11) are irrational; landmark 2024 breakthrough by Calegari-Dimitrov-Tang proved L(2, χ_{-3}) irrational, yet ζ(5) and Catalan's constant G remain open\ncompeting_approaches: Holonomy bounds & Calegari-Dimitrov-Tang modular-form irrationality method; Ball-Rivoal & Zudilin hypergeometric series; motivic multiple zeta values (Brown)"
+}

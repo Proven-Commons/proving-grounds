@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_050",
+  "title": "Hilbert's 16th Problem (Part II: Limit Cycles of Planar Polynomial Vector Fields)",
+  "statement": "For every degree n ≥ 2, is the maximum number H(n) of isolated periodic orbits (limit cycles) of a planar polynomial ODE system dx/dt = P_n(x, y), dy/dt = Q_n(x, y) finite—and what is its sharp growth rate as a function of n?",
+  "field": "Ordinary Differential Equations & Dynamical Systems",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1900,
+  "originators": [
+    "David Hilbert"
+  ],
+  "prize": {
+    "label": "Hilbert's 23 Problems / Smale's 13th Problem",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-037",
+    "ANL-055",
+    "ANL-061",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: H(n) = sup_{deg(P),deg(Q) ≤ n} #{ limit cycles of (P, Q) } < ∞  (even for n = 2)?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; even proving uniform finiteness H(2) < ∞ for quadratic planar systems resists symbolic and analytic methods.\nregistry_source: Hilbert's 23 Problems (#16) / Smale's 13th Problem (1998)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Individual systems have finitely many limit cycles (Ilyashenko/Écalle), and H(2) ≥ 4 (Shi 1979) while H(n) = Ω(n² log n); remarkably, EVEN H(2) < ∞ for quadratic planar ODEs remains completely unproved after 126 years!\ncompeting_approaches: Ilyashenko & Écalle individual finiteness theorem (each fixed system has finitely many); Binyamini-Novikov-Yakovenko doubly-exponential bound for infinitesimal Hilbert 16th (Abelian integrals); Roussarie finite cyclicity of polycycles; Christopher-Lloyd lower bound Ω(n² log n)"
+}

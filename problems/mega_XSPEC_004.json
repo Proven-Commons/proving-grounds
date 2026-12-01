@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XSPEC_004",
+  "title": "Quantitative Statistical Error-Rate Foundations of Forensic Pattern-Comparison Evidence",
+  "statement": "Can validated, reproducible, population-calibrated probabilistic likelihood-ratio models and black-box error-rate distributions replace subjective examiner 'match' testimony across firearms toolmarks, latent fingerprints, bitemarks, footwear, and complex DNA mixtures?",
+  "field": "Forensic Statistics & Applied Decision Theory",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2009,
+  "originators": [
+    "U.S. National Academy of Sciences (2009) & PCAST Forensic Science Report (2016)"
+  ],
+  "prize": {
+    "label": "NIST CSAFE / National Academies Forensic Reliability Program",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:CAUSAL_INFERENCE",
+    "XSPEC-022",
+    "XSPEC-013"
+  ],
+  "related": [],
+  "notes": "formal_expression: LR = P(E | H_p, I) / P(E | H_d, I)  with calibrated false-positive rate FPR(E) and open-set generalization\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No universal validated statistical standard across all pattern domains; open-set black-box error rates and objective likelihood-ratio algorithms remain contested in courts as of 2026\nregistry_source: NAS 2009 / PCAST 2016 / NIST OSAC & CSAFE Standards\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: While single-source DNA has rock-solid statistical foundations, firearms/toolmarks, footwear, handwriting, and degraded touch-DNA mixtures still suffer contested inconclusive-rate accounting and insufficient open-population error-rate studies across judicial standards\ncompeting_approaches: 3D confocal topography & machine-learning toolmark score-based likelihood ratios (NIST/CSAFE); large multi-examiner black-box studies; probabilistic genotyping validation for >4-person degraded DNA mixtures"
+}

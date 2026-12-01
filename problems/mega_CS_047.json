@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_047",
+  "title": "Exact First-Order Oracle Complexity of Smooth Non-Convex & Min-Max Optimization",
+  "statement": "What is the exact dimension-free and dimension-dependent first-order oracle complexity of computing ε-approximate local minima, stationary points of nonsmooth Lipschitz non-convex objectives, and local Nash/Stackelberg equilibria in non-convex–non-concave min-max games?",
+  "field": "Continuous Optimization & Complexity",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1983,
+  "originators": [
+    "Arkadi Nemirovski & David Yudin / Yurii Nesterov / Yair Carmon, John Duchi, Oliver Hinder & Aaron Sidford"
+  ],
+  "prize": {
+    "label": "Optimization Society / COLT–NeurIPS Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-022",
+    "CS-041",
+    "STAT-038",
+    "STAT-039",
+    "LOG-038"
+  ],
+  "related": [],
+  "notes": "formal_expression: Find x: ‖∇f(x)‖ ≤ ε  (non-convex nonsmooth)  or  Local Min-Max of min_x max_y f(x,y):   Exact poly(1/ε, d) bounds ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — central mathematical optimization frontier powering modern ML\nregistry_source: Optimization Complexity Open Problems (Carmon / Daskalakis / Nesterov)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Daskalakis et al. proved computing local min-max equilibria is PPAD-complete even for smooth objectives, while tight dimension-dependent randomized zero/first-order complexity for Goldstein stationarity and adaptive optimizers (Adam/Muon) on deep non-convex landscapes remains open\ncompeting_approaches: Carmon–Duchi–Hinder–Sidford tight Ω(ε^{-2}) / Ω(ε^{-12/7}) smooth non-convex lower bounds; Zhang–Lin–Jegelka–Sra–Jadbabaie Goldstein stationary points for nonsmooth objectives; Daskalakis–Skoulakis–Zampetakis (2021) PPAD-completeness of non-convex–non-concave min-max!"
+}

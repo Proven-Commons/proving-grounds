@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_041",
+  "title": "Microscopic Mechanism of Ice Surface Premelting & Slipperiness Across Temperatures",
+  "statement": "What exact molecular balance of intrinsic quasi-liquid premelting, cold-displacement amorphization, frictional melt lubrication, and nanoscale viscoelasticity makes ice extraordinarily slippery down to -100 °C where pressure melting fails?",
+  "field": "Surface Physics & Cryogenic Solids",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1850,
+  "originators": [
+    "Michael Faraday, James Thomson, Osborne Reynolds & Daniel Bonn"
+  ],
+  "prize": {
+    "label": "Classic Surface Physics Open Problem",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-051",
+    "CHEM-010",
+    "CHEM-013",
+    "CHEM-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: μ_{ice}(T, v) ~ 0.005–0.05  via Quasi-Liquid Layer (h_{QLL} ~ 1–10 nm) + Shear-Induced Amorphous Film\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; neural-network ab initio MD (MB-pol / MLP) simulates ice-interface premelting layers\nregistry_source: Physics Today / PNAS & Nature (2024 Atomic-Scale Ice Premelting Imaging)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Cryogenic AFM directly imaged stacking-fault-seeded premelting on ice Ih at ~120 K (Nature 2024), and 2025 atomistic modeling proposed dipole-driven shear amorphization even at very low T, yet a complete quantitative friction law across T and sliding speeds remains open\ncompeting_approaches: qPlus atomic force microscopy of hexagonal/cubic ice surfaces (Jiang et al., Nature 2024); sum-frequency generation (SFG) vibrational spectroscopy; cold-displacement amorphization theory (Müser 2025); high-speed cryotribology"
+}

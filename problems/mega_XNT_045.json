@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_045",
+  "title": "Breaking the Burgess q^{1/4} Character-Sum Barrier Unconditionally",
+  "statement": "For arbitrary prime moduli q and non-principal Dirichlet characters χ (mod q), can one unconditionally prove non-trivial cancellation |∑_{n ≤ N} χ(n)| = o(N) at ANY length N = q^{1/4 - δ} strictly below Burgess's 1957 1/4 threshold?",
+  "field": "Analytic Number Theory & Multiplicative Character Sums",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "David A. Burgess (extending Vinogradov's least quadratic non-residue conjecture)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (69-Year Analytic Number Theory Barrier)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:GRH",
+    "HUB:RIEMANN",
+    "XNT-030",
+    "XNT-043"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃δ > 0:  ∀ prime q, non-principal χ (mod q),  |∑_{n ≤ q^{1/4 - δ}} χ(n)| = o(q^{1/4 - δ}) ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; the q^{1/4 + ε} length threshold for nontrivial cancellation in ∑_{n ≤ N} χ(n) has stood completely unbroken for prime moduli q since 1957\nregistry_source: Burgess 1957 / Iwaniec–Kowalski Analytic Number Theory / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Petrow & Young (2020–2023) remarkably broke the Burgess 3/16 convexity barrier for L(1/2, χ) down to the Weyl exponent 1/6 for ALL Dirichlet characters, yet for SHORT character sums ∑_{n ≤ N} χ(n) modulo a prime q, the 1957 Burgess length threshold N > q^{1/4 + ε} (and least quadratic non-residue q^{1/(4√e)}) remains totally unbroken\ncompeting_approaches: Burgess amplification + Weil Riemann Hypothesis for curves over 𝔽_q (gives 1/4); Heath-Brown / Petrow–Young Weyl-exponent subconvexity for L(1/2, χ) (q^{1/6}); Postnikov smooth-moduli breaking (works only for powerful q, not prime q)"
+}

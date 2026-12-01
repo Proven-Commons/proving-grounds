@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_025",
+  "title": "Polymer Drag Reduction Maximum Asymptote (Virk's Asymptote) Microscopic Origin",
+  "statement": "Why do parts-per-million traces of long-chain polymers slash turbulent pipe friction by up to 80% yet universally saturate at Virk's Maximum Drag Reduction (MDR) asymptote regardless of polymer chemistry, molecular weight, or concentration?",
+  "field": "Turbulent Complex Fluids",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1948,
+  "originators": [
+    "B. A. Toms (1948), P. S. Virk (1970), K. R. Sreenivasan & Michael Graham"
+  ],
+  "prize": {
+    "label": "Classical Fluid Turbulence & Rheology Mystery",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-001",
+    "FLD-006",
+    "FLD-024",
+    "CM-055"
+  ],
+  "related": [],
+  "notes": "formal_expression: U^+_{MDR}(y^+) = 11.7 ln(y^+) - 17.0   (Universal upper bound independent of polymer species!)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; viscoelastic wall-bounded DNS probes hibernation cycles and EIT limits\nregistry_source: Annual Review of Fluid Mechanics (White–Mungal / Xi 2019) / Fluid Turbulence Canon\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Evidence points to MDR being a self-sustaining Elasto-Inertial Turbulence state replacing suppressed Newtonian vortices, yet why its mean velocity profile matches the universal 11.7 ln(y+) - 17.0 law across all polymer/surfactant additives lacks an analytical derivation\ncompeting_approaches: Elasto-Inertial Turbulence (EIT) universal lower floor (Samanta–Hof–Dubief); Newtonian 'hibernating turbulence' edge-state theory (Graham); polymer scission & extensional viscosity damping of quasi-streamwise vortices"
+}

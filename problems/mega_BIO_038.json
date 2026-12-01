@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_038",
+  "title": "Allosteric Signal Propagation Across Protein Domains Without Large Conformational Shifts",
+  "statement": "How does ligand binding or a single distant mutation propagate functional energy >30 Å across a folded protein—including purely entropic dynamic allostery with zero average crystal-structure change?",
+  "field": "Molecular Biophysics & Enzymology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "Jacques Monod, Jeffries Wyman & Jean-Pierre Changeux / Daniel Koshland / Rama Ranganathan"
+  ],
+  "prize": {
+    "label": "NIH NIGMS Structural Allostery Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-003",
+    "BIO-040",
+    "MED-002",
+    "MED-017"
+  ],
+  "related": [],
+  "notes": "formal_expression: ΔΔG_{allostery} = ΔΔH − T ΔΔS  across distant sites |r_A − r_B| > 30 Å with ⟨Δr_{backbone}⟩ ≈ 0\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Evolutionary coevolution & deep-mutational-scanning ML map allosteric sectors; predictive de novo engineering of long-range allosteric switches remains hard\nregistry_source: Biophysical Society / Chemical Biology Grand Challenges\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Massive deep-mutational-scanning allosteric atlases (Nature 2024–2025) revealed sparse energetic highways connecting surface cryptic pockets to active sites, yet predictive forward design of synthetic allosteric drugs remains difficult\ncompeting_approaches: Room-temperature multiconformer X-ray crystallography & NMR relaxation dispersion; exhaustive double-mutant thermodynamic cycle maps (MoCHI/Faure-Lehner); statistical coupling coevolution analysis; elastic network & MD path tracing"
+}

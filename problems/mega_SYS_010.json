@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_010",
+  "title": "Closing the Sim-to-Real Reality Gap for Deformable, Granular & Fluid-Coupled Manipulation",
+  "statement": "Can differentiable GPU physics engines coupled to online tactile system identification simulate nonlinear friction, tearing, cloth, granular soil, and fluid-structure interaction accurately enough that policies trained purely in simulation transfer zero-shot to physical hardware?",
+  "field": "Robot Simulation & Transfer Learning",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2017,
+  "originators": [
+    "Robotics Learning & Differentiable Physics Community (MuJoCo / Isaac / Genesis)"
+  ],
+  "prize": {
+    "label": "CoRL / ICRA Sim-to-Real Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-012",
+    "AI-048",
+    "SYS-004",
+    "HUB:FRACTURE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Zero-Shot Transfer |J_{real}(π_{sim}) - J_{sim}(π_{sim})| < ε  for Non-Rigid Cloth, Granular, Viscous & Fracture Contacts\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active 2025-2026 robotics bottleneck; rigid-body sim-to-real works cleanly via domain randomization, whereas cloth, cables, food, soil & viscous fluids still break policies\nregistry_source: RSS / CoRL Sim-to-Real & Physics Simulation Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: GPU simulators now run 100,000× real time for rigid articulated robots, yet accurately modeling micro-asperity stick-slip friction, cable entanglement, wet dough, and tearing fabric without hand-tuned physics parameters remains wide open\ncompeting_approaches: GPU-accelerated Material Point Method (MPM) & Finite Element differentiable engines (Genesis / Warp / MJX); real-to-sim-to-real Gaussian-splat digital cousins; online tactile/force residual adaptation"
+}

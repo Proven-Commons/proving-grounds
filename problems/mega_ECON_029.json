@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_029",
+  "title": "Microfoundations of Money, Endogenous Credit Creation & Persistent Liquidity Traps",
+  "statement": "Why does intrinsically worthless fiat paper hold stable positive value across generations despite Arrow-Debreu general equilibrium having no room for money—and how do commercial-bank endogenous credit creation and zero-lower-bound liquidity traps interact dynamically?",
+  "field": "Monetary Theory & Banking",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1936,
+  "originators": [
+    "John Maynard Keynes / Nobuhiro Kiyotaki & Randall Wright / Paul Krugman / Richard Werner"
+  ],
+  "prize": {
+    "label": "Handbook of Monetary Economics Foundational Problem",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-001",
+    "ECON-007",
+    "ECON-023",
+    "ECON-026",
+    "PHIL-017"
+  ],
+  "related": [],
+  "notes": "formal_expression: Arrow-Debreu Frictionless World (No Money Needed)  vs.  Search-Friction / Credit-Creation / Liquidity-Trap Reality\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Not Applicable (Foundational Monetary Theory)\nregistry_source: Journal of Monetary Economics / Handbook of Monetary Economics\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Central banks explicitly acknowledged commercial banks create deposits endogenously through lending (not mechanical reserve multipliers), yet unifying search-theoretic money, bank balance-sheet credit cycles, and macro DSGE/HANK remains incomplete\ncompeting_approaches: Kiyotaki-Wright & Lagos-Wright New Monetarist Search Models; Endogenous Bank Credit-Creation Models (Bank of England McLeay et al., Jakab-Kumhof); Fiscal Backing / Chartalism; Negative-Rate & Helicopter-Money Liquidity-Trap Escape Models"
+}

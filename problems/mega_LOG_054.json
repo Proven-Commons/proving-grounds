@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_054",
+  "title": "Algorithmic Isomorphism & Elementary Theory Problems for One-Relator & Hyperbolic Groups",
+  "statement": "Is the isomorphism problem algorithmically decidable for all one-relator groups ⟨X | r = 1⟩, and is the elementary theory of every torsion-free hyperbolic group decidable?",
+  "field": "Geometric Group Theory & Algorithmic Logic",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1911,
+  "originators": [
+    "Max Dehn / Wilhelm Magnus / Zlil Sela / Olga Kharlampovich & Alexei Myasnikov"
+  ],
+  "prize": {
+    "label": "Dehn's 1911 Problems Legacy",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-019",
+    "LOG-029",
+    "LOG-053",
+    "CS-008"
+  ],
+  "related": [],
+  "notes": "formal_expression: Isomorphism(⟨X | r=1⟩, ⟨Y | s=1⟩) ∈? Decidable;   Th(G_hyperbolic) ∈? Decidable\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — classic group-theoretic decision frontier\nregistry_source: Kourovka Notebook / Dehn's Problems Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Dahmani–Guirardel solved isomorphism for all hyperbolic groups, and Jaikin-Zapirain / Louder–Wilton (2022–2025) proved coherence of all one-relator groups, yet the general isomorphism problem for non-hyperbolic one-relator groups remains open after a century\ncompeting_approaches: Magnus hierarchy & Linton–Louder–Wilton one-relator coherence/hyperbolicity breakthroughs (2022–2025); Sela & Kharlampovich–Myasnikov JSJ decompositions solving Tarski's problem for free groups; Dahmani–Guirardel hyperbolic isomorphism"
+}

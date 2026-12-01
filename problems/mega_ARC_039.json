@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_039",
+  "title": "Hospital & Surgical Suite Human Factors: Eliminating Spatial Medical Errors and Nosocomial Transmission",
+  "statement": "Hospital-acquired infections, nurse fatigue, alarm desensitization, and preventable medical errors kill hundreds of thousands yearly; how can standardized handedness rooms, antimicrobial surfaces, quiet acoustic bays, and error-proof spatial workflows eliminate architecture-induced clinical harm?",
+  "field": "Healthcare Architecture & Clinical Ergonomics",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1984,
+  "originators": [
+    "Roger Ulrich / Pascale Carayon (SEIPS) / Center for Health Design"
+  ],
+  "prize": {
+    "label": "Center for Health Design / WHO Patient Safety",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-003",
+    "ARC-015",
+    "ARC-027",
+    "ARC-016",
+    "ARC-033"
+  ],
+  "related": [],
+  "notes": "formal_expression: Clinical Workflow Ergonomics + Laminar Air/Surface Hygiene + Alarm-Fatigue Acoustics -> Zero Preventable Harm\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Clinical Human-Factors & Spatial Design Frontier\nregistry_source: Center for Health Design / AHRQ Patient Safety / SEIPS\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Hospital alarm fatigue still causes missed critical events while legacy multi-bed wards spread multidrug-resistant pathogens; translating systems-engineering SEIPS human factors into cost-constrained hospital architecture remains uneven\ncompeting_approaches: Same-handed standardized ICU/OR room layouts; decentralized nurse stations with clear sightlines; copper/antimicrobial touch surfaces & Far-UVC air; full-scale VR clinical simulation pre-construction mockups"
+}

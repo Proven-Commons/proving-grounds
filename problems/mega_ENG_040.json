@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_040",
+  "title": "Spacecraft Radiation Shielding Against Galactic Cosmic Rays (GCRs) & Secondary Neutron Cascades",
+  "statement": "High-Z heavy ions (HZE) in Galactic Cosmic Rays penetrate aluminum hulls and shatter nuclei into deadly secondary neutron showers; how can lightweight spacecraft or active superconducting magnetic shields protect Mars crews from >1 Sv career cancer and CNS doses?",
+  "field": "Spacecraft Structural & Nuclear Shielding Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1961,
+  "originators": [
+    "NASA Space Radiation Biology & Shielding Community"
+  ],
+  "prize": {
+    "label": "NASA Human Research Program Space Radiation Shielding",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-002",
+    "ENG-007",
+    "ENG-009",
+    "HUB:SUPERCONDUCTIVITY",
+    "ARC-034"
+  ],
+  "related": [],
+  "notes": "formal_expression: GCR Heavy-Ion Energy ~ 1 GeV/nucleon -> Passive Mass Shield > 50 g/cm^2 vs. Active B-Field > 5-10 T Toroid\nstatus_2026: Completely Open\nai_verification_nov2026: None — Particle-Transport & Materials Engineering Frontier\nregistry_source: NASA Space Radiation Element / ESA Deep-Space Exploration\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Aluminum shields can actually worsen secondary neutron dose; passive water/polyethylene walls work for solar particle events but remain far too massive to block GeV GCR ions on 2-3 year Mars missions without ultra-fast propulsion\ncompeting_approaches: Hydrogen-rich boron-nitride nanotube & polyethylene structural composites; water-wall habitable sleeves; lightweight HTS superconducting magnetic deflection toroids; fast nuclear propulsion cutting transit time"
+}

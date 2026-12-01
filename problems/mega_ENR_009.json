@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_009",
+  "title": "Cost-Competitive Zero-Carbon Primary Steelmaking (Hydrogen DRI & Molten Oxide Electrolysis)",
+  "statement": "Steelmaking emits ~7-8% of global CO2 because coke reduces iron ore (Fe2O3) at 1,500 °C; can green-hydrogen direct reduction (working with low-grade ores) or direct molten oxide electrolysis (MOE) match blast-furnace steel cost (~$500/ton) at 2-billion-ton global scale?",
+  "field": "Industrial Decarbonization & Metallurgical Engineering",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2010,
+  "originators": [
+    "Donald Sadoway (Boston Metal) / HYBRIT Consortium / Green Steel Community"
+  ],
+  "prize": {
+    "label": "Mission Possible Partnership / DOE Green Steel Demonstrations",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-019",
+    "ENR-024",
+    "ENR-023",
+    "ENG-003",
+    "ENR-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: Fe2O3 + 3 H2 -> 2 Fe + 3 H2O  OR  Fe2O3 + Electricity ==[Inert Anode, 1600 C]==> 2 Fe + 1.5 O2\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — High-Temperature Electrochemistry & Metallurgy Frontier\nregistry_source: DOE Industrial Decarbonization / Mission Possible Partnership Steel\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: HYBRIT and Stegra built early H2-DRI plants, yet cheap green hydrogen (<$1.50/kg), abundant direct-reduction-grade ore scarcity, and long-lived inert MOE anodes at 1,600 °C keep zero-carbon steel 20-40% pricier than coal blast furnaces\ncompeting_approaches: Green-H2 DRI + electric smelting furnace (ESF) handling abundant low-grade iron ore; direct Molten Oxide Electrolysis (Boston Metal inert chromium-alloy anode); aqueous low-temp iron electrowinning (Electra)"
+}

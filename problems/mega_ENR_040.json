@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_040",
+  "title": "Large-Scale Ocean Wave, Tidal Stream & Salinity-Gradient Blue Energy Survivability and LCOE Parity",
+  "statement": "Ocean waves and predictable tidal streams hold terawatts of dense, low-variability clean energy near coastal megacities—yet 50 years of wave-energy startups have been battered into bankruptcy by 100-year rogue storms, saltwater corrosion, biofouling, and costly marine vessels; can any marine converter hit <$60/MWh?",
+  "field": "Marine Renewable Energy Engineering",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1974,
+  "originators": [
+    "Stephen Salter (Salter's Duck) / Marine Energy Engineering Community"
+  ],
+  "prize": {
+    "label": "DOE PacWave / EMEC Orkney / EU Ocean Energy",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-043",
+    "ENG-033",
+    "ENR-007",
+    "ENR-002",
+    "ENG-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: Survival Load (50-yr Rogue Wave) ~ 100x Average Operating Power -> Brutal Capex-per-MWh Structural Penalty\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — Marine Hydrodynamic & Structural Reliability Frontier\nregistry_source: DOE Water Power Technologies / IEA-OES / EMEC Orkney\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Grid-connected tidal turbines (Orbital O2, MeyGen) ran reliably in Scotland for years with predictable output, yet wave energy LCOE sits >$200-400/MWh—unable to compete with offshore wind and solar+storage outside remote island/offshore niches\ncompeting_approaches: Submerged pressure-differential / storm-diving wave converters; tethered underwater tidal kites (Minesto); dielectric-elastomer soft wave harvesters; nanoporous reverse-electrodialysis salinity-gradient (osmotic) power at river estuaries"
+}

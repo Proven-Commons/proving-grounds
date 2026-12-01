@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_060",
+  "title": "Allosteric & Covalent Druggability of Intrinsically Disordered Protein Chemical Space",
+  "statement": "Because ~30–40% of human proteins (including master oncogenes like c-MYC and neurodegeneration drivers α-synuclein/tau) are Intrinsically Disordered Proteins (IDPs) lacking stable 3D binding pockets, what general small-molecule chemical principles enable selective high-affinity modulation or targeted degradation?",
+  "field": "Medicinal & Chemical Biology",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2002,
+  "originators": [
+    "Peter Wright, Jane Dyson, Michele Vendruscolo & Kevan Shokat"
+  ],
+  "prize": {
+    "label": "Undruggable Proteome & Medicinal Chemistry Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-008",
+    "CHEM-014",
+    "CHEM-058",
+    "HUB:DRUG_DESIGN",
+    "HUB:ALZHEIMERS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Small Molecule L + Dynamic IDP Ensemble {C_1..C_M}  ⇒  Selective Entropic/Fuzzy Shift ΔG_{ens} < -10 kcal/mol\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; generative ensemble MD & chemoproteomics probe transient cryptic pockets\nregistry_source: Nature Reviews Drug Discovery / Undruggable Proteome (~80% Human Targets) Challenge\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Kevan Shokat's covalent KRAS-G12C inhibitors cracked one historic 'undruggable' target and condensate-modulating small molecules entered clinical pipelines, yet rational structure-based design of potent, selective, drug-like binders for truly disordered transcription factors (MYC, p53 mutants) and amyloid monomers remains largely unsolved\ncompeting_approaches: Dynamic 'fuzzy-binding' kinetic trapping & condensate-partitioning therapeutics; electrophilic covalent chemoproteomics (Cravatt) & molecular-glue degraders (PROTACs/LYTACs); NMR + ML conformational-ensemble generative ligand design"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_057",
+  "title": "Exact Enumeration and Growth Rate of Planar Polyominoes (Klarner's Constant)",
+  "statement": "What is the exact value of Klarner's constant λ = lim_{n→∞} A(n)^{1/n} governing the exponential growth of fixed planar polyominoes (lattice animals) of n unit squares on ℤ², and does the exact sub-exponential critical exponent θ equal -1 (A(n) ~ C λ^n / n)?",
+  "field": "Enumerative Combinatorics",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "David A. Klarner / Solomon Golomb"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-056",
+    "COMB-058",
+    "HUB:PERCOLATION",
+    "GEOM-003"
+  ],
+  "related": [],
+  "notes": "formal_expression: λ = lim_{n→∞} A(n)^{1/n} ∈ [4.00253, 4.5252]  (numerical ≈ 4.0625696);  A(n) ~ C λ^n n^{-1} ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No closed-form value; Barequet-Ben-Shachar (2022-2024) pushed exact counts past n = 70 (Jensen) and tightened rigorous bounds to 4.00253 ≤ λ ≤ 4.5252 while numerical estimates hover around λ ≈ 4.0625696.\nregistry_source: Klarner (1967) / Barequet-Rote-Shalah Polyomino Growth Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Exact enumeration reaches n = 70 (Jensen) with rigorous bounds 4.00253 ≤ λ ≤ 4.5252 (Barequet et al. 2022); proving even a closed-form algebraic/transcendental characterization of λ or rigorously establishing the Parisi-Sourlas exponent θ = -1 remains completely open!\ncompeting_approaches: Madras (1999) proof of existence of ratio limit A(n+1)/A(n) → λ; Barequet-Rote-Shalah (2016) & Barequet-Ben-Shachar (2022) improved lower bound > 4.00253 via twisted cylinders; Barequet-Shalah (2022) improved upper bound ≤ 4.5252; Parisi-Sourlas dimensional reduction (link to 0D Lee-Yang gas)"
+}

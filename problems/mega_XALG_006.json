@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XALG_006",
+  "title": "Thompson's Conjugacy Class Covering Conjecture (G = C^2)",
+  "statement": "Does EVERY finite non-abelian simple group G contain a single conjugacy class C whose product with itself covers the entire group (C · C = G)?",
+  "field": "Finite Simple Group Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "John Griggs Thompson"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XALG-007",
+    "XALG-012",
+    "XNT-021"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ non-abelian finite simple group G, ∃ conjugacy class C ⊂ G:  C · C = G\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for remaining small-field finite simple groups of Lie type; Ellers–Gordeev proved it for all fields of size > 8 and all alternating/sporadic groups\nregistry_source: Arad–Herzog 1985 / Ellers–Gordeev 1998 / Kourovka Notebook\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all alternating groups, all 26 sporadic groups, and all groups of Lie type over fields of size > 8 (Ellers–Gordeev 1998); because Thompson's conjecture strictly implies Ore's commutator conjecture, closing the remaining small-field exceptional and classical Lie-type cases (q ≤ 8) remains an active finite-group frontier\ncompeting_approaches: Ellers–Gordeev Gauss-decomposition proof (fields |𝔽_q| > 8); character-sum Frobenius structure constants; Larsen–Shalev–Tiep Deligne–Lusztig character estimates for tiny fields q ∈ {2, 3, 4, 5, 7, 8}"
+}

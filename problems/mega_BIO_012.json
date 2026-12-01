@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_012",
+  "title": "The Archaeal–Bacterial Lipid Divide & Evolution of Cellular Membranes",
+  "statement": "Why do Bacteria (and Eukaryotes) build cell membranes from glycerol-3-phosphate ester fatty acids while Archaea use mirror-image glycerol-1-phosphate ether isoprenoids—and what membrane did LUCA possess?",
+  "field": "Origins of Life & Evolutionary Cell Biology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1977,
+  "originators": [
+    "Carl Woese / Günter Wächtershäuser / William Martin / Nick Lane"
+  ],
+  "prize": {
+    "label": "Simons Collaboration on the Origins of Life",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-001",
+    "BIO-006",
+    "BIO-013",
+    "HUB:HOMOCHIRALITY"
+  ],
+  "related": [],
+  "notes": "formal_expression: Bacteria: D-G3P + Ester Fatty Acids   vs.   Archaea: L-G1P + Ether Isoprenoids\nstatus_2026: Completely Open\nai_verification_nov2026: Empirical / Non-Formalizable — Engineered chimeric lipid bacteria test viability; historical LUCA membrane state remains inferential\nregistry_source: Origins of Life Open Questions / Evolutionary Microbiology\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Synthetic biology demonstrated that hybrid archaeal-bacterial lipid membranes are physically viable in E. coli, contradicting early phase-separation incompatibility theories, yet why eukaryotes replaced Asgard archaeal lipids with bacterial lipids remains unsolved\ncompeting_approaches: Leaky heterochiral mixed-membrane LUCA later bifurcating via selective pressure; independent membrane emergence from mineral compartments; engineered E. coli producing stable mixed archaeal/bacterial lipids"
+}

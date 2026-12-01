@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_011",
+  "title": "Engineering C4 Photosynthetic Pathways & Rubisco Efficiency Enhancement in C3 Staple Crops (Rice & Wheat)",
+  "statement": "Rice, wheat, and soy use inefficient C3 photosynthesis, wasting ~25-40% of energy on photorespiration in heat and drought; can synthetic biology install full Kranz-anatomy C4 carbon concentration or engineered high-speed Rubisco into C3 staples to boost yields 30-50% with half the water and nitrogen?",
+  "field": "Agricultural Bioengineering & Global Food Security",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1999,
+  "originators": [
+    "John Sheehy / Jane Langdale (C4 Rice Project) / Stephen Long (RIPE)"
+  ],
+  "prize": {
+    "label": "Gates Foundation C4 Rice & RIPE Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-018",
+    "ENR-035",
+    "ENR-014",
+    "HUB:GENOTYPE_PHENO",
+    "HUB:WHOLE_CELL"
+  ],
+  "related": [],
+  "notes": "formal_expression: C3 Photorespiration Loss (~30% Carbon & Energy) -> Re-Engineered C4 Kranz Anatomy + Carboxysome Rubisco\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Plant Synthetic Biology & Genetics Frontier\nregistry_source: C4 Rice Consortium / RIPE Photosynthesis / CGIAR / FAO\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: RIPE engineered photorespiratory bypasses and rapid photoprotection recovery boosting field soybean/tobacco yields 15-25%, yet full anatomical Kranz leaf development plus synchronized two-cell C4 biochemistry in rice remains incomplete\ncompeting_approaches: Multi-gene C4 metabolic & vein-density Kranz developmental rewiring in rice; cyanobacterial carboxysome CO2-concentrating compartments in chloroplasts; photorespiratory bypasses (RIPE); AI-designed fast catalytic Rubisco enzymes"
+}

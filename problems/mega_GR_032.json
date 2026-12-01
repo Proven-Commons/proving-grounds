@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_032",
+  "title": "The Problem of Time in Quantum Gravity (Frozen Wheeler–DeWitt Formalism)",
+  "statement": "Because general covariance forces the canonical Hamiltonian constraint of quantum gravity to vanish identically (Ĥ|Ψ⟩ = 0), how does dynamical, directed time evolution emerge from a fundamentally timeless quantum state of the universe?",
+  "field": "Temporal Physics & Canonical Quantum Gravity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "John Archibald Wheeler, Bryce DeWitt, Karel Kuchař & Chris Isham"
+  ],
+  "prize": {
+    "label": "FQXi / Foundations of Time Research",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-001",
+    "GR-036",
+    "GR-042",
+    "QM-006",
+    "GR-008"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ĥ |Ψ[h_{ij}, φ]⟩ = 0  (Wheeler–DeWitt equation: ∂|Ψ⟩/∂t = 0)  vs.  iℏ ∂|ψ⟩/∂t = H|ψ⟩\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; reconciling diffeomorphism invariance (Ĥ|Ψ⟩ = 0) with unitary temporal evolution stays unsolved\nregistry_source: Kuchař & Isham Canonical Quantum Gravity Canon / Foundations of Time\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Quantum reference frame (QRF) frameworks rigorously bridged Page–Wootters and Dirac-constraint quantization in toy models, yet global clock-ambiguity ('multiple choice problem') and full 4D gravitational time remain unresolved\ncompeting_approaches: Page–Wootters relational quantum clocks; Rovelli partial/complete observables; deparametrization with matter dust/scalar clocks; unimodular gravity; causal set becoming; holography with boundary time"
+}

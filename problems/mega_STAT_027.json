@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_027",
+  "title": "Edge Universality & Quantum Unique Ergodicity of Sparse Random d-Regular Graphs",
+  "statement": "For EVERY fixed degree d ≥ 3 (including the cubic case d = 3), do the extreme eigenvalues of a uniformly random d-regular graph obey Tracy–Widom GOE₁ statistics with exact probability of being Ramanujan ≈ 69%, and do ALL bulk eigenvectors satisfy Quantum Unique Ergodicity?",
+  "field": "Random Graphs & Spectral Probability",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Noga Alon / Joel Friedman / Jiaoyang Huang, Theo McKenzie & Horng-Tzer Yau"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-006",
+    "STAT-017",
+    "STAT-026",
+    "STAT-028",
+    "CS-050"
+  ],
+  "related": [],
+  "notes": "formal_expression: λ_2(G_{n,d}) = 2√(d-1) + c_d n^{-2/3} χ_{TW_1}  ∀ fixed d ≥ 3;   ℙ(G_{n,d} Ramanujan) → F_{TW_1}(0) ≈ 0.69 ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — major 2024–2025 human breakthrough by Huang–McKenzie–Yau proving Tracy–Widom edge universality for large fixed d!\nregistry_source: Spectral Graph Theory & RMT Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Huang, McKenzie & Yau (2024–2025) achieved a breakthrough proving edge universality, Alon's conjecture sharpening, and the ~69% Ramanujan probability for all large fixed degrees d; closing the remaining finite range down to d = 3 and proving deterministic-scale QUE for all eigenvectors remain open\ncompeting_approaches: Huang–McKenzie–Yau (2024–2025) local switching & self-consistent Green's function equations (proved TW₁ & Ramanujan probability for all d ≥ d_0); Bauerschmidt–Huang–Knowles–Yau bulk universality; Bordenave–Collins polynomial method"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_011",
+  "title": "Bloch–Beilinson Conjectures on Chow Groups and Motives",
+  "statement": "Does every smooth projective variety admit a canonical functorial finite filtration F^• on rational Chow groups controlled by Ext groups in a conjectural abelian category of mixed motives, with L-function vanishing orders governing cycle ranks?",
+  "field": "Algebraic Geometry & K-Theory",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Spencer Bloch & Alexander Beilinson"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Generalizes Clay BSD)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 2,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-001",
+    "GEOM-004",
+    "GEOM-005",
+    "HUB:BSD",
+    "HUB:LANGLANDS"
+  ],
+  "related": [],
+  "notes": "formal_expression: ord_{s=r} L(H^{2r-1}(X), s) = dim_ℚ CH^r(X)_0 ⊗ ℚ ?\nstatus_2026: Completely Open\nai_verification_nov2026: No credible AI proof claim; foundational conjectures linking Chow motives and L-functions remain far beyond automated theorem proving.\nregistry_source: Beilinson (1987) Height Pairing Between Algebraic Cycles\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Generalizes Birch and Swinnerton-Dyer to all dimensions; verified only for curves, selected surfaces (Bloch's conjecture for p_g=0), and special abelian/Shimura varieties.\ncompeting_approaches: Voevodsky triangulated motives; Bloch-Kato & Beilinson regulators; Murre decomposition of the diagonal; Chow-Künneth projectors"
+}

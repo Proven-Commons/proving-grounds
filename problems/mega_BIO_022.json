@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_022",
+  "title": "Morphogenesis, Developmental Pattern Formation & Bioelectric Anatomical Target Memory",
+  "statement": "How do billions of genetically identical cells self-organize into scalable, error-correcting 3D organs and body plans—integrating morphogen gradients, mechanical forces, and bioelectric membrane voltages—and know exactly when to stop growing?",
+  "field": "Developmental Biology & Biophysics",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1952,
+  "originators": [
+    "Alan Turing / Lewis Wolpert / D'Arcy Thompson / Michael Levin"
+  ],
+  "prize": {
+    "label": "Allen Discovery Center / Synthetic Morphogenesis Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-004",
+    "BIO-031",
+    "BIO-039",
+    "MED-004",
+    "MED-007"
+  ],
+  "related": [],
+  "notes": "formal_expression: Reaction-Diffusion Morphogens + Tissue Mechanics + Bioelectric V_mem Networks ==> Target 3D Anatomy\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Spatial transcriptomics & reaction-diffusion PDEs model early patterning; programmable de novo 3D organ control remains unsolved\nregistry_source: Science 125 Unsolved Questions / Allen Discovery Center\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Light-sheet live imaging and spatial multi-omics map vertebrate embryogenesis cell-by-cell, and bioelectric interventions reprogram planarian axial polarity, yet writing an inverse compiler from desired 3D organ shape to cellular rules remains open\ncompeting_approaches: Turing reaction-diffusion & Gene Regulatory Networks; active vertex tissue mechanobiology; Levin bioelectric voltage-pattern anatomical memory; synthetic stem-cell embryoids & gastruloids"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_005",
+  "title": "Collatz Conjecture (3n + 1)",
+  "statement": "Does iterating n -> n/2 (if even) and n -> 3n + 1 (if odd) eventually reach 1 for every positive integer n?",
+  "field": "Arithmetic Dynamics",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1937,
+  "originators": [
+    "Lothar Collatz"
+  ],
+  "prize": {
+    "label": "Paul Erdős ($500) & Thwaites (£1,000) / Bakuage (¥120M)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 2,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-061",
+    "NT-085",
+    "HUB:BUSY_BEAVER",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀n ∈ ℤ_{>0}, ∃k ≥ 0: T^k(n) = 1 where T(n) = n/2 (2|n), (3n+1)/2 (2∤n)\nstatus_2026: Independent / Undecidable Suspected\nai_verification_nov2026: Formalized in Lean 4 & Coq; AI proof attempts limited to bounded verification and heuristic heuristics; suspected potentially independent of weak arithmetic\nregistry_source: Erdős Problems ($500 prize); Lagarias Bibliography; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Terence Tao (2019) proved almost all orbits attain almost bounded values in logarithmic density; verified computationally up to ~2.36×10^21; Conway proved natural piecewise-linear generalizations undecidable\ncompeting_approaches: Syracuse stochastic drift analysis; p-adic ergodic dynamics on ℤ_2; Baker's linear forms in logarithms; computability & cellular automata reductions"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_056",
+  "title": "Existence of Long-Lived Particles (LLPs), Hidden Valleys & Quirks",
+  "statement": "Could new physics at the TeV scale have escaped conventional prompt-decay LHC triggers by producing macroscopically displaced decays, emerging jets, disappearing tracks, or macroscopic 'quirk' strings?",
+  "field": "Collider Phenomenology & BSM",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "Matthew Strassler & Kathryn Zurek / LHC LLP Community"
+  ],
+  "prize": {
+    "label": "CERN HL-LHC / MATHUSLA / CODEX-b Proposals",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-004",
+    "QM-051",
+    "QM-055",
+    "QM-060"
+  ],
+  "related": [],
+  "notes": "formal_expression: c τ_{LLP} ∈ [10^{-3} m, 10^4 m]  (suppressed coupling, small Δm, or high-scale mediator)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI discovery; AI trigger pipelines at LHC Run 3 boost sensitivity to unconventional displaced decays\nregistry_source: LHC Long-Lived Particle Community White Paper / CERN PBC\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: LHC Run 3 deployed real-time scouting and anomaly-detection triggers dedicated to displaced vertices and emerging jets; auxiliary cavern detectors are proposed for the HL-LHC era\ncompeting_approaches: Dedicated surface/cavern detectors (MATHUSLA, CODEX-b, ANUBIS, FASER2); ATLAS/CMS/LHCb timing layers & real-time machine-learning displaced-vertex triggers"
+}

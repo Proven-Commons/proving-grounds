@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_022",
+  "title": "Hill's and Zarankiewicz's Crossing Number Conjectures for K_n and K_{m,n}",
+  "statement": "Are the exact planar crossing numbers of the complete graph K_n and complete bipartite graph K_{m,n} given by Guy–Hill's formula Z(n) = ¼ ⌊n/2⌋⌊(n-1)/2⌋⌊(n-2)/2⌋⌊(n-3)/2⌋ and Zarankiewicz's formula Z(m,n) = ⌊m/2⌋⌊(m-1)/2⌋⌊n/2⌋⌊(n-1)/2⌋?",
+  "field": "Topological Graph Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1954,
+  "originators": [
+    "Kazimierz Zarankiewicz (1954) & Anthony Hill / Richard Guy (1960)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-008",
+    "COMB-021",
+    "GEOM-041",
+    "COMB-023"
+  ],
+  "related": [],
+  "notes": "formal_expression: cr(K_n) = Z(n)  (open n ≥ 13)  and  cr(K_{m,n}) = Z(m, n)  (open m ≥ 7, n ≥ 11)?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No proof; flag algebras and SAT-verified shellability pushed lower bounds to 0.8594 Z(n) (Balogh-Lidický-Salazar) without closing the exact formula.\nregistry_source: Guy (1960) / Schaefer Crossing Numbers of Graphs\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Exact values proved ONLY up to K_{12} and K_{6,n} (plus K_{7,7..10}, K_{8,8..10}); asymptotics sit at ≥ 0.8594 Z(n) for K_n and ≥ 0.8594 Z(m,n) for K_{m,n}, leaving both exact formulas famously open for over 65 years.\ncompeting_approaches: Kleitman (1970) proof of Zarankiewicz for m ≤ 6; Pan-Richter (2007) cr(K_11)=100, cr(K_12)=150; Ábrego et al. shellable/bishellable drawings; Balogh-Lidický-Salazar (2019) semidefinite/flag-algebra lower bound lim cr(K_n)/Z(n) ≥ 0.8594"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_043",
+  "title": "Solar Abundance / Composition Problem (Helioseismology vs. 3D Spectroscopy)",
+  "statement": "Why do modern 3D non-LTE photospheric spectroscopy measurements of solar C, N, O abundances (Z/X ≈ 0.018) sharply clash (>5σ) with helioseismic sound-speed profiles and Borexino CNO solar neutrinos that favor higher metallicity (Z/X ≈ 0.023)?",
+  "field": "Stellar Structure & Helioseismology",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2005,
+  "originators": [
+    "Martin Asplund, Nicolas Grevesse, Jacques Sauval / Sarbani Basu & Borexino"
+  ],
+  "prize": {
+    "label": "Sandia Z-Machine / Borexino / JUNO / SNO+",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-011",
+    "ASTRO-041",
+    "ASTRO-042",
+    "QM-035"
+  ],
+  "related": [],
+  "notes": "formal_expression: (Z/X)_{Asplund 3D} ≈ 0.0181   vs.   (Z/X)_{Helioseismology + Borexino CNO} ≈ 0.0225\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI closure; CNO solar neutrinos (Borexino) and Sandia Z-Machine iron opacity experiments probe the rift\nregistry_source: Solar Modeling & Helioseismology Canon / Borexino CNO Neutrino Results\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Borexino's landmark CNO solar-neutrino detection and Magg et al.'s revised 3D NLTE analysis both leaned back toward higher solar metallicity, while Sandia Z-Machine iron opacity tests revealed unexpectedly high laboratory opacities—yet full consensus remains unreached\ncompeting_approaches: Sandia Z-Machine & NIF laboratory plasma iron/oxygen radiative-opacity measurements; Magg et al. (2022) revised 3D solar spectroscopy; Borexino & SNO+/JUNO precision CNO solar-neutrino flux; solar-core dark-matter transport checks"
+}

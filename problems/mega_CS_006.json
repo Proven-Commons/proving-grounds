@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_006",
+  "title": "Complete Derandomization: Does P = BPP and L = RL?",
+  "statement": "Can every polynomial-time randomized algorithm be simulated deterministically with polynomial slowdown (P = BPP), and can every randomized log-space algorithm be derandomized into deterministic log-space (L = RL)?",
+  "field": "Pseudorandomness & Complexity Theory",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1977,
+  "originators": [
+    "John Gill / Noam Nisan & Avi Wigderson / Russell Impagliazzo"
+  ],
+  "prize": {
+    "label": "Abel & Turing Award Lineage (Avi Wigderson 2021/2023)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-001",
+    "CS-005",
+    "CS-010",
+    "CS-013",
+    "STAT-017"
+  ],
+  "related": [],
+  "notes": "formal_expression: P =? BPP;   L =? RL   (Known: SL = L [Reingold 2005]; RL ⊆ L^{3/2}; Hoza–Pyne–Vadhan 2023–2025 space PRG gains)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — active human breakthrough area in space derandomization (L vs. RL) & targeted PRGs\nregistry_source: Pseudorandomness & Derandomization Canon (Wigderson / Vadhan)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Widely believed P = BPP and L = RL; Chen–Tell linked P = BPP to targeted hitting-set generators without non-uniform lower bounds, and L vs. RL is actively approaching L^{1+o(1)}, yet unconditional proofs of both P = BPP and L = RL remain open\ncompeting_approaches: Impagliazzo–Wigderson hardness-versus-randomness; Chen–Tell (2021–2024) equivalence between P = BPP and almost-all-inputs targeted hardness; Hoza / Pyne / Vadhan improved pseudorandom generators for read-once branching programs approaching L = RL"
+}

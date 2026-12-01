@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_049",
+  "title": "Federated & Decentralized Foundation Model Training Across Bandwidth-Limited Heterogeneous Clusters",
+  "statement": "Can frontier trillion-parameter foundation models be trained across geographically scattered, heterogeneous, low-bandwidth internet clusters—including untrusted Byzantine contributors—without collapsing convergence efficiency relative to monolithic gigawatt data centers?",
+  "field": "Distributed ML Systems",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2017,
+  "originators": [
+    "Brendan McMahan / DiLoCo & Decentralized Training Community"
+  ],
+  "prize": {
+    "label": "Decentralized & Low-Communication Training Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-038",
+    "AI-042",
+    "HW-016",
+    "HW-028"
+  ],
+  "related": [],
+  "notes": "formal_expression: Geo-Distributed Sync Bandwidth B ≪ NVLink  ∧  Byzantine Nodes f < n/3  ==>  Match Monolithic Loss(FLOPs)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active 2025-2026 distributed-AI frontier; DiLoCo/async methods scale to ~10B-100B params yet lag monolithic fabrics on trillion-param synchronization\nregistry_source: MLSys / Decentralized AI Infrastructure Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Low-communication outer-optimizer schemes (DiLoCo) cut inter-cluster bandwidth by >100× on 10B+ models in 2025-2026, yet Byzantine-resistant verification and non-IID convergence at frontier trillion-parameter scales remain unresolved\ncompeting_approaches: Distributed Low-Communication optimization (DiLoCo / Streaming DiLoCo); asynchronous pipeline parallelism with gradient compression; verifiable proof-of-learning against Byzantine poisoning; hybrid edge-cloud federation"
+}

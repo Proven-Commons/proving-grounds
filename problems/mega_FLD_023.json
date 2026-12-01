@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_023",
+  "title": "Nanoscale Confined Fluid Slip, Breakdown of Continuum Hydrodynamics & Sub-Nanometer Ion Sieving",
+  "statement": "Why does water flow nearly frictionlessly through carbon nanotubes yet face high friction on chemically identical boron-nitride nanotubes—and how do electronic 'quantum friction', anomalous dielectric collapse (ε_⊥ ≈ 2), and ionic memristance govern sub-nanometer fluid transport?",
+  "field": "Nanofluidics & Confined Liquids",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2005,
+  "originators": [
+    "Andre Geim, Lydéric Bocquet & Aleksandr Noy"
+  ],
+  "prize": {
+    "label": "Quantum Nanofluidics & Water-Energy Nexus Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-013",
+    "CM-038",
+    "CHEM-010",
+    "CHEM-015",
+    "CHEM-064"
+  ],
+  "related": [],
+  "notes": "formal_expression: l_{slip}(CNT) ~ 100–1,000 nm  ≫  l_{slip}(BNNT) ~ 1 nm;  Quantum friction η_Q ∝ ∫ dω Im[χ_e] Im[χ_w]\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; quantum-friction theory (Kavokine–Bocquet) & ab initio MD probe water-carbon interfaces\nregistry_source: Nature / Nature Materials Quantum Nanofluidics Frontier (Bocquet–Geim 2020–2026)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Angstrom-scale 2D slits revealed anomalous dielectric constant suppression of water (ε ≈ 2), nonlinear ionic memory (nanofluidic neuromorphics), and electron-phonon-coupled water friction on graphene, yet predictive unified quantum-continuum nanofluidics remains in its infancy\ncompeting_approaches: Quantum hydrodynamic fluctuation-induced plasmon–hydron coupling (Kavokine–Bocquet, Nature 2022); angstrom-slit van der Waals capillaries (Geim); fluidic ionic memristors & blue-energy osmotic power membranes"
+}

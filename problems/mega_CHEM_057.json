@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_057",
+  "title": "Molecular Identification of the Diffuse Interstellar Bands (DIBs)",
+  "statement": "What exact gas-phase molecules or molecular ions produce the >500 ubiquitous optical and near-infrared Diffuse Interstellar Band (DIB) absorption lines seen across the Milky Way and distant galaxies—of which ONLY ONE carrier (C60+, accounting for 5 bands) has been confirmed in over 100 years?",
+  "field": "Astrochemistry & Molecular Spectroscopy",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1922,
+  "originators": [
+    "Mary Lea Heger (1922), Paul Merrill, John P. Maier & Takeshi Oka"
+  ],
+  "prize": {
+    "label": "104-Year Grand Mystery of Astronomical Spectroscopy",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-056",
+    "CHEM-005",
+    "CHEM-037",
+    "HUB:FERMI_PARADOX"
+  ],
+  "related": [],
+  "notes": "formal_expression: >500 Interstellar Optical/NIR Absorption Bands (400–1300 nm):  Only 5 bands assigned (C_{60}^+, Campbell–Maier 2015); >495 unknown!\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI resolution; cryogenic helium-tag ion spectroscopy slowly tests individual gas-phase fullerene/PAH ions\nregistry_source: Century-Old Unsolved Problem in Spectroscopy & Astrochemistry (500+ Unidentified Bands)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: After Campbell & Maier (Nature 2015) unambiguously matched five NIR DIBs to buckminsterfullerene cation C60+, intensive decade-long helium-tag spectroscopy of dozens of candidate PAH ions and fullerenes has still failed to definitively identify a second DIB carrier among the remaining >500 bands\ncompeting_approaches: Cryogenic (<10 K) helium-tagged action spectroscopy of mass-selected fullerene analogues (C70+, metallofullerenes), ionized/protonated PAHs, and carbon-chain radicals; Gaia & SDSS/JWST spatial correlation mapping of DIB families"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_014",
+  "title": "Root of the Animal Tree of Life (Ctenophora-Sister vs. Porifera-Sister Phylogeny)",
+  "statement": "Were comb jellies (ctenophores, possessing complex syncytial nerve nets and muscles) or sponges (poriferans, lacking neurons) the earliest-branching sister lineage to all other animals?",
+  "field": "Phylogenomics & Evolutionary Zoology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "Casey Dunn / Daniel Rokhsar / Davide Pisani / Leonid Moroz"
+  ],
+  "prize": {
+    "label": "Earth BioGenome Project / NSF Phylogenomics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-010",
+    "BIO-015",
+    "BIO-017",
+    "NEURO-045"
+  ],
+  "related": [],
+  "notes": "formal_expression: Metazoa Root: (Ctenophora, (Porifera, ParaHoxozoa))  vs.  (Porifera, (Ctenophora, ParaHoxozoa))\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Empirical / Non-Formalizable — Synteny-based chromosomal linkage analysis shifts consensus; independent nervous-system evolution implications remain contested\nregistry_source: Nature / Science Phylogenomics Controversy\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Chromosomal synteny (Nature 2023) strongly favored Ctenophora-sister and 2023–2025 imaging revealed fused syncytial ctenophore nerve nets, yet proponents of Porifera-sister continue disputing synteny polarization and deep-branch artifacts\ncompeting_approaches: Ancient chromosomal synteny linkage comparisons (Schultz-Rokhsar 2023); site-heterogeneous CAT-GTR amino acid substitution models mitigating long-branch attraction; comparative single-cell neural evolution"
+}

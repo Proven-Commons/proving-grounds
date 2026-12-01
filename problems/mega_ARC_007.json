@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_007",
+  "title": "Zero-Waste Circular Industrial Design & Disassembly-First Material Systems",
+  "statement": "How can complex multi-material products (smartphones, EVs, composites, curtain-wall buildings) be engineered for rapid automated non-destructive disassembly and thermodynamically lossless closed-loop material recovery (>95% circularity)?",
+  "field": "Industrial Design & Circular Materials",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2002,
+  "originators": [
+    "William McDonough & Michael Braungart / Ellen MacArthur Foundation"
+  ],
+  "prize": {
+    "label": "EU Ecodesign / Ellen MacArthur Circular Economy",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-043",
+    "ENR-029",
+    "ENR-039",
+    "ENG-042",
+    "ENG-003"
+  ],
+  "related": [],
+  "notes": "formal_expression: Global Material Circularity ~ 7.2% (Declining) -> Entropy-Reversing Modular Design + Automated Disassembly\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Industrial Design & Robotic Disassembly Frontier\nregistry_source: EU Ecodesign Regulation / Ellen MacArthur Foundation / Circle Economy\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Global circularity actually declined from 9.1% to ~7.2% as virgin extraction and irreversibly glued composite assemblies outpaced recycling; cost-parity closed-loop upcycling of electronics, textiles, and building facades remains unsolved\ncompeting_approaches: Debonding-on-demand thermally/electrically switchable adhesives; mono-material architected products; Digital Product Passports + AI robotic disassembly cells; infinitely recyclable vitrimers and PDK polymers"
+}

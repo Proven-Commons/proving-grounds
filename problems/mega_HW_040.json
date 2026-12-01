@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_040",
+  "title": "Ultrafast Attosecond Petahertz Lightwave Electronics (Direct Optical-Field Electron Steering in Solids)",
+  "statement": "Can few-cycle phase-stabilized optical laser pulses directly steer coherent electron currents across nanoscale dielectric/graphene junctions at petahertz (10^15 Hz)—1,000,000× faster than GHz silicon clocks—inside compact, room-temperature integrated chips?",
+  "field": "Ultrafast Optoelectronics & Attosecond Physics",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Ferenc Krausz (2023 Nobel), Alfred Leitenstorfer, Peter Hommelhoff, Mark Stockman"
+  ],
+  "prize": {
+    "label": "ERC / Nobel-Lineage Attosecond Optoelectronics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-003",
+    "HW-008",
+    "HW-024",
+    "HW-014"
+  ],
+  "related": [],
+  "notes": "formal_expression: Optical-Field Tunneling & Ballistic Steering at f ~ 1 PHz (τ < 1 fs)  without Dielectric Breakdown or Thermal Melting\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Cutting-edge Nobel-lineage physics frontier; single petahertz (10^15 Hz) optical-field switches demonstrated in labs, yet integrated compact cascadable PHz chips are distant\nregistry_source: Attosecond Science & Petahertz Lightwave Electronics Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Sub-femtosecond petahertz logic gates and field-effect switches were demonstrated in fused silica, graphene, and GaSe using tabletop ultrafast lasers, yet requiring bulky CEP-stabilized femtosecond lasers and overcoming picosecond-to-femtosecond readout bottlenecks remain huge obstacles\ncompeting_approaches: Nano-plasmonic bowtie gold/graphene tunnel junctions driven by compact fiber lasers; lightwave-driven topological insulators & 2D van der Waals heterostructures; carrier-envelope-phase (CEP) chip-scale frequency combs"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_017",
+  "title": "Eigenstate Thermalization Hypothesis (ETH) & Quantum Many-Body Scars Universality",
+  "statement": "Under what necessary and sufficient conditions do individual energy eigenstates of isolated non-integrable quantum many-body systems satisfy ETH, and what classifies exceptions such as quantum many-body scars and Hilbert-space fragmentation?",
+  "field": "Quantum Statistical Mechanics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Conjecture",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1991,
+  "originators": [
+    "Josh Deutsch (1991) & Mark Srednicki (1994)"
+  ],
+  "prize": {
+    "label": "Simons / Quantum Many-Body Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-006",
+    "QM-016",
+    "QM-018",
+    "HUB:FAULT_TOL_QC",
+    "HUB:GLASS_TRANSITION"
+  ],
+  "related": [],
+  "notes": "formal_expression: ⟨E_m|O|E_n⟩ = O(Ē) δ_{mn} + e^{-S(Ē)/2} f_O(Ē, ω) R_{mn}  (vs. non-thermal scar subspaces)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof; exact criteria separating thermalizing Hamiltonians from weak ergodicity breaking stay open\nregistry_source: Quantum Thermalization & Rydberg-Atom Simulator Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Programmable Rydberg neutral-atom and superconducting arrays mapped persistent scar revivals and Hilbert-space shattering; a rigorous proof of ETH for any local non-random lattice Hamiltonian remains elusive\ncompeting_approaches: Free probability & higher-point ETH correlations (Foini–Kurchan); spectrum-generating algebras for scars; Rydberg atom array quench experiments (Harvard/QuEra); Krylov complexity growth"
+}

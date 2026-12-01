@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_003",
+  "title": "Zariski Cancellation Problem in Characteristic Zero (n >= 3)",
+  "statement": "If A is a finitely generated C-algebra such that A[t] ≅ C[x_1, ..., x_{n+1}] for n >= 3, must A be isomorphic to the polynomial ring C[x_1, ..., x_n]?",
+  "field": "Commutative & Affine Algebra",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1949,
+  "originators": [
+    "Oscar Zariski"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-002",
+    "ALG-009",
+    "ALG-047",
+    "ALG-064"
+  ],
+  "related": [],
+  "notes": "formal_expression: A[t] ≅ ℂ[x_1, ..., x_{n+1}]  ==>  A ≅ ℂ[x_1, ..., x_n]  (for n ≥ 3)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Zariski Cancellation Problem (Char 0); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved true for n = 1 (Abhyankar-Eakin-Heinzer) and n = 2 (Fujita, Miyanishi-Sugie, Russell); Neena Gupta (2014) famously disproved Zariski Cancellation in positive characteristic p > 0 for all n >= 3 using Asanuma threefolds; the characteristic zero case for n >= 3 remains completely open\ncompeting_approaches: Makar-Limanov invariant & locally nilpotent derivations; Miyanishi-Fujita characterization of A^2; Koras-Russell threefolds & affine birational geometry"
+}

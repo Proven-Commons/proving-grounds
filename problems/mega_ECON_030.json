@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_030",
+  "title": "Optimal Deep-Tech & Long-Horizon Innovation Financing Under Asymmetric Technical Information",
+  "statement": "Why do private capital markets systematically underfund capital-intensive, 10–20 year scientific breakthroughs (fusion, novel antibiotics, grid storage, Alzheimer's drugs) trapped in the 'Valley of Death', and what financial engineering unlocks patient capital without government picking losers?",
+  "field": "Entrepreneurial Finance & Innovation Economics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1984,
+  "originators": [
+    "Stewart Myers & Nicholas Majluf / Josh Lerner / Andrew Lo (Megafunds for Biotech)"
+  ],
+  "prize": {
+    "label": "MIT Laboratory for Financial Engineering / Deep-Tech Policy Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-006",
+    "ECON-014",
+    "HUB:COMMERCIAL_FUSION",
+    "HUB:DRUG_DESIGN",
+    "HUB:CARBON_CAPTURE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Asymmetric Technical Verification + 10-Yr Fund Horizon + High Failure Correlation  ==>  Deep-Tech Financing Gap\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Not Applicable (Capital Allocation & Innovation Finance)\nregistry_source: NBER Entrepreneurship & Innovation Finance / MIT LFE\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Focused Research Organizations (FROs), fusion milestone contracts, and climate offtake buyers (Frontier CDR) gained real traction, yet scaling private-market vehicles for high-capex first-of-a-kind (FOAK) industrial plants remains an acute bottleneck\ncompeting_approaches: Andrew Lo Securitized Biomedical/Clean-Tech Megafunds; ARPA-Style Milestone-Driven Non-Dilutive Grants & Focused Research Organizations (FROs); Advance Market Commitments (AMCs) & Offtake Guarantees; Evergreen Sovereign Deep-Tech Funds"
+}

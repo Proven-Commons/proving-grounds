@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XSPEC_022",
+  "title": "Quantitative Mathematical Theory of Scientific Paradigm Shifts & Disruptive Discovery (Science of Science)",
+  "statement": "What exact structural, institutional, and cognitive laws govern the rate of genuinely paradigm-shifting scientific breakthroughs — why does measured research productivity per dollar appear to decline, and will AI co-scientists accelerate true conceptual revolutions or flood science with incremental noise?",
+  "field": "Science of Science & Metascience",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "Dashun Wang, Albert-László Barabási, James Evans, Russell Funk & Pierre Azoulay"
+  ],
+  "prize": {
+    "label": "NSF Science of Science / Sloan & Simons Metascience Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:INDUCTION",
+    "HUB:CAUSAL_INFERENCE",
+    "HUB:COLLECTIVE_ACTION",
+    "XSPEC-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: P(Paradigm Shift | team size, funding mechanism, citation hypergraph G_t, AI-agent fraction) = ?\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No consensus causal mechanism; Park–Leahey–Funk (Nature 2023) reported declining CD disruption indices across all fields (contested by citation-artifact critics in 2024–2026) as AI-generated literature reshapes discovery\nregistry_source: Science of Science Canon / Nature 2023 Disruption Debate / Metascience 2026\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Debate intensified in 2024–2026 over whether the apparent 90% decline in paper disruption index reflects genuine 'burden of knowledge' stagnation, risk-averse grant bureaucracies, or bibliometric inflation — compounded by the 2026 explosion of AI-authored preprints overwhelming human verification\ncompeting_approaches: Randomized controlled trials of funding lotteries vs. peer review; dynamic knowledge-hypergraph percolation models; causal evaluation of AI co-scientists (2025–2026) on novelty vs. reproducibility"
+}

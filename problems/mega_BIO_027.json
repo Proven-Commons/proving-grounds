@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_027",
+  "title": "Chromatin 3D Loop Extrusion, Phase-Separated Enhancer Hubs & Transcriptional Bursting Kinetics",
+  "statement": "How do distal enhancers up to 1 Mb away reliably communicate with specific target promoters inside dynamic 3D chromatin—and do transient RNA Pol II condensates or cohesin loop extrusion causally drive stochastic transcriptional bursts?",
+  "field": "Molecular & Nuclear Cell Biology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Walter Schaffner / Job Dekker / Leonid Mirny / Ibrahim Cissé"
+  ],
+  "prize": {
+    "label": "NIH 4D Nucleome Program",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-003",
+    "BIO-004",
+    "BIO-029",
+    "MED-023"
+  ],
+  "related": [],
+  "notes": "formal_expression: Cohesin Loop Extrusion + Enhancer Hub Phase Separation ==> Stochastic RNA Burst Frequency & Size\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Polymer physics & AI chromatin contact predictors match bulk Hi-C; single-cell millisecond enhancer-promoter kinetic causation remains open\nregistry_source: 4D Nucleome Consortium (NIH)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Acute cohesin depletion surprisingly left most housekeeping transcription intact while disrupting inducible/developmental enhancers, highlighting unresolved decoupling between physical enhancer-promoter proximity and transcriptional firing\ncompeting_approaches: Live-cell single-molecule super-resolution imaging; acute degron depletion of cohesin/CTCF/Mediator; polymer physics loop-extrusion simulations; optical/micro-C chromatin capture"
+}

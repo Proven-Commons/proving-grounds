@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_058",
+  "title": "Refined Malle's Conjecture on Counting Number Fields",
+  "statement": "Do Galois extensions L/K with prescribed Galois group G and discriminant |D_L| <= X satisfy the refined Malle asymptotic c · X^(a(G)) · (log X)^(b'(K, G) - 1) after accounting for cyclotomic obstructions?",
+  "field": "Algebraic Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2002,
+  "originators": [
+    "Gunter Malle (refined by Seyfi Türkelli 2015)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-057",
+    "NT-048",
+    "ALG-001",
+    "NT-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: N(K, G; X)  ~  c(K, G) · X^{a(G)} · (log X)^{b'(K, G) - 1}\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Malle's Conjecture (Refined); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for abelian groups (Wright), S_3, S_4, S_5 (Bhargava), D_4, and certain nilpotent/wreath families; Klüners (2005) refuted the naive log exponent for C_3 wr C_2, driving refined Türkelli-Malle conjectures and 2025–2026 inductive/function-field breakthroughs; general finite G remains open\ncompeting_approaches: Bhargava orbit-parametrization & geometry of numbers; analytic Dirichlet series (Wright); inductive tower methods (Klüners, Alberts, Lemke Oliver); function-field Hurwitz stacks (Landesman-Levy)"
+}

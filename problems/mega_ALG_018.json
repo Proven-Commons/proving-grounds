@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_018",
+  "title": "Higman's PORC Conjecture on Enumerating Finite p-Groups",
+  "statement": "For every fixed integer n, is the number f(p, n) of isomorphism classes of groups of prime-power order p^n a Polynomial On Residue Classes (PORC) function of the prime p?",
+  "field": "Finite Group Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1960,
+  "originators": [
+    "Graham Higman"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-019",
+    "ALG-020",
+    "NT-006",
+    "ALG-057"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀n ≥ 1, ∃M(n), polynomials P_r(x):  f(p, n) = P_{p mod M}(p)  for all sufficiently large p\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Higman (1960); Kourovka Notebook; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved true for all n <= 7 (O'Brien & Vaughan-Lee 2005); for n >= 8, Marcus du Sautoy & Michael Vaughan-Lee uncovered elliptic-curve point-counting obstructions in p-group descendant trees strongly suggesting PORC is FALSE for large n, yet a definitive counterexample or proof remains open\ncompeting_approaches: Lazard correspondence & Lie ring enumeration; p-group generation algorithm (O'Brien, Vaughan-Lee); du Sautoy elliptic-curve zeta functions of nilpotent groups"
+}

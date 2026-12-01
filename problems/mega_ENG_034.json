@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_034",
+  "title": "Zero-Boil-Off Long-Duration Cryogenic Liquid Hydrogen & Oxygen Storage in Deep Space",
+  "statement": "Liquid hydrogen boils at 20 K and leaks through microscopic seals; how can orbital propellant depots and Mars-bound spacecraft store hundreds of tons of LH2/LOX for years in sunlit space with zero boil-off and zero-g slosh-free transfer?",
+  "field": "Cryogenic & Astronautical Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "NASA Cryogenic Fluid Management (CFM) Community"
+  ],
+  "prize": {
+    "label": "NASA Tipping Point Cryogenic Fluid Management",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-002",
+    "ENG-018",
+    "ENG-011",
+    "ENG-021",
+    "ENG-022"
+  ],
+  "related": [],
+  "notes": "formal_expression: Q_solar_leak <= P_cryocooler(20 K) at <1% Mass Penalty + Microgravity Phase-Separated Tank Transfer\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Cryogenic Thermal Engineering Frontier\nregistry_source: NASA Space Technology Mission Directorate (CFM)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Ground zero-boil-off demonstrations succeeded on small tanks, yet microgravity propellant settling, vapor-free chilldown transfer between large orbital tanks, and 20-K cryocooler reliability for multi-year Mars missions remain undemonstrated in flight\ncompeting_approaches: 20-K broad-area-cooled pulse-tube cryocoolers integrated with multi-layer insulation (MLI); sunshielded depots; microgravity screen-channel liquid acquisition devices (LADs); densified slush hydrogen"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_034",
+  "title": "Erdős–Szekeres Happy Ending Exact Formula (2^{n-2} + 1 for n ≥ 7)",
+  "statement": "For every integer n ≥ 7, is the exact minimum number ES(n) of points in general position in the plane guaranteeing n points in convex position equal to 2^{n-2} + 1?",
+  "field": "Combinatorial Geometry & Ramsey Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1935,
+  "originators": [
+    "Paul Erdős, George Szekeres & Esther Klein"
+  ],
+  "prize": {
+    "label": "Erdős Prize ($500)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-002",
+    "GEOM-067",
+    "GEOM-069",
+    "COMB-061"
+  ],
+  "related": [],
+  "notes": "formal_expression: ES(n) = 2^{n-2} + 1   for all n ≥ 7  (open already at ES(7) = 33 ?)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No proof for n ≥ 7; Andrew Suk (2017) & Holmsen-Mojarrad-Pach-Tardos (2020) proved 2^{n + O(√(n log n))}, while SAT proofs solved n = 6 (17 points) without reaching n = 7 (conjectured 33).\nregistry_source: Erdős-Szekeres (1935) / Erdős $500 Prize Problem\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Exact formula proved ONLY for n = 3(3), 4(5), 5(9), 6(17); Suk (2017) and HMPT (2020) slashed the asymptotic exponent from 4^n down to 2^{n + O(√(n log n))}, yet eliminating the subexponential error and proving ES(7) = 33 stay open!\ncompeting_approaches: Szekeres-Peters (2006) computer proof of ES(6) = 17; Suk (2017, JAMS) breakthrough 2^{n + O(n^{2/3} log n)} via cups-caps + positive-fraction Erdős-Szekeres; Holmsen-Mojarrad-Pach-Tardos (2020) 2^{n + O(√(n log n))}; SAT/order-type verification for n=7"
+}

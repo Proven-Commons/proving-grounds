@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_029",
+  "title": "Curative Solid-Tumor CAR-T, TCR-T & Engineered NK Cell Therapy Overcoming Immunosuppressive Microenvironments",
+  "statement": "Why do CAR-T cells cure ~40–60% of refractory leukemias/lymphomas yet fail in >90% of solid epithelial tumors—blocked by physical stromal walls, antigen heterogeneity, metabolic exhaustion, and immunosuppressive Tregs/myeloid cells—and how do we engineer affordable off-the-shelf solid-tumor cell cures?",
+  "field": "Oncology Immunotherapy & Cell Engineering",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2011,
+  "originators": [
+    "Carl June / Michel Sadelain / Steven Rosenberg / Crystal Mackall / Wendell Lim"
+  ],
+  "prize": {
+    "label": "Cancer Moonshot / Parker Institute for Cancer Immunotherapy",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-024",
+    "BIO-025",
+    "MED-028",
+    "MED-030",
+    "MED-034"
+  ],
+  "related": [],
+  "notes": "formal_expression: Solid Tumor TME (Hypoxia, Stroma, Antigen Loss, T-Cell Exhaustion) ==> Armored Logic-Gated In Vivo Cell Cure?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — First solid-tumor TIL (lifileucel) and TCR-T (afami-cel) won FDA approval in 2024; achieving blood-cancer-like curative remissions in epithelial solid tumors (>90% of cancer deaths) remains unsolved\nregistry_source: Cancer Grand Challenges / NCI Solid-Tumor Cell Therapy Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: 2024–2025 milestones saw the first FDA-approved solid-tumor cell therapies (TILs for melanoma, TCR-T for synovial sarcoma) and FOXO1-engineered exhaustion-proof T cells, yet durable cures across major solid cancers (lung, colon, breast, pancreatic) and $400k+ manufacturing bottlenecks remain unsolved\ncompeting_approaches: Armored FOXO1-overexpressing exhaustion-resistant CAR-T (Nature 2024!); multi-antigen OR/AND/NOT logic-gated receptors; regional intraventricular/intratumoral delivery (bivalent CAR-T shrinking GBM in Nature Medicine 2024); allogeneic off-the-shelf iPSC-NK & in vivo LNP-generated CAR-T"
+}

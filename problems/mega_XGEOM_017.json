@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_017",
+  "title": "Steinhaus Lattice-Point Partition Problem in ℝ^3 and Higher Dimensions",
+  "statement": "Does there exist a subset S ⊂ ℝ^3 (and ℝ^d for d ≥ 3) that intersects EVERY isometric copy (rotation + translation) of the integer lattice ℤ^3 in EXACTLY ONE point?",
+  "field": "Discrete & Measure-Theoretic Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "Hugo Steinhaus (post-Jackson–Mauldin 2002 resolution of ℝ^2)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XGEOM-016",
+    "XGEOM-024",
+    "HUB:CONTINUUM_HYP"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃S ⊂ ℝ^3:  ∀T ∈ Iso(ℝ^3),  |S ∩ T(ℤ^3)| = 1 ?   (solved affirmatively in ℝ^2, open in ℝ^3!)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; Jackson & Mauldin (2002, Annals) proved a Steinhaus set EXISTS in ℝ^2 using transfinite induction, while ℝ^3 and ALL dimensions d ≥ 3 remain completely open\nregistry_source: Steinhaus 1957 / Jackson–Mauldin 2002 / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Kolountzakis & Wolff proved NO Lebesgue-measurable Steinhaus set exists in ℝ^2 (and ℝ^d); Jackson & Mauldin (2002) built a non-measurable Steinhaus set in ℝ^2 using Gaussian-integer arithmetic, yet the non-commutativity of 3D rotations SO(3) completely breaks their argument, leaving ℝ^3 wide open\ncompeting_approaches: Jackson–Mauldin (2002) algebraic-number-theoretic ℤ[i] transfinite construction (fails in ℝ^3 because SO(3) is non-abelian!); Kolountzakis–Wolff / Komjáth measurable non-existence theorems (no measurable Steinhaus set exists in ℝ^d, d ≥ 2)"
+}

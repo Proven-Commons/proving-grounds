@@ -1,0 +1,50 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_connes_embedding_aftermath",
+  "title": "The Connes Embedding Problem (Resolved 2020)",
+  "statement": "Can every type II_1 factor be embedded in an ultrapower of the hyperfinite II_1 factor? Resolved NEGATIVELY in 2020 via MIP* = RE; included as a model case of a long-open problem recently settled, and for its live successor questions.",
+  "field": "Operator Algebras",
+  "subfields": [
+    "Von Neumann Algebras",
+    "Quantum Information"
+  ],
+  "tags": [
+    "von-Neumann",
+    "MIP*",
+    "quantum",
+    "Tsirelson"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Alain Connes"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 80,
+    "centrality": 57,
+    "tractability": 70,
+    "css": 55.433,
+    "rank": 100,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/connes-embedding-aftermath",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": "Source atlas status: recently-resolved."
+}

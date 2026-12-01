@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_013",
+  "title": "ENSO Response to Anthropogenic Warming: El Niño vs. La Niña Mean-State & Extreme Amplitude",
+  "statement": "Virtually all CMIP6 climate models predict an El Niño-like weakening of the equatorial Pacific trade winds under CO2 warming, yet 45 years of real ocean observations show the exact opposite—a strengthening La Niña-like east-west SST gradient; which side is right, and will extreme Super El Niños double in frequency?",
+  "field": "Climate Dynamics & Tropical Oceanography",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1997,
+  "originators": [
+    "Mark Cane / Amy Clement / Wenju Cai / Tropical Climate Community"
+  ],
+  "prize": {
+    "label": "WCRP CLIVAR Pacific Region Panel",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-002",
+    "GEO-027",
+    "GEO-011",
+    "GEO-043",
+    "GEO-037"
+  ],
+  "related": [],
+  "notes": "formal_expression: Observed East-West Equatorial Pacific SST Cooling Trend vs. CMIP6 El-Nino-Like Warming Consensus (Sign Disagreement!)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Coupled Ocean-Atmosphere Dynamics Frontier\nregistry_source: WCRP CLIVAR / IPCC AR6-AR7 / NOAA ENSO\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: The observed vs. modeled tropical Pacific SST discrepancy remains one of climate science's sharpest unresolved tensions—directly governing global ECS, US Southwest megadroughts, Australian fires, and monsoon variability\ncompeting_approaches: High-resolution eddy-resolving tropical Pacific models; Southern Ocean upwelling & Atlantic-Pacific teleconnection coupling; paleoclimate Pliocene/Holocene coral records; ocean thermostat (Clement-Seager) physics"
+}

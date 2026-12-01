@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_024",
+  "title": "Quantum Circuit Complexity Growth, Brown–Susskind Conjecture & Pseudorandom Unitary Constructions",
+  "statement": "Does the minimum quantum circuit complexity of a chaotic local Hamiltonian time-evolution U(t) = e^{-iHt} grow strictly linearly for exponential time t ~ e^n before saturating—and what exact circuit-complexity measure dualizes black-hole interior volume?",
+  "field": "Quantum Information & Holographic Gravity",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2017,
+  "originators": [
+    "Adam Brown & Leonard Susskind / Fernando Brandão / Jonas Haferkamp / Henry Yuen"
+  ],
+  "prize": {
+    "label": "It from Qubit / Simons Collaboration on Quantum Gravity",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-022",
+    "QC-039",
+    "HUB:BH_INFO",
+    "HUB:HOLOGRAPHY",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: C(e^{-i H t}) = Θ(t)  for  0 ≤ t ≤ O(2^n)  (Brown-Susskind Conjecture)  ↔  Black Hole Interior Volume\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Linear complexity growth proved for random circuits (Haferkamp et al. 2022), yet exact holographic complexity = volume/action duality stays unproven\nregistry_source: Quantum Complexity & AdS/CFT Holography Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Random quantum circuits were proved to grow linearly in exact complexity and form pseudorandom unitaries in remarkably shallow polylog depth, yet proving Brown–Susskind for fixed deterministic chaotic Hamiltonians runs straight into circuit lower-bound barriers (P vs PSPACE!)\ncompeting_approaches: Random quantum circuit algebraic-geometry proofs (Haferkamp et al. Nature Physics 2022); approximate unitary t-designs & PRUs (Schuster-Haferkamp-Huang 2024 polylog-depth PRUs!); holographic complexity=anything dualities"
+}

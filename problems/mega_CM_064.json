@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_064",
+  "title": "Interfacial Thermal Resistance (Kapitza Conductance) & Atomic-Scale Heat Dissipation in 3D Chips",
+  "statement": "What exact microscopic interfacial-mode and anharmonic inelastic phonon scattering laws govern Kapitza thermal boundary conductance across dissimilar crystal interfaces (e.g., GaN/diamond, Si/SiO2), and can we engineer sub-nanometer interlayers that slash 3D-IC hot-spot resistance by 10×?",
+  "field": "Thermal & Interfacial Solid-State Physics",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1941,
+  "originators": [
+    "Pyotr Kapitza / David Cahill / Arun Majumdar"
+  ],
+  "prize": {
+    "label": "DARPA / SRC Thermal Bottleneck Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-036",
+    "CM-039",
+    "CM-059",
+    "FLD-014",
+    "HUB:POST_MOORE"
+  ],
+  "related": [],
+  "notes": "formal_expression: q = G_{Kapitza} ΔT   (exceeding Acoustic/Diffuse Mismatch Models via interfacial localized modes)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; ab initio Green's-function & ML-MD predict anharmonic phonon interface transmission\nregistry_source: IEEE Heterogeneous Integration Roadmap / DARPA Thermal Management\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Monochromated STEM-EELS directly imaged localized interfacial phonon modes bridging acoustic mismatch gaps, yet predictive engineering of ultra-high-conductance (>500 MW/m²K) buried interfaces in stacked AI GPUs and GaN RF devices remains open\ncompeting_approaches: Atomic-resolution EELS vibrational spectroscopy of single interfaces; anharmonic nonequilibrium Green's functions (NEGF); covalent bridge monolayers & diamond-on-GaN/Si direct bonding; microfluidic on-chip two-phase cooling"
+}

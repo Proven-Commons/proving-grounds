@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_005",
+  "title": "Exact Timing & Geodynamic Initiation Mechanism of Earth's Plate Tectonics",
+  "statement": "When did global mobile-lid plate tectonics begin on Earth (estimates span 4.0 Ga to 0.8 Ga), how did the very first subduction zone fracture through a rigid stagnant lid, and why does Earth-sized Venus lack plate tectonics?",
+  "field": "Geology & Geodynamics",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "J. Tuzo Wilson / Dan McKenzie / Jason Morgan / David Bercovici"
+  ],
+  "prize": {
+    "label": "NASA VERITAS / ESA EnVision / Deep-Time Geodynamics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-006",
+    "GEO-007",
+    "GEO-020",
+    "GEO-033",
+    "HUB:ABIOGENESIS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Stagnant Lid Lithosphere Yield Stress sigma_y -> Global Self-Sustaining Subduction (Initiation Paradox)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Deep-Time Geodynamic & Geochemical Frontier\nregistry_source: NSF EarthScope / Deep-Time Earth Consortia / NASA VERITAS\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: 4.0-Ga Jack Hills zircons hint at early hydrated crustal recycling, yet globally preserved blueschists and paired metamorphic belts surge only ~3.0-1.0 Ga; upcoming Venus missions (VERITAS, EnVision) will provide crucial planetary contrast\ncompeting_approaches: Plume-induced subduction initiation; giant meteorite impact lithosphere rupture; grain-size damage shear-localization in hydrated olivine (Bercovici-Ricard); Hadean zircon isotopes vs. Neoarchean blueschist records"
+}

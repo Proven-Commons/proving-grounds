@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_040",
+  "title": "Metric Traveling Salesperson Problem (TSP): The 4/3 Integrality Gap Conjecture",
+  "statement": "Is the integrality gap of the Held–Karp linear programming relaxation for Metric Symmetric TSP equal to 4/3—and does there exist a polynomial-time (4/3 + ε)-approximation algorithm matching it (as well as optimal constants for Asymmetric TSP)?",
+  "field": "Approximation Algorithms & Combinatorial Optimization",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Nicos Christofides / Anna Karlin, Nathan Klein & Shayan Oveis Gharan (2020)"
+  ],
+  "prize": {
+    "label": "STOC Best Paper Lineage (2018, 2021)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-016",
+    "CS-037",
+    "CS-001",
+    "CS-062"
+  ],
+  "related": [],
+  "notes": "formal_expression: OPT_{Metric-TSP} / LP_{Held-Karp}  ≤?  4/3   (Karlin–Klein–Oveis Gharan 2020: 1.5 − 10^{-36}; Asymmetric TSP: 17 [Traub–Vygen])\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — energized by Karlin–Klein–Oveis Gharan (2020) breaking Christofides's 44-year 1.5 barrier\nregistry_source: Approximation Algorithms Iconic Open Problems (Williamson–Shmoys)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Karlin, Klein & Oveis Gharan shattered the 44-year 3/2 barrier for Symmetric Metric TSP (earning STOC Best Paper 2021) and Traub–Vygen brought Asymmetric TSP down to 17, yet closing the massive gap from 1.5 − 10^{-36} all the way down to the conjectured 4/3 remains open\ncompeting_approaches: Karlin–Klein–Oveis Gharan (2020–2023) max-entropy spanning-tree sampling + hierarchy of near-minimum cuts breaking 3/2; Svensson–Tarnawski–Végh & Traub–Vygen constant-factor Asymmetric TSP (down to 17); polyhedral half-integral TSP analysis"
+}

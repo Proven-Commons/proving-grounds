@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_009",
+  "title": "Global Topology & Spatial Curvature of the Universe (Infinite Flat vs. Compact 3-Manifold)",
+  "statement": "Is three-dimensional cosmic space infinitely flat (R^3), positively curved (S^3), or a finite multiply connected compact 3-manifold (such as a 3-torus or twisted Euclidean chimney) whose topology leaves off-diagonal CMB correlations?",
+  "field": "Cosmic Topology & Global Geometry",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1900,
+  "originators": [
+    "Karl Schwarzschild, Jean-Pierre Luminet, Glenn Starkman & COMPACT Collaboration"
+  ],
+  "prize": {
+    "label": "COMPACT Collaboration / LiteBIRD / Euclid",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-007",
+    "ASTRO-008",
+    "GR-004",
+    "HUB:SPC4"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ω_k = 0.0007 ± 0.0019 (Planck+BAO);   ⟨a_{ℓm} a^*_{ℓ'm'}⟩ ≠ C_ℓ δ_{ℓℓ'} δ_{mm'}  in non-trivial 3-topology\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; COMPACT collaboration (2024–2026) showed 17 Euclidean 3-manifold topologies remain unconstrained by circle searches\nregistry_source: COMPACT Collaboration (PRL 2024) / Cosmic Topology Program\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: The COMPACT Collaboration (2024) revealed that earlier Planck constraints missed vast families of orientable/non-orientable flat 3-manifolds larger than the last-scattering diameter whose subtle CMB polarization correlations remain detectable\ncompeting_approaches: Matched circles-in-the-sky searches; off-diagonal CMB polarization covariance matrices (COMPACT collaboration); 3D galaxy-survey pair-separation topology tests (Euclid, DESI, SPHEREx)"
+}

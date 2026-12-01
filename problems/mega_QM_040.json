@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_040",
+  "title": "Proton Spin Crisis: Decomposition of Quark Spin, Gluon Polarization & Orbital Momentum",
+  "statement": "Since intrinsic quark spins supply only ~30% of the proton's spin 1/2, how exactly do gluon spin ΔG and quark/gluon orbital angular momentum L_q, L_g sum to 1/2 across low-x momentum fractions?",
+  "field": "Hadronic & Nuclear QCD",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "European Muon Collaboration (EMC) / Xiangdong Ji / Robert Jaffe & Aneesh Manohar"
+  ],
+  "prize": {
+    "label": "Brookhaven Electron-Ion Collider ($2B+ US DOE)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-022",
+    "QM-042",
+    "QM-044",
+    "QM-046"
+  ],
+  "related": [],
+  "notes": "formal_expression: 1/2 = (1/2) ΔΣ + ΔG + L_q + L_g   (Jaffe–Manohar & Ji sum rules; ΔΣ ≈ 0.30)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; requires polarized Electron-Ion Collider measurements at low Bjorken-x\nregistry_source: NSAC Nuclear Science Long Range Plan / Electron-Ion Collider White Paper\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: RHIC polarized jets established non-zero positive gluon polarization ΔG at intermediate x, but huge low-x uncertainties and unmeasured orbital angular momentum L_q, L_g await the US Electron-Ion Collider (2030s)\ncompeting_approaches: Polarized proton collisions at RHIC (STAR/PHENIX); deeply virtual Compton scattering (JLab 12 GeV); Generalized Parton Distributions (GPDs) & Wigner functions at the Electron-Ion Collider (EIC); lattice QCD"
+}

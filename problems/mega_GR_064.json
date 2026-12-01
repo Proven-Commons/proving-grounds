@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_064",
+  "title": "Mach's Principle & Origin of Local Inertial Frames in General Relativity",
+  "statement": "Is local inertia (why a spinning bucket's water curves) completely determined by the cosmic mass-energy distribution (Mach's Principle), or does empty spacetime possess an absolute non-Machian inertial structure?",
+  "field": "Foundations of General Relativity & Inertia",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1883,
+  "originators": [
+    "Ernst Mach, Albert Einstein, Kurt Gödel, Carl Brans & Julian Barbour"
+  ],
+  "prize": {
+    "label": "Foundations of Relativity & Satellite Metrology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-032",
+    "GR-058",
+    "GR-059",
+    "ASTRO-007"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ω_{local inertial} - Ω_{distant quasars} = 0  (to <10^{-11} rad/yr),  yet GR permits empty Minkowski & Gödel rotation\nstatus_2026: Completely Open\nai_verification_nov2026: No AI closure; GR exhibits partial frame-dragging (Lense–Thirring) yet still admits empty rotating/Minkowski solutions\nregistry_source: Foundations of General Relativity / Shape Dynamics Literature\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Gravity Probe B and LARES satellites confirmed GR's partial Machian Lense–Thirring frame dragging to ~1%, and CMB isotropy bounds cosmic rotation tightly, yet why empty GR solutions retain absolute inertia stays unresolved\ncompeting_approaches: Barbour–Bertotti Machian Shape Dynamics (conformal relational gravity); Ciufolini–Wheeler boundary-condition Machian GR; Gravity Probe B & LARES frame-dragging tests; CMB vorticity upper bounds"
+}

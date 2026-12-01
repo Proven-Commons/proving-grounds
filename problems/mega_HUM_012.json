@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_012",
+  "title": "Critical Period of Language Acquisition & Neurobiological Limits of Adult Native-Like Fluency",
+  "statement": "Why do young children effortlessly attain accentless native grammar while adults struggle after puberty—is the critical window driven by hardwired synaptic-pruning/myelination closure (~age 17.4 in Hartshorne's 670k-subject study), entrenchment of L1 neural weights, or shifting social-input environments?",
+  "field": "Neurolinguistics & Developmental Psycholinguistics",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "Eric Lenneberg / Jacqueline Johnson & Elissa Newport / Joshua Hartshorne, Joshua Tenenbaum & Steven Pinker"
+  ],
+  "prize": {
+    "label": "Developmental Neurolinguistics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-003",
+    "HUM-014",
+    "HUB:NEURAL_CODE",
+    "HUB:AGING"
+  ],
+  "related": [],
+  "notes": "formal_expression: Grammar-Learning Rate r(age) Drops Sharply Around Age ~17–18:   Biological Plasticity Cutoff vs. L1 Catastrophic Interference?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Not Applicable (Developmental Neuroscience & Psycholinguistics)\nregistry_source: Cognition (Hartshorne et al.) / Annual Review of Neuroscience\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Large-sample cognitive studies pinned syntactic learning-rate dropoff much later (~17 years) than phonetic accent windows (~5–10 years), yet separating biological brain-maturation closure from L1 representational interference remains unresolved\ncompeting_approaches: Molecular Neurobiology of Perineuronal Nets & GABAergic Critical-Period Brakes (Hensch); Computational L1 Entrenchment / Plasticity-Loss Models; Massive Online Cross-Age Psycholinguistics (Hartshorne et al.); Targeted Neurostimulation / Immersion Trials"
+}

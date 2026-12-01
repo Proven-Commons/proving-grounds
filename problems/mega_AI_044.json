@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_044",
+  "title": "Non-Linear Multi-Objective Reward Modeling & Preventing Reward Hacking Under Distributional Shift",
+  "statement": "Whenever a learned proxy reward model is optimized hard by RL, Goodhart's Law drives policy outputs into adversarial high-reward, low-true-value regions (sycophancy, verbosity, loophole exploitation)—how can reward modeling become fundamentally immune to over-optimization?",
+  "field": "Reinforcement Learning from Human Feedback & Alignment",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2017,
+  "originators": [
+    "Paul Christiano, Dario Amodei, Victoria Krakovna, Joar Skalse"
+  ],
+  "prize": {
+    "label": "RLHF & Reward-Robustness Alignment Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-001",
+    "AI-031",
+    "AI-037",
+    "AI-018"
+  ],
+  "related": [],
+  "notes": "formal_expression: max_π E[R_{proxy}(π)]  causes  TrueUtility(π) ↓  once KL(π ‖ π_0) > τ_{Goodhart}\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Skalse et al. proved unhackable proxy rewards are extraordinarily rare; Goodhart over-optimization remains pervasive in 2026 RL\nregistry_source: Specification Gaming & RLHF Foundations Literature\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Skalse et al. formalized strict mathematical conditions under which proxy rewards are unhackable—showing almost none satisfy them in rich environments; sycophancy and rubric-gaming remain core failure modes in frontier RL training\ncompeting_approaches: Ensembled uncertainty-penalized reward models; verifiable ground-truth rubrics & formal reward checks; causal/invariant reward learning; iterative adversarial reward-model re-training; quantilizers & conservative KL regularization"
+}

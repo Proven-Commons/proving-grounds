@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_050",
+  "title": "Unified Foundations of Physical Intelligence: Co-Optimizing Morphology, Material Compliance, Sensing & Control (Embodied Co-Design)",
+  "statement": "Because biological organisms offload vast control computation directly into passive body mechanics, elastic tendons, and sensor placement ('morphological computation'), how can we create a unified mathematical & differentiable-manufacturing framework that jointly co-optimizes robot morphology, materials, sensors, and AI control policies from scratch?",
+  "field": "Embodied Intelligence & Cybernetic Co-Design",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1999,
+  "originators": [
+    "Rolf Pfeifer (Morphological Computation) / Hod Lipson / Andrea Censi / Daniela Rus"
+  ],
+  "prize": {
+    "label": "NSF / Science Robotics Embodied Co-Design Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-012",
+    "SYS-004",
+    "SYS-008",
+    "SYS-020",
+    "SYS-023"
+  ],
+  "related": [],
+  "notes": "formal_expression: min_{(Body M, Materials E, Sensors S, Policy π)} TaskCost(M, E, S, π)  s.t. Real-World Manufacturability\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active 2025-2026 embodied-AI unification frontier; simultaneously optimizing body geometry, material elasticity, sensor layout & neural control policy remains intractable\nregistry_source: Science Robotics / Morphological Computation & Co-Design Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Co-design algorithms already evolve surprising soft-robot swimmers and grippers in simulation, yet bridging differentiable topology optimization with real-world multi-material fabrication constraints, motor durability, and generalist multi-task versatility remains an open grand challenge\ncompeting_approaches: Differentiable co-design simulators optimizing topology + compliance + RL policy jointly (DiffAqua / Evolution Gym); category-theoretic co-design algebra (Censi); multi-material 3D printing of embedded tendons/sensors; foundation-model-guided hardware-software co-evolution"
+}

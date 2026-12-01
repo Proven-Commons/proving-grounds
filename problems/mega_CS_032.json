@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_032",
+  "title": "Round-Optimal Maliciously Secure Multi-Party Computation & Practical Witness Encryption",
+  "statement": "Can we achieve 2-round, maliciously secure, communication-sublinear Multi-Party Computation (MPC) for arbitrary functions with dishonest majority from standard assumptions—and build genuinely practical Witness Encryption for NP without heavy iO?",
+  "field": "Cryptographic Protocols",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Andrew Yao / Oded Goldreich, Silvio Micali & Avi Wigderson / Sanjam Garg"
+  ],
+  "prize": {
+    "label": "Turing Award Lineage (Yao / Goldwasser–Micali)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-027",
+    "CS-029",
+    "CS-030",
+    "STAT-047"
+  ],
+  "related": [],
+  "notes": "formal_expression: 2-Round Malicious Dishonest-Majority MPC with O(|inputs| + |output|) communication;   Practical WE(NP) from LWE ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active cryptographic-protocol efficiency frontier\nregistry_source: MPC & Witness Encryption Open Problems (CRYPTO / EUROCRYPT)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Silent OT and PCGs slashed MPC preprocessing communication by orders of magnitude, and theoretical 2-round MPC from minimal assumptions was achieved (2018–2024), yet combining optimal rounds, sublinear communication, post-quantum security, and practical Witness Encryption remains open\ncompeting_approaches: Pseudorandom Correlation Generators (PCGs / Boyle–Couteau–Gilboa–Ishai–Kohl–Scholl); Garg–Srinivasan / Benhamouda–Lin 2-round MPC from 2-round OT; Tsabary / Vaikuntanathan–Wee–Wichs lattice Witness Encryption candidates (evasive LWE)"
+}

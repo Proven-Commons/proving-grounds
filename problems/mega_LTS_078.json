@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_078",
+  "title": "Dubner's Twin-Prime Goldbach Conjecture (Every Even n > 4,208)",
+  "statement": "Can every even integer greater than 4,208 be expressed as the sum of two primes that each belong to a twin-prime pair (a simultaneous strengthening of Goldbach and Twin Primes)?",
+  "field": "Twin Primes & Restricted Goldbach Partitions",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1996,
+  "originators": [
+    "Harvey Dubner"
+  ],
+  "prize": {
+    "label": "Left to Solve / Papers (DubnerConjecture)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 2,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:GOLDBACH",
+    "HUB:TWIN_PRIME",
+    "HUB:RIEMANN"
+  ],
+  "related": [],
+  "notes": "formal_expression: For all even n > 4208, exists twin primes p, q such that n = p + q\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Papers (DubnerConjecture.dubner_conjecture)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Strictly implies both the Twin Prime Conjecture and Goldbach's Conjecture for n > 4208; verified numerically with 4,208 as the largest known exception.\ncompeting_approaches: Hardy-Littlewood twin-prime Goldbach singular series, circle method over thin twin-prime sets, computational verification beyond 10^{10}"
+}

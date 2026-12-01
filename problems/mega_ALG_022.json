@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_022",
+  "title": "Bounded Burnside Problem for Small Exponents (B(2, 5) & B(2, 8))",
+  "statement": "Is the 2-generated free Burnside group B(2, 5) of exponent 5 (and likewise B(2, 8) of exponent 8) finite or infinite?",
+  "field": "Infinite & Combinatorial Group Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1902,
+  "originators": [
+    "William Burnside"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-019",
+    "ALG-027",
+    "ALG-024",
+    "ALG-043"
+  ],
+  "related": [],
+  "notes": "formal_expression: Is  B(2, 5) = ⟨a, b | w^5 = 1 ∀w⟩  finite or infinite?  (Likewise B(2, 8))\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Burnside Problem (1902); Kourovka Notebook; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: While B(m, n) is finite for n ∈ {2, 3, 4, 6} (Sanov, Marshall Hall) and infinite for odd n >= 665 (Adian) and large even n >= 2^13 (Lysenok), the threshold small exponents n = 5, 7, 8, 9, 12 remain completely open (the largest finite quotient R(2, 5) has order 5^34, proved finite by Zelmanov)\ncompeting_approaches: Novikov-Adian / Ol'shanskii graded geometric small-cancellation diagrams; Ivanov-Lysenok even-exponent machinery; Havas-Newman-Vaughan-Lee nilpotent quotient computations"
+}

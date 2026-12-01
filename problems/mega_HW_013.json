@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_013",
+  "title": "Overcoming Copper Interconnect RC Delay & Electromigration via Sub-10nm Alternative Metals or Optical On-Chip Wires",
+  "statement": "When on-chip metal lines shrink below 10 nm where copper resistivity skyrockets from electron scattering and barrier liners consume half the wire cross-section, what topological semimetal, ruthenium/molybdenum alloy, or nanophotonic interconnect breaks the RC delay wall?",
+  "field": "VLSI Interconnects & Materials",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2010,
+  "originators": [
+    "IEEE IRDS Interconnect & Metallization Community (IMEC / Applied Materials / TSMC)"
+  ],
+  "prize": {
+    "label": "IMEC / SRC JUMP 2.0 Interconnect Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-001",
+    "HW-005",
+    "HW-016",
+    "HW-042"
+  ],
+  "related": [],
+  "notes": "formal_expression: ρ_{Cu}(w < 10 nm) ~ ρ_0 (1 + λ_{mfp}/w) ↑↑  ==>  Wire Delay & Energy Dominate >70% of Total Chip Power\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Active sub-2nm manufacturing crisis; copper resistivity explodes exponentially below 15 nm line width due to grain-boundary & surface scattering\nregistry_source: IEEE IRDS More-Moore Interconnect Roadmap\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Sub-2nm fabs are transitioning local layers to Ru/Mo and backside power delivery, while topological semimetals (NbAs/MoP) showed astonishingly decreasing resistivity in nanoscale lab wires (Stanford/IMEC 2024-2025) yet lack CMOS-compatible low-temperature deposition\ncompeting_approaches: Barrierless ruthenium (Ru) and molybdenum (Mo) local interconnects; topological Weyl/Dirac semimetals (NbAs, CoSi, MoP) whose surface states resist scattering as wires shrink!; air-gap ultra-low-k dielectrics; backside power delivery (BSPDN)"
+}

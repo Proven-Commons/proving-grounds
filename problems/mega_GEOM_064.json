@@ -1,0 +1,58 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_064",
+  "title": "Moser's Worm Problem",
+  "statement": "What is the minimum possible area of a planar region (or convex planar region) that can contain a congruent copy (allowing rotations and translations) of every rectifiable curve of length 1?",
+  "field": "Plane Convex Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1966,
+  "originators": [
+    "Leo Moser"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 3,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-065",
+    "GEOM-032",
+    "GEOM-056",
+    "GEOM-058"
+  ],
+  "related": [
+    "lts:MoserWorm.mosers_worm_problem"
+  ],
+  "notes": "formal_expression: inf { Area(K) : K ⊂ ℝ² contains rigid copy of every curve γ of length 1 } = ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No proof; numerical polygonal optimization & symbolic relaxation tightened bounds without yielding the exact universal cover.\nregistry_source: Brass-Moser-Pach Research Problems in Discrete Geometry\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Unlike the Moving Sofa Problem (resolved by Jineon Baek in Dec 2024), Moser's Worm Problem remains completely open with convex area bracketed in [0.2322, 0.2604] and non-convex covers even less understood.\ncompeting_approaches: Wang (2006) & Norwood-Poole upper bounds (≤ 0.260437 for convex); Khandhawit-Pagonakis-Sriswasdi (2013) lower bound ≥ 0.232239; broad-worm / circular-arc reductions"
+}

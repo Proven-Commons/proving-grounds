@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_045",
+  "title": "Nuclear Island of Stability & Ultimate Limit of the Periodic Table (Z > 118)",
+  "statement": "Where are the true next spherical proton and neutron magic numbers (Z = 114, 120, or 126; N = 184), how long-lived is the predicted Island of Stability, and what is the absolute upper Z limit of bound atomic nuclei?",
+  "field": "Superheavy Nuclear Physics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1966,
+  "originators": [
+    "Glenn Seaborg, William Myers, Władysław Świątecki & Yuri Oganessian"
+  ],
+  "prize": {
+    "label": "RIKEN / JINR SHE Factory / LBNL Element 120 Campaign",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-046",
+    "QM-064",
+    "ASTRO-040",
+    "HUB:QUANTUM_CHEM"
+  ],
+  "related": [],
+  "notes": "formal_expression: Z_{max} ≤ 137–173 (Dirac 1s_{1/2} diving into negative-energy continuum);  N_{magic} = 184?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI synthesis; requires actinide-target heavy-ion fusion beams (50Ti/54Cr) at RIKEN/JINR/LBNL\nregistry_source: IUPAC/IUPAP Superheavy Element Synthesis & NSAC Plan\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: LBNL demonstrated 50Ti-beam production of Livermorium-290 (2024–2025), clearing the technical path toward Element 120 synthesis; neutron-rich N=184 nuclei remain experimentally out of reach of fusion-evaporation\ncompeting_approaches: 50Ti + 249Cf/249Bk fusion-evaporation for Z=119–120 (LBNL 88-Inch Cyclotron, RIKEN GARIS-III, JINR Superheavy Element Factory); multi-nucleon transfer reactions to reach neutron-rich N=184; relativistic atomic chemistry"
+}

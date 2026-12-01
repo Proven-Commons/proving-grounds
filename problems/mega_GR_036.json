@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_036",
+  "title": "Page–Wootters Relational Time & Quantum Clock Synchronization in Curved Space",
+  "statement": "When finite-mass, finite-entropy quantum clocks themselves gravitate and entangle with spacetime, what fundamental thermodynamic and gravitational limits bound simultaneous timekeeping and relational Schrödinger evolution?",
+  "field": "Quantum Clocks & Temporal Metrology",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1983,
+  "originators": [
+    "Don Page & William Wootters / Alexander Smith, Mehdi Ahmadi & Esteban Castro-Ruiz"
+  ],
+  "prize": {
+    "label": "JILA / NIST / PTB Next-Gen Optical & Nuclear Clocks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-032",
+    "GR-039",
+    "GR-042",
+    "HUB:LANDAUER"
+  ],
+  "related": [],
+  "notes": "formal_expression: (Ĥ_C + Ĥ_S + Ĥ_{int}) |Ψ⟩ = 0  ==>  |ψ_S(t)⟩ = ⟨t|_C |Ψ⟩;   Δt · ΔE ≥ ℏ/2  &  G ΔE / (r c^4) backreaction\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; interacting gravitational clock backreaction and fundamental precision-entropy limits stay active\nregistry_source: Quantum Clock Foundations / Optical Lattice Clock Metrology\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: JILA strontium optical lattice clocks measured Einstein's gravitational redshift across sub-millimeter height differences (~10^-19 fractional precision); approaching quantum superposition of clock heights is the next experimental frontier\ncompeting_approaches: Gravitational interaction between Page–Wootters clocks (Castro-Ruiz–Giacomini–Brukner); thermodynamic uncertainty relations for autonomous quantum clocks; millimeter-scale optical lattice clock redshift tests (JILA Ye group)"
+}

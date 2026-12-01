@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_024",
+  "title": "Predicting Cancer Clonal Evolution, Extrachromosomal DNA (ecDNA), Metastatic Awakening & Plasticity",
+  "statement": "How do non-Mendelian extrachromosomal DNA (ecDNA) circles, epigenetic lineage plasticity, and distant tissue niches awaken dormant disseminated tumor cells years later—and how can evolutionary therapy prevent lethal resistance?",
+  "field": "Oncology & Evolutionary Systems Biology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Peter Nowell / Douglas Hanahan & Robert Weinberg / Paul Mischel"
+  ],
+  "prize": {
+    "label": "Cancer Grand Challenges ($25M+ per team) / Cancer Moonshot",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-019",
+    "BIO-025",
+    "MED-029",
+    "MED-030",
+    "MED-034"
+  ],
+  "related": [],
+  "notes": "formal_expression: ecDNA Non-Mendelian Segregation + Epigenetic Plasticity + Niche Awakening ==> Metastatic Escape\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Spatial multi-omics & phylogenetic AI trace clonal lineages; real-time prediction of non-genetic plasticity & awakening remains open\nregistry_source: Cancer Grand Challenges ($25M+ Teams) / NIH Cancer Moonshot\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: 2024 Cancer Grand Challenges landmark papers proved ecDNA violates Mendel's third law via coordinated co-inheritance and identified selective CHK1 vulnerabilities; nevertheless universal blockade of metastatic awakening and plastic resistance remains unsolved\ncompeting_approaches: ecDNA transcription-replication collision targeting (CHK1 inhibitors, Nature 2024!); evolutionary game-theoretic adaptive therapy (Gatenby); spatial neuro-immune tumor niche mapping; single-cell lineage barcoding"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_009",
+  "title": "Wild & Stably Tame Automorphisms of Polynomial Rings (n >= 4)",
+  "statement": "Do wild automorphisms of the polynomial ring k[x_1, ..., x_n] exist for every n >= 4 (over char 0), and is every polynomial automorphism stably tame after adjoining sufficiently many auxiliary variables?",
+  "field": "Polynomial Algebra",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1972,
+  "originators": [
+    "Masayoshi Nagata / Ivan Shestakov & Ualbai Umirbaev (2004)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-002",
+    "ALG-003",
+    "ALG-004",
+    "ALG-042"
+  ],
+  "related": [],
+  "notes": "formal_expression: Does  Aut(ℂ[x_1,...,x_n]) \\ Tame(ℂ[x_1,...,x_n]) ≠ ∅  for n ≥ 4?  Is every σ stably tame?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Nagata-Shestakov-Umirbaev Problem; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Jung-van der Kulk proved all automorphisms are tame in n = 2; Martha Smith (1989) proved Nagata's automorphism becomes stably tame in 4 variables; Shestakov & Umirbaev (2004) famously proved Nagata is wild in n = 3; whether wild automorphisms exist for n >= 4 over C and whether every automorphism is stably tame remain open\ncompeting_approaches: Shestakov-Umirbaev Poisson-bracket degree reduction; Smith's stable tameness criteria; Kuroda's wildness invariants; ind-group algebraic geometry of Aut(A^n)"
+}

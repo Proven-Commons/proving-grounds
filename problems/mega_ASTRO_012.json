@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_012",
+  "title": "Cosmic Reionization History: Faint Galaxies vs. Early AGN & Photon Escape Fraction",
+  "statement": "What exact ionizing photon budget reionized the entire intergalactic hydrogen medium by z ≈ 5.3—ultra-faint dwarf galaxies, unexpectedly prolific early AGN ('Little Red Dots'), or Pop III stars—and why do JWST galaxies seem to overproduce ionizing photons?",
+  "field": "Extragalactic Cosmology & Early Universe",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "James Gunn & Bruce Peterson / JWST & HERA Collaborations"
+  ],
+  "prize": {
+    "label": "JWST / HERA / Square Kilometre Array (SKA)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-013",
+    "ASTRO-021",
+    "ASTRO-022",
+    "ASTRO-046"
+  ],
+  "related": [],
+  "notes": "formal_expression: ṅ_{ion} = ∫ ρ_{UV} · ξ_{ion} · f_{esc} dM_{UV}  (JWST hints at 'reionization budget crisis': too many early photons!)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; JWST UV spectroscopy and SKA/HERA 21-cm tomography directly reconstruct the neutral-fraction timeline\nregistry_source: Astro2020 Cosmic Dawn & Reionization / JWST Cycle 1–4 Findings\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: JWST found unexpectedly high ionizing photon efficiencies ξ_ion and bright z > 9 galaxies that risk completing reionization too early compared to Planck optical depth τ_e ≈ 0.054—creating a new 'photon budget excess' puzzle\ncompeting_approaches: JWST deep NIRSpec spectroscopy of z = 6–12 galaxies (f_esc and ξ_ion); Lyman-alpha forest damping-wing tomography; HERA & SKA-Low 21-cm neutral-bubble imaging; cosmological radiation-hydrodynamics simulations (THESAN)"
+}

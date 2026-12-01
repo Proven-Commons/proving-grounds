@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_049",
+  "title": "Structural Mechanisms of Intergenerational Social Mobility & Persistent Neighborhood Effects",
+  "statement": "Why does a child's lifetime income depend dramatically on the exact census tract and cross-class friendship network ('economic connectedness') they grow up in—while multi-century surname studies (Clark) suggest stubbornly slow multigenerational reversion across institutions?",
+  "field": "Labor Economics, Sociology & Urban Science",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1979,
+  "originators": [
+    "Gary Becker & Nigel Tomes / Raj Chetty, Nathaniel Hendren & Matthew Jackson / Gregory Clark"
+  ],
+  "prize": {
+    "label": "Opportunity Insights & Inequality Research Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-004",
+    "ECON-017",
+    "ECON-044",
+    "PHIL-052"
+  ],
+  "related": [],
+  "notes": "formal_expression: Intergenerational Elasticity β = ∂E[ln Y_child]/∂ln Y_parent:   Neighborhood Exposure + Social Capital vs. Latent Persistence\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Large-Scale Administrative & Social-Graph ML Active — Causal Policy Scaling Open\nregistry_source: Nature / Quarterly Journal of Economics / Opportunity Insights\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Billion-tie social-graph studies (Chetty et al., Nature 2022–2025) identified cross-class friendship friending bias as a top predictor of upward mobility, yet scaling institutional interventions that reliably close mobility gaps without gentrification displacement remains unsolved\ncompeting_approaches: Chetty-Jackson Cross-Class Social Capital ('Economic Connectedness') Mapping; Moving-to-Opportunity Causal Exposure Studies; Clark Latent-Status Multigenerational Persistence; Early-Childhood Human Capital (Heckman) vs. Structural Housing Desegregation"
+}

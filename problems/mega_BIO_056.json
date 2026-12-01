@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_056",
+  "title": "The Latitudinal Diversity Gradient (Why Are the Tropics Hyper-Diverse?)",
+  "statement": "Why does species richness peak dramatically near the equator and decline toward the poles across almost all terrestrial and marine clades—and why do specific exceptions (parasitic wasps, penguins, deep-sea benthos, marine mammals) invert the gradient?",
+  "field": "Macroecology & Biogeography",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1807,
+  "originators": [
+    "Alexander von Humboldt / Alfred Russel Wallace / Eric Pianka / David Jablonski"
+  ],
+  "prize": {
+    "label": "GBIF / Global Biodiversity Macroecology Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-058",
+    "BIO-065",
+    "BIO-045",
+    "HUB:CLIMATE_ECS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Species Richness S(φ) ∝ f(Solar Energy, Climatic Age, Speciation Rate λ − Extinction μ, Area) : Dominant Driver?\nstatus_2026: Completely Open\nai_verification_nov2026: Empirical / Non-Formalizable — Global eDNA & fossil-phylogeny datasets reveal inverted exceptions; disentangling 30+ collinear climate/time/evolutionary hypotheses remains unsolved\nregistry_source: Wikipedia Unsolved Problems in Biology / Macroecology Grand Challenges\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Time-calibrated global phylogenies surprisingly found faster recent speciation rates at high latitudes than in the tropics for birds, mammals, and fish—implicating lower tropical extinction and deeper evolutionary time rather than faster tropical speciation alone\ncompeting_approaches: Tropical Conservatism / Cradle-vs-Museum evolutionary rate models; metabolic kinetic energy hypothesis; Janzen-Connell pathogen/pest negative density dependence; paleoclimate glaciation history"
+}

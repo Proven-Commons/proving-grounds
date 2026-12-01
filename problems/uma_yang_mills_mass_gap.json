@@ -1,0 +1,61 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_yang_mills_mass_gap",
+  "title": "Yang–Mills Existence and Mass Gap",
+  "statement": "Prove that a quantum Yang–Mills theory exists on R^4 for any compact simple gauge group and has a positive mass gap.",
+  "field": "Mathematical Physics",
+  "subfields": [
+    "Quantum Field Theory",
+    "Gauge Theory",
+    "PDE"
+  ],
+  "tags": [
+    "gauge-theory",
+    "QFT",
+    "mass-gap",
+    "physics"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "Arthur Jaffe",
+    "Edward Witten (formulation)",
+    "C. N. Yang",
+    "Robert Mills"
+  ],
+  "prize": {
+    "label": "Clay Millennium Prize",
+    "amount_usd": 1000000,
+    "offered_by": "Clay Mathematics Institute",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 97,
+    "centrality": 85,
+    "tractability": 7,
+    "css": 75.333,
+    "rank": 14,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/yang-mills-mass-gap",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [
+    "mega:QM-002"
+  ],
+  "notes": null
+}

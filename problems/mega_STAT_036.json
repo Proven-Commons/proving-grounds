@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_036",
+  "title": "Foundations of Statistical Inference & High-Dimensional Objective Reference Priors",
+  "statement": "Can frequentist worst-case error guarantees, Bayesian Dutch-book coherence, and fiducial/imprecise probability be unified with a canonical, parameterization-invariant non-informative prior that avoids marginalization paradoxes and Stein inconsistency in high dimensions?",
+  "field": "Foundations of Mathematical Statistics",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1925,
+  "originators": [
+    "R. A. Fisher / Jerzy Neyman / Bruno de Finetti / Harold Jeffreys / James Berger"
+  ],
+  "prize": {
+    "label": "Foundations of Statistics Debate",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 4,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-041",
+    "STAT-043",
+    "STAT-002",
+    "HUB:INDUCTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: P(θ | D) ∝ P(D | θ) π_ref(θ)   vs.   inf_θ ℙ_θ(θ ∈ C(D)) ≥ 1 − α   (High-D Stein & Dawid–Stone–Zidek paradoxes)\nstatus_2026: Completely Open\nai_verification_nov2026: None — century-old foundational statistical dilemma\nregistry_source: Foundations of Statistics Canon\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: E-values, conformal prediction, and martingale posteriors created practical bridges between frequentist validity and Bayesian updating, yet no universal parameterization-invariant objective prior escapes high-dimensional inconsistency\ncompeting_approaches: Bernardo–Berger information-theoretic reference priors; Shafer–Ramdas game-theoretic probability & E-values; Ryan Martin's Inferential Models; Fong–Holmes–Walker Martingale posteriors"
+}

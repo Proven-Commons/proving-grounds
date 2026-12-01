@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_007",
+  "title": "Real-Time Planetary-Scale 100%-Renewable Zero-Inertia AC-OPF Power-Grid & Supply-Chain Control",
+  "statement": "How can continental grids maintain millisecond frequency/voltage stability and solve globally optimal non-convex AC Optimal Power Flow (AC-OPF, NP-hard) across a 100% inverter-based zero-inertia renewable grid coupled to 100 million prosumer EVs, AI data centers, and batteries?",
+  "field": "Large-Scale Power & Cyber-Physical Systems",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1970,
+  "originators": [
+    "Power Systems Engineering & Operations Research Communities (ARPA-E GO)"
+  ],
+  "prize": {
+    "label": "ARPA-E Grid Optimization (GO) Competition ($10M+)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-003",
+    "SYS-047",
+    "HW-009",
+    "HUB:GRID_STORAGE",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: Non-Convex Stochastic AC-OPF + Sub-Millisecond Stability across 10^8 Distributed Inverters (H_{inertia} → 0)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active energy-transition bottleneck; global AC-OPF is NP-hard and 100% inverter-based grids lose stabilizing physical turbine rotational inertia\nregistry_source: DOE Grid Modernization / ARPA-E Grid Optimization (GO) Competition\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: High-renewable grids in Texas, South Australia, and Iberia already experience novel sub-synchronous inverter oscillations and rapid AI data-center load-ramp shocks; scaling provably stable zero-inertia grid-forming control to continental million-bus systems remains open\ncompeting_approaches: Grid-forming virtual-synchronous inverters (GFM); decentralized transactive energy pricing; graph-neural-network warm-started AC-OPF solvers; convex SDP/SOCP relaxations & distributed droop/MPC control"
+}

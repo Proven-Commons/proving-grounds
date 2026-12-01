@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_023",
+  "title": "The Final Parsec Problem in Supermassive Black Hole Binary Mergers",
+  "statement": "Once two merging supermassive black holes shrink to ~1 parsec separation and deplete their surrounding loss-cone stars, what physical mechanism drives them across the final 100× gap to ~0.01 pc where gravitational-wave emission finishes the merger?",
+  "field": "Galactic Nuclei & Gravitational Waves",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "Mitchell Begelman, Roger Blandford & Martin Rees / Miloš Milosavljević & David Merritt"
+  ],
+  "prize": {
+    "label": "IPTA / LISA / Exascale Astrophysics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-019",
+    "ASTRO-021",
+    "GR-031",
+    "ASTRO-049"
+  ],
+  "related": [],
+  "notes": "formal_expression: a_{stall} ~ 1 pc  ≫  a_{GW} ~ 10^{-2} pc  (t_{GW} ∝ a^4 exceeds Hubble time without external torque)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; NANOGrav nanohertz GWs imply binaries somehow cross the parsec barrier, yet the dominant mechanism remains contested\nregistry_source: NANOGrav / LISA Supermassive Binary Merger Astrophysics\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: The 2023–2026 PTA gravitational-wave background provides strong circumstantial evidence that SMBHs do overcome the final parsec, yet 3D magnetohydrodynamic gas-disk simulations unexpectedly found gas can push binaries outward rather than inward in many regimes\ncompeting_approaches: Triaxial non-axisymmetric galactic potentials refilling the stellar loss cone; circumbinary gas disk torques (sometimes surprisingly expanding binaries in 3D simulations!); triple-SMBH Kozai–Lidov interactions; self-interacting dark matter spikes"
+}

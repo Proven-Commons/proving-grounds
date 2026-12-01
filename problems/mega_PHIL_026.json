@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_026",
+  "title": "The Sorites Paradox & Formal Logic of Higher-Order Vagueness",
+  "statement": "If removing one grain of sand never turns a heap into a non-heap, classical induction proves zero grains is a heap; what logic captures borderline vagueness (tall, alive, sentient, safe) without collapsing into absurd sharp cutoffs or higher-order vagueness?",
+  "field": "Philosophical Logic & Philosophy of Language",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Formal-Deductive"
+  ],
+  "year_posed": -350,
+  "originators": [
+    "Eubulides of Miletus / Timothy Williamson / Kit Fine / Lotfi Zadeh"
+  ],
+  "prize": {
+    "label": "2,375-Year-Old Classic Logical Paradox",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 3,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-027",
+    "PHIL-010",
+    "HUM-002",
+    "HUM-040",
+    "HUB:SENTIENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Heap(n) ∧ ∀k(Heap(k) → Heap(k-1))  ⊢  Heap(0)   (Classical Bivalence vs. Tolerance Principle)\nstatus_2026: Completely Open\nai_verification_nov2026: No Verified Resolution (Higher-Order Vagueness Persists)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Resurfaces sharply in law, bioethics (onset of personhood/brain death), and AI capability thresholds, where every proposed non-classical logic still suffers higher-order vagueness over where the borderline region itself begins\ncompeting_approaches: Epistemicism (Williamson: sharp unknowable cutoff exists); Supervaluationism (Fine: truth-value gaps); Fuzzy / Many-Valued Degree Logic (Zadeh); Subvaluationism & Contextualism (Raffman, Shapiro)"
+}

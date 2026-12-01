@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_037",
+  "title": "Equitable Transit-Oriented Development & Preventing Green Gentrification Through Spatial Policy Models",
+  "statement": "Whenever cities build rapid transit, parks, bike lanes, or flood resilience in underinvested districts, land values surge and displace the exact low-income residents the upgrades meant to serve; what spatial-economic design and land-tenure models decouple neighborhood revitalization from displacement?",
+  "field": "Urban Planning, Housing & Spatial Economics",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "Ruth Glass (Gentrification) / Isabelle Anguelovski / Urban Geography Community"
+  ],
+  "prize": {
+    "label": "Lincoln Institute / UN-Habitat Inclusive Cities",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-002",
+    "ARC-017",
+    "ARC-018",
+    "HUB:MACRO_ECON",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Green/Transit Amenity Upgrade ΔA > 0 -> Land Rent ΔR > 0 -> Prevent Incumbent Resident Displacement\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Urban Socio-Economic & Spatial Policy Frontier\nregistry_source: Lincoln Institute of Land Policy / UN-Habitat / OECD Urban Policy\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Empirical evaluations of flagship urban parks (NYC High Line, Atlanta BeltLine) documented severe rent spikes and demographic displacement, leaving cities searching for scalable legal-spatial frameworks combining ecological investment with permanent affordability\ncompeting_approaches: Community Land Trusts (CLTs) and Vienna-style limited-profit social housing; land-value capture financing transit; 'just green enough' distributed pocket-park design; regional upzoning preventing concentrated luxury demand"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_047",
+  "title": "Stability & Synchronization of Large-Scale Heterogeneous Coupled Oscillators Beyond Kuramoto Approximations",
+  "statement": "What exact necessary and sufficient conditions guarantee global frequency synchronization—and prevent sudden desynchronization, twisted chimera states, or cascading phase loss—in arbitrary heterogeneous, time-delayed, higher-order coupled nonlinear oscillator networks (grids, neurons, laser arrays)?",
+  "field": "Nonlinear Dynamics & Synchronization Theory",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "Yoshiki Kuramoto / Steven Strogatz / Florian Dörfler & Francesco Bullo"
+  ],
+  "prize": {
+    "label": "SIAM Dynamical Systems & Complex Networks Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-007",
+    "SYS-036",
+    "HUB:NEURAL_CODE",
+    "HUB:PERCOLATION"
+  ],
+  "related": [],
+  "notes": "formal_expression: m_i θ̈_i + d_i θ̇_i = ω_i - Σ_j K_{ij} sin(θ_i - θ_j - α_{ij}) + Higher-Order Simplicial Terms  ==>  Exact Basin Volume?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Open nonlinear-dynamics problem; global basin-of-attraction characterization for heterogeneous, delayed, higher-order non-identical oscillator networks remains unsolved\nregistry_source: SIAM / Nature Physics Synchronization & Complex Dynamics Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Townsend-Stillman-Strogatz (2020) sharpened dense-graph global synchronization thresholds and Dörfler-Bullo connected Kuramoto directly to power grids, yet characterizing exact nonlinear transient stability basins in sparse, delayed, heterogeneous inverter/neural networks remains open\ncompeting_approaches: Higher-order simplicial/hypergraph synchronization theory; exact algebraic-geometry & Morse-theory counting of stable winding-number equilibria; basin-stability stochastic sampling (Menck-Kurths); distributed droop-inverter Lyapunov energy functions"
+}

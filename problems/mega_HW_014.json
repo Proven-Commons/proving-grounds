@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_014",
+  "title": "Monolithic Wafer-Scale 2D Semiconductor (MoS2/WS2/WSe2) Fabrication, Ohmic Contacts & High-k Dielectrics",
+  "statement": "Can atomically thin (~0.7 nm) 2D transition-metal dichalcogenides (MoS2 n-FET, WSe2 p-FET) be grown single-crystal across 300 mm wafers at CMOS-compatible temperatures (<450 °C) with <100 Ω·μm Ohmic contacts and defect-free high-k gate oxides?",
+  "field": "2D Nanoelectronics & Materials Engineering",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2011,
+  "originators": [
+    "Andras Kis, Jing Kong, Lain-Jong Li, TSMC / IMEC / Intel 2D Channel Programs"
+  ],
+  "prize": {
+    "label": "TSMC / Intel / IMEC 2D Transistors Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-001",
+    "HW-012",
+    "HW-027",
+    "HW-042"
+  ],
+  "related": [],
+  "notes": "formal_expression: 0.7 nm Atomically Flat 2D Channel:  R_c < 100 Ω·μm (n & p) ∧ D_{it} < 10^{11} cm^{-2}eV^{-1} on 300 mm Wafers\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active 2025-2026 foundry roadmap milestone; 300 mm CVD MoS2 achieved in pilot lines yet contact resistance, p-type WSe2 parity & defect density lag silicon\nregistry_source: IEEE IRDS Post-Silicon 2D Channel Roadmap\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Bismuth/antimony contacts slashed n-type MoS2 contact resistance near quantum limits and 300 mm pilot wafers demonstrated functional 2D SRAM cells, yet high-mobility p-type counterparts, chalcogen vacancy control, and 99.9999% VLSI yield remain open\ncompeting_approaches: Semimetal Bi/Sb van der Waals contacts eliminating Fermi-level pinning; low-temperature MOCVD epitaxial single-crystal growth; seeded molecular-layer high-k oxide deposition (HfO2/CaF2); monolithic 3D 2D-on-Si CFET integration"
+}

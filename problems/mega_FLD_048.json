@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_048",
+  "title": "High-Energy-Density Warm Dense Matter (WDM) Equation of State & Transport Coefficients",
+  "statement": "What exact equation of state, ionization potential depression, electrical/thermal conductivity, and radiative opacity govern Warm Dense Matter (Γ ~ 1, Θ ~ 1), where classical plasma theory and degenerate condensed-matter theory simultaneously break down?",
+  "field": "High-Energy-Density & Planetary Plasmas",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Ronald Redmer, Michael Bonitz, Siegfried Glenzer & NIF/XFEL HED Community"
+  ],
+  "prize": {
+    "label": "DOE High-Energy-Density Science Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-047",
+    "FLD-016",
+    "CM-063",
+    "CHEM-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: Γ = e^2/(a k_B T) ~ 1,   Θ = k_B T / E_F ~ 1   (Simultaneous strong Coulomb coupling & quantum degeneracy)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; ML-accelerated DFT-MD & path-integral Monte Carlo bypass fermion sign barriers in parts of WDM\nregistry_source: DOE High-Energy-Density Laboratory Plasmas / Physics Reports (Dornheim et al.)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: XFEL X-ray Thomson scattering achieved model-free temperature diagnostics in shock-compressed matter, and Sandia Z-machine iron opacity measurements revealed major discrepancies with solar models, leaving first-principles WDM opacity and conductivity unresolved\ncompeting_approaches: XFEL X-ray Thomson scattering (LCLS, European XFEL) directly probing dynamic structure factors S(k, ω); fermion-sign-mitigated path-integral Monte Carlo (Dornheim); NIF gigabar shock-ramp experiments; super-Earth/Jupiter interior H-He demixing studies"
+}

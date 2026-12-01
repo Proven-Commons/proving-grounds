@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_011",
+  "title": "Optimal Systolic Ratios of Higher-Dimensional Tori T^n and Projective Spaces ℝP^n (n ≥ 3)",
+  "statement": "What is the exact supremum SR(M^n) = sup_g sys_1(M^n, g)^n / Vol(M^n, g) of the systolic ratio over all Riemannian metrics on the 3-torus T^3 and real projective 3-space ℝP^3 (and is the flat A_3/E_8 lattice torus optimal)?",
+  "field": "Systolic & Metric Riemannian Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1949,
+  "originators": [
+    "Charles Loewner, Pao Ming Pu & Mikhail Gromov"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XGEOM-009",
+    "XGEOM-013",
+    "HUB:SPHERE_PACK"
+  ],
+  "related": [],
+  "notes": "formal_expression: SR(T^3) = sup_g sys_1(T^3, g)^3 / Vol(T^3, g) = ?   (known flat A_3 = √2 vs. general Riemannian?)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; exact optimal systolic ratio SR(M^n) = sup_g sys_1(g)^n / Vol(g) is NOT KNOWN for ANY single closed manifold of dimension n ≥ 3 (not even T^3 or ℝP^3!)\nregistry_source: Gromov 1983 / Katz Systolic Geometry and Topology / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Exact optimal systolic constants are known ONLY for three 2-dimensional surfaces (T^2, ℝP^2, Klein bottle); in dimension ≥ 3, conformal averaging breaks down completely, so even whether a curved Riemannian metric on T^3 can beat the flat FCC lattice √2 remains completely open\ncompeting_approaches: Loewner/Pu conformal-averaging proofs (work ONLY in dim 2 for T^2, ℝP^2, Klein bottle); Gromov essential-manifold systolic inequality (non-sharp constant); Babenko–Balacheff–Sabourau systolic freedom & stable systoles"
+}

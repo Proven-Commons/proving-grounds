@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_069",
+  "title": "Existence of Nowhere-Dense Spectral Sets & Convex-Product Spectrality (KLM2023)",
+  "statement": "Can a bounded, measurable, nowhere-dense subset Omega subset R^d (d >= 2) of positive measure be spectral (admit an orthogonal exponential basis), and does spectrality of A x B (A convex body) always imply spectrality of B?",
+  "field": "Harmonic Analysis & Weak Tiling",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2023,
+  "originators": [
+    "Mihail Kolountzakis, Nir Lev & Máté Matolcsi (Problems 7.1 & 7.2)"
+  ],
+  "prize": {
+    "label": "KLM2023 Problems 7.1–7.2 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:KAKEYA",
+    "HUB:SPHERE_PACK",
+    "HUB:NAVIER_STOKES"
+  ],
+  "related": [],
+  "notes": "formal_expression: Exists nowhere-dense Omega subset R^d (m(Omega)>0) spectral?  A convex, A x B spectral => B spectral?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: arXiv papers (NowhereDenseSpectralSet.exists_nowhereDense_spectralSet)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Nowhere-dense spectral sets are ruled out in d=1, leaving d >= 2 and the convex-product spectrality converse open as Lean 4 targets on Left to Solve.\ncompeting_approaches: Lev-Matolcsi weak-tiling theory (which settled Fuglede for convex bodies), Fourier zeros of indicator functions, Cantor-like fractal spectral measures"
+}

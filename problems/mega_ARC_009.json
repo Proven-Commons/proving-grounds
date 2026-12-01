@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_009",
+  "title": "Ultra-Tall Megastructures, Floating Cities & Extreme-Climate Resilient Envelopes",
+  "statement": "How can kilometer-plus vertical cities or modular ocean-floating districts overcome vortex-shedding wind fatigue, salt-spray corrosion, vertical transit cable limits, emergency evacuation bottlenecks, and high embodied carbon?",
+  "field": "Structural Architecture & Marine Urbanism",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1960,
+  "originators": [
+    "Buckminster Fuller / Fazlur Khan / Modern Megastructure Architects"
+  ],
+  "prize": {
+    "label": "CTBUH Tall Building & Marine Urbanism Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-009",
+    "ENG-020",
+    "ENG-050",
+    "ARC-024",
+    "ARC-031"
+  ],
+  "related": [],
+  "notes": "formal_expression: H > 1 km: Vortex-Shedding Aeroelastic Coupling + Rope-Free Magnetic Vertical Transit + Zero-Carbon Embodied Mass\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Architectural & Marine Structural Frontier\nregistry_source: CTBUH Tall Building Council / UN-Habitat Floating Cities\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Steel elevator cables hit self-weight ceilings near ~500-600 m (carbon-fiber ropes push toward ~1 km), while extreme embodied carbon per square meter and ocean-storm mooring fatigue still prevent viable scaled floating cities\ncompeting_approaches: Aerodynamically tapered diagrid/buttressed cores; cableless linear-motor vertical/horizontal elevators (MULTI); wave-attenuating modular floating concrete pontoons (Oceanix); carbon-fiber tension-rod hybrids"
+}

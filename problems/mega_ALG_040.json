@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_040",
+  "title": "Specht Problem for Associative & Lie Algebras in Positive Characteristic",
+  "statement": "Classify which varieties (T-ideals) of associative algebras and Lie algebras over fields of characteristic p > 0 are finitely based (Spechtian), and determine whether every finitely generated associative PI-algebra in char p is finitely based.",
+  "field": "PI-Algebras & Ring Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "Wilhelm Specht (Positive Characteristic Frontier Post-Kemer 1987)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-039",
+    "ALG-036",
+    "ALG-057",
+    "ALG-043"
+  ],
+  "related": [],
+  "notes": "formal_expression: Over char(K) = p > 0: characterize finitely based T-ideals of associative & Lie algebras\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Specht Problem (1950); Dniester Notebook; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Kemer (1987) resolved Specht's original problem affirmatively in characteristic 0; Belov, Grishin & Shchigolev constructed infinitely based associative T-ideals in characteristic p > 0 (and Drensky/Vaughan-Lee for Lie algebras in char 2); the Specht property for finitely generated PI-algebras in char p and general char-0 Lie algebras remains open\ncompeting_approaches: Kemer's structure theory of T-ideals (solved char 0 associative case in 1987); Belov, Grishin, Shchigolev & Vaughan-Lee counterexamples; Zariski-closed Grassmann-envelope analysis"
+}

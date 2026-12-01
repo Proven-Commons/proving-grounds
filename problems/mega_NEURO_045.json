@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_045",
+  "title": "Distributed & Alien Cognition in Cephalopods (Octopus Arm Autonomy & Convergent Complex Brains)",
+  "statement": "Separated from vertebrates by ~550 Myr of independent evolution, how does an octopus coordinate ~500 million neurons—two-thirds inside eight semi-autonomous soft arms—for camouflage, tool use, and REM-like sleep, and what is its subjective unity of mind?",
+  "field": "Comparative & Evolutionary Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "J. Z. Young / Peter Godfrey-Smith / Binyamin Hochner / Clifton Ragsdale / Gilles Laurent"
+  ],
+  "prize": {
+    "label": "OIST / MBL Cephalopod Neuroscience Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-003",
+    "BIO-014",
+    "BIO-017",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: Central Brain (~180M Neurons) + 8 Semi-Autonomous Arm Nerve Cords (~320M Neurons) ==> Unified Distributed Agency?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — First wireless octopus brain recordings & RNA-editing atlases launched (2023–2025); how ~500M distributed arm/central neurons unify agency remains mysterious\nregistry_source: Comparative Neuroscience / Alien Intelligence Model System\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: 2023–2025 milestones achieved the first chronic neural recordings in moving octopuses, mapped two-stage active/quiet sleep cycling, and discovered massive cold-adaptive neural RNA editing—yet how 8 autonomous arms coordinate with a central brain without somatotopic motor cortex remains unsolved\ncompeting_approaches: Wireless freely-behaving octopus vertical-lobe electrophysiology (Tamar Gutnick / Michael Kuba); extensive neural A-to-I RNA recoding plasticity (Rosenthal); soft-body dynamic-camouflage visual skin-brain control (Laurent); comparative sentience trials"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_017",
+  "title": "Uniqueness of Unforced 3D Leray–Hopf Weak Solutions to Navier–Stokes",
+  "statement": "For arbitrary divergence-free L² initial data u_0 in ℝ³ with ZERO external body force (f = 0), is the energy-inequality-satisfying Leray–Hopf weak solution of the 3D Navier–Stokes equations always unique?",
+  "field": "Partial Differential Equations & Fluid Mechanics",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1934,
+  "originators": [
+    "Jean Leray / Eberhard Hopf / Vladimir Šverák & Hao Jia"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-001",
+    "ANL-012",
+    "ANL-018",
+    "HUB:TURBULENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: u_0 ∈ L²_σ(ℝ³), f ≡ 0  ==>  unique Leray–Hopf weak solution u ∈ L^∞_t L²_x ∩ L²_t H¹_x ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; distinct from the smooth blowup problem (ANL-001) because non-uniqueness of weak solutions can occur even from rough non-smooth data.\nregistry_source: Leray (1934) / Jia-Šverák & Albritton-Bruè-Colombo Weak Uniqueness Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Albritton, Bruè & Colombo (2022, Annals of Math) proved non-uniqueness of Leray-Hopf solutions WITH an explicit external force; removing the force (f ≡ 0, i.e., proving Jia-Šverák spectral instability rigorously) remains wide open.\ncompeting_approaches: Jia-Šverák (2015) scale-invariant self-similar bifurcation scenario; Guillod-Šverák numerical spectral instability evidence; Albritton-Bruè-Colombo (2022) proof of non-uniqueness WITH nonzero L¹_t L²_x forcing; Buckmaster-Vicol convex integration (violates energy inequality)"
+}

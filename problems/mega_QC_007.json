@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_007",
+  "title": "Overcoming Barren Plateaus & Trainability Limits in Variational Quantum Algorithms (VQAs)",
+  "statement": "Because expressive variational quantum circuits suffer exponentially vanishing cost-function gradients (Var[∂C/∂θ] ~ 2^-n) and Cerezo et al. linked every known barren-plateau-free ansatz to classical simulability, can ANY scalable variational quantum algorithm be both trainable AND classically hard?",
+  "field": "Quantum Optimization & Quantum Machine Learning",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2018,
+  "originators": [
+    "Jarrod McClean, Marco Cerezo, Patrick Coles, Zoë Holmes"
+  ],
+  "prize": {
+    "label": "Quantum Algorithms Theory Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-005",
+    "QC-020",
+    "QC-045",
+    "AI-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: Var(∂_k C(θ)) ∈ Ω(1/poly(n))  ∧  Classically Intractable  (Trainability vs. Dequantization Dilemma)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Cerezo et al. (2024) conjectured that almost all barren-plateau-free variational circuits are classically simulable!\nregistry_source: Quantum Variational Algorithms & QML Theory Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: A landmark unification theorem (Cerezo et al. 2024) revealed that polynomial dynamical Lie algebras enabling trainability also permit polynomial classical simulation—casting deep doubt on whether VQAs can ever deliver scalable quantum advantage\ncompeting_approaches: Problem-inspired warm-started & symmetry-constrained Lie-algebraic ansätze; dissipative / non-unitary quantum learning; layerwise & transfer-learned parameter initialization; shifting away from VQAs to fault-tolerant non-variational algorithms"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_004",
+  "title": "Consistency of Reinhardt & Berkeley Cardinals in ZF Without Choice",
+  "statement": "Although Kunen (1971) proved Reinhardt cardinals contradict ZFC, are Reinhardt, super-Reinhardt, or Berkeley cardinals consistent with choiceless set theory ZF—or can Kunen's inconsistency be reproduced purely inside ZF?",
+  "field": "Large Cardinals & Choiceless Set Theory",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "William Reinhardt / Kenneth Kunen / W. Hugh Woodin / Gabriel Goldberg"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 3,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-003",
+    "LOG-008",
+    "LOG-024",
+    "LOG-051"
+  ],
+  "related": [],
+  "notes": "formal_expression: Con(ZF + ∃ elementary j: V → V nontrivial) ?   (Known: ZFC ⊢ ¬∃ j: V → V)\nstatus_2026: Completely Open\nai_verification_nov2026: None — no AI proof claim; consistency cannot be proved within ZF itself by Gödel's Second Incompleteness Theorem\nregistry_source: Choiceless Large Cardinal Hierarchy Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Goldberg and Schlutzenberg (2020–2025) revealed startling structural rigidity and partial choice-free obstructions around Reinhardt cardinals without yet deriving a contradiction in ZF\ncompeting_approaches: Goldberg–Schlutzenberg choiceless elementary embedding analyses; Bagaria–Koellner–Woodin hierarchy of choiceless cardinals; symmetric inner models of ZF+AD"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_045",
+  "title": "Provable Quantum Advantage in Combinatorial Optimization (QAOA & Quantum Adiabatic Annealing Beyond Local Obstructions)",
+  "statement": "Because low-depth QAOA is crippled by the Overlap Gap Property (OGP) and local-tree blindness on sparse random graphs, can deep fault-tolerant QAOA, non-stoquastic quantum annealing, or Decoded Quantum Interferometry (DQI) deliver provable super-polynomial speedup on practical NP-hard optimization?",
+  "field": "Quantum Optimization",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "Edward Farhi, Jeffrey Goldstone, Sam Gutmann, Hidetoshi Nishimori"
+  ],
+  "prize": {
+    "label": "DARPA QBI / Quantum Optimization Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-005",
+    "QC-007",
+    "HW-019",
+    "HUB:P_VS_NP",
+    "HUB:BQP_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: QAOA / DQI Approximation Ratio r_Q(p)  >  Best Classical Polynomial Solver r_C  on Structured Industrial CSPs\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active 2025-2026 optimization frontier; Decoded Quantum Interferometry (Jordan et al. 2024) opened a brand-new algebraic route beyond QAOA!\nregistry_source: Quantum Combinatorial Optimization & DQI Frontier\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Standard shallow QAOA and stoquastic annealing failed to beat best classical heuristics on unstructured MAX-CUT/3-SAT; however Google's 2024 Decoded Quantum Interferometry (DQI) sparked huge excitement by proving exponential speedups on structured Optimal Polynomial Intersection problems\ncompeting_approaches: Decoded Quantum Interferometry (DQI, Jordan et al. 2024 reducing optimization to algebraic decoding!); non-stoquastic adiabatic paths avoiding exponentially small spectral gaps; quantum branch-and-bound quadratic/quartic speedups"
+}

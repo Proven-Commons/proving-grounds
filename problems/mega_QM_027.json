@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_027",
+  "title": "Existence of Non-Perturbative UV Fixed Points in 4D Gauge-Yukawa Theories",
+  "statement": "Do realistic 4D finite-N non-supersymmetric gauge-Yukawa field theories (including Standard Model extensions) possess interacting ultraviolet fixed points (asymptotic safety) curing the U(1)_Y Landau pole?",
+  "field": "Renormalization Group & QFT",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2014,
+  "originators": [
+    "Daniel Litim & Francesco Sannino / Steven Weinberg"
+  ],
+  "prize": {
+    "label": "Theoretical Particle Physics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-023",
+    "QM-031",
+    "GR-009",
+    "QM-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: β_i(g_*, y_*, λ_*) = 0  at finite N_c, N_f with unitary spectrum & relevant directions\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; finite-N non-perturbative 4D UV fixed points without large-N Veneziano control remain open\nregistry_source: Asymptotic Safety in Particle Physics Literature\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Perturbatively controlled 4D asymptotic safety was proved in the Veneziano large-N limit, but lattice tests at finite N_f show no confirmed non-perturbative fixed point yet for pure QED or SM-like sectors\ncompeting_approaches: Veneziano large-N_c, N_f perturbative fixed points (Litim–Sannino); functional renormalization group (FRG); lattice Monte Carlo searches for strong-coupling fixed points; a-theorem monotonicity bounds"
+}

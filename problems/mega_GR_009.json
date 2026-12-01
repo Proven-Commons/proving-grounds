@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_009",
+  "title": "Asymptotic Safety of 4D Quantum Gravity (Non-Gaussian UV Fixed Point & Unitarity)",
+  "statement": "Does 4D metric quantum gravity flow to a non-Gaussian interacting ultraviolet fixed point with finitely many relevant parameters—and is the resulting Lorentzian S-matrix strictly unitary and free of Ostrogradsky ghosts?",
+  "field": "Quantum Gravity & Renormalization Group",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1979,
+  "originators": [
+    "Steven Weinberg / Martin Reuter / Astrid Eichhorn"
+  ],
+  "prize": {
+    "label": "Asymptotic Safety Quantum Gravity Community",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-001",
+    "GR-011",
+    "QM-027",
+    "QM-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: lim_{k→∞} (g(k), λ(k)) = (g_*, λ_*) ≠ (0, 0)  with finite UV critical surface & unitary Lorentzian poles\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof; Lorentzian unitarity (absence of ghost poles) and exact fixed-point persistence beyond truncations stay open\nregistry_source: Asymptotic Safety in Quantum Gravity Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Truncated Euclidean FRG calculations up to high curvature orders robustly find the Reuter fixed point, and first Lorentzian FRG studies emerged, yet non-perturbative proof of unitarity and black-hole entropy scaling remain open\ncompeting_approaches: Wetterich functional renormalization group (FRG) Lorentzian flows; spectral-function ghost checks; matter-gravity fixed points predicting Higgs/top masses; lattice CDT cross-checks"
+}

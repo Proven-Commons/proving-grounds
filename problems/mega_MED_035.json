@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_035",
+  "title": "Selective Targeting of Cancer Cachexia & Systemic Metabolic Wasting Syndrome",
+  "statement": "Directly causing ~20–30% of all cancer deaths, how do distant tumors hijack brainstem appetite circuits (GDF-15/GFRAL), liver metabolism, and skeletal muscle catabolism into irreversible wasting that nutritional feeding alone cannot reverse?",
+  "field": "Oncology & Systemic Metabolism",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Bruce Beutler & Anthony Cerami / Kenneth Fearon / Tobias Janowitz / Mariam Jamal-Hanjani"
+  ],
+  "prize": {
+    "label": "Cancer Grand Challenges CANCAN ($25M)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-024",
+    "MED-031",
+    "MED-051",
+    "NEURO-050"
+  ],
+  "related": [],
+  "notes": "formal_expression: Tumor-Secreted Cytokines (GDF-15, IL-6, PTHrP) --> Brainstem/Hepatic Catabolic Rewiring ==> Refractory Muscle & Fat Loss\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Anti-GDF-15 antibody ponsegromab showed breakthrough weight-gain Phase II results (NEJM Sept 2024); reversing multi-organ catabolic wasting & improving survival across late-stage cancers remains unsolved\nregistry_source: Cancer Grand Challenges CANCAN Team ($25M) / NEJM 2024 Cachexia Milestone\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Ponsegromab (anti-GDF-15) delivered the first decisive randomized weight and physical-function reversal in human cancer cachexia (NEJM 2024), advancing to Phase III—yet whether anti-cachexia drugs preserve lean muscle strength and extend overall survival in diverse advanced cancers remains open\ncompeting_approaches: Anti-GDF-15 monoclonal antibodies (ponsegromab gaining ~2.8 kg & physical activity in Phase II NEJM Sept 2024!); vagus-nerve/brainstem GFRAL blockade; targeting hepatic ketogenesis & muscle myostatin/activin-receptor signaling; CANCAN neuro-immune-metabolic mapping"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_026",
+  "title": "General Relativistic Quasi-Local Mass & Angular Momentum Definition",
+  "statement": "Because the equivalence principle forbids a local gravitational energy density, what is the canonical, strictly positive, monotonic quasi-local mass and angular momentum contained inside a finite closed 2-surface Σ in curved spacetime?",
+  "field": "Mathematical General Relativity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Roger Penrose (#1 on Penrose's 1982 GR Open Problems List) / Shing-Tung Yau & Mu-Tao Wang"
+  ],
+  "prize": {
+    "label": "Mathematical Relativity Core Problems",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-019",
+    "GR-027",
+    "GR-028",
+    "GR-054",
+    "HUB:SPC4"
+  ],
+  "related": [],
+  "notes": "formal_expression: m_{Bartnik}(Ω) = inf{m_{ADM}(M) : M admissible extension of Ω}   vs.   m_{Wang-Yau}(Σ)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; equivalence/positivity and Bartnik minimal-extension existence remain open in general\nregistry_source: Penrose 1982 List of Unsolved Problems in Classical General Relativity\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Wang–Yau quasi-local mass satisfies positivity and small/large-sphere limits and resolved BMS supertranslation ambiguities in angular momentum, yet existence of Bartnik's static minimizer and universal monotonicity remain open\ncompeting_approaches: Wang–Yau isometric-embedding Hamiltonian mass (and Chen–Wang–Yau angular momentum); Bartnik minimal ADM extension conjecture; Hawking & Brown–York masses; Chen–Wang–Yau supertranslation-invariant angular momentum"
+}

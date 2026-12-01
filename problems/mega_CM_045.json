@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_045",
+  "title": "Quantum Scars, Hilbert-Space Fragmentation & Slow Thermalization in Isolated Quantum Solids",
+  "statement": "What general algebraic principle predicts when non-integrable quantum many-body solids violate the Eigenstate Thermalization Hypothesis (ETH) via exponentially rare quantum many-body scars or shattered Krylov Hilbert spaces?",
+  "field": "Quantum Many-Body Dynamics",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2017,
+  "originators": [
+    "Mikhail Lukin (Rydberg Experiment), Zlatko Papić, Sanjay Moudgalya & B. Andrei Bernevig"
+  ],
+  "prize": {
+    "label": "Quantum Ergodicity Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-034",
+    "CM-040",
+    "CM-043",
+    "HUB:ARROW_OF_TIME"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ |ψ_n⟩ ∈ H_{mid-spec}:  S_{ent}(|ψ_n⟩) ~ O(log L) ≪ S_{vol}   despite non-integrable bulk spectrum\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; commutant-algebra formalisms classify exact scar towers and Krylov fragmentation\nregistry_source: Nature Physics / Reports on Progress in Physics (Moudgalya–Bernevig–Regnault)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Exact scar towers and Hilbert-space fragmentation were verified in tilted optical lattices and Rydberg simulators, yet a predictive theory determining scar stability against generic weak solid-state perturbations remains open\ncompeting_approaches: Spectrum-generating algebras & Shiraishi–Mori embeddings; dipole-conserving tilted Fermi–Hubbard models; Rydberg-atom PXP chain experiments; commutant-algebra classification of strong vs. weak fragmentation"
+}

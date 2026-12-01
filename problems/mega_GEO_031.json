@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_031",
+  "title": "Global Deep Carbon, Water & Nitrogen Cycles Across Subduction Zones (Slab Flux Balance)",
+  "statement": "How much subducted ocean water, carbonate carbon, and organic nitrogen gets rapidly recycled back out of arc volcanoes versus carried down into Earth's deep lower mantle—and is Earth's surface ocean slowly draining into the mantle over billion-year timescales?",
+  "field": "Geochemistry & Planetary Volatile Cycling",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Deep Carbon Observatory / Terry Plank / Craig Manning"
+  ],
+  "prize": {
+    "label": "Deep Carbon Observatory / NSF SZ4D",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-007",
+    "GEO-005",
+    "GEO-010",
+    "GEO-016",
+    "GEO-021"
+  ],
+  "related": [],
+  "notes": "formal_expression: Volatile Balance: Flux_subducted - (Flux_arc + Flux_forearc + Flux_ridge) = Net Deep Mantle Storage?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Geochemical Mass-Balance Frontier\nregistry_source: Deep Carbon Observatory / NSF GeoPRISMS / SZ4D\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Recent inventories show 30-70% uncertainty on whether Earth's deep mantle is currently a net sink or source of carbon and water, complicating both billion-year planetary habitability and deep-Earth redox evolution\ncompeting_approaches: High-pressure carbonate/hydrous-mineral solubility experiments; diffuse forearc CO2/He degassing measurements; super-deep sub-lithospheric diamond inclusions; coupled thermochemical subduction models"
+}

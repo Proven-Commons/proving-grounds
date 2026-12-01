@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_035",
+  "title": "High-Precision Analog Quantum Simulation Verification & Certified Hamiltonian Learning",
+  "statement": "When a 500-atom optical-lattice or Rydberg analog quantum simulator models a strongly correlated Hubbard or spin-liquid phase beyond classical supercomputer verification, how can we rigorously certify its Hamiltonian accuracy and error bars without fault-tolerant error correction?",
+  "field": "Analog Quantum Simulation & Verification",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "Immanuel Bloch, Ignacio Cirac, Peter Zoller, Jens Eisert, John Preskill"
+  ],
+  "prize": {
+    "label": "DOE / EU Analog Quantum Simulation Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-005",
+    "QC-028",
+    "QC-030",
+    "HUB:SUPERCONDUCTIVITY"
+  ],
+  "related": [],
+  "notes": "formal_expression: Certify |⟨O⟩_{analog} - ⟨O⟩_{exact H}| ≤ ε  when Classical Simulation of H is Intractable (N > 100)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active experimental-theoretical frontier; analog simulators exceed 300+ qubits cleanly yet lack universal error-correction or trustable certification beyond classical reach\nregistry_source: Analog Quantum Simulation & Hamiltonian Learning Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Randomized shadow tomography and Hamiltonian learning efficiently verify local couplings on tens of qubits, yet bounding global long-time Trotter/calibration error drift in uncontrolled 500-body non-equilibrium dynamics remains unsolved\ncompeting_approaches: Heisenberg-limited Hamiltonian learning (Huang-Tong-Fang-Su); cross-platform randomized-measurement verification (Elben-Zoller); self-verifying conservation/sum-rule checks; hybrid digital-analog error mitigation"
+}

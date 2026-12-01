@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_009",
+  "title": "Secular Stagnation, the Natural Rate of Interest (r*) & Post-Aging Demographic Macroeconomics",
+  "statement": "What drives the unobservable natural real interest rate r* over decades—will rapid population aging and shrinking workforces depress r* into permanent Japanese-style secular stagnation, OR will dissaving retirees, green-energy capex, defense, and AI infrastructure keep r* structurally elevated?",
+  "field": "Macroeconomics & Demographic Economics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1938,
+  "originators": [
+    "Alvin Hansen / Lawrence Summers / Knut Wicksell (r*) / Charles Goodhart & Manoj Pradhan"
+  ],
+  "prize": {
+    "label": "NBER / BIS Long-Run Macroeconomics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-001",
+    "ECON-007",
+    "ECON-048",
+    "ECON-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: Unobservable r*_t = f(Demographics, TFP Growth g, Inequality, Safe-Asset Demand, Capex)  ==>  Sign Ambiguity!\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Not Applicable (Structural Macroeconomic Uncertainty)\nregistry_source: NBER / BIS / IMF World Economic Outlook Structural Debates\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Economists remain deeply split on whether post-2022 higher real rates reflect a permanent structural jump in r* (AI capex + fiscal deficits + retiree dissaving) or a temporary monetary tightening atop a falling long-run demographic trend\ncompeting_approaches: Holston-Laubach-Williams Kalman Filter r* Estimation; Overlapping-Generations (OLG) Demographic Models (Auclert et al.); Goodhart-Pradhan Demographic Reversal Hypothesis; AI & Green Transition Investment Boom Models"
+}

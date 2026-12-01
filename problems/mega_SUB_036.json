@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_036",
+  "title": "Quantum-to-Classical Decoherence Boundary & Macroscopic Gravitational Collapse Tests (Penrose–Diósi)",
+  "statement": "Does unitary quantum superposition hold indefinitely up to macroscopic Planck-mass objects (~22 μg), or do objective spontaneous/gravitational collapse mechanisms (CSL, Diósi–Penrose) induce fundamental wavefunction localization?",
+  "field": "Macroscopic Quantum Foundations & Collapse Models",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Roger Penrose / Lajos Diósi / Markus Arndt"
+  ],
+  "prize": {
+    "label": "ERC / Simons / FQXi",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:QM_MEASUREMENT",
+    "HUB:QUANTUM_GRAVITY",
+    "HUB:BH_INFO",
+    "HUB:FAULT_TOL_QC"
+  ],
+  "related": [],
+  "notes": "formal_expression: Collapse Time τ_DP ≈ ħ / E_G   (Testing Spatial Superpositions at Mass m ≥ 10⁻¹⁴ – 10⁻⁸ kg)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; levitated nanoparticle interferometry rapidly closing in on Planck-mass superpositions.\nregistry_source: Quantum Foundations Experimental Grand Challenges\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Underground X-ray experiments tightly constrained simple parameter-free Diósi–Penrose models while optomechanical oscillators reached microgram-scale quantum states, yet definitive spatial-superposition collapse tests remain ahead.\ncompeting_approaches: Magnetically/optically levitated silica & diamond nanosphere interferometry, underground X-ray CSL bounds (Gran Sasso), space-based MAQRO interferometers, BMV entanglement tests"
+}

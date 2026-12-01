@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XALG_005",
+  "title": "Amenability of Richard Thompson's Group F",
+  "statement": "Is Richard Thompson's group F (piecewise-linear dyadic homeomorphisms of [0,1], ⟨x_0, x_1 | [x_0 x_1^{-1}, x_0^{-1} x_1 x_0] = 1, [x_0 x_1^{-1}, x_0^{-2} x_1 x_0^2] = 1⟩) amenable?",
+  "field": "Geometric & Combinatorial Group Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1979,
+  "originators": [
+    "Ross Geoghegan (group introduced by Richard Thompson 1965)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Iconic Kourovka Problem)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XALG-001",
+    "XALG-002",
+    "XALG-004",
+    "XANL-008"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ finitely additive F-invariant probability measure μ on P(F)  <==>  isoperimetric Cheeger constant h(F) = 0 ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; notorious for repeatedly attracting plausible but flawed proof attempts in both directions\nregistry_source: Kourovka Notebook (#14.42) / Geoghegan 1979 / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Known that F contains no non-abelian free subgroup (Brin–Squier 1985) and is not elementary amenable (Chou 1980); Moore (2013) proved any Følner sets must grow as iterated towers of exponentials, tilting heuristics toward non-amenability while rigorous proof remains elusive\ncompeting_approaches: Følner sequence search & Moore's doubly-exponential lower bound; Vaughan Jones planar-algebra & Thompson-knot actions; random walk return probabilities & cogrowth spectral radius"
+}

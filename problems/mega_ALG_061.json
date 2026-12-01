@@ -1,0 +1,58 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_061",
+  "title": "Grothendieck's Standard Conjectures on Algebraic Cycles",
+  "statement": "Do the Lefschetz, Künneth, and Hodge-type Standard Conjectures hold for every smooth projective variety over any field, ensuring that numerical and homological equivalence coincide and pure motives form a semisimple Tannakian category?",
+  "field": "Category Theory, Motives & Algebraic Geometry",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1968,
+  "originators": [
+    "Alexander Grothendieck"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 2,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-062",
+    "NT-045",
+    "HUB:HODGE",
+    "NT-075"
+  ],
+  "related": [
+    "mega:GEOM-004"
+  ],
+  "notes": "formal_expression: Algebraicity of Λ (Hard Lefschetz inverse),  ≡_{hom} = ≡_{num},  Hodge Index positivity\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Grothendieck Standard Conjectures (Bombay 1968); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Jannsen (1992) proved numerical motives are unconditionally abelian semisimple, yet the Lefschetz Standard Conjecture (known for curves, surfaces, abelian varieties in char 0, and select hyperkähler manifolds) and homological=numerical equivalence remain virtually untouched in general after nearly 60 years\ncompeting_approaches: Jannsen's unconditional semisimplicity of numerical motives (1992); Kleiman's reductions; Katz-Messing (curves/surfaces); Charles & Ancona-Frăţilă abelian-variety/hyperkähler cases"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_056",
+  "title": "Neurodevelopmental Heterogeneity & Core Circuit Mechanisms of Autism Spectrum Conditions",
+  "statement": "How do >250 diverse high-impact genetic variants (chromatin modifiers like CHD8, synaptic scaffolds like SHANK3) plus common polygenic backgrounds converge onto shared alterations in sensory prediction, social communication, and developmental plasticity—and what explains the ~3–4:1 male diagnostic ratio?",
+  "field": "Developmental & Systems Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1943,
+  "originators": [
+    "Leo Kanner / Simon Baron-Cohen / Daniel Geschwind / Matthew State / Evan Eichler"
+  ],
+  "prize": {
+    "label": "Simons Foundation SFARI / NIH Autism Centers of Excellence",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-004",
+    "NEURO-036",
+    "NEURO-044",
+    "NEURO-054",
+    "NEURO-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: >250 Diverse Synaptic/Chromatin Risk Genes ==> Convergent E/I & Predictive-Precision Developmental Trajectories?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Sequencing links >250 high-confidence genes (chromatin/synapse); converging hundreds of distinct genetic etiologies onto shared social/sensory phenotypes remains open\nregistry_source: Simons Foundation Autism Research Initiative (SFARI) / SPARK\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: 2024–2025 human organoid convergence screens revealed diverse autism risk genes disrupt timing of deep-layer cortical and GABAergic interneuron maturation, while subtype clustering separated profound monogenic forms from common polygenic neurodiversity—yet biological stratification remains incomplete\ncompeting_approaches: Excitation/Inhibition (E/I) imbalance & Bayesian hyper-precise sensory prediction models (Pellicano/Burr); human cortical organoid multi-gene Perturb-seq convergence screens (Arlotta/Geschwind); female protective effect & camouflaging epidemiology"
+}

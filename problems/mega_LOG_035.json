@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_035",
+  "title": "Homotopy Type Theory: Internal ∞-Topos Semantics & Constructive Univalence Canonicity",
+  "statement": "Does Homotopy Type Theory (with Univalence and Higher Inductive Types) serve as the exact internal language of EVERY Grothendieck ∞-topos—and can all higher inductive-inductive types satisfy computational canonicity in cubical type theory?",
+  "field": "Type Theory & Categorical Logic",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "Vladimir Voevodsky / Steve Awodey / Michael Shulman"
+  ],
+  "prize": {
+    "label": "Voevodsky Univalent Foundations Legacy",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-036",
+    "LOG-037",
+    "LOG-049",
+    "HUB:SPC4"
+  ],
+  "related": [],
+  "notes": "formal_expression: Every Grothendieck (∞,1)-topos ℰ  ⊨  HoTT + UA + HITs  (with full initiality & computational canonicity)?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Partial formalization — Cubical Agda / cooltt implement constructive univalence; full ∞-topos internal language conjecture still open\nregistry_source: HoTT Book / Univalent Foundations Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Shulman resolved the strictification problem for all Grothendieck ∞-toposes (2019) and cubical type theories proved canonicity for core univalence, yet full initiality theorems for HoTT+HITs and synthetic proofs of all classical ∞-topos theorems remain open\ncompeting_approaches: Shulman (2019) proved all Grothendieck ∞-toposes model univalent universes via strictification; Cubical Type Theory (CCHM / Angiuli–Harper–Wilson); Kapulkin–Lumsdaine simplicial models; synthetic homotopy theory"
+}

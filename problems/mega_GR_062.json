@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_062",
+  "title": "Possible Spacetime Variation of Fundamental Constants (G, α, μ = m_p/m_e)",
+  "statement": "Are dimensionless constants of nature (fine-structure constant α, proton-to-electron mass ratio μ) and Newton's G strictly immutable across 13.8 billion years, or do evolving dark-sector scalar fields induce tiny temporal or spatial drifts?",
+  "field": "Fundamental Constants & Cosmological Variation",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1937,
+  "originators": [
+    "Paul Dirac (Large Numbers Hypothesis) / John Webb / Nuclear & Optical Clock Groups"
+  ],
+  "prize": {
+    "label": "JILA / PTB / TU Wien Nuclear Clock / ESO ELT",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-050",
+    "GR-055",
+    "GR-058",
+    "ASTRO-002",
+    "ASTRO-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: |α̇ / α| < 10^{-18} yr^{-1} (optical clocks);   |Ġ / G| < 10^{-13} yr^{-1} (lunar/planetary ranging)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; thorium-229 nuclear clocks (2024–2026 breakthrough) unlock 10,000× tighter α-drift sensitivity\nregistry_source: CODATA / JILA–PTB Thorium-229 Nuclear Clock & ELT Quasar Program\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: The landmark 2024–2025 laser-comb excitation of the 229Th nuclear clock transition opened a 10^4–10^5× sensitivity leap to drifts in α and strong-force ratios, testing dark-matter/dark-energy scalar couplings directly\ncompeting_approaches: Solid-state Thorium-229 nuclear isomer clocks (first VUV frequency-comb excitation achieved 2024 at JILA/TU Wien!); Yb+/Sr optical clock ratios; ESPRESSO/VLT & ELT high-redshift quasar absorption spectroscopy; Oklo natural reactor"
+}

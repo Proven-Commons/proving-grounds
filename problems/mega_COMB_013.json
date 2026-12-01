@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_013",
+  "title": "Graph Reconstruction Conjecture (Kelly–Ulam) and Edge-Reconstruction Conjecture",
+  "statement": "Is every finite simple graph G on n ≥ 3 vertices uniquely determined (up to isomorphism) by the multiset of its n vertex-deleted subgraphs {G - v : v ∈ V(G)} (and for m ≥ 4 edges, by its edge-deleted deck {G - e})?",
+  "field": "Graph Theory & Combinatorial Invariants",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1941,
+  "originators": [
+    "Paul J. Kelly & Stanisław Ulam (Vertex, 1941) / Frank Harary (Edge, 1964)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-050",
+    "COMB-015",
+    "HUB:P_VS_NP",
+    "COMB-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: { G - v : v ∈ V(G) } ≅ { H - w : w ∈ V(H) } (|V| ≥ 3)  ==>  G ≅ H ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No proof; verified computationally for ALL graphs up to n = 13 vertices (~5×10^{13} graphs, McKay & collaborators), while general vertex/edge reconstruction stays open.\nregistry_source: Bondy-Hemminger (1977) / Bollobás Modern Graph Theory\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: True for trees, regular graphs, disconnected graphs, outerplanar, maximal planar, almost all random graphs (Bollobás), and all graphs up to n = 13 (while FALSE for infinite graphs and directed tournaments of order 4, 5, 6!); general finite undirected graphs stay open after 85 years.\ncompeting_approaches: Kelly's Lemma (subgraphs of smaller order reconstructible); Lovász (1972) & Müller (1977) proof of edge-reconstruction whenever m > ½ C(n,2) or m > n log₂ n; Bowler-Brown-Fenner-Myrvold; Groenland-Johnston-Scott-Tan (2021) small-deck advances"
+}

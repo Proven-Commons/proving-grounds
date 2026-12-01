@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_003",
+  "title": "Ultimate-L Conjecture & Inner Model Theory for Supercompact Cardinals",
+  "statement": "Does there exist a canonical, fine-structural inner model (Ultimate-L) capable of accommodating a supercompact cardinal and thereby absorbing all large cardinals below Reinhardt?",
+  "field": "Inner Model Theory & Large Cardinals",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2010,
+  "originators": [
+    "W. Hugh Woodin (building on Mitchell & Steel)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Set Theory Holy Grail)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-001",
+    "LOG-004",
+    "LOG-005",
+    "LOG-008"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ supercompact κ  ==>  ∃ canonical inner model Ultimate-L ⊨ (V = Ultimate-L ∧ κ supercompact) ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — deeply abstract inner model theory beyond current automated proving\nregistry_source: Set Theory Core Open Problems (Woodin Program)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Canonical inner models have reached Woodin limits of Woodin cardinals and long extenders, and Goldberg's Ultrapower Axiom illuminated the fine structure above a supercompact, yet crossing the supercompact barrier remains open\ncompeting_approaches: Woodin's HOD Conjecture & universally Baire iteration strategies; Goldberg's Ultrapower Axiom (UA); Steel–Sargsyan–Trang hybrid mice and short-tree strategy constructions"
+}

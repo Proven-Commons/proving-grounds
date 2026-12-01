@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_004",
+  "title": "Human-Level Dexterous Robotic Manipulation & High-Resolution Tactile Contact Control",
+  "statement": "Can anthropomorphic robotic hands with durable, self-healing multimodal tactile skins match human in-hand manipulation of slippery, deformable, fragile, and occluded objects (buttoning silk, peeling fruit, tying surgical knots) reliably at industrial speed?",
+  "field": "Robotics & Mechatronics",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Ken Salisbury / Matt Mason / Modern Dexterous Manipulation Community"
+  ],
+  "prize": {
+    "label": "Global Humanoid & Manipulation Robotics Race",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-012",
+    "SYS-008",
+    "SYS-010",
+    "SYS-022",
+    "HUB:ERGONOMICS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Non-Smooth Hybrid Stick-Slip Multi-Finger Contact Dynamics + High-DOF Visuotactile Force Feedback\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active robotics bottleneck; bipedal locomotion is largely solved whereas delicate contact-rich bimanual manipulation remains brittle\nregistry_source: IEEE ICRA / RSS Dexterous Manipulation Grand Challenge\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Humanoid robots now run, dance, and perform scripted warehouse picks, yet fine in-hand dexterity degrades sharply whenever tactile elastomers wear out, objects slip unexpectedly, or fingers occlude cameras\ncompeting_approaches: Tendon-driven & linkage-free compliant anthropomorphic hands; optical/piezoresistive tactile skins (GelSight, Digit, e-skin); visuotactile diffusion policies & sim-to-real RL; impedance & force-closure contact control"
+}

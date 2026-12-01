@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_041",
+  "title": "Neutron Lifetime Puzzle (Bottle vs. Beam 8.6-Second Discrepancy)",
+  "statement": "Why do ultracold-neutron storage traps ('bottle') measure a free neutron lifetime of 877.75 ± 0.36 s while cold-neutron proton-counting ('beam') experiments measure 887.7 ± 2.2 s (>4σ tension)?",
+  "field": "Precision Nuclear & Weak-Interaction Physics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2005,
+  "originators": [
+    "UCNτ / NIST Beam & Ultracold Neutron Collaborations"
+  ],
+  "prize": {
+    "label": "NIST BL3 / LANL UCNτ+ / J-PARC",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-047",
+    "QM-055",
+    "ASTRO-001",
+    "ASTRO-026"
+  ],
+  "related": [],
+  "notes": "formal_expression: τ_n^{bottle} = 877.8 s  vs.  τ_n^{beam} = 887.7 s   (Δτ ≈ 9.9 s; dark decay n → χ + γ/e^+e^- ?)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI resolution; requires next-generation beam and magnetic-trap experiments to isolate systematics or BSM\nregistry_source: PDG Neutron Lifetime Review / NIST & LANL UCNτ Program\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Beta-asymmetry g_A measurements favor the shorter bottle value (~878 s), tightening constraints on dark-matter neutron decays (which also conflict with 2 M_☉ neutron-star EOS unless dark matter is self-repulsive), yet the beam offset stays unexplained\ncompeting_approaches: NIST BL3 next-generation beam experiment; J-PARC pulsed-beam TPC; UCNτ+ magnetic-gravitational traps; mirror-neutron oscillation and dark-sector neutron-decay searches (Fornal–Grinstein)"
+}

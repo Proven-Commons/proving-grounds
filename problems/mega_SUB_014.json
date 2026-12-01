@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_014",
+  "title": "Information-Theoretic Minimum Structural Preservation Required for Identity & Connectome Revival",
+  "statement": "Assuming nanometer-scale aldehyde-stabilized or vitrified preservation of a mammalian brain's synaptic connectome, is long-term memory and personal identity completely encoded in static ultrastructure—or irreversibly lost without live bioelectric and epigenetic state?",
+  "field": "Biostasis, Personal Identity & Connectomics",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1962,
+  "originators": [
+    "Robert Ettinger / Kenneth Hayworth / Ralph Merkle"
+  ],
+  "prize": {
+    "label": "Brain Preservation Foundation / Academic Philosophy",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:WHOLE_BRAIN_EMU",
+    "HUB:CONSCIOUSNESS",
+    "HUB:MIND_BODY",
+    "SUB-011"
+  ],
+  "related": [],
+  "notes": "formal_expression: Identity Recovery Criterion: I(Connectome_static, Biomolecules) ⊇ I_mind(t_0) ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claim; sits at the margin of connectomics, cryobiology, and philosophy of personal identity.\nregistry_source: Connectomics & Philosophy of Mind Open Problems\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Aldehyde-stabilized cryopreservation preserves nanometer synaptic ultrastructure in mammalian brains, yet nobody has demonstrated decoding even a single complex episodic memory from static tissue or resolving continuity-of-identity metaphysics.\ncompeting_approaches: High-throughput expansion microscopy & EM connectomics, C. elegans/Drosophila memory-engram ultrastructural decoding, whole-brain emulation theory, personal-identity metaphysics"
+}

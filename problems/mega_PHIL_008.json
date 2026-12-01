@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_008",
+  "title": "Problem of Universals, Mathematical Platonism & Benacerraf's Epistemological Dilemma",
+  "statement": "Do abstract mathematical objects and universals exist mind-independently outside spacetime—if so, how can physical brains reliably know acausal entities (Benacerraf), and if not, why is mathematics 'unreasonably effective' in physics (Wigner)?",
+  "field": "Metaphysics & Philosophy of Mathematics",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": -380,
+  "originators": [
+    "Plato & Aristotle / Paul Benacerraf (1973) / Eugene Wigner (1960)"
+  ],
+  "prize": {
+    "label": "Core Philosophy of Mathematics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 2,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:CONTINUUM_HYP",
+    "HUB:QUANTUM_GRAVITY",
+    "PHIL-014",
+    "PHIL-021",
+    "PHIL-036"
+  ],
+  "related": [],
+  "notes": "formal_expression: Platonism (Acausal Truth) ∧ Causal-Reliability Knowledge Constraint  ==>  Epistemic Access Paradox\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Philosophy of Mathematics)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Homotopy Type Theory and Univalent Foundations bolstered mathematical structuralism by identifying isomorphic structures formally, yet Benacerraf's access dilemma and Wigner's physical-effectiveness enigma remain fully open\ncompeting_approaches: Plenitudinous Platonism (Balaguer); Ante Rem Structuralism (Shapiro); Fictionalism & Nominalism (Hartry Field); Intuitionism / Constructivism; Quine-Putnam Indispensability Argument"
+}

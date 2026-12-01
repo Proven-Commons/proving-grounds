@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_019",
+  "title": "Cherlin–Zilber Algebraicity Conjecture for Simple Groups of Finite Morley Rank",
+  "statement": "Is every infinite simple group of finite Morley rank (an abstract model-theoretic notion of finite algebraic dimension) isomorphic to a simple algebraic group over an algebraically closed field?",
+  "field": "Model Theory & Group Theory",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1979,
+  "originators": [
+    "Gregory Cherlin & Boris Zilber"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-015",
+    "LOG-016",
+    "LOG-020",
+    "LOG-054"
+  ],
+  "related": [],
+  "notes": "formal_expression: G infinite simple, RM(G) < ∞   ==>   G ≅ G(K) algebraic group over ACF K ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — flagship open conjecture at intersection of logic and group theory\nregistry_source: Borovik–Nesin / Model-Theoretic Group Theory Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Completely proved for even type (analog of characteristic 2) and mixed type; odd type is largely reduced to tiny Prüfer-rank configurations, while ruling out 'bad groups' (degenerate type) remains the core obstacle\ncompeting_approaches: Altinel–Borovik–Cherlin CFSG-style involution classification (solved even type!); odd-type & degenerate-type (no involutions / 'bad groups') elimination via Deloro–Jaligot–Frécon"
+}

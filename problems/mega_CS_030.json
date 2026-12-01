@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_030",
+  "title": "Standard-Model Fiat–Shamir Soundness & Falsifiable Post-Quantum SNARGs",
+  "statement": "Despite Goldwasser–Kalai counterexamples to general Fiat–Shamir and the Gentry–Wichs impossibility of black-box SNARGs from falsifiable assumptions, can we construct succinct, post-quantum, publicly verifiable SNARGs/zk-STARKs for ALL of NP in the standard model (without Random Oracle idealizations) from clean lattice assumptions?",
+  "field": "Zero-Knowledge Proofs & Cryptography",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Amos Fiat & Adi Shamir / Craig Gentry & Daniel Wichs / Yael Tauman Kalai & Guy Rothblum"
+  ],
+  "prize": {
+    "label": "ACM Prize / CRYPTO Core Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-025",
+    "CS-026",
+    "CS-056",
+    "CS-022"
+  ],
+  "related": [],
+  "notes": "formal_expression: LWE  ──▶?  Standard-Model Post-Quantum Succinct SNARG for ALL of NP   (without Random Oracle Heuristic)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active theoretical zero-knowledge & SNARG frontier (2024–2026 standard-model SNARG breakthroughs!)\nregistry_source: Zero-Knowledge & Verifiable Computation Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Standard-model LWE SNARGs now exist for all deterministic polynomial-time computations P (Choudhuri–Jain–Jin) and batch-NP, yet extending standard-model post-quantum SNARGs cleanly to general NP without knowledge-of-exponent or Random Oracle heuristics remains open\ncompeting_approaches: Canetti–Chen–Holmgren–Lombardi–Rothblum–Rothblum (2019) correlation-intractable Fiat–Shamir from LWE (for P & special NP); Choudhuri–Jain–Jin (2021) SNARGs for P from LWE; Waters–Wu / Kalai–Vaikuntanathan–Zhang non-black-box SNARGs for NP; lattice-based folding schemes (LatticeFold)"
+}

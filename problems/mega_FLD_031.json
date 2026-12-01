@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_031",
+  "title": "Active Fluid Turbulence, Motility-Induced Phase Separation (MIPS) & Bacterial Collective Hydrodynamics",
+  "statement": "What universal scaling laws and thermodynamic effective field theories govern energy injection at the microscale in 3D active nematic/bacterial turbulence (Re ≪ 1), motility-induced phase separation (MIPS), and transitions to coherent macroscopic flow?",
+  "field": "Active Matter & Biological Fluid Dynamics",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Tamás Vicsek, John Toner, Yuhai Tu, Michael Cates, Julia Yeomans & Cristina Marchetti"
+  ],
+  "prize": {
+    "label": "Active Matter & Non-Equilibrium Physics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-001",
+    "FLD-054",
+    "FLD-060",
+    "CM-050",
+    "CM-056"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∇·σ_{active} = -∇·(ζ Q)  with Re → 0  yet chaotic defect creation & E(k) ~ k^{-α} universal active cascade?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; active-nematic lattice Boltzmann & 3D light-sheet microscopy probe active chaos\nregistry_source: Reviews of Modern Physics (Marchetti et al. / Alert–Casademunt–Joanny 2022)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: 2D active nematic turbulence scaling (k^-1 and k^-4 regimes) and MIPS phase boundaries are well documented, yet 3D active defect-loop statistics, non-universal mechanical pressure in wall-bounded active fluids, and harnessing active chaos for microfluidic work extraction remain open\ncompeting_approaches: Active Model B+ & scalar/nematic field theories; 3D kinesin-microtubule light-sheet imaging (Dogic); generalized non-equilibrium pressure & capillary tension in MIPS; topological disclination loop dynamics"
+}

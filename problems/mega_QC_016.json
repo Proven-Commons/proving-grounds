@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_016",
+  "title": "Deterministic Near-Unity Photonic Fusion Gates, Loss Thresholds & On-Chip Single-Photon Sources",
+  "statement": "Can integrated silicon-nitride/barium-titanate photonic chips generate indistinguishable deterministic single-photon resource states, route them through ultra-low-loss optical switches, and perform boosted Bell fusions below the ~1–2% end-to-end loss threshold?",
+  "field": "Photonic Quantum Computing",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2001,
+  "originators": [
+    "Knill-Laflamme-Milburn (KLM) / Terry Rudolph / PsiQuantum & Xanadu Teams"
+  ],
+  "prize": {
+    "label": "Global Photonic Quantum Computing Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-001",
+    "QC-008",
+    "QC-017",
+    "HW-003",
+    "HW-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: Total End-to-End Optical Loss (Source + Switch + Fiber + SNSPD) < p_{loss,th} ≈ 1–2%  at GHz Clock Rate\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active photonic-FTQC frontier; beating the ~1-2% end-to-end photon loss budget across multiplexed switches & detectors remains intense engineering race\nregistry_source: Fusion-Based Photonic Quantum Computing Roadmaps\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Foundry-fabricated photonic wafers demonstrated >99% two-qubit interferometric visibility and integrated superconducting detectors (SNSPDs), yet active switch insertion loss and deterministic multi-photon resource-state yield remain the critical gating hurdles\ncompeting_approaches: Multiplexed spontaneous four-wave mixing & quantum-dot deterministic emitters; barium-titanate (BTO) cryo-electro-optic switches; fusion-based quantum computation (FBQC) with loss-tolerant foliated qLDPC codes; GKP photonic encodings"
+}

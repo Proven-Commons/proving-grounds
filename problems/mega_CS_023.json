@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_023",
+  "title": "Log-Rank Conjecture in Deterministic Communication Complexity",
+  "statement": "Is the deterministic two-party communication complexity D(f) of EVERY Boolean function f: X × Y → {0, 1} bounded by a polynomial in the logarithm of the real rank of its communication matrix M_f?",
+  "field": "Communication Complexity",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "László Lovász & Michael Saks"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Flagship Communication Complexity Conjecture)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-014",
+    "CS-024",
+    "CS-052",
+    "HUB:HADWIGER"
+  ],
+  "related": [],
+  "notes": "formal_expression: D(f) ≤? (log₂ rank(M_f))^c   (Best upper: O(√rank · log rank) [Lovett 2014] & √rank / log^c [Sudakov–Tomon 2023]; Lower: Ω(log² rank) [Göös–Pitassi–Watson])\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — 38-year-old flagship open conjecture of communication complexity (Sudakov–Tomon 2023 breakthrough!)\nregistry_source: Kushilevitz–Nisan / Rao–Yehudayoff Communication Complexity Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Sudakov & Tomon (2023) improved the upper bound slightly below √rank (breaking a decade-old barrier), yet a colossal exponential chasm remains between ~√rank and poly(log rank)\ncompeting_approaches: Sudakov–Tomon (2023) breakthrough breaking Lovett's √rank barrier via matrix discrepancy & graph Ramsey methods; Nisan–Wigderson chromatic-number equivalence; Göös–Pitassi–Watson Ω(log² rank) separation; Lovett–Meka discrepancy"
+}

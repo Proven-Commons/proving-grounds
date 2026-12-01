@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_049",
+  "title": "Permanent Electric Dipole Moments (EDMs) of Electron, Neutron & Atoms",
+  "statement": "Do fundamental particles possess non-zero permanent electric dipole moments exceeding the vanishingly small Standard Model CKM background (d_e ~ 10^-38 e·cm), revealing the new CP-violating physics needed for baryogenesis?",
+  "field": "Precision CP-Violation & Atomic Physics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "Edward Purcell & Norman Ramsey / ACME, JILA, PSI nEDM Collaborations"
+  ],
+  "prize": {
+    "label": "JILA / ACME / PSI n2EDM / ORNL SNS-nEDM",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-003",
+    "QM-005",
+    "QM-051",
+    "HUB:QUANTUM_CHEM"
+  ],
+  "related": [],
+  "notes": "formal_expression: H_{EDM} = -d (S/S) · E   (violates P & T/CP);  |d_e| < 4.1×10^{-30},  |d_n| < 1.8×10^{-26} e·cm\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI solution; tabletop molecular-ion and ultracold-neutron interferometry probes multi-TeV CP violation\nregistry_source: Snowmass Rare Processes & Precision Frontier / EDM Roadmap\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: JILA HfF+ trapped-ion spectroscopy pushed |d_e| < 4.1×10^-30 e·cm—probing new CP-violating physics above 10–50 TeV, far beyond direct LHC reach—while PSI n2EDM targets 10^-27 e·cm neutron sensitivity\ncompeting_approaches: Polar molecular beams & trapped ions (JILA HfF+, ACME ThO, BaF, polyatomic YbOH); storage-ring proton/deuteron EDMs; PSI n2EDM & SNS cryogenic neutron EDM; pear-shaped octupole radium-225 atoms"
+}

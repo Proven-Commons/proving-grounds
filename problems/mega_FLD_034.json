@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_034",
+  "title": "Swimming & Locomotion Optimization in Non-Newtonian, Yield-Stress & Stratified Media",
+  "statement": "When does fluid elasticity, shear-thinning, or yield-stress plasticity accelerate versus hinder micro- and macro-scale swimming (breaking Purcell's Scallop Theorem), and what optimal propulsion gaits allow biomedical micro-robots to navigate living mucus, blood, and tissue?",
+  "field": "Biological & Complex Fluid Locomotion",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1977,
+  "originators": [
+    "Edward M. Purcell (Scallop Theorem), Eric Lauga & Saverio Spagnolie"
+  ],
+  "prize": {
+    "label": "Biophysical Fluid Mechanics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-024",
+    "FLD-030",
+    "FLD-031",
+    "FLD-033"
+  ],
+  "related": [],
+  "notes": "formal_expression: Re ≪ 1:  Reciprocal stroke ⇒ v = 0 (Newtonian Scallop Theorem)  vs.  v ≠ 0 for Wi > 0 (Viscoelastic symmetry breaking)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; RL micro-swimmer shape optimization & viscoelastic FSI solvers test propulsion\nregistry_source: Reports on Progress in Physics (Lauga 2016) / Soft Micro-Robotics Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Reciprocal swimmers clearly move in viscoelastic and shear-thinning fluids, yet whether viscoelasticity speeds up or slows down undulating swimmers depends delicately on stroke amplitude, boundary confinement, and polymer relaxation—defying any universal predictive law\ncompeting_approaches: Viscoelastic reciprocal micro-scallop experiments (Qiu–Fischer); elastohydrodynamic flagellar-elasticity coupling in shear-thinning polymeric mucus; collective schooling drag-savings in stratified/turbulent waters"
+}

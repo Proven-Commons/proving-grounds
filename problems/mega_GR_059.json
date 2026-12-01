@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_059",
+  "title": "Modified Gravity Theories (f(R), Horndeski, Massive Gravity, RelMOND) vs. GW Speed Constraints",
+  "statement": "Can any ghost-free infrared modification of General Relativity satisfy |c_GW/c - 1| < 10^-15 (GW170817), solar-system screening, and CMB acoustic peaks while explaining cosmic acceleration or galactic dynamics?",
+  "field": "Alternative Theories of Gravity & Cosmology",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1983,
+  "originators": [
+    "Mordehai Milgrom, Gregory Horndeski, Claudia de Rham, Constantinos Skordis & Tom Złośnik"
+  ],
+  "prize": {
+    "label": "ESA Euclid / DESI / Vera C. Rubin Observatory",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-001",
+    "ASTRO-002",
+    "ASTRO-006",
+    "ASTRO-031",
+    "GR-061"
+  ],
+  "related": [],
+  "notes": "formal_expression: |c_{GW} / c - 1| < 10^{-15};   μ(k, z) = G_{eff}/G_N,  Σ(k, z) lensing slip  (GR: μ = Σ = 1)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; Euclid, Rubin LSST, DESI, and LISA directly test gravity slip parameters across cosmic scales\nregistry_source: Euclid / DESI / LVK Tests of General Relativity on Cosmological Scales\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: GW170817 wiped out vast swaths of Horndeski models, while DESI's evolving-dark-energy hints revived interest in non-minimally coupled scalar-tensor gravity; Euclid and Rubin LSST will measure μ(z), Σ(z) to percent precision\ncompeting_approaches: Relativistic MOND (RMOND / AeST, Skordis–Złośnik 2021) vs. galaxy-cluster lensing; dRGT ghost-free massive gravity & bigravity; surviving Horndeski/DHOST scalar-tensor models; Euclid + DESI + Rubin growth-of-structure tomography"
+}

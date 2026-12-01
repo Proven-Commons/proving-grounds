@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_032",
+  "title": "Beilinson's Conjectures on Special Values of L-Functions",
+  "statement": "Are the leading values of Hasse-Weil L-functions of smooth projective varieties at integer points determined up to rational factors by determinants of regulators from algebraic K-theory to Deligne cohomology?",
+  "field": "Arithmetic Geometry & K-Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1984,
+  "originators": [
+    "Alexander Beilinson"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-031",
+    "NT-075",
+    "ALG-063",
+    "ALG-064"
+  ],
+  "related": [],
+  "notes": "formal_expression: L*(h^i(X), n)  ≡_{ℚ^×}  det( reg_D : H^{i+1}_ℳ(X, ℚ(n))_ℤ → H^{i+1}_𝒟(X_ℝ, ℝ(n)) )\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Beilinson Conjectures (1984); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for Dirichlet L-functions (Borel/Beilinson), modular curves at s = 2 (Beilinson), and select products of modular curves / Hilbert modular surfaces; general smooth projective varieties remain wide open\ncompeting_approaches: Motivic cohomology & higher Chow groups; Rankin-Selberg & Eisenstein symbols; polylogarithms & Zagier's conjecture; mixed motives"
+}

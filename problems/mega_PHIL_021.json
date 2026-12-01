@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_021",
+  "title": "Scientific Realism vs. Anti-Realism, Underdetermination & the Demarcation Problem",
+  "statement": "Do unobservable theoretical entities (quarks, fields, strings, multiverses) literally exist (No-Miracles Argument) or are scientific theories mere predictive tools destined for replacement (Pessimistic Meta-Induction)—and where is the sharp demarcation boundary of genuine science?",
+  "field": "Philosophy of Science",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1934,
+  "originators": [
+    "Karl Popper, Thomas Kuhn, Bas van Fraassen, Hilary Putnam, Larry Laudan"
+  ],
+  "prize": {
+    "label": "Core Philosophy of Science Debate",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 3,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-002",
+    "PHIL-020",
+    "PHIL-032",
+    "PHIL-037",
+    "HUB:DIMENSIONS"
+  ],
+  "related": [],
+  "notes": "formal_expression: No-Miracles Argument (Putnam)  vs.  Pessimistic Meta-Induction (Laudan) + Duhem-Quine Underdetermination\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Philosophy of Science)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Debates over empirically remote multiverse/string theories alongside opaque deep-learning scientific simulators (accurate predictions without human-intelligible laws) have intensified the realism vs. instrumentalism divide\ncompeting_approaches: Ontic Structural Realism (Ladyman-Ross: relations exist, not intrinsic objects); Constructive Empiricism (van Fraassen); Perspectival Realism (Massimi); Non-Empirical Theory Assessment (Dawid)"
+}

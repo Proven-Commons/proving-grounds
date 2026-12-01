@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_051",
+  "title": "Szpiro's Conjecture & Hall's Conjecture",
+  "statement": "Does the minimal discriminant |Δ_E| of every elliptic curve over Q satisfy |Δ_E| ≪_ε N_E^(6+ε) in terms of its conductor N_E, and does |x^3 - y^2| ≫_ε x^(1/2-ε) hold for all x^3 ≠ y^2?",
+  "field": "Diophantine Geometry",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1970,
+  "originators": [
+    "Marshall Hall Jr. (1970) & Lucien Szpiro (1981)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-007",
+    "NT-042",
+    "NT-006",
+    "NT-062"
+  ],
+  "related": [],
+  "notes": "formal_expression: |Δ_E| ≪_ε N_E^{6+ε},   and   |x^3 - y^2| ≫_ε x^{1/2 - ε} (x^3 ≠ y^2)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Szpiro Conjecture; Hall Conjecture; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Modified Szpiro implies abc (and abc implies Szpiro and Hall); Stark-Trotter & Elkies constructed near-extremal triples for Hall's conjecture; unconditional polynomial lower bounds on |x^3 - y^2| remain logarithmically weak\ncompeting_approaches: Equivalence with weak/strong abc conjecture via Frey curves; Arakelov modular height bounds; Diophantine approximation to algebraic numbers & Baker's bounds"
+}

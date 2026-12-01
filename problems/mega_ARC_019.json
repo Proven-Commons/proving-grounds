@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_019",
+  "title": "Whole-Life Embodied vs. Operational Carbon Optimization & Adaptive Reuse of 20th-Century Building Stock",
+  "statement": "Buildings generate ~37% of global CO2, and 80% of 2050's buildings already exist today; how can we deep-energy retrofit thermally leaky concrete/glass office towers and postwar housing estates without tenants displaced, prohibitive costs, or net-negative demolition carbon spikes?",
+  "field": "Sustainable Architecture & Lifecycle Building Design",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2007,
+  "originators": [
+    "Carl Elefante ('Greenest Building Is Already Built') / Lacaton & Vassal / WGBC"
+  ],
+  "prize": {
+    "label": "Architecture 2030 / EU Renovation Wave / Pritzker Adaptive Reuse",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-003",
+    "ARC-012",
+    "ARC-007",
+    "ENG-042",
+    "ARC-044"
+  ],
+  "related": [],
+  "notes": "formal_expression: Minimize Total Lifecycle Carbon C_embodied + Sum_t C_operational(t) via Non-Demolition Deep Retrofit\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Architectural Lifecycle & Retrofit Engineering Frontier\nregistry_source: World Green Building Council / Architecture 2030 / EU Renovation Wave\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Deep building renovation rates sit below ~1%/yr in Europe and North America (needing >3%/yr), while converting deep-floorplate curtain-wall offices into livable apartments hits steep structural, plumbing, and daylighting cost barriers\ncompeting_approaches: Prefabricated robotic panelized over-cladding (Energiesprong); adaptive office-to-residential daylight/plumbing core conversions; Lacaton-Vassal thermal wintergarden extensions; structural carbon accounting codes"
+}

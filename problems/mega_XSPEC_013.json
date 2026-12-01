@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XSPEC_013",
+  "title": "Algorithmic Pricing Collusion & Dynamic Antitrust Market-Power Theory",
+  "statement": "Under what exact learning dynamics do independent AI pricing algorithms spontaneously sustain supra-competitive tacit collusion (punishment equilibria), and how can regulators statistically detect, audit, and legally deter algorithmic collusion without banning benign dynamic pricing?",
+  "field": "Algorithmic Game Theory & Competition Economics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2018,
+  "originators": [
+    "Emilio Calvano, Giacomo Calzolari, Vincenzo Denicolò & Sergio Pastorello (AER 2020)"
+  ],
+  "prize": {
+    "label": "Academic & Global Antitrust Regulatory Policy Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:MACRO_ECON",
+    "HUB:SOCIAL_CHOICE",
+    "HUB:AI_ALIGNMENT",
+    "XSPEC-023"
+  ],
+  "related": [],
+  "notes": "formal_expression: Q-learning / LLM pricing agents π_1,...,π_n  ==>  equilibrium p* > p^{Nash} without explicit messaging;  detect & regulate?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No unified legal-economic detection theorem; independent reinforcement-learning and LLM pricing agents spontaneously converge to supra-competitive tacit collusion without explicit communication\nregistry_source: Calvano et al. AER 2020 / DOJ–FTC–EC Algorithmic Competition Frontier 2026\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Experimental and empirical studies (2024–2026) confirmed autonomous RL and LLM pricing agents learn grim-trigger punishment strategies and triggered landmark rental/retail algorithmic-pricing antitrust lawsuits, yet distinguishing unlawful coordinated algorithms from unilateral competitive response remains legally and mathematically unsettled\ncompeting_approaches: Algorithmic auditing & counterfactual impulse-response regulatory probes; game-theoretic no-regret vs. punishment-trigger equilibria characterization; shared third-party SaaS pricing-hub antitrust jurisprudence"
+}

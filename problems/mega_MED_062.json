@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_062",
+  "title": "Safe In Vitro Gametogenesis (IVG) & Human Artificial Placenta/Womb Technology for Extreme Prematurity",
+  "statement": "Can human somatic skin/blood cells be reliably reprogrammed into epigenetically normal, meiotically faithful human eggs and sperm (IVG)—and can fluid-filled artificial placenta systems safely mature extremely premature infants born at 22–24 weeks without lung/brain hemorrhage?",
+  "field": "Reproductive Bioengineering & Neonatology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2011,
+  "originators": [
+    "Katsuhiko Hayashi / Mitinori Saitou / Alan Flake / George Mychaliska"
+  ],
+  "prize": {
+    "label": "NIH NICHD / Open Philanthropy Reproductive Bioengineering",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-035",
+    "BIO-023",
+    "MED-054",
+    "NEURO-013",
+    "HUB:ETHICS_IS_OUGHT"
+  ],
+  "related": [],
+  "notes": "formal_expression: Adult iPSC --> Faithful Meiosis + Genomic Imprinting (Human IVG)  |  22-Wk Extreme Preterm --> Fluid Extrauterine Life Support\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Mouse IVG produced fertile pups from two male parents (Nature 2023) and artificial wombs sustained premature lambs for weeks; epigenetic imprinting safety and human neonatal clinical translation face profound technical and ethical barriers\nregistry_source: FDA Pediatric Advisory Artificial Womb Review / National Academies Human IVG Ethics\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Saitou's team achieved a key human epigenetic-resetting step toward lab-grown human eggs (2024), while FDA advisory panels debated clinical trial design for artificial-womb neonatal rescue—yet ensuring zero imprinting/aneuploidy defects in human IVG and navigating immense reproductive ethics remain wide open\ncompeting_approaches: Human oogonia & pro-spermatogonia epigenetic-reset protocols (Saitou/Hayashi Science 2024 human epigenetic resetting breakthrough!); EXTEND / Perinatal Life Support pumpless umbilical-oxygenation artificial womb systems approaching first-in-human extreme-prematurity trials"
+}

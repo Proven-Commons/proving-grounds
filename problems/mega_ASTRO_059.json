@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_059",
+  "title": "Martian Methane Plumes, Deep Subsurface Liquid Water & Ancient Climate Paradox",
+  "statement": "Why does NASA's Curiosity rover detect seasonal ~0.4–21 ppb methane spikes in Gale Crater while ESA's Trace Gas Orbiter finds <0.02 ppb globally, how was early Mars warm enough for flowing rivers under a 30%-fainter young Sun, and does ancient or modern microbial life exist?",
+  "field": "Mars Science & Astrobiology",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2004,
+  "originators": [
+    "Curiosity SAM vs. ESA ExoMars Trace Gas Orbiter / InSight Seismic Team (2024)"
+  ],
+  "prize": {
+    "label": "NASA/ESA Mars Sample Return / ESA ExoMars",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 10,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-058",
+    "ASTRO-060",
+    "ASTRO-062",
+    "HUB:ABIOGENESIS",
+    "HUB:CLIMATE_ECS"
+  ],
+  "related": [],
+  "notes": "formal_expression: CH_4(Curiosity Gale) ~ 0.4–21 ppb  vs.  CH_4(TGO orbital) < 0.02 ppb;   L_☉(3.8 Ga) ≈ 0.75 L_{☉,0}\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI closure; resolving Gale Crater surface methane detections against TGO orbital non-detections and returning Jezero samples are decisive\nregistry_source: NASA Mars Sample Return / ESA ExoMars Rosalind Franklin / Planetary Decadal\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: InSight seismic inversions revealed evidence for vast liquid water trapped in fractured mid-crustal rock 11–20 km deep (2024), and Perseverance cached intriguing organic-bearing redox rocks in Jezero Crater, while the Gale-vs-TGO methane paradox remains unsolved\ncompeting_approaches: Mars Sample Return (Jezero Crater delta & 'Cheyava Falls' organic/redox mudstone cores); ESA Rosalind Franklin 2-meter subsurface drill; InSight 2024 deep-crustal (11–20 km) liquid-water pore-space inversion; nocturnal barometric microseepage models"
+}

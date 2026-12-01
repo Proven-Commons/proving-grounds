@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_018",
+  "title": "Critical Slowing-Down Exponent of Glauber Dynamics for Ising, Potts & Hard-Core Models",
+  "statement": "What is the exact polynomial mixing-time exponent t_mix ~ L^z (critical slowing-down exponent z ≈ 2.17 in 2D Ising) for Glauber dynamics on lattice spin models at criticality, and does rapid mixing hold up to the exact uniqueness threshold for all antiferromagnetic/hard-core models on bounded-degree graphs?",
+  "field": "Markov Chain Monte Carlo & Lattice Dynamics",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Fabio Martinelli / Alistair Sinclair / Eyal Lubetzky & Allan Sly / Nima Anari"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-017",
+    "STAT-008",
+    "STAT-009",
+    "STAT-044"
+  ],
+  "related": [],
+  "notes": "formal_expression: t_{mix}^{Glauber}(Ising_{ℤ²_L, β_c})  ~  L^z   (Lubetzky–Sly proved poly(L); exact z ≈ 2.17 OPEN)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active mixing-time frontier (spectral independence & stochastic localization breakthroughs 2020–2025)\nregistry_source: Sampling & Counting / Markov Chain Mixing Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Spectral independence and stochastic localization revolutionized optimal O(n log n) mixing up to tree-uniqueness thresholds (2020–2025), yet proving exact dynamic critical exponents z at 2D/3D lattice criticality and resolving general hard-core mixing on bipartite/lattice graphs remain open\ncompeting_approaches: Spectral independence & entropic independence (Anari–Liu–Oveis Gharan–Vinzant; Chen–Liu–Vigoda); Chen–Eldan stochastic localization mixing proofs (2022–2025); Lubetzky–Sly polynomial mixing at 2D Ising criticality"
+}

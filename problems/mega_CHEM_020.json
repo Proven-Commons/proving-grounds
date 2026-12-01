@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_020",
+  "title": "Selective High-Efficiency Electrochemical CO2 Reduction to Multi-Carbon (C2+) Fuels",
+  "statement": "Can we break *CO/*CHO linear scaling relations and suppress hydrogen evolution and carbonate crossover to electrochemically convert CO2 and water into C2+ products (ethylene, ethanol, propanol, jet fuel) at >70% full-cell energy efficiency and >50,000-hour stability?",
+  "field": "Electrocatalysis & Carbon Utilization",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Yoshio Hori, Jens Nørskov, Edward Sargent & Thomas Jaramillo"
+  ],
+  "prize": {
+    "label": "DOE Clean Fuels Earthshot / Carbon XPRIZE Lineage",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-003",
+    "CHEM-025",
+    "CHEM-026",
+    "CHEM-027",
+    "HUB:CARBON_CAPTURE"
+  ],
+  "related": [],
+  "notes": "formal_expression: 2 CO_2 + 12 H^+ + 12 e^-  →  C_2H_4 + 4 H_2O   (requiring j > 300 mA/cm^2, FE > 85%, EE > 65%, zero salt-out)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; Open Catalyst ML screening accelerates alloy searches, yet full-cell flooding/stability blocks scale-up\nregistry_source: DOE Energy Earthshots / Nature Catalysis CO2RR Grand Challenge\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Acidic MEAs and pulse-reconstructed Cu nanocatalysts reached >80% C2+ Faradaic efficiency at >200–500 mA/cm², yet full-cell energy efficiency sits near ~30–40% due to high anodic OER + cathodic overpotentials, and gas-diffusion-electrode salt precipitation/flooding halts operation after hundreds of hours\ncompeting_approaches: Acidic & bipolar membrane electrode assemblies (eliminating alkaline carbonate loss); tandem Ag/Cu or molecular-Cu cascade catalysts; pulsed-potential dynamic Cu surface stabilization; high-temperature solid-oxide co-electrolysis + Fischer–Tropsch"
+}

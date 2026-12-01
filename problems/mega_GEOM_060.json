@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_060",
+  "title": "Polynomial Hirsch Conjecture on Polytope Graph Diameters",
+  "statement": "Is the combinatorial diameter of the 1-skeleton (edge graph) of every d-dimensional convex polytope with n facets bounded by a polynomial function poly(n, d)?",
+  "field": "Convex Polytopes & Linear Optimization",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "Warren M. Hirsch / Francisco Santos (Polynomial Reformulation 2010)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Major Optimization Milestone)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-059",
+    "HUB:P_VS_NP",
+    "COMB-052",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: diam(G(P)) ≤ O(n^c d^k)  for every d-polytope P with n facets ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; polynomial simplex-pivot rules and sub-exponential Kalai-Kleitman bounds remain open.\nregistry_source: Smale / Ziegler Polytopes / Linear Programming Foundations\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Linear Hirsch bound n - d disproved by Francisco Santos (2010, reduced to dim 20 by Matschke-Santos-Weibel); best general upper bound remains quasi-polynomial (n - d)^{log₂ d}; polynomial bound (required for a strongly polynomial simplex method) stays wide open.\ncompeting_approaches: Kalai-Kleitman (1992) & Todd (2014) / Sukegawa (2019) quasi-polynomial bound (n - d)^{log₂ d}; Santos (2010) 43-dim counterexample to linear n-d Hirsch; Dadush-Hähnle shadow-vertex smoothed analysis; abstract objective functions"
+}

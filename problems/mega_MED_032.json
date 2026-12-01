@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_032",
+  "title": "Multi-Cancer Early Detection (MCED) Liquid Biopsies With Near-Zero False Positives & Proven Mortality Reduction",
+  "statement": "Can a single routine blood draw detect 50+ asymptomatic Stage-I solid cancers with >80% sensitivity and >99.5% specificity—identifying exact tissue of origin without causing massive overdiagnosis, anxiety-inducing false positives, or failing to lower actual all-cause mortality?",
+  "field": "Cancer Diagnostics & Preventive Epidemiology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2014,
+  "originators": [
+    "Dennis Lo / Bert Vogelstein / Victor Velculescu / Charles Swanton"
+  ],
+  "prize": {
+    "label": "NCI Cancer Screening Research Network / NHS-Galleri",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-036",
+    "MED-031",
+    "BIO-024",
+    "MED-060"
+  ],
+  "related": [],
+  "notes": "formal_expression: ctDNA Fraction < 10^{-4} (Stage I) + Background Somatic CHIP Noise ==> >80% Sens, >99.5% Spec & ↓ Mortality?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Cell-free DNA methylation & fragmentomics AI detect 50+ cancers at >99% specificity; sensitivity for tiny curable Stage-I tumors (~20–40%) and randomized overall mortality reduction remain unproven\nregistry_source: NCI Vanguard Study / NHS-Galleri 140,000-Person Trial\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: NHS-Galleri completed enrollment of 140,000 participants and injectable priming agents boosted tiny tumor ctDNA detection >10-fold in mice (Science 2024), yet current commercial MCED assays still miss >60% of Stage-I tumors and await gold-standard randomized mortality-reduction proof\ncompeting_approaches: Whole-genome cfDNA methylation + nucleosome fragmentomics + multi-protein panels; priming agents temporarily slowing hepatic cfDNA clearance to boost Stage-I blood signal 10–50× (Bhatia/Love, Science Jan 2024!); large prospective randomized mortality trials (NHS-Galleri, NCI Vanguard)"
+}

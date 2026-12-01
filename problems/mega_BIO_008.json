@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_008",
+  "title": "Major Evolutionary Transitions & Universal Law of Increasing Biological Complexity",
+  "statement": "Are major transitions in individuality (genes to cells to eukaryotes to multicellularity to eusociality to language) driven by a universal thermodynamic or informational law, or merely passive diffusion away from a minimal-complexity wall?",
+  "field": "Theoretical Evolutionary Biology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "John Maynard Smith & Eörs Szathmáry / Stephen Jay Gould"
+  ],
+  "prize": {
+    "label": "Santa Fe Institute / Templeton Complexity Research",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-001",
+    "BIO-006",
+    "BIO-015",
+    "BIO-016",
+    "HUB:ARROW_OF_TIME"
+  ],
+  "related": [],
+  "notes": "formal_expression: d(Complexity)/dt > 0 : Driven Selection Law vs. Passive Asymmetric Random Walk?\nstatus_2026: Completely Open\nai_verification_nov2026: Hybrid Computational-Empirical — Open-ended ALife & Assembly Theory test quantitative complexity metrics; no consensus physical law established\nregistry_source: Santa Fe Institute Complex Systems / Maynard Smith-Szathmáry Framework\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Long-term snowflake yeast experiments evolved macroscopic multicellularity in ~3,000 generations, yet Assembly Theory faced sharp statistical critiques and a predictive mathematical law for open-ended evolutionary novelty remains absent\ncompeting_approaches: Gould passive left-wall diffusion; McShea Zero-Force Evolutionary Law; Cronin-Walker Assembly Theory; dissipative adaptation (England); multilevel selection & informational transitions"
+}

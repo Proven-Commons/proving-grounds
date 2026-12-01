@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_017",
+  "title": "Breaking the Von Neumann Memory Wall via 3D High-Bandwidth Compute-in-Memory & Hybrid Bonding",
+  "statement": "Because moving a single 64-bit word from off-chip DRAM consumes >100× the energy of a multiply-accumulate operation, how can wafer-to-wafer 3D hybrid-bonded compute-in-DRAM/SRAM break the memory bandwidth wall without melting or exploding cost?",
+  "field": "Computer Architecture & 3D Packaging",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Wm. A. Wulf & Sally McKee ('Memory Wall') / Modern HBM & 3D-DRAM Architects"
+  ],
+  "prize": {
+    "label": "ISCA / HotChips Memory-Centric Architecture Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-004",
+    "HW-005",
+    "HW-006",
+    "HW-042",
+    "AI-023"
+  ],
+  "related": [],
+  "notes": "formal_expression: Arithmetic Intensity AI = FLOPs / Byte  ≪  Hardware Ridge Point  ==>  Compute Units >90% Idle on LLM Decode\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Dominant 2026 AI-inference bottleneck; FLOPs grew 1,000× faster than DRAM bandwidth over 20 years, leaving GPUs memory-starved during autoregressive decoding\nregistry_source: ISCA / HotChips / AI Hardware Memory-Wall Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: HBM4 logic base dies and wafer-scale SRAM accelerators delivered big decoding speedups in 2025-2026, yet bonding dense multi-layer DRAM directly onto hot 1 kW logic dies causes severe thermal retention loss (DRAM refresh explosion) and yield compounding\ncompeting_approaches: HBM4 / HBM4E custom logic base dies with near-memory processing (PIM); sub-micron direct Cu-Cu 3D wafer bonding of DRAM directly atop logic (3D-WoW); huge on-chip wafer-scale SRAM (Cerebras/Groq architectures); Processing-in-Memory crossbars"
+}

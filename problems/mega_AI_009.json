@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_009",
+  "title": "Provable Machine Unlearning & Selective Concept Erasure in Pretrained Foundation Models",
+  "statement": "Can specific private records, copyrighted works, or hazardous dual-use capabilities (e.g., bioweapon synthesis) be provably erased from trillion-parameter distributed neural weights—resistant to fine-tuning recovery attacks—without retraining from scratch?",
+  "field": "AI Privacy, Security & Knowledge Editing",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2019,
+  "originators": [
+    "Lucas Bourtoule, Nicolas Papernot, Yinzhi Cao, Junfeng Yang"
+  ],
+  "prize": {
+    "label": "NeurIPS Machine Unlearning Challenge / Biosecurity Safety Grants",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-006",
+    "AI-030",
+    "AI-038",
+    "AI-039"
+  ],
+  "related": [],
+  "notes": "formal_expression: Dist(Unlearn(M(D), D_f), M(D \\ D_f)) ≤ ε  ∧  Immune to Fine-Tuning / Jailbreak Re-Elicitation\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Open technical-legal problem; 2024-2026 relearning attacks broke nearly all approximate unlearning methods\nregistry_source: GDPR Right-to-Be-Forgotten / CBRN Biosecurity Unlearning Benchmarks (WMDP)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Every weight-editing and RMU unlearning technique evaluated through 2025-2026 has been swiftly reversed by benign fine-tuning on a few dozen examples or quantization, leaving selective deep erasure fundamentally unsolved\ncompeting_approaches: Representation Misdirection for Unlearning (RMU); SISA sharded retraining; mechanistic circuit ablation & SAE feature clamping; tamper-resistant latent erasure; certified differential-privacy-inspired unlearning"
+}

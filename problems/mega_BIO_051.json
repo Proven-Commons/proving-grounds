@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_051",
+  "title": "Circadian Clock Temperature Compensation & Multi-Organ Peripheral Oscillator Synchronization",
+  "statement": "How do biochemical circadian clocks maintain an exact ~24-hour period across 10–20 °C temperature shifts (defying the Arrhenius Q10 ≈ 2–3 doubling rule), and how do metabolic, hormonal, and neural signals coordinate trillions of peripheral organ clocks?",
+  "field": "Chronobiology & Systems Physiology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1954,
+  "originators": [
+    "Colin Pittendrigh / Jeffrey Hall, Michael Rosbash & Michael Young / Joseph Takahashi"
+  ],
+  "prize": {
+    "label": "Society for Research on Biological Rhythms / NIH Chronobiology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-043",
+    "BIO-005",
+    "MED-051",
+    "MED-059"
+  ],
+  "related": [],
+  "notes": "formal_expression: Q_{10} = τ(T) / τ(T + 10°C) ≈ 1.00  (vs. Standard Enzyme Kinetics Q_{10} ≈ 2.0–3.0)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Hybrid Computational-Empirical — Dynamical oscillator ODEs explain core loops; molecular temperature-invariance mechanism & organ phase-desynchrony physiology remain open\nregistry_source: Nobel 2017 Chronobiology Follow-On / Systems Physiology\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Structural studies revealed opposing CK1 phosphorylation rates partially cancel thermal acceleration in mammals, yet universal design rules for temperature compensation and clinical restoration of misaligned peripheral clocks in shift-work/metabolic disease remain open\ncompeting_approaches: Casein kinase 1 (CK1δ/ε) phosphoswitch temperature-buffering biophysics; cyanobacterial KaiABC post-translational oscillator thermodynamics; chronomedicine single-cell phase mapping across human organs"
+}

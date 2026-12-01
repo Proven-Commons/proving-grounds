@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_025",
+  "title": "Urban Freight, Curbside Logistics & Underground Automated Micro-Distribution Integration",
+  "statement": "E-commerce exploded urban parcel deliveries, double-parking vans across bike lanes and generating ~25% of urban transport emissions; how do we redesign city curbs, micro-consolidation hubs, cargo bikes, and automated subterranean logistics tubes to decarbonize and declutter urban freight?",
+  "field": "Urban Systems Design & Logistics Architecture",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2005,
+  "originators": [
+    "Urban Freight & Physical Internet Community / Benoit Montreuil"
+  ],
+  "prize": {
+    "label": "Physical Internet / EU ALICE Urban Logistics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-002",
+    "ARC-014",
+    "ENG-013",
+    "ENG-028",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Minimize Urban Freight VMT, Curb Conflict & Emissions Subject to Same-Day Multi-Carrier Parcel Demand\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Urban Logistics Optimization Frontier\nregistry_source: Physical Internet Initiative / ITF-OECD Urban Logistics\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Competing private parcel carriers still send half-empty trucks down the same residential blocks daily due to lack of shared-consolidation incentives, while underground cargo networks face steep civil capital costs\ncompeting_approaches: Carrier-neutral urban micro-consolidation hubs; dynamic priced digital-curbside management; automated subterranean freight metros (Cargo Sous Terrain); electric cargo bikes and sidewalk/aerial autonomous delivery orchestration"
+}

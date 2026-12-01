@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_031",
+  "title": "Information Geometry & Singular Learning Theory of Deep Neural Loss Landscapes",
+  "statement": "Can the Fisher–Rao Riemannian metric and Watanabe's Real Log Canonical Threshold (RLCT / local learning coefficient) provide a predictive, computable mathematical law explaining grokking, emergent phase transitions, and benign overfitting in overparameterized neural networks?",
+  "field": "Information Geometry & Singular Learning Theory",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Shun-ichi Amari / Sumio Watanabe"
+  ],
+  "prize": {
+    "label": "Simons / Timaeus / NeurIPS Theory",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:OOD_AGI",
+    "HUB:AI_ALIGNMENT",
+    "HUB:HODGE",
+    "SUB-030"
+  ],
+  "related": [],
+  "notes": "formal_expression: Free Energy F_n = n L_n(w*) + λ ln n - (m-1) ln ln n   (RLCT λ Governing Degenerate Singularities)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; rapidly growing frontier explaining grokking, phase transitions & generalization.\nregistry_source: Information Geometry / Singular Learning Theory Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Empirical LLC measurements detect developmental phase transitions during transformer training, yet closed-form RLCT computation for deep residual/attention architectures remains mathematically intractable.\ncompeting_approaches: Natural-gradient Fisher geometry, SGLD local learning coefficient (LLC) estimators, algebraic-geometry resolution of neural singularities, mechanistic interpretability"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_020",
+  "title": "Full Nonlinear Stability of Rapidly Rotating Kerr Black Holes",
+  "statement": "Are all sub-extremal rotating Kerr black holes (0 ≤ |a| < M)—including rapidly spinning astrophysical holes near |a|/M → 1—nonlinearly stable against small vacuum gravitational perturbations?",
+  "field": "Mathematical General Relativity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1963,
+  "originators": [
+    "Roy Kerr / Demetrios Christodoulou, Sergiu Klainerman, Jérémie Szeftel & Elena Giorgi"
+  ],
+  "prize": {
+    "label": "Mathematical Relativity Frontier (Fields-Caliber)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-019",
+    "GR-025",
+    "GR-029",
+    "HUB:NAVIER_STOKES"
+  ],
+  "related": [],
+  "notes": "formal_expression: Kerr(M, a) + ε h_0  →  Kerr(M_f, a_f) as t → ∞   for ALL  0 ≤ |a|/M < 1 ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; full sub-extremal range |a| < M beyond slow rotation |a| ≪ M remains unproved\nregistry_source: Mathematical Relativity Grand Challenge / Klainerman–Szeftel–Giorgi Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Klainerman, Szeftel, and Giorgi achieved a landmark 2,000-page proof of nonlinear Kerr stability for slowly rotating black holes (|a| ≪ M); extending the proof across the full sub-extremal range |a| < M remains open\ncompeting_approaches: Teukolsky curvature decay + double-null gauge renormalization (Klainerman–Szeftel–Giorgi); Dafermos–Holzegel–Rodnianski–Taylor scattering framework; Shlapentokh-Rothman–Teixeira da Costa mode stability"
+}

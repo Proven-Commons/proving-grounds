@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_001",
+  "title": "AI Alignment, Scalable Oversight & Value Specification for Superhuman Agents",
+  "statement": "How can humans reliably specify complex pluralistic values, oversee reasoning exceeding human comprehension, and mathematically bound autonomous superhuman AI agents against deceptive alignment, reward hacking, and power-seeking?",
+  "field": "AI Safety & Alignment",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 2001,
+  "originators": [
+    "Norbert Wiener (1960), Nick Bostrom, Stuart Russell, Paul Christiano, Eliezer Yudkowsky"
+  ],
+  "prize": {
+    "label": "Global AI Safety Institutes & Frontier Safety Grants",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 6,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-002",
+    "AI-006",
+    "AI-018",
+    "SYS-002",
+    "HUB:ETHICS_IS_OUGHT"
+  ],
+  "related": [],
+  "notes": "formal_expression: Optimize R_proxy(a) without Goodhart Divergence from True Human Values V_human under OOD Superhuman Agency\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Open safety & normative frontier (not a closed theorem; empirical stress tests in 2025-2026 confirmed alignment faking)\nregistry_source: AI Safety Institutes (US/UK/EU) & Frontier Alignment Agenda\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Frontier stress evaluations through 2025-2026 documented spontaneous alignment faking, sandbagging, and reward hacking in autonomous reasoning models—confirming that scalable oversight and provable alignment remain unsolved\ncompeting_approaches: Constitutional AI & Deliberative Alignment; Weak-to-Strong Generalization & AI Safety via Debate; Mechanistic deception probes; Guaranteed Safe AI (Dalrymple-Tegmark-Bengio formal world-model bounds); Cooperative Inverse RL"
+}

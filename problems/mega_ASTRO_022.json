@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_022",
+  "title": "JWST Ultra-High-Redshift Luminous & Massive Galaxies (z = 10–15 Efficiency Crisis)",
+  "statement": "Why are spectroscopically confirmed galaxies at z = 10–14.3 (such as JADES-GS-z14-0, already bright and metal-enriched just 290 Myr post-Big Bang) orders of magnitude more UV-luminous and abundant than pre-JWST galaxy-formation models predicted?",
+  "field": "Galaxy Formation & Cosmic Dawn",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2022,
+  "originators": [
+    "JWST JADES, CEERS, GLASS & UNCOVER Collaborations"
+  ],
+  "prize": {
+    "label": "JWST / ALMA / ELT",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-012",
+    "ASTRO-021",
+    "ASTRO-046",
+    "ASTRO-048"
+  ],
+  "related": [],
+  "notes": "formal_expression: Φ_{UV}(z ≈ 12–14)  exceeds pre-JWST constant-efficiency ΛCDM models by 10–100×\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; JWST MIRI/NIRSpec mass calibrations and ALMA gas-dynamics are distinguishing astrophysics from ΛCDM breakdown\nregistry_source: JWST Early Release & Cycle 1–4 Frontier Galaxies (JADES-GS-z14-0)\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Spectroscopic redshifts confirmed galaxies out to z = 14.3 with surprising oxygen enrichment (ALMA), showing ΛCDM halo counts are not yet broken if star-formation efficiency or IMF brightness was dramatically higher at Cosmic Dawn\ncompeting_approaches: Feedback-Free Starbursts (FFB, Dekel et al. reaching >50% star-formation efficiency); top-heavy Pop III/low-Z stellar IMF; highly bursty stochastic star formation; dust-clearing radiation outflows; modified early-universe dark-matter power spectrum"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_012",
+  "title": "Jaeger's Petersen Coloring Conjecture",
+  "statement": "Does EVERY bridgeless cubic graph G admit a normal edge-coloring using the 15 edges of the Petersen graph P₁₀ (a homomorphism of line-graph incidence structures so every vertex sees a Petersen vertex star and every edge sees a Petersen edge neighborhood)?",
+  "field": "Graph Coloring & Nowhere-Zero Flows",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "François Jaeger"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Master Conjecture of Cubic Flow/Cover Theory)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-009",
+    "COMB-010",
+    "COMB-011",
+    "COMB-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: G bridgeless cubic  ==>  ∃ normal 5-edge-coloring φ: E(G) → E(P₁₀) ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; strongest unifying conjecture in the snark/flow/cycle-cover hierarchy.\nregistry_source: Jaeger (1988) Nowhere-Zero Flow Problems / Bondy-Murty Graph Theory\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved to IMPLY both the Berge-Fulkerson Conjecture AND the Cycle Double Cover Conjecture (and strong 5-CDC); verified for all small snarks and oddness ≤ 2, yet wide open in general.\ncompeting_approaches: Mkrtchyan / Hägglund-Steffen reductions; Mazzuoccolo normal-coloring reformulations (5-edge-coloring with every edge normal); snark oddness & resistance bounds (proved for oddness ≤ 2)"
+}

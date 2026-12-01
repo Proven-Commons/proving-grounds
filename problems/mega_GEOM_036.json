@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_036",
+  "title": "Geography Problem for Simply Connected Smooth and Symplectic 4-Manifolds",
+  "statement": "Which pairs of Chern invariants (c₁², χ_h) (equivalently Euler characteristic and signature) can be realized by irreducible simply connected smooth or symplectic 4-manifolds, especially between the Noether line and the Bogomolov–Miyaoka–Yau line?",
+  "field": "4-Manifold Topology & Symplectic Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Robert Gompf / Ronald Fintushel & Ronald Stern / Jongil Park"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-002",
+    "GEOM-035",
+    "GEOM-037",
+    "GEOM-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: Realizable {(c₁²(M), χ_h(M)) : M irreducible simply connected symplectic/smooth 4-manifold}?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; constructive rational blowdowns and Luttinger surgeries remain human-crafted.\nregistry_source: Kirby Problem List (4-Manifold Geography)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Almost the entire region c₁² < 8χ_h is populated by symplectic constructions, yet major gaps remain near the Bogomolov-Miyaoka-Yau boundary c₁² = 9χ_h and for minimal spin 4-manifolds.\ncompeting_approaches: Gompf symplectic fiber sums; Fintushel-Stern knot surgery & rational blowdowns; Park / Akhmedov-Park exotic small 4-manifolds; Seiberg-Witten invariants & adjunction inequalities"
+}

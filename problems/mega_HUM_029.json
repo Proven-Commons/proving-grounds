@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_029",
+  "title": "Evolutionary & Cognitive Origins of Religion, Ritual Sacrifice & Moralizing 'Big Gods'",
+  "statement": "Did supernatural beliefs and costly rituals evolve primarily as cognitive byproducts (hyperactive agency detection, theory of mind) or as cultural group-selection adaptations—and did moralizing 'Big Gods' *precede* and enable mega-empires (Norenzayan), or emerge only *after* complex states arose (Whitehouse-Turchin)?",
+  "field": "Cognitive Science of Religion, Anthropology & History",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1912,
+  "originators": [
+    "Émile Durkheim / Pascal Boyer / Scott Atran / Ara Norenzayan / Harvey Whitehouse & Peter Turchin"
+  ],
+  "prize": {
+    "label": "Seshat & Cognitive Science of Religion Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-010",
+    "HUM-026",
+    "HUM-033",
+    "PHIL-057",
+    "HUM-025"
+  ],
+  "related": [],
+  "notes": "formal_expression: Causal Direction Test:  Moralizing High Gods  -->?  Social Complexity (>1M Polity)   vs.   Complex States  -->?  Big Gods\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Seshat Historical-Database Causal Testing Active — Sequence Controversy Unresolved\nregistry_source: Nature (Whitehouse et al. 2019 / Retraction & Re-Analysis Debate) / BBS / Religion, Brain & Behavior\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: The high-profile Nature 2019–2021 methodological clash and retraction/re-analysis between the Seshat team and Beheim/Norenzayan highlighted how missing historical data coding radically flips the inferred causal order of states vs. moralizing gods\ncompeting_approaches: Cognitive Byproduct Theory (Boyer, Barrett); Cultural Group Selection & Big Gods (Norenzayan, Henrich); Seshat Cross-Cultural Diachronic Causality Models (Whitehouse, Turchin, Beheim); Costly-Signaling Commitment Theory (Sosis, Bulbulia)"
+}

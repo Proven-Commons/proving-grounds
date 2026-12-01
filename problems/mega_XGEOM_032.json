@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_032",
+  "title": "Topological Finiteness & Complete Classification of Compact G_2 and Spin(7) Holonomy Manifolds",
+  "statement": "Are there only FINITELY MANY diffeomorphism types of compact 7-manifolds with holonomy G_2 (and compact 8-manifolds with holonomy Spin(7)), and what necessary and sufficient topological criterion guarantees existence of a torsion-free G_2 metric?",
+  "field": "Special Holonomy Differential Geometry & M-Theory",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1996,
+  "originators": [
+    "Dominic Joyce & Simon Donaldson (Simons Collaboration on Special Holonomy)"
+  ],
+  "prize": {
+    "label": "Simons Collaboration on Special Holonomy in Geometry, Analysis and Physics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XGEOM-031",
+    "XGEOM-025",
+    "HUB:QUANTUM_GRAVITY",
+    "HUB:DIMENSIONS"
+  ],
+  "related": [],
+  "notes": "formal_expression: |{diffeomorphism classes of compact 7-manifolds M^7 with Hol(g) = G_2}| < ∞ ?   &   ∃ G_2-metric criterion?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof; Joyce–Karigiannis (2021) introduced desingularization along associative 3-folds and Kovalev–Corti–Haskins–Nordström built >10^5 twisted connected sums, yet finiteness and existence criteria remain wide open\nregistry_source: Joyce Compact Manifolds with Special Holonomy / Simons Special Holonomy Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Over 50 million candidate twisted-connected-sum G_2 7-manifolds have been constructed from Fano 3-folds, yet unlike Yau's Calabi–Yau theorem (which gives an exact topological criterion c_1 = 0), NO general existence theorem, NO finiteness theorem, and NO complete enumerative G_2-associative invariant theory exist\ncompeting_approaches: Joyce orbifold desingularizations; Kovalev & Corti–Haskins–Nordström–Pacini twisted connected sums; Joyce–Karigiannis (2021) associative-submanifold Kummer gluing; Bryant Laplacian G_2-flow & Donaldson–Segal gauge invariants"
+}

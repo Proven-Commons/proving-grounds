@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_010",
+  "title": "Singular Cardinal Compactness & Whitehead Group Extensions",
+  "statement": "For which singular cardinals λ and algebraic/topological properties (such as freeness of Abelian groups, chromatic number of graphs, and higher Whitehead Ext^n vanishing) does compactness hold consistently with ZFC?",
+  "field": "Set-Theoretic Algebra & Infinitary Combinatorics",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1974,
+  "originators": [
+    "Saharon Shelah"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-006",
+    "LOG-009",
+    "LOG-003",
+    "HUB:HADWIGER"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ subobjects A ⊂ G of size < λ (A free)  ==>  G free ?   (Higher Whitehead: Ext^n(G, ℤ) = 0)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — set-theoretic algebra open frontier\nregistry_source: Shelah's Cardinal Compactness Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Recent breakthroughs (2020–2025) linked higher derived limits lim^n to forcing axioms and large cardinals, while optimal consistency strength for simultaneous compactness at ℵ_ω and higher Ext vanishing remains open\ncompeting_approaches: Shelah's Singular Compactness Theorem; Magidor–Shelah reflection from supercompact cardinals; Bergfalk–Lambie-Hanson–Šaroch higher derived limits lim^n"
+}

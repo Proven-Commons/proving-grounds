@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_045",
+  "title": "Broad-Spectrum Antiviral Therapeutics Against Pandemic-Potential RNA Virus Families (100-Day Mission)",
+  "statement": "Unlike broad-spectrum antibiotics, nearly all antivirals target a single virus—can we develop oral, safe, resistance-proof pan-family direct-acting and host-directed antivirals stockpiled in advance against paramyxoviruses (Nipah), bunyaviruses, filoviruses (Ebola), flaviviruses, and coronaviruses?",
+  "field": "Antiviral Pharmacology & Pandemic Preparedness",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2020,
+  "originators": [
+    "CEPI / NIH AViDD Centers / Ralph Baric / Mark Denison / George Painter"
+  ],
+  "prize": {
+    "label": "NIH AViDD ($577M+) / CEPI 100-Day Mission / INTREPID Alliance",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-009",
+    "BIO-067",
+    "MED-041",
+    "MED-002",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Conserved Viral RdRp / 3CLpro / Host-Factor Bottlenecks ==> Pre-Approved Oral Pan-Family Antivirals\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Structure-based AI designs pan-family protease/polymerase inhibitors; achieving safe, oral, resistance-proof broad-spectrum drugs ready BEFORE 'Disease X' emerges across 10+ RNA viral families remains unsolved\nregistry_source: G7 100-Day Mission / NIH Antiviral Drug Discovery (AViDD) Centers\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Open-science consortium ASAP Discovery and NIH AViDD centers advanced preclinical pan-coronavirus, pan-flavivirus, and pan-enterovirus leads, yet clinical funding cliffs and lack of commercial markets prior to outbreaks leave most high-priority pandemic RNA families with zero approved oral drugs\ncompeting_approaches: Pan-family nucleoside/nucleotide polymerase inhibitors (obeldesivir/remdesivir analogs) & covalent protease inhibitors; AI-guided multi-target structural optimization across viral clades (COVID Moonshot / ASAP Discovery); host-directed broad-spectrum innate pathway modulators (avoiding viral escape)"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_034",
+  "title": "Long-Term Psychological & Social Habitability of Confined Space Stations and Polar Research Outposts",
+  "statement": "A 3-year Mars mission locks 4-6 humans inside <200 m³ with 40-minute communication lags, zero outdoor nature, microgravity disorientation, and constant machine hum; what spatial layout, private-vs-communal ratios, acoustic zoning, and sensory variety prevent 'third-quarter' psychological breakdown and crew conflict?",
+  "field": "Space Architecture & Extreme-Environment Habitability",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1968,
+  "originators": [
+    "Raymond Loewy (Skylab) / Constance Adams / NASA Behavioral Health & Architecture"
+  ],
+  "prize": {
+    "label": "NASA CHAPEA / AIAA Space Architecture",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-007",
+    "ENG-040",
+    "ARC-003",
+    "ARC-030",
+    "ARC-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: Minimum Habitable Volume V_hab(T=1000 days) + Sensory/Privacy/Orientational Architecture -> Crew Cohesion\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Space Architecture & Behavioral Psychology Frontier\nregistry_source: NASA Human Integration Design Handbook / AIAA Space Architecture\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Year-long Earth analog isolation studies (CHAPEA, Concordia Antarctica) confirmed severe crew stress from monotony, noise, and lack of visual privacy, yet true deep-space isolation with 'Earth-out-of-view' remains untested architecturally\ncompeting_approaches: Inflatable high-volume habitat modules; reconfigurable origami privacy partitions; living hydroponic plant bays for biophilic care; consistent local-vertical architectural cues preventing microgravity disorientation"
+}

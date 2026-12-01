@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_029",
+  "title": "Biodiversity-Positive Urban Architecture: Wildlife Corridors, Bird-Safe Glazing & Ecological Roofs",
+  "statement": "Glass skyscrapers kill ~1 billion birds annually in North America alone while impermeable cities fragment ecosystems; can structural architecture move beyond decorative 'greenwashing' potted trees to verifiable, self-sustaining multi-species urban habitat envelopes?",
+  "field": "Ecological Architecture & Landscape Urbanism",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1969,
+  "originators": [
+    "Ian McHarg ('Design with Nature') / Stefano Boeri / Urban Ecologists"
+  ],
+  "prize": {
+    "label": "Biophilic Cities / Kunming-Montreal Urban Biodiversity",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-002",
+    "ARC-018",
+    "ARC-038",
+    "ENR-014",
+    "ARC-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: Net Urban Biodiversity Gain ΔB > 0 + Zero Avian Window Collisions + Minimal Structural Dead-Load & Irrigation Penalty\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Ecological Architecture & Urban Biodiversity Frontier\nregistry_source: Kunming-Montreal Global Biodiversity Framework / Biophilic Cities\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Vertical-forest towers drew criticism for high steel/concrete embodied carbon needed to hold wet soil aloft, pushing architects toward lightweight soil-less native-flora niches, bird-safe frit glass codes, and ground-level ecological connectivity\ncompeting_approaches: UV-reflective spider-web-inspired bird-safe glass; 3D-printed porous bio-receptive concrete facades hosting native mosses/pollinators; integrated green-roof/solar biosolar arrays; continuous urban ecological bridge corridors"
+}

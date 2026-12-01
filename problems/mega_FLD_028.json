@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_028",
+  "title": "Unified Continuum Mechanics & Frictional Jamming Theory of Granular Matter",
+  "statement": "What universal constitutive PDEs unify solid-like jammed force-chain networks, liquid-like dense frictional flows, and gas-like collisional states of real macroscopic dissipative, non-spherical, cohesive granular media?",
+  "field": "Granular Physics & Athermal Matter",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1996,
+  "originators": [
+    "Sam Edwards, Heinrich Jaeger, Sidney Nagel, Andrea Liu & Robert Behringer"
+  ],
+  "prize": {
+    "label": "Soft Matter & Granular Mechanics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-029",
+    "FLD-020",
+    "CM-002",
+    "CM-057",
+    "HUB:EARTHQUAKES"
+  ],
+  "related": [],
+  "notes": "formal_expression: μ(I) = μ_s + Δμ / (I_0/I + 1)  (ill-posed locally!)  vs.  Non-local fluidity & shear-jamming at φ < φ_J\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; GNN force-chain predictors & DEM datasets inform non-local fluidity PDEs\nregistry_source: Reviews of Modern Physics (Jaeger–Nagel–Behringer) / Soft Matter Grand Challenge\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Exact jamming exponents were solved for frictionless spheres in infinite dimensions, yet real frictional, angular, wet, and cohesive granular media (landslides, seismic fault gouge, lunar/Martian regolith, pharmaceutical powders) lack well-posed universal continuum PDEs\ncompeting_approaches: Non-local granular fluidity models (Kamrin); Edwards statistical ensemble of jammed states (tested in photoelastic disks); frictional shear-jamming phase diagrams (Bi–Behringer); discrete element methods (DEM) + ML constitutive discovery"
+}

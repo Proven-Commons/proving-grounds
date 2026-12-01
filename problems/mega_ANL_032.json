@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_032",
+  "title": "Smale's Mean Value Conjecture",
+  "statement": "For every complex polynomial P of degree n ≥ 2 and every point z ∈ ℂ with P'(z) ≠ 0, does there exist a critical point ζ (with P'(ζ) = 0) satisfying |P(z) - P(ζ)| / |z - ζ| ≤ ((n - 1)/n) |P'(z)| (or even ≤ |P'(z)|)?",
+  "field": "Complex Analysis & Numerical Complexity",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Stephen Smale"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-031",
+    "ANL-033",
+    "ANL-034",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ P ∈ ℂ[z] (deg n ≥ 2), ∀z:  min_{P'(ζ)=0} |P(z) - P(ζ)| / |z - ζ| ≤ ((n - 1)/n) |P'(z)| ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; best universal upper bound remains factor 4 (Smale 1981), far from the conjectured 1 (or (n-1)/n).\nregistry_source: Smale (1981) Fundamental Theorem of Algebra and Complexity Theory\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for degrees n ≤ 4 and for polynomials with real/collinear zeros; for general degree n, even improving Smale's 1981 constant 4 down to 3.99 (let alone 1) remains wide open!\ncompeting_approaches: Smale (1981) proof with constant 4 via Koebe 1/4 theorem; Tischler, Ng, Crane & Dubinin improvements for small degrees (n ≤ 4) and constant 4 - c/n; Loewner-chain extremal polynomial methods"
+}

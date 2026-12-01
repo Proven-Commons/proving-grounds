@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_018",
+  "title": "Many-Body Localization (MBL) Asymptotic Stability in the Thermodynamic Limit",
+  "statement": "Does an interacting disordered quantum many-body system truly resist thermalization forever in the thermodynamic limit, or do rare ergodic 'avalanche' regions asymptotically destabilize MBL at infinite time?",
+  "field": "Quantum Statistical Mechanics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "Denis Basko, Igor Aleiner & Boris Altshuler / Philip Anderson"
+  ],
+  "prize": {
+    "label": "Condensed Matter & Quantum Simulation Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-006",
+    "QM-017",
+    "QM-019",
+    "HUB:PERCOLATION",
+    "HUB:GLASS_TRANSITION"
+  ],
+  "related": [],
+  "notes": "formal_expression: lim_{t→∞} lim_{L→∞} ⟨O(t)⟩ ≠ Tr(ρ_th O) under strong disorder W > W_c?\nstatus_2026: Disputed Human Claim / Under Peer Review\nai_verification_nov2026: No AI resolution; Imbrie's 1D proof assumption vs. thermal-avalanche instability remains actively disputed\nregistry_source: Condensed Matter & Quantum Statistical Mechanics Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Large-scale numerical studies (Morningstar–Huse–Khemani–Luitz) revealed persistent finite-size drift toward ergodicity, pushing the putative MBL transition much higher and leaving true asymptotic stability in 1D/2D contested\ncompeting_approaches: Imbrie's 1D rigorous proof (under limited level-attraction assumption); De Roeck–Huveneers thermal avalanche renormalization; ultra-long-time optical lattice and superconducting qubit experiments"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_038",
+  "title": "Neuromodulatory Orchestration (Acetylcholine, Norepinephrine, Serotonin & Neuropeptides) of Global Brain States",
+  "statement": "How do ascending neuromodulatory nuclei (locus coeruleus, basal forebrain, raphe) and >100 wireless neuropeptide signaling systems dynamically reconfigure identical anatomical circuits across arousal, explore-exploit trade-offs, stress, and sleep?",
+  "field": "Systems & Molecular Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Eve Marder / Gary Aston-Jones / Jonathan Cohen / Peter Dayan / Liqun Luo"
+  ],
+  "prize": {
+    "label": "NIH BRAIN Initiative / Allen Institute",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-020",
+    "NEURO-030",
+    "NEURO-037",
+    "NEURO-055",
+    "BIO-043"
+  ],
+  "related": [],
+  "notes": "formal_expression: Fixed Synaptic Graph W_{ij} × Combinatorial Neuromodulator Tensor {ACh, NE, 5-HT, DA, >100 Peptides} ==> Global Brain State\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Genetically encoded optical sensors (GRAB-ACh/NE/5-HT) track rapid local release; deciphering the combined combinatorial code of >100 brain neuropeptides remains open\nregistry_source: NIH BRAIN Neuromodulation Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: The 2023 C. elegans wireless neuropeptide connectome revealed a dense brain-wide chemical network completely invisible to synaptic electron microscopy, while GRAB sensors revealed millisecond-precise local ACh/NE dynamics—yet decoding mammalian multi-modulator syntax remains open\ncompeting_approaches: Real-time multiplexed optical GRAB neurotransmitter/neuropeptide biosensors (Yulong Li); C. elegans complete wireless neuropeptide connectome (Ripoll-Sánchez/Schafer, Neuron 2023!); single-cell locus coeruleus modular projection mapping"
+}

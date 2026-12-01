@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_001",
+  "title": "Economically Viable Net-Electricity Commercial Nuclear Fusion (Q_eng > 10)",
+  "statement": "Beyond scientific target gain (Q_sci > 1), can a commercial fusion power plant achieve net wall-plug electricity gain (Q_eng > 10), self-sufficient tritium breeding ratio (>1.05), 14-MeV neutron-resistant first walls, and LCOE competitive with solar+storage (<$60/MWh)?",
+  "field": "Fusion Energy Engineering",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1951,
+  "originators": [
+    "Fusion Energy Pioneers / ITER & Private Fusion Ecosystem"
+  ],
+  "prize": {
+    "label": "ITER / DOE Milestone-Based Fusion / Global Private Fusion Race",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:FUSION_PLASMA",
+    "HUB:SUPERCONDUCTIVITY",
+    "ENG-022",
+    "ENG-002",
+    "ENG-032"
+  ],
+  "related": [],
+  "notes": "formal_expression: Q_eng = P_elec,out / P_elec,in > 10, TBR > 1.05, 14.1 MeV Neutron Wall Damage > 100 dpa\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Plasma-Materials & Reactor Engineering Frontier (AI plasma control active)\nregistry_source: DOE Milestone-Based Fusion / ITER / FIA\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: NIF repeatedly surpassed Q_sci > 2, >$8B+ flowed into private fusion, and 20-T REBCO HTS magnets matured, yet closing the tritium breeding cycle, surviving 14-MeV neutron wall embrittlement, and hitting steady-state net-grid economics remain unsolved\ncompeting_approaches: Compact HTS tokamaks (CFS SPARC/ARC); quasi-symmetric stellarators (W7-X/Type One); high-rep-rate inertial laser fusion (NIF/Xcimer); pulsed magneto-inertial FRC (Helion); aneutronic p-B11 concepts"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_047",
+  "title": "Micro-to-Macro Cultural Tipping Points, Rapid Norm Cascades & Preference Falsification",
+  "statement": "Why do seemingly rock-solid regimes, cultural taboos, or consumer behaviors persist for decades and then collapse overnight once a hidden minority crosses a critical threshold (~10–25% committed)—and can hidden preference falsification ever be measured reliably before the cascade erupts?",
+  "field": "Mathematical Sociology & Cultural Evolution",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1978,
+  "originators": [
+    "Thomas Schelling / Mark Granovetter (Threshold Models) / Timur Kuran (Preference Falsification) / Damon Centola"
+  ],
+  "prize": {
+    "label": "Mathematical Sociology & Complex Contagion Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-034",
+    "ECON-045",
+    "ECON-040",
+    "HUM-033",
+    "HUB:PERCOLATION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Granovetter Threshold Distribution F(θ) + Hidden Private Beliefs b_i ≠ Public s_i  ==>  Unpredictable Regime Flip\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Social-Contagion Graph Models Active — Out-of-Sample Collapse Timing Unsolved\nregistry_source: American Journal of Sociology / Science / PNAS Social Tipping Points\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Controlled online-network experiments confirmed ~25% committed-minority tipping for simple conventions, yet predicting sudden real-world political revolutions, financial panics, or green-behavior cascades remains deeply obstructed by concealed private beliefs\ncompeting_approaches: Centola Complex-Contagion Critical-Mass Experiments (~25% tipping threshold); Kuran Private-vs-Public Preference Falsification; List-Experiment / Randomized-Response Hidden-Belief Elicitation; Early-Warning Critical-Slowing-Down Signals"
+}

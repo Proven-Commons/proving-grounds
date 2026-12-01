@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_038",
+  "title": "Quantum Thermodynamics of Finite-Size Information Engines & Coherent Work Extraction Bounds",
+  "statement": "What exact tight non-asymptotic thermodynamic laws govern work extraction, erasure, and heat dissipation in finite-size quantum engines carrying non-commuting conserved charges and coherence—and can quantum entanglement deliver super-extensive charging power in real quantum batteries?",
+  "field": "Quantum Thermodynamics & Information Physics",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Fernando Brandão, Michał Horodecki, Jonathan Oppenheim, Janet Anders, Nicole Yunger Halpern"
+  ],
+  "prize": {
+    "label": "Quantum Thermodynamics Research Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-009",
+    "HW-002",
+    "HUB:ARROW_OF_TIME",
+    "HUB:QM_MEASUREMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: Non-Abelian Quantum Second Laws (F_α Free Energies) + Finite-Time Energetic Cost of Quantum Control & QEC\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active theoretical-experimental frontier; exact energetic cost of quantum coherence, entanglement creation, and finite-time quantum batteries remains open\nregistry_source: Quantum Thermodynamics Resource Theory Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Non-Abelian quantum thermodynamics was realized in trapped-ion experiments (2023-2025), yet quantifying the fundamental minimum thermodynamic entropy cost of active fault-tolerant quantum error correction itself remains actively contested\ncompeting_approaches: Resource theory of athermality & quantum coherence; non-Abelian thermal states (Yunger Halpern); quantum speed limits & thermodynamic uncertainty relations (QTURs); superconducting & trapped-ion micro-engine experiments"
+}

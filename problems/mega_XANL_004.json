@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XANL_004",
+  "title": "Clunie–Sheil-Small Coefficient Conjecture for Planar Univalent Harmonic Mappings",
+  "statement": "For EVERY sense-preserving univalent harmonic mapping f = h + ḡ of the unit disk 𝔻 normalized by h(z) = z + ∑_{n=2}^∞ a_n z^n and g(z) = ∑_{n=2}^∞ b_n z^n, must the coefficients satisfy |a_n| ≤ (n+1)(2n+1)/6 and |b_n| ≤ (n-1)(2n-1)/6 (achieved by the harmonic Koebe function)?",
+  "field": "Complex & Harmonic Function Theory",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1984,
+  "originators": [
+    "James G. Clunie & Terence Sheil-Small"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XANL-003",
+    "XANL-005",
+    "XGEOM-008"
+  ],
+  "related": [],
+  "notes": "formal_expression: f = h + ḡ univalent harmonic in S_H^0  ==>  |a_n| ≤ (n+1)(2n+1)/6,  |b_n| ≤ (n-1)(2n-1)/6  (for n=2: |a_2| ≤ 5/2)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for general univalent harmonic mappings; open even for the second Taylor coefficient |a_2| ≤ 5/2 (best proven bound ~49)\nregistry_source: Clunie–Sheil-Small 1984 / Duren Harmonic Mappings in the Plane\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all starlike, convex-in-one-direction, typically real, and close-to-convex harmonic maps; astonishingly, for general normalized univalent harmonic mappings S_H^0, the best proved bound on |a_2| is ~49 (versus conjectured 2.5!) — an enormous gulf after 42 years\ncompeting_approaches: Sheil-Small shear construction (solved convex-in-one-direction, starlike, and close-to-convex harmonic maps); Duren–Abu-Muhanna–Lyzzaik normal-family bounds (best general |a_2| < 49!); minimal-surface Weierstrass–Enneper lifting"
+}

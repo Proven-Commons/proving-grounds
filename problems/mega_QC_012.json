@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_012",
+  "title": "Unambiguous Demonstration of Braiding Non-Abelian Majorana / Topological Zero Modes",
+  "statement": "Can solid-state semiconductor–superconductor heterostructures or fractional quantum Hall states unambiguously demonstrate non-Abelian braiding statistics of protected Majorana zero modes—distinct from trivial disorder-induced Andreev bound states?",
+  "field": "Topological Quantum Computing",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2001,
+  "originators": [
+    "Alexei Kitaev / Chetan Nayak / Sankar Das Sarma / Microsoft Station Q"
+  ],
+  "prize": {
+    "label": "Topological Quantum Computing Race",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-001",
+    "QC-015",
+    "HUB:SUPERCONDUCTIVITY",
+    "HW-011"
+  ],
+  "related": [],
+  "notes": "formal_expression: Braiding Unitary U_{ij} = exp(π/4 γ_i γ_j)  protected by Topological Gap Δ_{top} against Local Disorder\nstatus_2026: Disputed Human Claim / Under Peer Review\nai_verification_nov2026: Intensely debated experimental claim (2025-2026 Microsoft Majorana 1 topological-gap & parity measurements vs. disorder-induced Andreev bound states)\nregistry_source: Topological Quantum Computation & Condensed Matter Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Microsoft's 2025-2026 Majorana 1 parity-readout chips passed topological-gap protocol tests and drew global scrutiny from condensed-matter peers demanding decisive non-Abelian fusion and braiding experiments to definitively rule out trivial disorder mimicry\ncompeting_approaches: InAs/Al hybrid nanowire tetrons & interferometric parity readout (Microsoft Majorana 1); 2D topological superconductors & iron-chalcogenide vortices; ν=5/2 & fractional Chern insulator non-Abelian anyons; digital Floquet simulation of non-Abelian braiding"
+}

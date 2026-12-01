@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_004",
+  "title": "Thomassen's Conjecture (Every 4-Connected Line Graph Is Hamiltonian)",
+  "statement": "Does EVERY 4-connected line graph L(G) — equivalently, by Ryjáček's closure theorem, EVERY 4-connected claw-free graph — contain a Hamiltonian cycle?",
+  "field": "Structural Graph Theory & Hamiltonicity",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Carsten Thomassen (equivalent to Matthews–Sumner 1984 Conjecture)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Flagship Hamiltonicity Conjecture)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XCOMB-005",
+    "XCOMB-008",
+    "XCOMB-009",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: G 4-connected claw-free (equivalently L(H) 4-connected line graph)  ==>  G is Hamiltonian\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; Ryjáček proved exact equivalence to Matthews–Sumner (every 4-connected claw-free graph is Hamiltonian), and Kaiser–Vrána proved 5-connected line graphs with minimum degree ≥ 6\nregistry_source: Thomassen 1986 / Ryjáček Closure Theory / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all 7-connected line graphs (Zhan 1991), 6-connected line graphs (Kaiser–Vrána), and 5-connected line graphs with minimum degree ≥ 6; dropping connectivity from 5/6 all the way to the sharp 4-connected threshold (3-connected fails via generalized Petersen-like snark line graphs) remains completely open\ncompeting_approaches: Ryjáček claw-free closure operator (proved equivalence between Thomassen and Matthews–Sumner); Zhan & Jackson 7-edge-connected / 6-connected line-graph proofs; Kaiser–Vrána (2012) 5-connected δ ≥ 6 proof; Kriesell–Vrána Eulerian spanning subgraphs"
+}

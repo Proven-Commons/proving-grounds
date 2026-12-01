@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_043",
+  "title": "Acoustic, Phononic & Topological Elastic Waveguide Signal Processing Beyond Electromagnetic Loss",
+  "statement": "Because GHz acoustic phonons have wavelengths 100,000× shorter than electromagnetic radio waves, can low-loss topological phononic waveguides and monolithic acoustoelectric amplifiers shrink entire 6G/mmWave RF front-ends and quantum interconnects onto millimeter chips?",
+  "field": "Phononics, MEMS & Acoustic Electronics",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "Andrea Alù, Pierre Deymier, Oskar Painter, Matt Eichenfield"
+  ],
+  "prize": {
+    "label": "DARPA COFFEE / Phononic RF Filtering Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-008",
+    "HW-044",
+    "QC-008",
+    "HW-022"
+  ],
+  "related": [],
+  "notes": "formal_expression: λ_{acoustic} ~ 10^{-5} λ_{EM} at f = 10–100 GHz  ∧  High-Q Low-Loss Piezoelectric Phononic Circuits (Q·f > 10^{14} Hz)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active RF-MEMS & quantum-phononics frontier; acoustic waves are 100,000× slower/smaller than EM waves, yet GHz acoustic propagation loss & nonlinearity limit integration\nregistry_source: IEEE UFFC / DARPA Phononic & Piezoelectric RF Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: ScAlN/LiNbO3 acoustic filters already power 5G smartphones and lab acoustoelectric amplifiers achieved strong non-reciprocal gain up to ~5 GHz, yet scaling acoustic loss (Akhiezer damping ~f^2) into 30–100 GHz 6G bands remains a stiff physical hurdle\ncompeting_approaches: Thin-film scandium-aluminum nitride (ScAlN) & lithium niobate Lamb/XBAR resonators; semiconductor-piezoelectric non-reciprocal acoustoelectric amplifiers; backscattering-immune topological phononic crystals; cryo-phononic quantum buses"
+}

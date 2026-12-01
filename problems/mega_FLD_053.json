@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_053",
+  "title": "Atmospheric-Pressure Non-Thermal Plasma-Catalysis Synergy & Radical Kinetics Control",
+  "statement": "How do vibrationally excited molecules (N2*, CO2*, CH4*), surface-charging micro-discharges, and catalyst active sites interact nonlinearly inside packed-bed non-thermal plasmas—and can plasma-catalysis beat thermodynamic scaling limits at industrial energy efficiencies?",
+  "field": "Low-Temperature Plasmas & Plasma Chemistry",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1999,
+  "originators": [
+    "Annemie Bogaerts, Erik Neyts & J. Christopher Whitehead"
+  ],
+  "prize": {
+    "label": "Electrified Sustainable Chemical Manufacturing Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-003",
+    "CHEM-020",
+    "CHEM-021",
+    "CHEM-025",
+    "FLD-046"
+  ],
+  "related": [],
+  "notes": "formal_expression: T_e ~ 1–5 eV ≫ T_{vib} ≫ T_{gas} ≈ 300 K   ⇒   Non-equilibrium activation bypassing Sabatier barriers\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; ML surrogate kinetic networks & operando spectroscopy probe micro-discharge surfaces\nregistry_source: Journal of Physics D: 2020–2025 Plasma Catalysis Roadmap (Bogaerts et al.)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Plasma-assisted NH3 synthesis and CO2-to-CO splitting demonstrated clear non-thermal synergy beyond pure thermal catalysis, yet overall energy cost (~20–50 MJ/mol NH3 vs. ~0.5 MJ/mol Haber–Bosch) remains 10–50× too high without selective vibrational energy channeling\ncompeting_approaches: Operando DRIFTS/Raman/laser-induced fluorescence inside dielectric-barrier discharges (DBD); sub-nanosecond pulsed plasma reactors maximizing vibrational excitation over wasteful dissociation; coupled PIC–microkinetic catalyst modeling"
+}

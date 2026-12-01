@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_054",
+  "title": "Non-Asymptotic Rate–Distortion–Perception Limits & Universal Non-Stationary Compression",
+  "statement": "What are the exact finite-blocklength (non-asymptotic) trade-offs unifying bit-rate R, pointwise distortion D, and distributional perceptual realism P (Rate–Distortion–Perception theory), and can universal adaptive compressors achieve minimax redundancy on arbitrary non-stationary real-world multimodal streams?",
+  "field": "Information Theory & Data Compression",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1959,
+  "originators": [
+    "Claude Shannon / Jacob Ziv & Abraham Lempel / Yochai Blau & Tomer Michaeli / Yury Polyanskiy"
+  ],
+  "prize": {
+    "label": "IEEE Information Theory Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-048",
+    "CS-043",
+    "STAT-035",
+    "CS-024"
+  ],
+  "related": [],
+  "notes": "formal_expression: R(D, P) = inf_{P_{X̂|X}: 𝔼[d(X,X̂)]≤D, d_div(P_X, P_{X̂})≤P} I(X; X̂)   (Finite-blocklength dispersion & universal achievability?)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active information theory & neural-compression frontier\nregistry_source: Finite-Blocklength & Perceptual Information Theory Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Asymptotic RDP characterizations now explain why generative codecs achieve startlingly realistic reconstructions at ultra-low bitrates, yet tight finite-blocklength second-order dispersion bounds and computationally optimal universal non-stationary codecs remain open\ncompeting_approaches: Blau–Michaeli & Wagner–Theis Rate–Distortion–Perception theory; Polyanskiy–Poor–Verdú second-order dispersion asymptotics; neural entropy coding & LLM-based arithmetic compression (Delétang et al. 2024); Wasserstein optimal transport distortion bounds"
+}

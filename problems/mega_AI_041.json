@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_041",
+  "title": "Automated Red-Teaming & Formal Verification of Autonomous Cyber-Offense / Cyber-Defense Agents",
+  "statement": "As autonomous AI agents discover and chain novel zero-day software vulnerabilities at machine speed, can automated formal-verification and self-healing defense agents structurally tilt the offense–defense balance permanently in favor of defenders?",
+  "field": "AI Cybersecurity & Autonomous Defense",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2024,
+  "originators": [
+    "DARPA AI Cyber Challenge (AIxCC) & Autonomous Cyber Operations Community"
+  ],
+  "prize": {
+    "label": "DARPA AI Cyber Challenge (AIxCC, $29.5M)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-019",
+    "AI-046",
+    "SYS-003",
+    "SYS-024",
+    "HUB:CRYPTO_OWF"
+  ],
+  "related": [],
+  "notes": "formal_expression: Time-to-Formal-Patch(Defender_AI)  ≪  Time-to-Exploit(Offense_AI)  across Legacy & Modern Codebases\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active 2025-2026 cyber-AI inflection; DARPA AIxCC showed autonomous zero-day patching yet offense-defense asymmetry remains unstable\nregistry_source: DARPA AIxCC / Frontier Cyber-AI Resilience Agenda\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: DARPA's AIxCC demonstrated autonomous agents finding and patching real open-source vulnerabilities within hours, yet legacy trillion-line infrastructure software remains vastly exposed to scalable AI-driven exploit chaining\ncompeting_approaches: LLM-guided fuzzing + symbolic execution + formal SMT/Lean patch verification; memory-safe automated legacy C/C++ translation to Rust; continuous autonomous red-teaming & moving-target cyber defense"
+}

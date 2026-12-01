@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_033",
+  "title": "Disordered Hyperuniform Solids: Synthesis, Photonic Bandgaps & Stealthy Ground-State Rigor",
+  "statement": "What physical self-assembly mechanisms generate macroscopic stealthy disordered hyperuniform solids in 3D without top-down lithography, and how do finite-temperature defects and phonons degrade their isotropic optical bandgaps?",
+  "field": "Disordered & Photonic Matter",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2003,
+  "originators": [
+    "Salvatore Torquato & Frank H. Stillinger"
+  ],
+  "prize": {
+    "label": "NSF / ARO Disordered Photonics Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-002",
+    "CM-032",
+    "CM-060",
+    "FLD-028",
+    "HUB:SPHERE_PACK"
+  ],
+  "related": [],
+  "notes": "formal_expression: lim_{|k| → 0} S(k) = 0   (and S(k) = 0 for 0 < |k| < K for stealthy hyperuniformity)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; inverse optimization and stealthy potential design advance photonic/acoustic prototypes\nregistry_source: Physics Reports (Torquato 2018) / Soft & Photonic Matter Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Microwave and infrared isotropic 3D hyperuniform photonic bandgaps are experimentally proven, and amorphous 2D silica exhibits nearly hyperuniform order, yet scalable bottom-up visible-light synthesis and rigorous thermal-fluctuation resilience remain open\ncompeting_approaches: Non-equilibrium active/driven absorbing-state transitions (random organization); block-copolymer & colloidal self-assembly; 3D two-photon lithography for visible-wavelength isotropic photonic waveguides; electronic bandgaps in hyperuniform amorphous silicon"
+}

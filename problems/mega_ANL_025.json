@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_025",
+  "title": "Bochner–Riesz Multiplier Conjecture (n ≥ 3)",
+  "statement": "For every dimension n ≥ 3 and smoothness parameter δ > 0, is the Bochner–Riesz spherical summation multiplier m_δ(ξ) = (1 - |ξ|²)_+^δ bounded on L^p(ℝ^n) across the full conjectured range |1/p - 1/2| < (2δ + 1)/(2n)?",
+  "field": "Harmonic & Fourier Analysis",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1936,
+  "originators": [
+    "Salomon Bochner / Elias M. Stein / Charles Fefferman"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-003",
+    "ANL-024",
+    "ANL-026",
+    "ANL-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: ‖( (1 - |ξ|²)_+^δ f̂ )ˇ‖_{L^p(ℝ^n)} ≤ C ‖f‖_{L^p(ℝ^n)}  for |1/p - 1/2| < (2δ+1)/(2n) ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; closely tied to Fourier Restriction (ANL-024) via Tao's implication hierarchy.\nregistry_source: Stein Harmonic Analysis / Fefferman Ball Multiplier Legacy\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Solved completely for n=2 (Carleson-Sjölin 1972); implied by the Fourier Restriction conjecture (Tao 1999) and improved alongside 2024-2025 restriction breakthroughs, yet remains open across all n ≥ 3.\ncompeting_approaches: Carleson-Sjölin (1972) proof in n=2; Fefferman (1971) disproof of δ=0 ball multiplier for p ≠ 2; Tao proof that Restriction implies Bochner-Riesz; Guth-Hickman-Iliopoulou & Guo-Oh-Wang-Wu-Zhang wave-packet bounds"
+}

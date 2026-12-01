@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_016",
+  "title": "Fluid–Structure Aeroelastic Flutter, Stall & Vortex-Induced Vibration Suppression on Ultra-Slender Wings and Bridges",
+  "statement": "Ultra-high-aspect-ratio aircraft wings, 150-m wind blades, and 3-km suspension bridges save massive energy and material—yet undergo violent nonlinear limit-cycle flutter and dynamic stall; how can we guarantee global stability without heavy passive stiffening?",
+  "field": "Aeroelasticity & Structural Dynamics",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1934,
+  "originators": [
+    "Theodorsen / Tacoma Narrows Inquiry / Modern Aeroelasticity"
+  ],
+  "prize": {
+    "label": "NASA X-66 / Aeroelastic Wing Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:TURBULENCE",
+    "ENG-006",
+    "ENG-020",
+    "ENG-043",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: Nonlinear Coupled Navier-Stokes + Geometrically Exact Beam Dynamics: Predict & Suppress Bifurcation Beyond Linear Flutter\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Coupled Nonlinear Fluid-Structure Frontier\nregistry_source: AIAA Aeroelasticity / NASA Truss-Braced Wing / Wind Engineering\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Active flutter suppression passed wind-tunnel and UAV tests, yet certifying flight-critical software to keep an inherently aeroelastically unstable commercial airliner wing safe under extreme gusts remains unresolved\ncompeting_approaches: Active flutter suppression via distributed trailing-edge morphing flaps; aeroelastically tailored anisotropic carbon composites; nonlinear reduced-order aerodynamic models; gust-load alleviation lidar feedforward"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_024",
+  "title": "Sidorenko's Conjecture on Bipartite Graph Homomorphism Densities",
+  "statement": "For EVERY finite bipartite graph H with e(H) edges, does the random graph G(n, p) asymptotically minimize the homomorphism density t(H, W) among all graphons W of edge density p—i.e., t(H, W) ≥ p^{e(H)}?",
+  "field": "Extremal Graph Theory & Graph Limits",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Alexander Sidorenko / Paul Erdős & Miklós Simonovits"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-023",
+    "COMB-025",
+    "COMB-026",
+    "COMB-032"
+  ],
+  "related": [],
+  "notes": "formal_expression: H bipartite  ==>  t(H, W) = ∫ ∏_{ij ∈ E(H)} W(x_i, x_j) dx  ≥  (∫ W)^{e(H)}   ∀ graphon W ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No proof; entropy-method breakthroughs (Szegedy, Conlon-Kim-Lee-Lee, Conlon-Lee) proved vast classes while K_{5,5} \\ C_{10} (the Möbius ladder) remains the iconic open test graph.\nregistry_source: Sidorenko (1993) / Lovász Large Networks and Graph Limits\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all trees, even cycles, complete bipartite graphs, hypercubes (Hatami 2010), and all bipartite graphs having a vertex complete to the other side; the smallest open case remains the 10-vertex bipartite graph K_{5,5} \\ C_{10}!\ncompeting_approaches: Conlon-Fox-Sudakov (2010) dependent random choice; Li-Szegedy (2011) & Szegedy (2015) entropy/tree-decomposition method; Conlon-Kim-Lee-Lee (2018) strongly tree-decomposable graphs; Conlon-Lee (2017/2021) weakly norming & reflection graphs; Im-Li-Liu"
+}

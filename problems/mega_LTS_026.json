@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_026",
+  "title": "Ben Green Problem 18: Non-Abelian Corners Density in Finite Groups G x G",
+  "statement": "If G is a finite non-abelian group and A subset G x G has density alpha, must there exist >>_alpha |G|^3 triples (x, y, g) with (x, y), (gx, y), (x, gy) all in A?",
+  "field": "Non-Abelian Additive Combinatorics",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2024,
+  "originators": [
+    "Ben Green (Problem 18)"
+  ],
+  "prize": {
+    "label": "Ben Green's 100 Open Problems / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RAMSEY",
+    "HUB:LANGLANDS",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: |A| >= alpha |G|^2  ==>  #{ (x,y,g) : (x,y),(gx,y),(x,gy) in A } >>_alpha |G|^3 ?\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Green's 100 Open Problems (Green18.green_18)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Qualitative existence of one non-trivial corner was proved via ergodic theory (Austin) and combinatorics (Solymosi), but quantitative uniform popular-corner density remains open.\ncompeting_approaches: Non-abelian triangle removal / hypergraph regularity, Austin's ergodic non-abelian corner theorem, Gowers quasirandom group representation theory"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_018",
+  "title": "Prandtl Boundary Layer Equations and the Inviscid Limit of 2D/3D Navier–Stokes",
+  "statement": "On a bounded domain Ω ⊂ ℝ² or ℝ³ with physical no-slip Dirichlet boundary conditions u|_{∂Ω} = 0, does the Navier–Stokes solution converge in L² to the Euler solution as viscosity ν → 0^+ for general smooth (Sobolev/Gevrey) initial data?",
+  "field": "Asymptotic PDEs & Boundary Layer Analysis",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1904,
+  "originators": [
+    "Ludwig Prandtl / Tosio Kato"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-001",
+    "ANL-002",
+    "ANL-012",
+    "ANL-017",
+    "HUB:TURBULENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: u^ν|_{∂Ω} = 0, ν → 0^+  ==>  sup_{t ∈ [0,T]} ‖u^ν(t) - u^{Euler}(t)‖_{L²(Ω)} → 0 ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; boundary vorticity production and Sobolev instability remain analytical obstacles.\nregistry_source: Kato (1984) Inviscid Limit Criterion / Prandtl Centennial PDE Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Proved for real-analytic data (Sammartino-Caflisch), Gevrey-class data under Oleinik monotonicity (Gérard-Varet-Maekawa-Masmoudi), and circular symmetry; for general smooth C^∞ / Sobolev initial data on domains with no-slip walls, the inviscid limit remains open after 120+ years!\ncompeting_approaches: Sammartino-Caflisch real-analytic proof (1998); Maekawa vorticity-away-from-boundary proof; Gérard-Varet-Dormy & Gérard-Varet-Masmoudi Gevrey-class stability vs. Sobolev ill-posedness; Grenier boundary-layer separation instability; Kato dissipation criterion"
+}

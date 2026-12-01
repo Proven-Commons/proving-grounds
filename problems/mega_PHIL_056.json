@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_056",
+  "title": "Collective Moral Responsibility, Complicity & Responsibility Gaps in Autonomous AI Systems",
+  "statement": "When a self-learning autonomous weapon, diagnostic agent, or distributed multi-agent system causes unforeseen catastrophic harm that neither programmer nor user could predict or control, who—if anyone—bears genuine moral blame, or does an irreducible 'responsibility gap' open?",
+  "field": "Applied Ethics & Philosophy of Action",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 2004,
+  "originators": [
+    "Andreas Matthias ('The Responsibility Gap') / Christian List & Philip Pettit / Sven Nyholm"
+  ],
+  "prize": {
+    "label": "AI Ethics & Accountability Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:SAFE_AUTONOMY",
+    "HUB:AI_ALIGNMENT",
+    "HUM-042",
+    "PHIL-017",
+    "PHIL-047"
+  ],
+  "related": [],
+  "notes": "formal_expression: Autonomous Unpredictable Harm H  ∧  ¬Control(Developer) ∧ ¬MoralAgent(AI)  ==>  Responsibility Void?\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Not Applicable (Governance & Liability Frontier for Autonomous AI)\nregistry_source: Ethics and Information Technology / SEP Computing & Moral Responsibility\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Agentic AI workflows chaining tools across vendors in 2025–2026 turned Matthias's theoretical responsibility gap into active tort, medical-malpractice, and defense-law litigation without settled accountability norms\ncompeting_approaches: Meaningful Human Control Doctrine (Santoni de Sio); Strict Enterprise & Vicarious Liability (no gap in law, gap in moral blame); Distributed Collaborative Agency (Nyholm); Corporate Group Agency (List-Pettit)"
+}

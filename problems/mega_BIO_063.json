@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_063",
+  "title": "Host–Phage Coevolutionary Dynamics & Horizontal Gene Transfer Rates in Natural Ecosystems",
+  "statement": "With ~10^31 bacteriophages lysing ~20–40% of marine bacteria daily and >150 newly discovered bacterial innate immune systems (CBASS, Thoeris, Retrons, Viperins), what eco-evolutionary rules govern phage-host coexistence, defense-island carriage, and gene transfer in nature?",
+  "field": "Microbial Evolution & Phage Ecology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1977,
+  "originators": [
+    "Bruce Levin / Forest Rohwer / Rotem Sorek / Eugene Koonin"
+  ],
+  "prize": {
+    "label": "ERC Phage Defense / CARB-X Phage Therapeutics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-009",
+    "BIO-055",
+    "BIO-057",
+    "MED-039"
+  ],
+  "related": [],
+  "notes": "formal_expression: ~10^{31} Phages × 10^{23} Infections/sec ==> Bacterial Pan-Immune Defense Architecture & Global HGT Flux\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — AI defense-island mining discovered >150 novel bacterial anti-phage immune systems (2022–2026); wild ecosystem coevolution rates remain poorly quantified\nregistry_source: Microbial Immunity & Phage Biology Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: 2023–2025 discoveries traced human innate immunity directly to ancient anti-phage bacterial systems and uncovered massive phage anti-CRISPR/anti-CBASS arsenals, yet predicting long-term therapeutic phage-bacteria coevolution in vivo remains open\ncompeting_approaches: Systematic defense-island genomics (Sorek lab showing eukaryotic cGAS/Viperin immunity originated in bacteria!); phage anti-defense counter-weapon discovery; single-cell viral tagging in natural ocean/gut samples"
+}

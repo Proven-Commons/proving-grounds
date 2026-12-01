@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_018",
+  "title": "Extrahepatic Tissue-Specific Lipid Nanoparticle (LNP) & Non-Viral RNA/Protein Delivery",
+  "statement": "Systemically injected lipid nanoparticles overwhelmingly accumulate in the liver (~90%) and trap ~98% of their RNA cargo inside endosomes—how can we engineer non-viral carriers with >50% cytosolic escape and surgical tropism to lung, muscle, bone-marrow HSCs, kidney, and brain?",
+  "field": "Nanomedicine & Drug Delivery Bioengineering",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2018,
+  "originators": [
+    "Pieter Cullis / Robert Langer / Daniel Siegwart / Daniel Anderson / James Dahlman"
+  ],
+  "prize": {
+    "label": "NIH SCGE Delivery / ARPA-H Genetic Medicine Delivery",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-015",
+    "MED-016",
+    "MED-020",
+    "MED-024"
+  ],
+  "related": [],
+  "notes": "formal_expression: Systemic LNP Injection: ~90% Liver Sequestration & ~2% Endosomal Escape ==> Target: Programmable Organ Tropism + >50% Escape\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Barcoded in vivo screening & AI lipid-library models improve lung/spleen tropism; overcoming liver ApoE clearance and ~98% endosomal trapping to reach heart, HSCs, pancreas & solid tumors remains unsolved\nregistry_source: RNA Therapeutics Delivery Grand Challenge / NIH SCGE\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Antibody-targeted LNPs achieved in vivo bone-marrow HSC editing and in vivo CAR-T generation in mice/NHPs (2024–2025), and SORT-LNPs reached clinical lung/spleen trials—yet rational physics-based prediction of in vivo protein-corona tropism and solving the 98% endosomal escape bottleneck remain unsolved\ncompeting_approaches: Selective Organ Targeting (SORT) endogenous protein-corona engineering (Siegwart); antibody/ligand-conjugated LNPs for in vivo T-cell & hematopoietic stem cell editing (Science 2023–2025!); endogenous mammalian retrovirus-like capsids (SEND/PEG10) & exosomes"
+}

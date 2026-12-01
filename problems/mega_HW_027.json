@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_027",
+  "title": "Atomic-Precision Carbon Nanotube (CNT) Metallic-Sorting, Alignment & Wafer-Scale VLSI Yield",
+  "statement": "Because carbon nanotubes naturally grow as a ~1/3 metallic and ~2/3 semiconducting mixture, how can foundries achieve 99.999999% semiconducting purity, uniform chirality/bandgap, and dense sub-5nm pitch parallel alignment across 300 mm wafers for 10× more efficient 3D CNT-CMOS?",
+  "field": "Carbon Nanoelectronics",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Phaedon Avouris, Subhasish Mitra, H.-S. Philip Wong, Max Shulaker, Lian-Mao Peng"
+  ],
+  "prize": {
+    "label": "DARPA 3DSoC / Carbon Nanoelectronics Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-001",
+    "HW-014",
+    "HW-017",
+    "HW-045"
+  ],
+  "related": [],
+  "notes": "formal_expression: Semiconducting Purity > 99.999999% (≤ 10^{-8} Metallic Short Defects)  ∧  Pitch < 5 nm Aligned on 300 mm Wafer\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Open 28-year nanoelectronics manufacturing barrier; even 0.01% residual metallic CNTs ruin billion-transistor VLSI chip yields\nregistry_source: IEEE IRDS Carbon Nanotube Electronics Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: 16-bit RISC-V microprocessors and high-speed RF CNT transistors were built in academic/pilot fabs with >99.999% purity, yet closing the final three nines of metallic-tube purity and pitch uniformity required for billion-transistor commercial VLSI remains unsolved\ncompeting_approaches: Conjugated-polymer selective sorting + dimension-limited self-alignment (DLSA); chirality-selective catalytic vapor growth; fault-tolerant circuit/EDA metallic-CNT immunity (DREAM); monolithic 3D CNFET + RRAM vertical stacking"
+}

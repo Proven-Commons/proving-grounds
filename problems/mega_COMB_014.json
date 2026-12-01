@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_014",
+  "title": "Barnette's Conjecture on Hamiltonian Cycles in Cubic Bipartite Planar Graphs",
+  "statement": "Does EVERY 3-connected, cubic (3-regular), bipartite, planar graph (equivalently, every simple 3-polytope whose faces all have even numbers of sides) necessarily contain a Hamiltonian cycle?",
+  "field": "Hamiltonian & Planar Graph Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1969,
+  "originators": [
+    "David W. Barnette"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-015",
+    "COMB-009",
+    "COMB-011",
+    "GEOM-068",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: G 3-connected, 3-regular, bipartite, planar  ==>  G is Hamiltonian ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No proof; computer verification pushed minimal potential counterexamples past 90+ vertices (Brinkmann et al.) without finding a non-Hamiltonian graph or a general proof.\nregistry_source: Barnette (1969) / Tutte-Holton-McKay Hamiltonian Polytopes\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all graphs up to ~90 vertices, all graphs with faces of size 4 and 6 only (Goodey), and graphs with bounded face-degree; even deciding Hamiltonian cycle existence for 2-connected cubic bipartite planar graphs is NP-complete (Akiyama-Nishizeki-Saito), highlighting the razor-sharp 3-connectedness threshold!\ncompeting_approaches: Tutte (1946) counterexample to non-bipartite Tait conjecture; Goodey (1975) proof when all faces have size 4 or 6; Holton-Manvel-McKay (1985) & Brinkmann-Goedgebeur-McKay computational checks (up to 90 vertices); Florek / Kardoš / Kelmans equivalent formulations"
+}

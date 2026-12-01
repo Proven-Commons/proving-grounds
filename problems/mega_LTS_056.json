@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_056",
+  "title": "Existence of a Polynomial Bijection Q x Q -> Q (Harvey Friedman / MO 21003)",
+  "statement": "Does there exist a bivariate polynomial f(x, y) in Q[x, y] defining a bijection Q x Q -> Q (unlike Cantor's quadratic pairing on N x N -> N)?",
+  "field": "Rational Points & Diophantine Surfaces",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "Harvey Friedman / Bjorn Poonen (MathOverflow #21003)"
+  ],
+  "prize": {
+    "label": "MathOverflow #21003 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:BSD",
+    "HUB:HODGE",
+    "HUB:ABC"
+  ],
+  "related": [],
+  "notes": "formal_expression: Exists f in Q[x, y] such that f: Q x Q -> Q is bijective?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: MathOverflow (Mathoverflow21003.mathoverflow_21003)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Poonen proved that Bombieri-Lang implies a polynomial *injection* Q x Q -> Q exists, yet unconditional existence or non-existence of a polynomial *bijection* remains wide open.\ncompeting_approaches: Bombieri-Lang conjecture (Poonen 2010 showed Bombieri-Lang implies a polynomial injection exists!), Hilbert irreducibility, rational surface fibrations"
+}

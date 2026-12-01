@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_015",
+  "title": "Navarro's Galois-Equivariant McKay Conjecture",
+  "statement": "Does there exist a McKay bijection between p'-degree irreducible characters of G and N_G(P) (and blockwise for height-zero characters) that commutes with the action of the Galois subgroup H_p ≤ Gal(Q^{ab}/Q)?",
+  "field": "Modular Representation Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2004,
+  "originators": [
+    "Gabriel Navarro"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-014",
+    "ALG-010",
+    "ALG-017",
+    "ALG-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ bijection  Irr_{p'}(G) ↔ Irr_{p'}(N_G(P))  commuting with σ ∈ Gal(ℚ^{ab}/ℚ) (σ(ζ) = ζ^{p^e})\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Navarro Conjecture (Annals 2004); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Even after Cabanes & Späth's 2023 proof of the ordinary McKay Conjecture, Navarro's deeper Galois-equivariant refinement (which tracks character fields of values and implies Frobenius-Schur indicator preservation) remains open for general groups of Lie type\ncompeting_approaches: Inductive Galois-McKay condition (Navarro-Späth-Vallejo); cyclotomic field of values of Deligne-Lusztig characters; Turull's Schur index & character triple lifting"
+}

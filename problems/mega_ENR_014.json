@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_014",
+  "title": "Halting & Reversing Sixth Mass Biodiversity Collapse Under Land-Use & Climate Pressures",
+  "statement": "Vertebrate wildlife populations fell ~70% since 1970 and insect biomass declines threaten global pollination; how can humanity feed 10 billion people while protecting 30-50% of land and oceans, stopping tropical deforestation, preventing invasive-species homogenization, and tracking biodiversity loss in real time?",
+  "field": "Conservation Science, Ecology & Planetary Sustainability",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "E. O. Wilson / Norman Myers / IPBES / Kunming-Montreal Biodiversity Community"
+  ],
+  "prize": {
+    "label": "XPRIZE Rainforest ($10M) / Kunming-Montreal 30x30",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-030",
+    "ENR-042",
+    "ENR-012",
+    "ENR-045",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Extinction Rate ~ 100-1,000x Background -> Reconcile 10B Food/Material Demand with 30-50% Intact Wild Habitat\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Ecological Monitoring & Socio-Environmental Frontier (eDNA/acoustic AI active)\nregistry_source: IPBES Global Assessment / Kunming-Montreal GBF (30x30)\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Nations signed the Kunming-Montreal 30x30 target, yet global financing shortfalls (>$700B/yr gap), unverified 'paper parks', climate-forced range shifts, and agricultural commodity expansion keep extinction rates accelerating\ncompeting_approaches: Land-sparing high-yield agroecology + alternative proteins freeing pastureland; autonomous eDNA, bioacoustic & hyperspectral biodiversity MRV; ecological wildlife corridors; indigenous-stewarded biodiversity financing"
+}

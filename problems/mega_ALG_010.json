@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_010",
+  "title": "Alperin's Weight Conjecture (AWC)",
+  "statement": "For every finite group G, prime p, and p-block B, does the number of irreducible p-modular (Brauer) characters in B equal the number of G-conjugacy classes of B-weights (Q, φ)?",
+  "field": "Modular Representation Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Jonathan L. Alperin"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-011",
+    "ALG-013",
+    "ALG-014",
+    "ALG-017"
+  ],
+  "related": [],
+  "notes": "formal_expression: l(B) = |{ (Q, φ) / G : Q ≤ G p-subgroup, φ ∈ Irr_0(N_G(Q)/Q) of defect 0 in B }|\nstatus_2026: AI Proof Claim (Fall/Nov 2026) — Under Verification\nai_verification_nov2026: Oct 2026: OpenAI circulated a manuscript claiming a proof of blockwise Alperin's Weight Conjecture; undergoing independent human verification by representation theorists\nregistry_source: Alperin (1987) Arcata Conference; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Reduced to verifying the inductive blockwise AWC condition on all finite quasisimple groups (Navarro-Tiep 2011; Späth); Oct 2026: OpenAI circulated a formal/preprint manuscript claiming a full proof of the blockwise Alperin weight conjecture via CFSG reductions, currently undergoing independent verification by block theorists\ncompeting_approaches: Navarro-Tiep reduction to the inductive Alperin weight condition for finite simple groups; Galois-equivariant refinements (Navarro); Oct 2026 OpenAI CFSG-based proof manuscript"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_033",
+  "title": "Kannan–Lovász–Simonovits (KLS) Isoperimetric Conjecture: Removing the Final √(log n) Factor",
+  "statement": "Is the Cheeger isoperimetric constant ψ_n of EVERY isotropic log-concave probability distribution in ℝ^n bounded above by a dimension-independent universal constant O(1) (implying Bourgain's slicing conjecture and optimal convex-body sampling), removing the final O(√log n) gap?",
+  "field": "High-Dimensional Probability & Concentration",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Ravi Kannan, László Lovász & Miklós Simonovits"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Flagship High-D Probability Conjecture)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-032",
+    "STAT-018",
+    "STAT-044",
+    "CS-037"
+  ],
+  "related": [],
+  "notes": "formal_expression: ψ_n = sup_{isotropic log-concave μ in ℝ^n} (1 / h(μ))  ≤?  C   (Klartag 2023: ψ_n ≤ C √(log n); Bourgain slicing proved 2024 by Klartag–Lehec!)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — dramatic recent human progress (Chen 2020, Klartag–Lehec 2022, Klartag 2023 reached O(√log n))\nregistry_source: Asymptotic Geometric Analysis & Sampling Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Following Guan's 2024 breakthrough and Klartag–Lehec's December 2024 resolution of Bourgain's 38-year-old hyperplane/slicing conjecture (O(1) isotropic constant!), full KLS stands tantalizingly close at O(√log n) with only the final logarithmic factor left to eliminate\ncompeting_approaches: Eldan's stochastic localization process; Yuansi Chen (2020) n^{o(1)} breakthrough; Klartag–Lehec (2022) O((log n)^4) and Klartag (2023) O(√log n); Guan (2024) & Klartag–Lehec (Dec 2024) resolution of Bourgain's slicing conjecture!"
+}

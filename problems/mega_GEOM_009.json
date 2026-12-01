@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_009",
+  "title": "Fujita's Freeness and Very Ampleness Conjectures (dim ≥ 6)",
+  "statement": "For an ample line bundle L on a smooth n-dimensional complex projective variety X, is K_X + (n + 1)L always globally generated and K_X + (n + 2)L always very ample?",
+  "field": "Algebraic Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Takao Fujita"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-007",
+    "GEOM-008",
+    "GEOM-017"
+  ],
+  "related": [],
+  "notes": "formal_expression: L ample on X^n  ==>  |K_X + (n+1)L| basepoint-free & K_X + (n+2)L very ample?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; sharp effective global generation thresholds remain analytically open for dim ≥ 6.\nregistry_source: Fujita (1987) On Polarized Manifolds Whose Adjoint Bundles Are Not Semipositive\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Freeness proved for n ≤ 5 (Reider n=2, Ein-Lazarsfeld n=3, Kawamata n=4, Ye-Zhu 2020 for n=5); quadratic upper bounds (n^2+n+2)/2 known via Angehrn-Siu; linear n+1 bound open for n ≥ 6.\ncompeting_approaches: Angehrn-Siu multiplier ideal method; Kawamata-Viehweg vanishing; Shokurov log canonical thresholds; Ye-Zhu birational techniques"
+}

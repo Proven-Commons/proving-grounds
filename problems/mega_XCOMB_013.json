@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_013",
+  "title": "Brouwer's Conjecture on Sums of the k Largest Laplacian Eigenvalues of a Graph",
+  "statement": "For EVERY simple graph G on n vertices with Laplacian eigenvalues μ_1 ≥ μ_2 ≥ ... ≥ μ_n = 0 and EVERY 1 ≤ k ≤ n, does the partial spectral sum satisfy ∑_{i=1}^k μ_i(G) ≤ |E(G)| + C(k + 1, 2)?",
+  "field": "Spectral Graph Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2010,
+  "originators": [
+    "Andries E. Brouwer"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Flagship Open Conjecture in Spectral Graph Theory)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XCOMB-006",
+    "XCOMB-016",
+    "XCOMB-024"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ simple graph G, ∀1 ≤ k ≤ n:  ∑_{i=1}^k μ_i(L(G)) ≤ |E(G)| + k(k + 1) / 2\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for general k ≥ 3; proved for k = 1, 2 (Haemers–Mohammadian–Tayfeh-Rezaie), trees, split graphs, regular graphs, and random graphs, while general graphs with k ≥ 3 remain open\nregistry_source: Brouwer–Haemers Spectra of Graphs / HMTR 2010 / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for k = 1 (trivial), k = 2 (HMTR 2010), all trees, threshold graphs, split graphs, unicyclic/bicyclic graphs, cographs, regular graphs, and almost all random graphs G(n, p); even k = 3 for general arbitrary graphs remains completely open despite exhaustive verification up to n ≤ 10\ncompeting_approaches: Haemers–Mohammadian–Tayfeh-Rezaie (2010) proof for k = 2 and trees; Fritscher–Hoppen–Rocha–Trevisan tree-sharpening; Rocha (2020) random-graph & spectral-majorization (Grone–Merris conjugate degree sequence) methods; Cooper–Frieze extremal semidefinite relaxations"
+}

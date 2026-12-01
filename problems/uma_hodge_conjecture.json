@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_hodge_conjecture",
+  "title": "The Hodge Conjecture",
+  "statement": "On a non-singular complex projective variety, every Hodge class is a rational linear combination of cohomology classes of algebraic cycles.",
+  "field": "Algebraic Geometry",
+  "subfields": [
+    "Topology",
+    "Complex Geometry",
+    "Hodge Theory"
+  ],
+  "tags": [
+    "cohomology",
+    "algebraic-cycles",
+    "complex-varieties"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "W. V. D. Hodge"
+  ],
+  "prize": {
+    "label": "Clay Millennium Prize",
+    "amount_usd": 1000000,
+    "offered_by": "Clay Mathematics Institute",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 97,
+    "centrality": 90,
+    "tractability": 9,
+    "css": 79.967,
+    "rank": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/hodge-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [
+    "mega:GEOM-001"
+  ],
+  "notes": null
+}

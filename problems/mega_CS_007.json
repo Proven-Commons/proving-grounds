@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_007",
+  "title": "NP vs. coNP & Infinite Strictness of the Polynomial Hierarchy (PH)",
+  "statement": "Does there exist a propositional proof system in which EVERY tautology has a polynomial-size proof (NP = coNP), and does the alternating Polynomial Hierarchy Σ^p_k strictly ascend forever without collapsing at any finite level?",
+  "field": "Structural Complexity Theory",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "Stephen Cook & Robert Reckhow / Albert Meyer & Larry Stockmeyer"
+  ],
+  "prize": {
+    "label": "Theoretical CS Core Foundations",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 2,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-001",
+    "CS-019",
+    "LOG-039",
+    "CS-008"
+  ],
+  "related": [],
+  "notes": "formal_expression: NP ≠? coNP;   ∀k ≥ 1:  Σ^p_k ⊊ Σ^p_{k+1}   (PH infinite?)\nstatus_2026: Completely Open\nai_verification_nov2026: None — deeply connected to proof complexity and bounded arithmetic\nregistry_source: Structural Complexity Core Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Oracle separations of every level of PH were proved via AC⁰ circuit lower bounds (Håstad, Rossman–Servedio–Tan), yet unconditionally proving NP ≠ coNP or separating any two levels of PH remains completely open\ncompeting_approaches: Cook–Reckhow propositional proof complexity lower bounds (Extended Frege); bounded arithmetic hierarchy separations (LOG-039); Karp–Lipton theorem (NP ⊆ P/poly ==> PH collapses to Σ^p_2); Raz–Tal & Håstad oracle separations of PH"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_008",
+  "title": "Exact Phase Diagram of the 2D Repulsive & Doped Fermi–Hubbard Model",
+  "statement": "What is the exact zero-temperature thermodynamic phase diagram of the doped 2D Fermi–Hubbard model as a function of U/t, t'/t, and doping δ, and can the fermion sign problem be overcome to compute it rigorously?",
+  "field": "Many-Body Quantum Physics",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1963,
+  "originators": [
+    "John Hubbard, Martin Gutzwiller & Junjiro Kanamori"
+  ],
+  "prize": {
+    "label": "Simons Many-Electron Benchmark",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-001",
+    "CM-005",
+    "CM-009",
+    "CHEM-001",
+    "HUB:FAULT_TOL_QC"
+  ],
+  "related": [],
+  "notes": "formal_expression: Z = Tr e^{-β H_{Hubbard}}  with  ⟨sign⟩ ~ exp(-N β Δf) → 0  (NP-hard sign problem in general)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof; neural-network quantum states (ViT/autoregressive NQS) benchmarked alongside DMRG/AFQMC\nregistry_source: Simons Collaboration on the Many-Electron Problem / Hubbard Model Benchmark\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Simons benchmark (Xu et al., Science 2024) established coexisting d-wave superconductivity and stripes for negative t'/t and absence of superconductivity at t'=0 for U/t=8, δ=1/8; full (U/t, t'/t, δ, T) thermodynamic phase diagram and low-T transport remain open\ncompeting_approaches: Auxiliary-field QMC (CP-AFQMC); infinite projected entangled-pair states (iPEPS); diagrammatic Monte Carlo; ultracold-fermion optical-lattice quantum simulators; fault-tolerant digital quantum simulation"
+}

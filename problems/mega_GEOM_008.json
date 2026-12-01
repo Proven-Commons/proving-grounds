@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_008",
+  "title": "Hartshorne's Conjecture on Complete Intersections",
+  "statement": "Must every smooth projective subvariety X of dimension m in ℙ^n with m > (2/3)n be a complete intersection of n - m hypersurfaces?",
+  "field": "Projective Algebraic Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1974,
+  "originators": [
+    "Robin Hartshorne"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-009",
+    "GEOM-010",
+    "GEOM-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: X^m ⊂ ℙ^n smooth, m > 2n/3  ==>  X is a complete intersection?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; low-codimension vector bundle splitting remains open.\nregistry_source: Hartshorne (1974) Varieties of Small Codimension in Projective Space\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for large degrees relative to n (Ran, Faltings), for codimension 2 in low degrees, and bound 2n/3 is sharp (Severi varieties); even codimension-2 subvarieties in ℙ^6 remain open!\ncompeting_approaches: Zak's theorem on linear normality & Severi varieties; Barth-Larsen connectedness theorems; rank-2 vector bundle splitting on ℙ^n (n ≥ 6); rational curves & Fano geometry"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_042",
+  "title": "Decipherment of Linear A, Indus Valley Script & Proto-Elamite Writing Systems",
+  "statement": "Without a Rosetta-Stone bilingual inscription, can statistical entropy, combinatorial sign-sequence modeling, and cross-corpus neural alignment definitively decipher Minoan Linear A, Proto-Elamite, or resolve whether Indus Valley symbols encode spoken language?",
+  "field": "Epigraphy, Historical Linguistics & Computational Archaeology",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1900,
+  "originators": [
+    "Arthur Evans / John Marshall / Michael Ventris"
+  ],
+  "prize": {
+    "label": "Academic Prestige / ERC Humanities",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:ORIGIN_LANGUAGE",
+    "HUB:SYMBOL_GROUNDING",
+    "HUB:CAUSAL_INFERENCE",
+    "SUB-030"
+  ],
+  "related": [],
+  "notes": "formal_expression: Conditional Entropy H(s_{t+1} | s_t) & Morphological Structure  (Linguistic vs. Non-Linguistic?)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claim; deep-learning epigraphy (Ithaca/Aeneas) aids restoration, undeciphered isolates lack bilinguals.\nregistry_source: UNESCO / Computational Archaeology Open Problems\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Linear A phonetic values borrowed from Linear B yield untranslatable Minoan roots; Indus script short average inscription length (~4.6 signs) continues to fuel debate between Dravidian-language and non-linguistic emblem hypotheses.\ncompeting_approaches: Probabilistic cognate alignment, transformer epigraphic modeling, archaeological trade-context network reconstruction, n-gram entropy classification"
+}

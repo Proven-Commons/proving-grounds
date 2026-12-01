@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_039",
+  "title": "Event-Triggered & Neuromorphic Closed-Loop Control Achieving Sub-Millisecond Ultra-Low-Power Latency",
+  "statement": "Can end-to-end event-triggered sensing, spiking neuromorphic computation, and asynchronous actuation replace periodic frame-based digital control—delivering sub-millisecond closed-loop reflexes at milliwatt power while formally guaranteeing absence of Zeno chattering and noise instability?",
+  "field": "Neuromorphic Control & Event-Based Systems",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2007,
+  "originators": [
+    "Paulo Tabuada (Event-Triggered Control) / Giacomo Indiveri / Karl Johan Åström"
+  ],
+  "prize": {
+    "label": "Neuromorphic Robotics & Event-Triggered Control Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-013",
+    "SYS-027",
+    "HW-004",
+    "HW-037"
+  ],
+  "related": [],
+  "notes": "formal_expression: Asynchronous Event Trigger e(t) > σ‖x(t)‖  ==>  Minimum Inter-Event Time τ_{min} > 0 (Zeno-Free) & Sub-ms Reflex\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active cyber-physical frontier; integrating microsecond neuromorphic event sensors + spiking chips with formal Zeno-free Lyapunov stability guarantees stays largely open\nregistry_source: IEEE TAC Event-Triggered Control & Neuromorphic Robotics Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Neuromorphic drone vision-control demos achieved 200× lower power and sub-millisecond obstacle dodging in controlled tests (2024-2025), yet systematic theory and compiler toolchains for guaranteeing stability under event-camera background noise and multi-DOF coupling remain underdeveloped\ncompeting_approaches: Event-camera + Intel Loihi / Speck spiking closed-loop drone/manipulator reflexes; formal event-triggered Lyapunov & CBF stability proofs guaranteeing positive inter-event dwell times; analog-mixed-signal sensor-near reflex arcs"
+}

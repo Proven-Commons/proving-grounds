@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_005",
+  "title": "Erdős Minimum Overlap Problem (Erdős #36)",
+  "statement": "What is the exact asymptotic minimum c = lim_{N→∞} M(N)/N of the maximum overlap max_k |(A + k) ∩ B| over all balanced partitions A ⊔ B = {1, ..., 2N}?",
+  "field": "Additive Combinatorics & Harmonic Analysis",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1955,
+  "originators": [
+    "Paul Erdős"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Erdős DB #36)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-004",
+    "XCOMB-022",
+    "XCOMB-023"
+  ],
+  "related": [],
+  "notes": "formal_expression: c = inf_{f:[-1,1]→[0,1], ∫f=1} sup_t ∫ f(x)(1 - f(x+t)) dx  ∈ (0.379005, 0.380924)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: AI-assisted step-function optimization narrowed upper bounds slightly in 2025–2026, while the exact limiting constant c remains unknown\nregistry_source: Erdős Problems Database (#36) / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Haugland (2016) achieved upper bound 0.380927 and White (2022) proved lower bound 0.379005; subsequent neural and LP searches tightened the fourth decimal without identifying an analytic extremizer\ncompeting_approaches: Continuous autocorrelation variational reformulation (Swinnerton-Dyer); Fourier-analytic dual semidefinite programming; evolutionary step-function search"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_047",
+  "title": "Tight Statistical-Utility Frontier for Differentially Private High-Dimensional Learning",
+  "statement": "What is the exact polynomial-time minimax sample complexity of (ε, δ)-differentially private estimation, hypothesis testing, and deep learning in high dimensions without prior knowledge of data range—and when are privacy-induced computational gaps unavoidable?",
+  "field": "Privacy-Preserving Statistics & Information Theory",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "Cynthia Dwork, Frank McSherry, Kobbi Nissim & Adam Smith / Gautam Kamath / Jonathan Ullman"
+  ],
+  "prize": {
+    "label": "Gödel Prize Lineage (Dwork–McSherry–Nissim–Smith)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-039",
+    "STAT-042",
+    "STAT-037",
+    "CS-032"
+  ],
+  "related": [],
+  "notes": "formal_expression: min_{poly-time (ε,δ)-DP θ̂} Risk(θ̂)  vs.  Information-theoretic DP lower bound  (Tracing attacks / Fingerprinting codes)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active privacy–statistics theoretical frontier\nregistry_source: Differential Privacy & Mathematical Statistics Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Optimal sample complexity for private Gaussian mean and covariance estimation was pinned down (2022–2025), yet closing polynomial-time computational gaps (especially for private covariance and nonparametric testing) and breaking dimension-scaling penalties in DP-SGD for foundation models remain open\ncompeting_approaches: Fingerprinting codes & score-attack lower bounds (Bun–Ullman–Vadhan, Cai–Wang–Zhang); Kamath–Singhal–Ullman private heavy-tailed & Gaussian covariance estimation; DP-SGD tight accounting & public-data assisted privacy"
+}

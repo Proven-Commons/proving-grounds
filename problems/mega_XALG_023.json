@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XALG_023",
+  "title": "Abhyankar's Epimorphism Conjecture for Affine Spaces (𝔸^m ↪ 𝔸^n, n ≥ 3)",
+  "statement": "Over ℂ (characteristic zero), is every closed algebraic embedding of affine space 𝔸^m ↪ 𝔸^n (especially the hyperplane case 𝔸^{n-1} ↪ 𝔸^n starting with 𝔸^2 ↪ 𝔸^3, and space curves 𝔸^1 ↪ 𝔸^3) rectifiable by a polynomial automorphism of 𝔸^n?",
+  "field": "Affine Algebraic Geometry & Commutative Algebra",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "Shreeram S. Abhyankar & Avinash Sathaye"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XALG-024",
+    "XALG-018",
+    "XNT-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: φ: ℂ[x_1,...,x_n] ↠ ℂ[t_1,...,t_m] surjective  ==>  ∃α ∈ Aut(ℂ[x_1,...,x_n]) rectifying ker(φ) = (x_{m+1},...,x_n) ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof in characteristic 0 for n ≥ 3; Abhyankar–Moh–Suzuki solved (1, 2) in char 0, while even embeddings of the affine plane 𝔸^2 ↪ 𝔸^3 (Abhyankar–Sathaye) remain open\nregistry_source: Abhyankar–Sathaye 1973 / Kraft Affine Geometry Problems / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for (1, 2) in char 0 (Abhyankar–Moh–Suzuki; fails in char p > 0 via Segre/Nagata) and when n ≥ 2m + 2 (Jelonek–Kaliman–Nori–Srinivas); the iconic codimension-1 Abhyankar–Sathaye conjecture (is every smooth surface isomorphic to ℂ^2 inside ℂ^3 a coordinate plane?) and space lines ℂ^1 ↪ ℂ^3 remain completely open\ncompeting_approaches: Abhyankar–Moh–Suzuki Newton–Puiseux proof for (1, 2); Kaliman–Zaidenberg exotic ℂ^3 & locally nilpotent derivations; Jelonek–Srinivas high-codimension rectifiability (proved when n ≥ 2m + 2)"
+}

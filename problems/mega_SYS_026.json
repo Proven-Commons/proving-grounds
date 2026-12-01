@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_026",
+  "title": "Real-Time Optimal Urban Air Mobility (UAM) & Million-Drone Dense 3D Airspace Deconfliction",
+  "statement": "How can an automated 3D airspace management architecture safely route and deconflict millions of simultaneous delivery drones, passenger eVTOL air taxis, emergency helicopters, and birds in turbulent urban canyons under wind gusts, battery emergencies, and radio dropouts?",
+  "field": "Air Traffic Control & Cyber-Physical Logistics",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "NASA UTM (Unmanned Aircraft System Traffic Management) / Claire Tomlin / FAA & EASA"
+  ],
+  "prize": {
+    "label": "NASA Advanced Air Mobility (AAM) / FAA UTM",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-002",
+    "SYS-027",
+    "SYS-040",
+    "HUB:REGEN_CITIES"
+  ],
+  "related": [],
+  "notes": "formal_expression: 3D Dynamic Conflict-Free Routing for N > 10^6 Aircraft:  Min Separation d_{ij}(t) > R_{safe}  ∧  P(Collision) < 10^{-9}\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active aerospace-systems frontier; scaling human air-traffic control (designed for ~5,000 jets) to 1,000,000+ autonomous low-altitude urban drones & eVTOLs requires provable decentralized separation\nregistry_source: NASA UTM / FAA AAM Implementation Roadmap\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Bounded beyond-visual-line-of-sight (BVLOS) drone deliveries operate in low-density suburbs and eVTOL certification nears launch, yet high-density mixed manned/unmanned urban skyways lack certified automated conflict resolution under mass weather diversions\ncompeting_approaches: Decentralized strategic 4D trajectory corridors + tactical ACAS sXu / Control Barrier Function collision avoidance; urban micro-weather wind-tunnel digital twins; federated UTM airspace auctions & cryptographic remote-ID"
+}

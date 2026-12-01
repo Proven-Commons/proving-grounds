@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_007",
+  "title": "Cosmological Principle Crisis: Cosmic Dipole Anomaly, Giant Arc & Bulk Flows",
+  "statement": "Does the ~5σ discrepancy between the kinematic dipole measured in distant quasars/radio galaxies (2× larger than the CMB dipole) and Gpc-scale structures (Giant Arc, Big Ring) violate the Friedmann–Lemaître Cosmological Principle?",
+  "field": "Observational Foundations of Cosmology",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2021,
+  "originators": [
+    "Nathan Secrest, Subir Sarkar, Alexia Lopez & Ellis–Baldwin Test Authors"
+  ],
+  "prize": {
+    "label": "SKA / ESA Euclid / Rubin LSST / SPHEREx",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-003",
+    "ASTRO-008",
+    "ASTRO-009",
+    "GR-064"
+  ],
+  "related": [],
+  "notes": "formal_expression: 𝒟_{quasar, radio} ≈ 2 × 𝒟_{CMB}  (>5σ violation of Ellis–Baldwin kinematic expectation?)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI closure; all-sky Rubin LSST, Euclid, SKA, and SPHEREx catalogs will decisively test large-scale isotropy\nregistry_source: Royal Society 2024–2026 Cosmological Principle Debate / Ellis–Baldwin Test\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Multiple independent radio and infrared quasar catalogs confirmed an excess matter dipole pointing roughly along the CMB axis at ~5σ, sparking intense debate over selection systematics vs. genuine super-horizon anisotropy\ncompeting_approaches: Ellis–Baldwin dipole measurements with CatWISE quasars, NVSS/RACS radio galaxies, Euclid, and SKA; CosmicFlows-4 bulk-flow velocity mapping; inhomogeneous LTB / Bianchi anisotropic cosmologies; statistical look-elsewhere audits"
+}

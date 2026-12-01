@@ -1,0 +1,51 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_singmaster_conjecture",
+  "title": "Singmaster's Conjecture",
+  "statement": "There is a finite upper bound on the number of times any integer > 1 can appear in Pascal's triangle.",
+  "field": "Combinatorics",
+  "subfields": [
+    "Binomial Coefficients",
+    "Pascal's Triangle"
+  ],
+  "tags": [
+    "Pascal",
+    "binomial",
+    "multiplicity"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "David Singmaster"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 73,
+    "centrality": 34,
+    "tractability": 50,
+    "css": 48.067,
+    "rank": 116,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/singmaster-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [
+    "lts:Singmaster.singmaster"
+  ],
+  "notes": "Source atlas status: active-progress."
+}

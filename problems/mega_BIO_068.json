@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_068",
+  "title": "Quantitative Soil Carbon Sequestration Dynamics & Microbial Necromass Stabilization Limits",
+  "statement": "Soils hold >3× more carbon than Earth's entire atmosphere—what exact balance of microbial carbon-use efficiency, dead microbial necromass, and clay-mineral occlusion governs permanence vs. runaway priming release under global warming?",
+  "field": "Ecosystem Biogeochemistry & Soil Microbiology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2011,
+  "originators": [
+    "Michael Schmidt / Johannes Lehmann / Francesca Cotrufo"
+  ],
+  "prize": {
+    "label": "DOE Soil Microbiome / Global Carbon Project",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-061",
+    "BIO-055",
+    "HUB:CARBON_CAPTURE",
+    "HUB:CLIMATE_ECS"
+  ],
+  "related": [],
+  "notes": "formal_expression: dC_{soil}/dt = Plant Input × Microbial CUE --> Mineral-Associated OM (MAOM) − Warming Priming Loss\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Soil-carbon Earth-system models diverge by hundreds of gigatons under warming; mineral-associated organic matter saturation limits require long-term field trials\nregistry_source: IPCC Carbon Cycle Uncertainties / Soil Carbon Grand Challenges\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Global meta-analyses (Nature 2023–2025) confirmed microbial carbon-use efficiency dominates soil carbon storage globally over plant-input quantity alone, yet quantifying true multi-decade permanence for agricultural carbon markets remains deeply uncertain\ncompeting_approaches: Microbial-explicit Earth-system models (MIMICS/CORPSE); nanoscale SIMS/synchrotron imaging of organo-mineral bonding; deep-rooting engineered crops & enhanced rock weathering co-deployment; long-term soil warming plots"
+}

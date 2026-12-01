@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_028",
+  "title": "Pulsar Coherent Radio Emission Mechanism & Pair-Plasma Electrodynamics",
+  "statement": "What exact microscopic coherent plasma instability inside rotating neutron-star magnetospheres (B ~ 10^12 G) converts relativistic e+e- pair discharges into intensely bright (T_B ~ 10^25–10^30 K) beamed radio pulses?",
+  "field": "Compact Objects & Relativistic Plasma",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "Jocelyn Bell Burnell & Antony Hewish / Peter Goldreich & William Julian"
+  ],
+  "prize": {
+    "label": "FAST / MeerKAT / Square Kilometre Array (SKA)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-037",
+    "ASTRO-027",
+    "QM-064",
+    "HUB:FUSION_PLASMA"
+  ],
+  "related": [],
+  "notes": "formal_expression: T_B ~ 10^{28} K  ≫  incoherent Compton limit ~ 10^{12} K  (coherent charge bunches vs. plasma waves)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; >55 years after pulsar discovery, first-principles coherent radio emission remains actively modeled by 3D PIC codes\nregistry_source: Radio Pulsar Astrophysics / Relativistic Pair-Plasma Frontier\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Breakthrough 2D/3D PIC simulations demonstrated non-stationary polar-cap pair-creation sparks launching superluminal electromagnetic waves directly, yet scaling realistic B-fields and explaining the full diversity of nulling, mode-changing, and sub-pulses stays open\ncompeting_approaches: 3D kinetic particle-in-cell (PIC) polar-cap pair-cascade simulations (Philippov–Timokhin–Spitkovsky); relativistic reconnection in equatorial current sheets; curvature-radiation solitons vs. linear-acceleration/O-mode plasma emission"
+}

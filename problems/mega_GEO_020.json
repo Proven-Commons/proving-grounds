@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_020",
+  "title": "Origin & Timing of Earth's Continental Crust Formation and the Archean TTG-to-Granite Transition",
+  "statement": "Was most of Earth's buoyant continental crust extracted rapidly during the Hadean/Eoarchean and endlessly recycled, or grown episodically in discrete magmatic pulses—and why did Archean sodic TTG crust shift abruptly to modern potassic granites around 2.8-2.5 Ga?",
+  "field": "Petrology, Geochemistry & Early Earth Geology",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1968,
+  "originators": [
+    "Richard Armstrong / Kent Condie / Early-Earth Petrology Community"
+  ],
+  "prize": {
+    "label": "NSF Frontier Research in Earth Sciences (FRES)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-005",
+    "GEO-021",
+    "GEO-033",
+    "GEO-007"
+  ],
+  "related": [],
+  "notes": "formal_expression: Continental Volume Curve V_cont(t) (4.4 Ga -> 0 Ga) via Detrital Zircon Hf-O Isotopes vs. Recycling Bias\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Isotope Geochemistry Frontier\nregistry_source: NSF Deep-Time Earth / Goldschmidt Geochemistry\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Subaerial continental emergence near ~3.0-2.5 Ga is increasingly linked to nutrient weathering and oxygenation, yet severe geological preservation bias keeps net Archean crustal growth curves wildly divergent\ncompeting_approaches: Detrital zircon Lu-Hf, O, and Ti-in-zircon thermometry; global mafic/felsic crustal proxy reconstructions; sagduction vs. proto-subduction melting experiments; triple-oxygen isotopes tracking emergent subaerial land"
+}

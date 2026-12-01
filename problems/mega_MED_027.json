@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_027",
+  "title": "In Vivo Mitochondrial DNA (mtDNA) Base Editing & Cure of Inherited Mitochondrial Diseases",
+  "statement": "Because standard CRISPR guide RNAs cannot efficiently enter mitochondria, how can we achieve precise, arbitrary nucleotide editing—and deletion repair—across thousands of multicopy mtDNA genomes inside human brain, eye, and muscle to cure fatal mitochondrial diseases (MELAS, LHON, Leigh)?",
+  "field": "Mitochondrial Medicine & Genome Engineering",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "Douglas Wallace / Ian Holt / David Liu / Joseph Mougous / Michal Minczuk"
+  ],
+  "prize": {
+    "label": "United Mitochondrial Disease Foundation / Wellcome Centre for Mitochondrial Research",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-042",
+    "MED-016",
+    "MED-015",
+    "BIO-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: CRISPR gRNA Blocked by Mitochondrial Double Membrane ==> Protein-Only DdCBE / TALED All-Base mtDNA Correction\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Protein-only DdCBE & TALE-linked deaminases bypassed RNA-import failure; achieving programmable A/C/G/T mtDNA editing with zero nuclear off-targets in human organs remains unsolved\nregistry_source: Mitochondrial Medicine / Genome Editing Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Evolved high-fidelity DdCBE and TALED variants corrected pathogenic point mutations in animal models with drastically reduced nuclear off-target editing (2023–2025), yet repairing large multi-kb mtDNA deletions (Kearns-Sayre) and delivering safely across human brain/heart remains open\ncompeting_approaches: Bacterial toxin DddA-derived cytosine base editors (DdCBE, Mok-Liu Nature 2020) & A-to-G TALED editors (Cho-Kim); high-fidelity split-deaminase engineering eliminating massive nuclear/RNA off-targets; mito-TALEN heteroplasmy shifting; allotopic nuclear gene expression"
+}

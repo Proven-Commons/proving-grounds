@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_038",
+  "title": "Ben Green Problem 53 & 55: Bounded-Codimension Coset in Partition Sumsets & Diagonal Inverse Gowers",
+  "statement": "If F_2^n is partitioned into K sets A_1..A_K, must some sumset 2A_i contain a coset of codimension O_K(1) (Problem 53); and what is the inverse characterization for diagonal-direction Gowers averages on F_p^n x F_p^n (Problem 55)?",
+  "field": "Finite-Field Additive Combinatorics & Gowers Norms",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2024,
+  "originators": [
+    "Ben Green & Tim Austin (Problems 53 & 55)"
+  ],
+  "prize": {
+    "label": "Ben Green's 100 Open Problems / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RAMSEY",
+    "HUB:P_VS_NP",
+    "HUB:KAKEYA"
+  ],
+  "related": [],
+  "notes": "formal_expression: F_2^n = Union_{i=1}^K A_i ==> exists i, subspace V (codim <= C(K)), x : x + V subset A_i + A_i\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Green's 100 Open Problems (Green55.green_55; Green53.green_53)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Sanders's bound gives codimension O(log^4 K) (improved via PFR), yet reducing all the way to O_K(1) / linear-in-K remains a signature finite-field frontier.\ncompeting_approaches: Sanders's Bogolyubov-Ruzsa lemma (polylog codimension), polynomial Freiman-Ruzsa (2023), Austin's directional uniformity / Host-Kra nilfactors"
+}

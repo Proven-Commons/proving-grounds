@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_022",
+  "title": "Decentralized Finance (DeFi) Stability, the Oracle Problem & Maximal Extractable Value (MEV)",
+  "statement": "Can permissionless decentralized financial protocols simultaneously achieve trustless off-chain real-world truth verification (the Oracle Problem), protection against predatory transaction-ordering extraction (MEV / Loss-Versus-Rebalancing), and liquidation stability under correlated collateral crashes?",
+  "field": "Cryptoeconomics & Market Microstructure",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2019,
+  "originators": [
+    "Philip Daian et al. ('Flash Boys 2.0') / Tim Roughgarden / Vitalik Buterin / Guillermo Angeris"
+  ],
+  "prize": {
+    "label": "AFT / Ethereum Foundation & Cryptoeconomics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-023",
+    "ECON-031",
+    "ECON-038",
+    "HUB:CRYPTO_OWF"
+  ],
+  "related": [],
+  "notes": "formal_expression: Decentralized Oracle Bribe Cost < Exploitable TVL  ==>  Protocol Capture;   LVR Arbitrage Tax on AMM LPs\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Formal Mechanism Verification Active — Incentive-Compatible Oracle & MEV Containment Open\nregistry_source: FC / AFT / EC Cryptoeconomics & Blockchain Economics\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Formal characterization of Loss-Versus-Rebalancing (LVR) and Proposer-Builder Separation (PBS) exposed deep centralizing forces in block building, while guaranteeing oracle economic security when off-chain assets exceed staked collateral remains fundamentally hard\ncompeting_approaches: Encrypted Mempools & Threshold Cryptography / Fair-Ordering Auctions; Frequent Batch Auctions & Function-Maximizing AMMs (Milionis-Moallemi-Roughgarden); Game-Theoretic Schelling/Slashing Oracles & Cryptographic TLS-Notary Attestations"
+}

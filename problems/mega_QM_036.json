@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_036",
+  "title": "Flavor Puzzle: Three Fermion Generations & Yukawa Mass Hierarchy",
+  "statement": "Why does nature replicate quarks and leptons in exactly three generations, and what dynamical symmetry explains the six-order-of-magnitude span of Yukawa couplings from electron (0.511 MeV) to top quark (173 GeV)?",
+  "field": "Particle Physics & Flavor Theory",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1936,
+  "originators": [
+    "I. I. Rabi ('Who ordered that?') / Makoto Kobayashi & Toshihide Maskawa"
+  ],
+  "prize": {
+    "label": "LHCb / Belle II Collaborations",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-004",
+    "QM-035",
+    "QM-047",
+    "QM-062",
+    "GR-057"
+  ],
+  "related": [],
+  "notes": "formal_expression: y_e ≈ 2.9×10^{-6}  vs.  y_t ≈ 1.0;   N_gen = 3;   origin of CKM & PMNS mixing textures?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI derivation; zero-parameter derivation of Yukawa textures and generation count remains open\nregistry_source: PDG Standard Model Open Questions / Flavor Physics Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Standard Model relies on 19+ unpredicted free parameters; precision flavor factories (LHCb Upgrade II, Belle II) probe new-physics flavor-changing neutral currents up to ~100 TeV indirect reach\ncompeting_approaches: Froggatt–Nielsen horizontal U(1) symmetries; modular flavor symmetries; warped extra-dimension wavefunction localization; Calabi–Yau Euler characteristic (|χ|/2 = 3); radiative mass generation"
+}

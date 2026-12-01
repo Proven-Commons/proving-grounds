@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_017",
+  "title": "30-Year Outdoor Moisture, Thermal & Lead-Containment Stability of Tandem Perovskite–Silicon Photovoltaics",
+  "statement": "Perovskite-silicon tandem solar cells smashed past 34% lab efficiency (beating silicon's 29.4% Shockley-Queisser limit), yet outdoor UV, diurnal thermal cycling, reverse-bias shading, and moisture degrade halide perovskites in months to a few years; can they survive 30 years outdoors while preventing toxic lead leaching?",
+  "field": "Photovoltaics & Next-Generation Solar Materials",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2009,
+  "originators": [
+    "Tsutomu Miyasaka / Henry Snaith / Nam-Gyu Park"
+  ],
+  "prize": {
+    "label": "DOE SETO Perovskite Startup Prize / NREL",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-004",
+    "ENR-002",
+    "ENR-015",
+    "HUB:QUANTUM_CHEM",
+    "ENR-041"
+  ],
+  "related": [],
+  "notes": "formal_expression: Tandem Efficiency > 33% + T80 Outdoor Lifetime >= 30 yr + Zero Pb Leaching Under Hail/Fire Damage\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Semiconductor Materials Stability Frontier\nregistry_source: NREL Best Research-Cell Efficiency / DOE SETO Perovskites\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: First commercial pilot tandem lines launched (Oxford PV, LONGi >34% lab cells), yet standardized accelerated IEC damp-heat tests still struggle to predict real 25-year field degradation under reverse-bias hot spots and diurnal light-dark ion migration\ncompeting_approaches: 2D/3D passivated perovskite interfaces suppressing ion migration; self-healing lead-sequestering encapsulants; impermeable atomic-layer-deposited moisture barriers; lead-free tin/bismuth double-perovskite alternatives"
+}

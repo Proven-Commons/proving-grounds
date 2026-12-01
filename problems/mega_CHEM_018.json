@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_018",
+  "title": "Molecular Mechanism of Olfaction: Shape-Docking vs. Inelastic Electron Tunneling Vibration Theory",
+  "statement": "What exact physical-chemical recognition code enables ~400 human G-protein-coupled olfactory receptors to map millions of odorant molecules—including structurally similar odorants smelling wildly different and distinct structures smelling identical—and does molecular vibration play any biological role?",
+  "field": "Biophysical & Sensory Chemistry",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1963,
+  "originators": [
+    "John Amoore (Shape), Luca Turin (Vibration, 1996), Linda Buck, Richard Axel & Aashish Manglik"
+  ],
+  "prize": {
+    "label": "Sensory Biochemistry & AI Olfaction Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-008",
+    "CHEM-053",
+    "HUB:NEURAL_CODE",
+    "HUB:PROTEIN_DYNAMICS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Odorant Molecule M  →  Combinatorial GPCR Activation Vector {OR_1..OR_400}  →  Perceptual Odor Quality\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI resolution; graph neural networks map structure-to-odor percepts (Principal Odor Map, Science 2023) without full receptor mechanics\nregistry_source: Science (2023 Principal Odor Map) / Nature (2023 First Human Olfactory Receptor Cryo-EM)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: The first cryo-EM structure of an active human olfactory receptor (OR51E2 bound to propionate, Nature 2023) strongly supported steric/electrostatic pocket docking over quantum tunneling, while GNNs surpassed human panels on odor descriptors; yet decoding the combinatorial ~400-receptor response code for arbitrary novel molecules remains open\ncompeting_approaches: Cryo-EM structural biology of human olfactory GPCRs (OR51E2 solved by Manglik et al., Nature 2023); deuterated-isotopologue human/animal psychophysics tests of vibrational tunneling; Graph Neural Network Principal Odor Maps (Lee–Wiltschko, Science 2023)"
+}

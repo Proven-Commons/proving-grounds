@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_060",
+  "title": "Existence of Fractional Electric Charges (Millicharged Particles) & Free Quarks",
+  "statement": "Is electric charge strictly quantized in integer multiples of e/3 (confined) and e (free), or do feebly millicharged particles (Q = εe, ε ≪ 1) exist via kinetic mixing with a massless dark photon?",
+  "field": "Charge Quantization & Exotic Particles",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "Murray Gell-Mann / Bob Holdom / milliQan Collaboration"
+  ],
+  "prize": {
+    "label": "CERN milliQan / Optical Levitation Searches",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-038",
+    "QM-055",
+    "QM-056",
+    "ASTRO-013"
+  ],
+  "related": [],
+  "notes": "formal_expression: Q_χ = ε e  (ε ∈ [10^{-6}, 10^{-1}])  vs.  exact Dirac/GUT charge quantization\nstatus_2026: Completely Open\nai_verification_nov2026: No AI discovery; relies on dedicated collider scintillator arrays, levitated microspheres, and CMB bounds\nregistry_source: PDG Free Quark & Millicharged Particle Searches / CERN milliQan\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Levitated microsphere tests confirmed charge neutrality of bulk matter to ~10^-21 e per nucleon, while milliQan Run 3 actively searches the MeV–100 GeV millicharged parameter space motivated by dark-sector & EDGES models\ncompeting_approaches: CERN milliQan Run 3 bar/slab detectors; FerMINI & FORMOSA proposed forward detectors; optically levitated nanosphere charge neutrality tests (<10^-5 e); stellar-cooling and CMB/21-cm baryon-cooling bounds"
+}

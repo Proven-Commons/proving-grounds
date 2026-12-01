@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_042",
+  "title": "Valid Finite-Sample Post-Selection Inference After Arbitrary Adaptive Data Exploration",
+  "statement": "Can we design practical, high-power finite-sample confidence intervals and false-discovery-rate (FDR) controls that remain rigorously valid after arbitrary, non-pre-specified, iterative human or AI exploratory modeling on the same dataset?",
+  "field": "Selective Inference & Reproducibility",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Richard Berk, Lawrence Brown, Andreas Buja / Jonathan Taylor & Robert Tibshirani / Cynthia Dwork"
+  ],
+  "prize": {
+    "label": "Scientific Reproducibility Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-041",
+    "STAT-047",
+    "STAT-036",
+    "STAT-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: ℙ(θ_M ∈ CI_M(D) | Model M adaptively chosen from D) ≥ 1 − α   without crippling sample-splitting power loss ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — vital open problem for scientific reproducibility & AI-assisted data analysis\nregistry_source: Selective Inference & Adaptive Data Analysis Open Problems\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Data thinning, knockoffs, and DP reusable holdouts solved structured adaptive pipelines, yet handling unstructured human/LLM exploratory data analysis (nonlinear visualizations, iterative feature engineering) with high statistical power remains open\ncompeting_approaches: Conditional polyhedral selective inference (Lee–Sun–Sun–Taylor); Barber–Candès knockoff filters; Dwork–Feldman–Hardt–Pitassi–Reingold–Roth differential-privacy reusable holdout; Zrnic–Fithian data fission & thinning"
+}

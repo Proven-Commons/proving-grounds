@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_052",
+  "title": "Origin & Composition of Interstellar Objects ('Oumuamua Acceleration & Population)",
+  "statement": "What exact physical mechanism drove the non-gravitational 1/r^2 acceleration of the elongated, coma-free interstellar object 1I/'Oumuamua (radiolytic H_2 outgassing, N_2 ice, fractal dust, or exotic origin), and what is the true diversity of interstellar planetesimals?",
+  "field": "Planetary Science & Interstellar Visitors",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2017,
+  "originators": [
+    "Robert Weryk (Pan-STARRS1) / Gennady Borisov / Bergner & Seligman"
+  ],
+  "prize": {
+    "label": "ESA Comet Interceptor / Vera C. Rubin Observatory",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-051",
+    "ASTRO-053",
+    "ASTRO-062",
+    "ASTRO-065"
+  ],
+  "related": [],
+  "notes": "formal_expression: a_{NG}(r) ≈ 4.9 × 10^{-6} (r / 1 AU)^{-2} m s^{-2}   with zero detected dust or CO/H_2O coma!\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; Rubin LSST is expected to find dozens of new interstellar visitors for JWST and ESA Comet Interceptor\nregistry_source: ESA Comet Interceptor Science Case / Rubin LSST Solar System Roadmap\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Bergner & Seligman's cosmic-ray-trapped H_2 outgassing model explained 'Oumuamua's acceleration without visible dust coma, yet debate continues over whether 'Oumuamua was a typical dark comet or an exotic outlier until Rubin LSST discovers a large statistical sample\ncompeting_approaches: Radiolytic trapped molecular hydrogen H_2 outgassing in water ice (Bergner–Seligman 2023); nitrogen-ice exo-Pluto fragment (Desch–Jackson); Rubin LSST discovery of 10–50 new ISOs; ESA Comet Interceptor fast-response flyby spacecraft (2029)"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_015",
+  "title": "Problem of Persistence: Endurantism vs. Perdurantism & Temporary Intrinsics",
+  "statement": "How can a single object survive intrinsic change (e.g., being bent at t_1 and straight at t_2) without violating Leibniz's Law—by being wholly present at each instant (Endurantism), having distinct temporal parts (Perdurantism), or via instantaneous counterpart stages (Exdurantism)?",
+  "field": "Metaphysics",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "David Lewis / Sally Haslanger / Theodore Sider / Katherine Hawley"
+  ],
+  "prize": {
+    "label": "Core Metaphysics of Persistence",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 2,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-007",
+    "PHIL-009",
+    "PHIL-010",
+    "PHIL-020"
+  ],
+  "related": [],
+  "notes": "formal_expression: O is F at t_1 ∧ O is ¬F at t_2   ==>   Reconcile Change With Indiscernibility of Identicals (Leibniz's Law)\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Metaphysics of Change)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Debates focus on reconciling 3D endurantism with relativistic spacetime geometry and quantum indistinguishability of particles, where neither classical worm slices nor enduring haecceities fit quantum fields seamlessly\ncompeting_approaches: Perdurantism / 4D Worm Theory (Lewis); Exdurantism / Stage Theory (Sider, Hawley); Endurantism with Indexed Properties or Adverbialism (Haslanger); Presentist Endurantism"
+}

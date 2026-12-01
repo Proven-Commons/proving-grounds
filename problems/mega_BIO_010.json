@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_010",
+  "title": "Trigger & Tempo of the Cambrian Explosion (Sudden Bilaterian Body-Plan Radiation)",
+  "statement": "What exact convergence of atmospheric oxygenation, ecological predation arms races, and developmental gene-regulatory network (GRN) rewiring triggered the abrupt ~20-Myr emergence of nearly all animal phyla ~540 Ma?",
+  "field": "Paleobiology & Evolutionary Developmental Biology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1859,
+  "originators": [
+    "Charles Darwin ('Darwin's Dilemma') / Simon Conway Morris / Douglas Erwin"
+  ],
+  "prize": {
+    "label": "Paleobiology & Earth-Life Transitions Programs (NSF)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-014",
+    "BIO-015",
+    "BIO-022",
+    "BIO-020"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ediacaran Cryptic Divergence (~600 Ma) --> Sudden Phanerozoic Crown Phyla Radiation (541–518 Ma)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Molecular clock phylogenomics & geochemical proxies narrow timing; causal trigger remains paleobiological\nregistry_source: Wikipedia Unsolved Problems in Biology / Paleobiology Grand Challenges\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: New Ediacaran–Cambrian Lagerstätten and high-precision uranium-lead geochronology showed fluctuating episodic oxygenation rather than one monotonic rise, leaving the relative weights of genetic vs. ecological triggers unresolved\ncompeting_approaches: Neoproterozoic oxygen-threshold geochemical pulses; visual predation & ecological arms-race feedback (Parker); developmental GRN kernel lock-in (Davidson/Erwin); fossil preservation bias vs. molecular clock reconciliation"
+}

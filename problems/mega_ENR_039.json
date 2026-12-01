@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_039",
+  "title": "Closed-Loop Critical Battery & Rare-Earth Magnet Direct Recycling at >98% Recovery & Lower Cost Than Mining",
+  "statement": "Shredding EV batteries and wind-turbine NdFeB magnets into pyrometallurgical smelters wastes lithium, graphite, and cathode crystal structure while burning massive energy; how can automated robotic disassembly and direct cathode/magnet regeneration achieve >98% recovery cheaper than fresh mining across dozens of mixed chemistries?",
+  "field": "Circular Materials & Critical-Mineral Recycling Engineering",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2017,
+  "originators": [
+    "DOE ReCell Center / Critical Minerals Circularity Community"
+  ],
+  "prize": {
+    "label": "DOE ReCell Advanced Battery Recycling Center",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-007",
+    "ARC-043",
+    "ENR-020",
+    "ENR-022",
+    "ENR-032"
+  ],
+  "related": [],
+  "notes": "formal_expression: Mixed Aged Cathodes (NMC/LFP/NCA) -> Direct Hydrothermal Relithiation Without Destroying Crystal Lattice\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Automated Disassembly & Direct Relithiation Frontier\nregistry_source: DOE ReCell Center / EU Battery Regulation / IEA\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Hydrometallurgical black-mass plants scaled for high-nickel NMC packs, yet the industry's massive pivot toward cheap lithium-iron-phosphate (LFP) batteries broke conventional recycling economics because LFP lacks expensive cobalt and nickel\ncompeting_approaches: Direct cathode relithiation & upcycling (DOE ReCell); hydrogen decrepitation recycling of NdFeB wind/EV magnets; AI vision-guided robotic pack disassembly; low-value LFP battery economics & anode graphite purification"
+}

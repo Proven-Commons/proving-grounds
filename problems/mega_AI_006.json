@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_006",
+  "title": "Mechanistic Interpretability, Feature Superposition & First-Principles Neural Scaling Laws",
+  "statement": "Why do neural loss curves obey smooth power-law scaling across 10+ orders of magnitude of compute, and can we completely reverse-engineer polysemantic superposed representations inside trillion-parameter networks into minimal, faithful, human-verifiable circuits?",
+  "field": "Deep Learning Theory & Interpretability",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2020,
+  "originators": [
+    "Jared Kaplan / Chris Olah / Deep Learning Interpretability Community"
+  ],
+  "prize": {
+    "label": "Frontier AI Interpretability & Safety Research",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-001",
+    "AI-016",
+    "AI-018",
+    "AI-025",
+    "HUB:NEURAL_CODE"
+  ],
+  "related": [],
+  "notes": "formal_expression: L(N, D, C) ≈ L_∞ + A N^{-α} + B D^{-β};   Superposition: d_{features} ≫ d_{neurons} (Zero Reconstruction Dark Matter?)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active empirical-theoretical frontier; no complete first-principles derivation of scaling exponents or dark-matter-free circuit decomposition\nregistry_source: Frontier AI Interpretability & Statistical Mechanics of Deep Learning\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Attribution graphs and sparse transcoders traced multi-step planning and arithmetic circuits in frontier models (2025-2026), yet residual 'dark matter' reconstruction error still hides crucial reasoning behavior and exact scaling exponents remain phenomenological\ncompeting_approaches: Sparse Autoencoders (SAEs), Transcoders & Cross-Coders; attribution graphs & causal scrubbing; Singular Learning Theory (Watanabe developmental interpretability); random-matrix & data-manifold dimension scaling laws"
+}

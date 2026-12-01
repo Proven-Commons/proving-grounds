@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_016",
+  "title": "Kobayashi Hyperbolicity Conjecture for General Hypersurfaces of Optimal Degree",
+  "statement": "Is every very general smooth projective hypersurface X ⊂ ℙ^{n+1} of degree d ≥ 2n + 1 (for n ≥ 2; d ≥ 2n for n ≥ 5) Kobayashi hyperbolic (admitting no nonconstant entire holomorphic curve ℂ → X)?",
+  "field": "Complex Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1970,
+  "originators": [
+    "Shoshichi Kobayashi"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-008",
+    "GEOM-009",
+    "ANL-035",
+    "HUB:ABC"
+  ],
+  "related": [],
+  "notes": "formal_expression: X_d ⊂ ℙ^{n+1} very general, d ≥ 2n+1  ==>  every holomorphic f: ℂ → X_d is constant?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; jet-differential algebraic geometry remains human-driven.\nregistry_source: Kobayashi (1970) Hyperbolic Manifolds and Holomorphic Mappings\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Brotbek (2017) proved Kobayashi hyperbolicity for very general hypersurfaces of sufficiently large degree (sharpened to d ≥ (n+2)^{n+3} by Deng and linear-ish bounds via Riedl-Yang); the optimal linear bound d ≥ 2n+1 stays open.\ncompeting_approaches: Demailly-Siu jet differentials; Brotbek Wronskian construction (2017); Riedl-Yang induction from Green-Griffiths-Lang; algebraic degeneracy of entire curves"
+}

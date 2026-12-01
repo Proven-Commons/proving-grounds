@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_039",
+  "title": "Evaporation & Condensation Kinetic Boundary Conditions (Hertz–Knudsen Accommodation Paradox)",
+  "statement": "Why do experimental measurements of water's evaporation/condensation accommodation coefficient σ span three full orders of magnitude (0.001 to 1.0), and what explains the startling interfacial temperature discontinuity (T_vapor > T_liquid by up to 8 K) observed during rapid evaporation?",
+  "field": "Interfacial Kinetic Theory & Phase Change",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1882,
+  "originators": [
+    "Heinrich Hertz, Martin Knudsen, Janet Elliott & Ward–Fang (1999)"
+  ],
+  "prize": {
+    "label": "Interfacial Non-Equilibrium Thermodynamics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-014",
+    "FLD-035",
+    "CHEM-010",
+    "CHEM-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: J = (σ / √(2π M R)) [ P_sat(T_L)/√T_L - P_V/√T_V ]   (Measured σ ∈ [10^{-3}, 1]; observed T_V > T_L jump)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI proof claim; non-equilibrium MD & interferometric vapor-temperature measurements probe Knudsen layers\nregistry_source: Physical Review Letters / International Journal of Heat & Mass Transfer (Persad–Ward 2016)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Microjet experiments in vacuum indicate intrinsic accommodation near ~0.6–1.0 for pure water whereas macroscopic pool experiments still measure anomalous vapor temperature inversions and wide σ scatter, leaving non-equilibrium interfacial phase-change kinetics unresolved\ncompeting_approaches: Statistical Rate Theory (SRT, Ward–Fang); Boltzmann Knudsen-layer kinetic modeling (Sone–Frezzotti); ultrafast liquid-microjet evaporative cooling Raman spectroscopy (Saykally); trace-contaminant surface-barrier analysis"
+}

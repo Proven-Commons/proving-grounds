@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_054",
+  "title": "Global Justice, Cosmopolitanism vs. Statism & Ethics of Sovereign Borders",
+  "statement": "Since birthplace is a morally arbitrary lottery akin to feudal class, do egalitarian duties of distributive justice and freedom of movement extend universally to every human (Cosmopolitanism), or only within shared coercive nation-states (Statism)?",
+  "field": "Political Philosophy & International Ethics",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1979,
+  "originators": [
+    "Charles Beitz / Thomas Pogge / Thomas Nagel / Joseph Carens / David Miller"
+  ],
+  "prize": {
+    "label": "Core Global Justice Debate",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 3,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-003",
+    "PHIL-048",
+    "PHIL-052",
+    "HUM-044"
+  ],
+  "related": [],
+  "notes": "formal_expression: Birthplace Arbitrariness (Cosmopolitan Equality)  vs.  Democratic Self-Determination & Coercive Reciprocity (Statism)\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (International Political Philosophy)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / Global Justice\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Climate displacement, cross-border AI compute concentration, and asymmetric demographic aging have sharpened real-world clashes between cosmopolitan human rights and national welfare-state boundaries\ncompeting_approaches: Global Cosmopolitanism & Open-Borders Ideal (Carens, Pogge, Beitz); Political Statism (Nagel, Blake: justice presupposes shared state coercion); Liberal Nationalism (Miller); Functional Transnational Institutions"
+}

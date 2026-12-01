@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_031",
+  "title": "Predictive Multiphase Erosion, Corrosion & Scaling in Ultra-Deep Oil, Geothermal & CO2 Injection Wells",
+  "statement": "How can we predict and prevent catastrophic sand erosion, acidic H2S/CO2 pitting corrosion, and mineral-salt scale plugging in multi-kilometer high-pressure, high-temperature (HPHT) geothermal, hydrogen-storage, and CCS injection wells?",
+  "field": "Subsurface Mechanical & Flow Assurance Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1970,
+  "originators": [
+    "Subsurface Flow Assurance & Corrosion Engineering Community"
+  ],
+  "prize": {
+    "label": "DOE SubTER / Geothermal Technologies Office",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-008",
+    "ENR-003",
+    "ENG-001",
+    "ENG-017",
+    "ENG-021"
+  ],
+  "related": [],
+  "notes": "formal_expression: Coupled 3-Phase Turbulent Flow + Geochemical Precipitation + Electrochemical Wall Corrosion (>250 C, >50 MPa)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — Multiphase Geochemical-Mechanical Frontier\nregistry_source: SPE / DOE Geothermal & Carbon Storage Engineering\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Rapid silica scaling and acidic brine corrosion still cripple high-enthalpy geothermal wells and raise gigaton CO2-sequestration well-integrity liability over century timescales\ncompeting_approaches: Superhydrophobic/anti-scaling ceramic wellbore linings; titanium and nickel-superalloy clad casings; acoustic sand/scale downhole sensing; thermodynamic reactive-transport flow simulators"
+}

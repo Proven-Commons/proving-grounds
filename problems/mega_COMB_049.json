@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_049",
+  "title": "Polynomial Freiman–Ruzsa (PFR) Conjecture over the Integers ℤ",
+  "statement": "If a finite set of integers A ⊂ ℤ has small doubling |A + A| ≤ K|A|, can A ALWAYS be covered by at most K^C translates of a convex progression (or generalized arithmetic progression) of dimension at most C log K and size at most |A|?",
+  "field": "Additive Combinatorics",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1999,
+  "originators": [
+    "Imre Z. Ruzsa / Katalin Marton / Ben Green"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Post-2023 Finite-Field PFR Frontier)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-038",
+    "COMB-039",
+    "COMB-048",
+    "COMB-047",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: A ⊂ ℤ, |A+A| ≤ K|A|  ==>  A ⊂ X + P, |X| ≤ K^C, P convex progression of dim ≤ C log K, |P| ≤ |A| ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No proof over ℤ; note that Marton's PFR over 𝔽₂ⁿ (Nov 2023) and 𝔽_pⁿ (2024) was proved by Gowers-Green-Manners-Tao and formalized in Lean 4, while the original INTEGER PFR conjecture over ℤ remains WIDE OPEN!\nregistry_source: Green (2005) Finite Field Models / Gowers-Green-Manners-Tao (2023-2024)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: While Marton's PFR over 𝔽₂ⁿ (2023) and 𝔽_pⁿ (2024) was spectacularly solved by Gowers, Green, Manners & Tao (and formalized in Lean 4!), their entropic argument relies crucially on bounded torsion; the integer PFR conjecture over ℤ remains wide open (best bound quasi-polynomial exp(O(log^{3+o(1)} K)))!\ncompeting_approaches: Gowers-Green-Manners-Tao (Nov 2023 & 2024) entropic Ruzsa-distance proof of Marton's PFR for 𝔽₂ⁿ and bounded-torsion groups (Lean-formalized!); Sanders (2012) quasi-polynomial Bogolyubov-Ruzsa exp(O(log⁴ K)) over ℤ; Schoen & Lovett approximate-group convex geometry"
+}

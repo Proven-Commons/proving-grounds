@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_010",
+  "title": "Objective Collapse Mechanisms & Macroscopic Superposition Thresholds",
+  "statement": "Does a fundamental stochastic or gravity-induced nonlinear collapse term modify Schrödinger's equation above a critical mass-length scale, or does linear quantum mechanics hold for arbitrary macroscopic masses?",
+  "field": "Experimental Quantum Foundations",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Ghirardi–Rimini–Weber (GRW), Philip Pearle, Lajos Diósi & Roger Penrose"
+  ],
+  "prize": {
+    "label": "EU TEQ / MAQRO / Gran Sasso VIP Collaboration",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-001",
+    "GR-013",
+    "GR-039",
+    "GR-014"
+  ],
+  "related": [],
+  "notes": "formal_expression: d|ψ⟩ = [-iH/ℏ dt + √λ (M - ⟨M⟩) dW_t - (λ/2)(M - ⟨M⟩)^2 dt] |ψ⟩  (CSL);  τ_DP ~ ℏ/E_G\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI solution; parameter space is directly constrained by underground & optomechanical experiments\nregistry_source: MAQRO / TEQ / Underground X-Ray & Optomechanics Collapse Bounds\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Underground X-ray bounds ruled out the simplest unregularized Diósi–Penrose model (cutoff R_0 < 0.5 Å) and squeezed CSL parameters; space-based nanoparticle interferometers aim to close the remaining window\ncompeting_approaches: Gran Sasso underground germanium X-ray spontaneous radiation searches; levitated nanoparticle interferometry (MAQRO space concept); superconducting SQUID & LIGO mirror thermal-noise bounds"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_011",
+  "title": "Long-Range Sub-Seasonal to Multi-Year Weather & Hydrological Extreme Predictability (S2S Desert)",
+  "statement": "Beyond Lorenz's ~14-day synoptic deterministic chaos horizon, how much latent predictability resides in Weeks 3-8 ('Sub-seasonal Predictability Desert') via MJO waves, stratospheric sudden warmings, soil moisture memory, and ocean-atmosphere teleconnections?",
+  "field": "Meteorology, Atmospheric Dynamics & Hydrology",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1963,
+  "originators": [
+    "Edward Lorenz / Tim Palmer / WMO S2S Community"
+  ],
+  "prize": {
+    "label": "WMO S2S Prediction Project / ECMWF",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-028",
+    "GEO-026",
+    "GEO-036",
+    "GEO-013",
+    "HUB:TURBULENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Synoptic Weather Limit ~ 14 Days < S2S Desert (Weeks 3-8) < ENSO Seasonal Skill (3-12 Months)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Chaos & Ensemble Prediction Frontier (AI weather ensembles active)\nregistry_source: WMO World Weather Research Programme / ECMWF / NOAA\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: AI ensembles dramatically sharpened 1-15 day extreme weather forecasts, yet the Weeks 3-8 S2S gap—vital for heatwave preparation, drought water allocation, crop planting, and grid hydro—remains stubbornly low-skill\ncompeting_approaches: Probabilistic diffusion/graph AI ensembles (GenCast, AIFS); coupled ocean-land-stratosphere initialization; Madden-Julian Oscillation (MJO) propagation physics; stochastic kinetic-energy backscatter"
+}

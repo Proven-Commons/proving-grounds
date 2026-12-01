@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_042",
+  "title": "Artin-Stafford Classification of Noncommutative Projective Spaces (dim >= 3)",
+  "statement": "Classify all Artin-Schelter regular algebras of global dimension >= 4 (noncommutative projective 3-spaces and higher) and determine whether every noncommutative projective surface is birational to a commutative surface or Sklyanin/quantum family.",
+  "field": "Noncommutative Algebraic Geometry",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Michael Artin & J. T. Stafford"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-004",
+    "ALG-036",
+    "ALG-064",
+    "ALG-009"
+  ],
+  "related": [],
+  "notes": "formal_expression: Classify all AS-regular graded algebras A with gldim(A) ≥ 4  (noncommutative ℙ^{d-1})\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Artin-Stafford Noncommutative Projective Geometry Program; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Noncommutative curves (dim 2) classified by Artin-Stafford (1995) and noncommutative P^2 (gldim 3) classified by Artin-Tate-Van den Bergh (1990) via elliptic curves; gldim >= 4 (noncommutative P^3 and higher) exhibits wild new families beyond Sklyanin/Clifford algebras and remains wide open\ncompeting_approaches: Point-scheme & line-scheme geometric data (Artin-Tate-Van den Bergh); Poisson geometry & deformation quantization of P^3; Rogalski-Stafford-Sierra birational classification of graded domains"
+}

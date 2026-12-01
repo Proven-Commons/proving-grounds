@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_001",
+  "title": "Microscopic Mechanism of High-Temperature Superconductivity (Cuprates & Nickelates)",
+  "statement": "What exact electron-pairing mechanism produces d-wave superconductivity up to 133 K at ambient pressure in layered cuprates and ~80 K in pressurized bilayer nickelates, far beyond conventional BCS phonon theory?",
+  "field": "Strongly Correlated Solids",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "J. Georg Bednorz & K. Alex Müller"
+  ],
+  "prize": {
+    "label": "Simons Collaboration on Many-Electron Problem / Nobel Horizon",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-003",
+    "CM-004",
+    "CM-005",
+    "CM-008",
+    "CHEM-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: H = -t ∑_{⟨ij⟩σ} c†_{iσ} c_{jσ} - t' ∑_{⟨⟨ij⟩⟩σ} c†_{iσ} c_{jσ} + U ∑_i n_{i↑} n_{i↓}  ⇒  d_{x²-y²} pairing & pseudogap?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; ML-assisted neural quantum states and tensor networks actively probing 2D Hubbard ground states\nregistry_source: Simons Collaboration on the Many-Electron Problem / Nature-Science Unsolved Physics Lists\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Discovery of ~80 K bilayer nickelate La3Ni2O7 (pressurized and strained thin-film variants in 2024–2025) provided a non-cuprate twin family; precision tensor-network calculations showed next-nearest-neighbor hopping t' decisively tips stripe-vs-d-wave competition\ncompeting_approaches: Antiferromagnetic spin-fluctuation glue; Anderson Resonating Valence Bond (RVB); intertwined stripe and pair-density-wave orders; DMRG/AFQMC tensor networks & ultracold-atom Hubbard simulators"
+}

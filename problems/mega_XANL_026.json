@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XANL_026",
+  "title": "Godefroy–Kalton–Lancien Lipschitz-to-Linear Equivalence Problem for Separable Banach Spaces",
+  "statement": "If two separable Banach spaces X and Y are Lipschitz-homeomorphic (or uniformly homeomorphic), must X and Y necessarily be linearly isomorphic — and in particular, is every separable Banach space Lipschitz-equivalent to ℓ_1 or L_1 linearly isomorphic to it?",
+  "field": "Nonlinear Functional Analysis & Banach Space Geometry",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Joram Lindenstrauss, Gilles Godefroy, Nigel Kalton & Gilles Lancien"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Central Open Problem of Nonlinear Banach Space Theory)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XANL-006",
+    "XANL-017",
+    "XGEOM-012"
+  ],
+  "related": [],
+  "notes": "formal_expression: X, Y separable Banach spaces,  X ≅_{Lip} Y  ==>  X ≅_{linear} Y ?   (open even for X = L_1[0, 1] or c_0-sums)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; Ribe proved uniform homeomorphism preserves finite-dimensional local structure, yet whether two Lipschitz-homeomorphic separable Banach spaces MUST be linearly isomorphic remains completely open\nregistry_source: Benyamini–Lindenstrauss Geometric Nonlinear Functional Analysis / Ribe Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Kalton proved the conjecture FAILS for non-separable Banach spaces, while Godefroy–Kalton–Lancien (2000) proved it holds for c_0 and Johnson–Lindenstrauss–Schechtman proved it for ℓ_p (1 < p < ∞); for general separable Banach spaces — remarkably even for L_1[0, 1] and ℓ_1 — Lipschitz-to-linear equivalence remains completely open\ncompeting_approaches: Heinrich–Mankiewicz differentiation & Gâteaux differentiability (works in Radon–Nikodym reflexive spaces up to subspaces); Godefroy–Kalton–Lancien (2000) proof for c_0; Kalton non-separable counterexamples (fails for non-separable spaces!); Ribe–Naor metric-embedding invariants"
+}

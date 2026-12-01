@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_019",
+  "title": "Weak & Strong Cosmic Censorship Conjectures",
+  "statement": "Are generic gravitational collapse singularities always cloaked behind event horizons (Weak), and is the maximal Cauchy development of generic asymptotically flat initial data globally inextendible so classical determinism holds (Strong)?",
+  "field": "Mathematical General Relativity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1969,
+  "originators": [
+    "Roger Penrose / Demetrios Christodoulou / Mihalis Dafermos & Jonathan Luk"
+  ],
+  "prize": {
+    "label": "Clay / Mathematical Relativity Core Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-018",
+    "GR-020",
+    "GR-027",
+    "GR-033",
+    "HUB:EULER_BLOWUP"
+  ],
+  "related": [],
+  "notes": "formal_expression: Generic (Σ, g, k) ==> future-complete ℐ^+ (WCC) & locally H^1-inextendible Cauchy horizon (SCC)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; generic 3+1D Weak Cosmic Censorship and Christodoulou H^1 Strong Censorship remain open\nregistry_source: Mathematical Relativity Open Problems / Penrose 1969 Conjectures\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Dafermos–Luk proved the Kerr Cauchy horizon is C^0-extendible (falsifying C^0 SCC while keeping Christodoulou's H^1 formulation alive); generic 3+1D Weak Cosmic Censorship without symmetry assumptions remains open\ncompeting_approaches: Dafermos–Luk Kerr Cauchy horizon analysis; Christodoulou spherical scalar-field proofs; holographic AdS_4 counterexamples (Crisford–Santos); near-extremal Reissner–Nordström-de Sitter SCC tests"
+}

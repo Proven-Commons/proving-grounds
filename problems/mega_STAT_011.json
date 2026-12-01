@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_011",
+  "title": "First-Passage Percolation: Limit Shape Convexity, Fluctuation Exponent & Bigeodesics",
+  "statement": "For i.i.d. continuous edge-weight First-Passage Percolation on ℤ², is the asymptotic Cox–Durrett limit shape strictly convex (not a polygon), do passage-time fluctuations scale as n^{1/3} (with Tracy–Widom limit), and do doubly-infinite geodesics (bigeodesics) fail to exist almost surely?",
+  "field": "Random Metric Spaces & Probability",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "John Hammersley & Dominic Welsh / Charles Newman / Sourav Chatterjee"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-004",
+    "STAT-001",
+    "STAT-022",
+    "STAT-059"
+  ],
+  "related": [],
+  "notes": "formal_expression: Var(T(0, n e_1)) ~ n^{2χ} with χ =? 1/3;   ℙ(∃ bigeodesic in ℤ²) =? 0   (Currently only O(n/log n) variance proved!)\nstatus_2026: Completely Open\nai_verification_nov2026: None — classic non-integrable KPZ-class open problem\nregistry_source: Auffinger–Damron–Hanson 50 Years of FPP Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Despite complete solvability of integrable exponential/geometric last-passage percolation (directed landscape), for standard undirected i.i.d. FPP on ℤ² we still cannot prove strict convexity of the limit ball, rule out all bigeodesics, or beat O(n/log n) variance!\ncompeting_approaches: Benjamini–Kalai–Schramm hypercontractivity (O(n/log n) sublinear variance); Chatterjee's universal relation χ = 2ξ − 1; Damron–Hanson Busemann function & coalescing geodesic techniques; integrable last-passage percolation analogies"
+}

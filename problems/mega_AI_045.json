@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_045",
+  "title": "Open-Ended Artificial Life, Automated Environment Generation & Unbounded Novelty Creation",
+  "statement": "What necessary and sufficient algorithmic principles allow an artificial simulation or self-improving AI ecosystem to generate genuinely unbounded, ever-more-complex novelties and new functional niches indefinitely—like Earth's biosphere—without plateauing into cyclic attractors?",
+  "field": "Open-Endedness & Artificial Life",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Christopher Langton / Kenneth Stanley / Tim Taylor / Jeff Clune"
+  ],
+  "prize": {
+    "label": "International Society for Artificial Life (ISAL) Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-014",
+    "AI-051",
+    "HUB:ABIOGENESIS",
+    "SYS-009"
+  ],
+  "related": [],
+  "notes": "formal_expression: lim_{t→∞} Complexity(Artifacts_t) = ∞   ∧   NoveltyRate(t) > 0  in Closed/Semi-Open Digital Substrate\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Open 39-year ALife & AI mystery; no artificial digital ecosystem yet matches biological evolution's billion-year unbounded novelty\nregistry_source: ALIFE Open-Ended Evolution & Open-Ended Foundation Model Agenda\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Foundation models acting as 'interestingness' judges (OMNI, ASAL) dramatically expanded synthetic novelty search in cellular automata and RL games, yet every artificial ecosystem still eventually saturates compared to open-ended biological evolution\ncompeting_approaches: Foundation-model-guided quality-diversity & automated environment co-evolution (POET, OMNI, ASAL); neural cellular automata & Lenia artificial chemistries; unsupervised environment design (UED)"
+}

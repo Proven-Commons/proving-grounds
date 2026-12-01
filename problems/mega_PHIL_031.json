@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_031",
+  "title": "Problem of Old Evidence & Logical Omniscience in Bayesian Confirmation Theory",
+  "statement": "If a scientist already knows Mercury's perihelion anomaly with P(E) = 1 before Einstein derives it from General Relativity, Bayes' theorem gives P(H|E) = P(H) (zero confirmation!); how can bounded non-omniscient agents assign coherent probabilities to logical and mathematical discoveries?",
+  "field": "Formal Epistemology & Philosophy of Science",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "Clark Glymour / Daniel Garber / Scott Garrabrant (Logical Induction)"
+  ],
+  "prize": {
+    "label": "Core Formal Philosophy of Science",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-002",
+    "PHIL-032",
+    "PHIL-035",
+    "ECON-035",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: P(E)=1  ==>  P(H|E) = P(H)·P(E|H)/P(E) = P(H)  (Zero Confirmation for Already-Known Evidence!)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Active Research in Logical Induction & Bounded Bayesianism — Unsolved\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / Formal Epistemology\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Garrabrant's Logical Induction provided an influential asymptotic market framework for non-omniscient mathematical credences, yet finite-time coherent updating over newly discovered theories and unproved theorems remains unresolved\ncompeting_approaches: Counterfactual Historical Priors (Howson); Garber-Jeffrey Learning of Logical Entailment (H ⊢ E); Garrabrant-Benson-Tilsen Logical Induction (market-based bounded probability over theorems); Dynamic Awareness Growth Bayesianism"
+}

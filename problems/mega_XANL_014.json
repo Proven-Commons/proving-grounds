@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XANL_014",
+  "title": "Lieb–Thirring Sharp Semiclassical Constant Conjecture (L_{1, 3} = L_{1, 3}^{cl})",
+  "statement": "For the 3D Schrödinger operator -Δ + V(x) on L^2(ℝ^3), does the sum of absolute values of negative eigenvalues obey the sharp semiclassical phase-space bound ∑ |E_j| ≤ L_{1, 3}^{cl} ∫ V_-(x)^{5/2} dx with EXACT constant L_{1, 3}^{cl} = 1 / (15 π^2) (and sharp L_{1,1} = 2 L_{1,1}^{cl} in 1D)?",
+  "field": "Spectral Theory & Mathematical Quantum Mechanics",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Elliott H. Lieb & Walter E. Thirring"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Cornerstone of Stability of Matter)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XANL-013",
+    "XANL-023",
+    "HUB:QUANTUM_CHEM",
+    "HUB:QM_MEASUREMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∑_{E_j < 0} |E_j|  ≤  L_{1, 3}^{cl} ∫_{ℝ^3} V_-(x)^{5/2} dx,   L_{1, 3}^{cl} = 1 / (15 π^2)  (proven ratio: 1.456)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof; Frank–Hundertmark–Jex–Nam (2021) tightened the universal 3D ratio to 1.456 L_{1,3}^{cl} (building on Laptev–Weidl), yet reaching the exact semiclassical constant 1 remains open\nregistry_source: Lieb–Thirring 1976 / Frank–Laptev–Weidl Spectral Inequalities\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Laptev & Weidl proved the sharp semiclassical constant for all γ ≥ 3/2 in all dimensions; for the physically decisive kinetic-energy stability exponent γ = 1 in 3D, Frank–Hundertmark–Jex–Nam (2021) pushed the factor from 1.814 down to 1.456, leaving the exact constant 1 (and exact 1D γ = 1 constant) completely open\ncompeting_approaches: Laptev–Weidl (2000) lifting-dimension method (proved sharp L_{γ, d} = L_{γ, d}^{cl} for all γ ≥ 3/2); Hundertmark–Lieb–Thomas (2000) & Frank–Hundertmark–Jex–Nam (2021) matrix-valued commutator trace bounds (1.456 ratio); numerical counterexample searches in 1D/3D"
+}

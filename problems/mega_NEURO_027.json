@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_027",
+  "title": "Working Memory Maintenance: Persistent Spiking vs. Activity-Silent Short-Term Synaptic Plasticity",
+  "statement": "How does prefrontal-parietal cortex actively hold and manipulate ~4 items in working memory over seconds—via continuous persistent attractor firing, intermittent beta/gamma bursts refreshing 'activity-silent' short-term synaptic weights, or both—and what imposes the ~4-item capacity ceiling?",
+  "field": "Cognitive & Systems Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "Joaquín Fuster / Patricia Goldman-Rakic / Earl Miller / Mark Stokes / Xiao-Jing Wang"
+  ],
+  "prize": {
+    "label": "NIH BRAIN / Cognitive Control Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-002",
+    "NEURO-015",
+    "NEURO-025",
+    "NEURO-037"
+  ],
+  "related": [],
+  "notes": "formal_expression: Working Memory State = Persistent Attractor Spiking r(t)  +  Activity-Silent Calcium/Synaptic Trace u(t), x(t)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Single-trial human & macaque Neuropixels reveal sparse bursts; exact division between attractor spiking and silent synaptic traces remains debated\nregistry_source: Cognitive Neuroscience Working Memory Debate\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: High-density recordings showed single trials feature discrete oscillatory bursts rather than smooth tonic plateaus while subliminal 'pinging' stimuli reactivate hidden silent memory states—yet the physical origin of the ~4-chunk human capacity bottleneck remains unresolved\ncompeting_approaches: Continuous bump-attractor recurrent networks (Wang/Compte); dynamic activity-silent short-term facilitation + sparse gamma bursts (Miller/Lundqvist/Stokes); subcortical-thalamic loop maintenance; orthogonal subspace interference limits"
+}

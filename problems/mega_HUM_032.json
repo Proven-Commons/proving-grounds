@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_032",
+  "title": "Non-Invasive Virtual Unwrapping & AI Restoration of Carbonized Scrolls and Lost Ancient Archives",
+  "statement": "Can phase-contrast synchrotron X-ray micro-CT combined with 3D surface-segmentation and ink-detection AI completely and non-destructively read all ~300+ unopened carbonized Herculaneum papyrus scrolls (plus thousands more still buried in the Villa of the Papyri)—potentially recovering lost works of Aristotle, Sappho, Sophocles, and Livy?",
+  "field": "Digital Humanities, Papyrology & Scientific Imaging",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "Brent Seales (University of Kentucky) / Nat Friedman & Daniel Gross (Vesuvius Challenge) / Yannis Assael (Ithaca/Aeneas)"
+  ],
+  "prize": {
+    "label": "Vesuvius Challenge ($1M+ Prize Pool) / ERC Digital Papyrology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-016",
+    "HUM-039",
+    "HUM-019",
+    "HUB:OOD_AGI"
+  ],
+  "related": [],
+  "notes": "formal_expression: Carbon Ink on Carbonized Papyrus (Zero X-Ray Density Contrast!)  ==[3D Micro-CT + Surface Topology + AI]==>  Readable Greek/Latin\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Vesuvius AI Read 2,000+ Characters (2024–2025) — Full ~300+ Scroll Library & Unexcavated Villa Open\nregistry_source: Vesuvius Challenge / Nature / DeepMind Ithaca & Aeneas\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: After the 2024 Vesuvius Grand Prize read >2,000 characters of Philodemus and 2025 identified the first scroll title inside an unopened Herculaneum roll, scaling from 5% readable patches to automated whole-scroll reading across hundreds of fragile, crushed papyri remains an intense technical race\ncompeting_approaches: Synchrotron Phase-Contrast Micro-CT (Diamond Light Source); Automated 3D Scroll-Layer Mesh Unrolling (ThaumatoAnakalyptor / Vesuvius); Deep-Learning Crackle-Texture Ink Detection; Contextual Epigraphic Restoration (DeepMind Ithaca/Aeneas)"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_002",
+  "title": "High-Dimensional Causal Discovery with Latent Confounders",
+  "statement": "Under what minimal structural, functional, or multi-environment assumptions can true causal graphs and interventional counterfactual distributions P(Y | do(X=x)) be uniquely identified and efficiently estimated from high-dimensional observational data with unobserved latent confounders?",
+  "field": "Causal Inference & Mathematical Statistics",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Judea Pearl / Donald Rubin / Peter Spirtes, Clark Glymour & Richard Scheines"
+  ],
+  "prize": {
+    "label": "Turing Award Lineage (Judea Pearl 2011)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-036",
+    "STAT-045",
+    "STAT-046",
+    "HUB:GENOTYPE_PHENO",
+    "HUB:MACRO_ECON"
+  ],
+  "related": [],
+  "notes": "formal_expression: P(Y | do(X = x)) uniquely identifiable from P(V_obs) under latent U ∈ 𝒰  with minimax sample complexity ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active methodological & identifiability frontier across statistics and AI\nregistry_source: Causal Inference & Graphical Models Open Problems\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Proximal negative-control methods and double ML unlocked robust effect estimation under structured unmeasured confounding, yet general high-dimensional latent causal graph identifiability without strong parametric priors remains open\ncompeting_approaches: Pearl do-calculus & Partial Ancestral Graphs (PAGs / FCI); Double/Debiased ML (Chernozhukov) & proximal causal inference (Tchetgen Tchetgen); invariant causal prediction (Peters–Bühlmann–Meinshausen); functional-noise LiNGAM/ANM models"
+}

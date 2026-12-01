@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_036",
+  "title": "Origin of Ultra-High-Energy Cosmic Rays (UHECRs & 244 EeV Amaterasu Particle)",
+  "statement": "What cosmic particle accelerators boost atomic nuclei above 10^20 eV (millions of times LHC energy)—including the 244 EeV 'Amaterasu' particle arriving seemingly from the empty Local Void despite the GZK attenuation horizon?",
+  "field": "High-Energy Astroparticle Physics",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1962,
+  "originators": [
+    "John Linsley / Pierre Auger & Telescope Array Collaborations (Amaterasu 2023)"
+  ],
+  "prize": {
+    "label": "Pierre AugerPrime / TAx4 / GCOS / POEMMA",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-016",
+    "ASTRO-024",
+    "ASTRO-047",
+    "QM-065",
+    "QM-061"
+  ],
+  "related": [],
+  "notes": "formal_expression: E_{CR} > E_{GZK} ≈ 5 × 10^{19} eV   (Oh-My-God 320 EeV; Amaterasu 244 EeV from Local Void)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; AugerPrime mass-composition upgrades and space detectors (POEMMA) must backtrack deflected nuclei\nregistry_source: Pierre AugerPrime / Telescope Array TAx4 / Astroparticle Roadmap\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Auger and TA confirmed an extragalactic >8 EeV dipole and heavier mixed-nuclei composition at highest energies; the 2023 announcement of the 244 EeV Amaterasu particle pointing toward the Local Void exposed either huge magnetic deflections or unknown local sources\ncompeting_approaches: AugerPrime surface scintillator + radio air-shower mass-composition upgrades; Telescope Array TAx4; Global Cosmic Ray Observatory (GCOS) & POEMMA orbital fluorescence; AGN jets, starburst winds, tidal disruption events & superheavy DM decay"
+}

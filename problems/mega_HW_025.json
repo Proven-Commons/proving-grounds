@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_025",
+  "title": "Programmable Optical Metasurfaces & Dynamic Sub-Wavelength Beam Steering Without Moving Parts",
+  "statement": "Can electrically programmable sub-wavelength optical metasurfaces achieve full 0–2π independent pixel phase/amplitude modulation across visible and telecom spectra at >GHz speeds with >80% optical efficiency—replacing bulky lenses, gimbals, and spatial light modulators?",
+  "field": "Nanophotonics & Metamaterials",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2011,
+  "originators": [
+    "Federico Capasso, Nader Engheta, Harry Atwater, Andrea Alù"
+  ],
+  "prize": {
+    "label": "DARPA Extreme Optics / Photonics Metasurface Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-003",
+    "HW-008",
+    "HW-026",
+    "HW-041"
+  ],
+  "related": [],
+  "notes": "formal_expression: Dynamic Sub-λ Meta-Atom Array:  Δφ(x,y,t) ∈ [0, 2π], Pitch < λ/2, f_{mod} > 1 GHz, Efficiency η > 80%\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active nanophotonics frontier; static flat metalenses are commercializing, yet fast broadband low-loss electrical phase modulation across 2π stays hard\nregistry_source: Optica / Nature Photonics Reconfigurable Metasurface Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Static flat metalenses now enter smartphone sensors, yet active electrical reconfigurability faces a stubborn Kramers–Kronig trade-off: strong refractive-index shifts almost always introduce severe optical absorption loss or slow millisecond switching\ncompeting_approaches: Thin-film lithium niobate (TFLN) & electro-optic polymer meta-atoms; low-loss chalcogenide phase-change materials (Sb2S3/Sb2Se3); transparent conducting oxide (ITO) epsilon-near-zero tuning; liquid-crystal metasurface hybrids"
+}

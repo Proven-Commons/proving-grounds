@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_044",
+  "title": "Berge Conjecture on Lens Space Surgeries",
+  "statement": "Does every knot K ⊂ S³ admitting a Dehn surgery that produces a lens space L(p, q) belong to Berge's explicit family of doubly primitive knots on a genus-2 Heegaard surface?",
+  "field": "3-Manifold Topology",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1990,
+  "originators": [
+    "John Berge"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-042",
+    "GEOM-043",
+    "GEOM-045",
+    "GEOM-038"
+  ],
+  "related": [],
+  "notes": "formal_expression: S³_p(K) ≅ L(p, q)  ==>  K is a doubly primitive (Berge) knot ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; lattice-embedding and Heegaard Floer classification methods remain active.\nregistry_source: Kirby Problem List (Problem 1.78)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Greene (2013) proved every lens space realized by integer surgery on a knot in S³ is realized by a Berge knot; proving that NO non-Berge knot can share the same lens space surgery remains open.\ncompeting_approaches: Ozsváth-Szabó knot Floer L-space characterization; Greene's lattice-embedding proof of lens space realization (2013); Baker-Grigsby-Hedden Grid/Floer homology; Rasmussen simple-knot reductions"
+}

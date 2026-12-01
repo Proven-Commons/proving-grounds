@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_058",
+  "title": "Precision Limits on the Equivalence Principle (WEP / EEP / SEP) at Quantum & Cosmic Scales",
+  "statement": "Does universality of free fall hold strictly across nuclear binding energy, quantum spin/internal superpositions, antimatter, and dark matter—or do ultra-light dilaton/moduli fields violate the Equivalence Principle below 10^-15?",
+  "field": "Experimental General Relativity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1907,
+  "originators": [
+    "Galileo Galilei, Loránd Eötvös, Albert Einstein / MICROSCOPE Satellite Collaboration"
+  ],
+  "prize": {
+    "label": "ESA STE-QUEST / CNES MICROSCOPE / Lunar Laser Ranging",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-055",
+    "GR-061",
+    "GR-039",
+    "QM-059",
+    "ASTRO-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: η(A, B) = 2|a_A - a_B| / |a_A + a_B| < 1.5 × 10^{-15}  (MICROSCOPE Pt–Ti orbital bound)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; requires orbital STE-QUEST atom interferometers and binary-pulsar timing\nregistry_source: CNES/ESA MICROSCOPE Final Results / Strong Equivalence Principle Tests\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: MICROSCOPE's final result confirmed WEP for classical titanium/platinum masses to ~10^-15 and PSR J0337+1715 confirmed SEP for self-gravitating neutron stars; testing quantum superpositions and dark-matter WEP to 10^-17 remains open\ncompeting_approaches: Dual-species cold-atom interferometry in space (ESA STE-QUEST targeting 10^-17); triple-pulsar PSR J0337+1715 Strong Equivalence Principle timing (Δ < 2×10^-6); galactic dark-matter WEP tidal-stream tests; ALPHA-g antimatter"
+}

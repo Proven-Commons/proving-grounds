@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_018",
+  "title": "Early Prediction & Systemic Containment of Financial Crises, Bubbles & Contagion",
+  "statement": "Why do endogenous leverage cycles, shadow-banking fire sales, and sudden liquidity panics repeatedly blindside regulators (1929, 2008, 2023 SVB)—and how can systemic risk be neutralized when any public crash forecast reflexively triggers the very run it warns against?",
+  "field": "Financial Economics & Systemic Risk",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1977,
+  "originators": [
+    "Hyman Minsky (Financial Instability Hypothesis) / Robert Shiller / Andrew Haldane / Ben Bernanke"
+  ],
+  "prize": {
+    "label": "BIS / Financial Stability Board Systemic Risk Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-001",
+    "ECON-024",
+    "ECON-026",
+    "HUB:CASCADING_NETS",
+    "ECON-007"
+  ],
+  "related": [],
+  "notes": "formal_expression: Reflexive Feedback: Public Forecast(Crash) ==> Instant Bank Run;   Fire-Sale Leverage-Network Amplification\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: AI Liquidity & Contagion Monitors Active — Reflexive Prediction Unsolved\nregistry_source: BIS / Financial Stability Board / NBER Systemic Risk\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: The 2023 social-media-accelerated digital bank run (SVB lost $42B in hours) revealed modern uninsured deposits evaporate 100× faster than Basel III stress-test windows, while AI trading agents create novel synchronized fire-sale pathways\ncompeting_approaches: Financial Network DebtRank & Dynamic Systemic Stress Testing; Minsky Endogenous Credit-Cycle Models; Sornette Log-Periodic Power-Law Bubble Diagnostics; Real-Time Clearing Telemetry & Narrow-Banking / High-Equity Proposals"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_057",
+  "title": "Halting & Reversing Chronic Kidney Disease (CKD) Progression & Bioartificial Implantable Nephron Filtration",
+  "statement": "Affecting >850 million people worldwide with zero regeneration of adult human nephrons (~1 million/kidney lost irreversibly), how can we regenerate functional glomerular-tubular units or engineer an implantable, anticoagulation-free bioartificial kidney replacing 1960s-era hemodialysis?",
+  "field": "Nephrology & Bioengineering",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1960,
+  "originators": [
+    "Belding Scribner / Willem Kolff / Shuvo Roy / William Fissell / Melissa Little"
+  ],
+  "prize": {
+    "label": "KidneyX Artificial Kidney Prize ($15M+) / ARPA-H PRINT",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-004",
+    "MED-006",
+    "MED-008",
+    "MED-051"
+  ],
+  "related": [],
+  "notes": "formal_expression: Irreversible Podocyte/Nephron Loss --> Hyperfiltration Fibrosis ==> Target: Nephron Regeneration or Implantable Silicon-Cell Biofilter\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — SGLT2i, finerenone & semaglutide (FLOW NEJM 2024) slow CKD progression by ~25–35%; regenerating lost adult human nephrons or building a fully implantable clot-free wearable/bioartificial kidney remains unsolved\nregistry_source: KidneyX Innovation Accelerator (HHS/ASN) / Global Burden of CKD (>850M patients)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Semaglutide (FLOW trial NEJM 2024) joined SGLT2i and finerenone as disease-slowing pillars and APOL1 inhibitors targeted a huge African-ancestry genetic CKD driver, yet millions remain tethered to brutal thrice-weekly dialysis awaiting regenerative or implantable nephron replacements\ncompeting_approaches: Silicon nanopore hemofilter + live human renal-tubule-cell bioreactor implantable bioartificial kidney (The Kidney Project, Roy/Fissell); APOL1-targeted genetic kidney therapy (inaxaplin Phase III!); stem-cell vascularized kidney organoids (Little); porcine xenokidney bridge"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_025",
+  "title": "Optimal Long-Horizon Portfolio & Policy Allocation Under Knightian Ambiguity & Fat-Tailed Climate Risk",
+  "statement": "When probability distributions themselves are unknown and heavy-tailed (Knightian uncertainty in climate tipping points, pandemics, or AI disruption), Weitzman's Dismal Theorem shows standard expected marginal utility explodes to infinity—what rational allocation rule governs non-ergodic deep uncertainty?",
+  "field": "Decision Theory & Financial Economics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1921,
+  "originators": [
+    "Frank Knight (Risk vs. Uncertainty) / Martin Weitzman (Dismal Theorem) / Lars Peter Hansen & Thomas Sargent"
+  ],
+  "prize": {
+    "label": "Nobel Economics Lineage (Hansen) & Deep Uncertainty Society",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-019",
+    "ECON-027",
+    "PHIL-032",
+    "PHIL-044",
+    "HUB:TIPPING_POINTS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Weitzman Dismal Theorem:  Heavy-Tailed Uncertainty Over Catastrophic ΔT  ==>  E[U'(C)] → ∞  (CBA Breaks Down)\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Deep Ambiguity & Non-Stationary Tail-Risk Decision Theory)\nregistry_source: Econometrica / Review of Economics and Statistics / Hansen-Sargent Robustness\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Central banks and sovereign funds still struggle to price multi-decade physical climate and AI-transition tail risks into mark-to-market portfolios whose horizons and covariance matrices assume stationary ergodic distributions\ncompeting_approaches: Hansen-Sargent Robust Control & Smooth Ambiguity Aversion (Klibanoff-Marinacci-Mukerji); Non-Ergodic Time-Average Growth Optimization (Ole Peters); Minimax Regret & Precautionary Guardrails; Climate Stress-Tested Asset Pricing"
+}

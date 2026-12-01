@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_033",
+  "title": "Erdős–Rado Sunflower Conjecture",
+  "statement": "Does there exist a constant C = C(r) depending ONLY on r (independent of set size w) such that every family of more than C(r)^w sets of size w necessarily contains an r-sunflower (r sets with pairwise identical intersection)?",
+  "field": "Extremal Set Theory & Complexity",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1960,
+  "originators": [
+    "Paul Erdős & Richard Rado"
+  ],
+  "prize": {
+    "label": "Erdős Prize ($1,000 for r = 3)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-032",
+    "COMB-031",
+    "COMB-048",
+    "HUB:P_VS_NP",
+    "HUB:MATRIX_MULT"
+  ],
+  "related": [],
+  "notes": "formal_expression: f(w, r) ≤ C(r)^w  (specifically f(w, 3) ≤ C^w for an absolute constant C)?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No exponential C^w proof; Alweiss-Lovett-Wu-Zhang (2019) & Rao/Bell-Chueluecha-Warnke broke the 60-year w^w barrier down to (C r log w)^w via spread lemmas, leaving the log w factor open.\nregistry_source: Erdős-Rado (1960) / Erdős $1,000 Prize Problem\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: ALWZ (2019) and Rao/BCW (2020-2021) demolished the 60-year-old w!(r-1)^w Erdős-Rado bound down to (C r log w)^w (which also inspired Park-Pham's proof of Kahn-Kalai!); eliminating the final log w factor to achieve pure C(r)^w remains open ($1,000 Erdős prize)!\ncompeting_approaches: Alweiss-Lovett-Wu-Zhang (2019, Annals of Math) spread-lemma breakthrough (r log w)^w; Rao (2020), Tao (2020), Bell-Chueluecha-Warnke (2021) sharpening to (C r log(w r))^w; Stoeckl / Mossel-Niles-Weed-Sun-Zadik entropy & robust-sunflower limits"
+}

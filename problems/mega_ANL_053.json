@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_053",
+  "title": "Ivrii's Conjecture on Periodic Billiard Trajectories",
+  "statement": "In every smooth bounded Euclidean domain Ω ⊂ ℝ^n (even in ℝ²), does the set of all periodic billiard trajectories have Lebesgue measure zero in the phase space (which by Ivrii's theorem implies the two-term Weyl asymptotic law for Laplacian eigenvalues)?",
+  "field": "Dynamical Systems & Spectral Geometry",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "Victor Ivrii"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Gateway to Two-Term Weyl Law)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-052",
+    "ANL-022",
+    "ANL-065",
+    "ANL-054"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ω ⊂ ℝ^n smooth bounded  ==>  meas({ (x, v) ∈ T^1 Ω : billiard orbit is periodic }) = 0 ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; Glutsyuk & Rychlik proved small periods (3 and 4) while arbitrary period k ≥ 5 resists.\nregistry_source: Ivrii (1980) Second Term of Spectral Asymptotics / Weyl Conjecture Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved ONLY for periodic orbits of period 3 (Rychlik) and period 4 (Glutsyuk-Kudryashov 2012) in planar domains, and for analytic/generic domains; open for general smooth domains for EVERY period k ≥ 5!\ncompeting_approaches: Rychlik (1989) & Stojanov / Vorobets proof for period 3; Glutsyuk-Kudryashov (2012) proof for period 4 in ℝ²; Melrose-Ivrii microlocal wave-trace formula; complexified algebraic-geometry monodromy of reflection maps"
+}

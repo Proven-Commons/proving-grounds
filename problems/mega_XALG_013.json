@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XALG_013",
+  "title": "Closed-Form Root Multiplicities of Hyperbolic Kac–Moody Algebras (e.g. E_{10})",
+  "statement": "Is there a closed-form structural formula or modular/automorphic generating function giving the exact root multiplicities mult(α) for ANY hyperbolic Kac–Moody Lie algebra (such as rank-2 Fibonacci hyperbolic algebras or M-theory's E_{10})?",
+  "field": "Infinite-Dimensional Lie Algebras & String Symmetries",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1968,
+  "originators": [
+    "Victor Kac & Robert Moody (highlighted by Feingold–Frenkel & Damour–Henneaux–Nicolai)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XALG-011",
+    "XALG-028",
+    "HUB:QUANTUM_GRAVITY",
+    "HUB:DIMENSIONS"
+  ],
+  "related": [],
+  "notes": "formal_expression: mult(α) = dim g_α  for α ∈ Δ_+(g) of hyperbolic Kac–Moody g (e.g., E_{10}, HA_1^{(1)}) = ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof or closed formula; not a SINGLE hyperbolic Kac–Moody algebra (not even rank-2 H_3 or M-theory's E_{10}) has a known closed-form root-multiplicity formula\nregistry_source: Kac Infinite-Dimensional Lie Algebras / E_{10} Cosmological Billiards Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: While affine Kac–Moody multiplicities equal fixed rank and Borcherds solved special fake-monster algebras via automorphic products, for EVERY strict hyperbolic Kac–Moody algebra (including E_{10}, computed recursively only to low levels), no closed-form multiplicity law exists\ncompeting_approaches: Berman–Moody & Peterson recursive multiplicity formulas (exponential compute cost); Borcherds generalized Kac–Moody denominator embeddings; Damour–Henneaux–Nicolai E_{10} supergravity level decompositions; Kang homology formulas"
+}

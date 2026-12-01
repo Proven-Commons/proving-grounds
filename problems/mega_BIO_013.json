@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_013",
+  "title": "Origin of Biological Bioenergetics: Chemiosmotic Proton Gradients & ATP Synthase Emergence",
+  "statement": "Why is chemiosmotic ion pumping across membranes as universal across life as the genetic code itself, and how did the rotary molecular turbine ATP synthase evolve before tight proton-impermeable membranes existed?",
+  "field": "Bioenergetics & Origins of Life",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1961,
+  "originators": [
+    "Peter Mitchell / Nick Lane / Michael Russell / Wolfgang Nitschke"
+  ],
+  "prize": {
+    "label": "Simons Origins of Life / ERC Bioenergetics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-001",
+    "BIO-012",
+    "BIO-006",
+    "HUB:CATALYSIS_N2"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δp = Δψ − (2.3 RT/F) ΔpH  ==>  Rotary F1Fo-ATP Synthase Catalysis (ADP + Pi --> ATP)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Cryo-EM resolves ancestral rotary ATPase homologies; prebiotic geochemical-to-enzymatic coupling remains experimental\nregistry_source: Simons Origins of Life / Bioenergetics Grand Challenges\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Prebiotic FeS-mineral microfluidic reactors demonstrated CO2 reduction driven by natural pH gradients, yet demonstrating continuous non-enzymatic phosphorylation transitioning smoothly into rotary ATP synthase remains open\ncompeting_approaches: Natural pH gradients across alkaline hydrothermal vent mineral walls (Lane/Russell); sodium-first bioenergetics (Mulkidjanian) transitioning to proton coupling; exaptation of RNA-translocase helicases into rotary ATPases"
+}

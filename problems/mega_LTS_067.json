@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_067",
+  "title": "Etingof–Ostrik Finite Generation Conjecture for Hopf Algebra Cohomology",
+  "statement": "For every finite-dimensional Hopf algebra A over a field k and every finite-dimensional A-module M, is the cohomology ring H*(A, k) finitely generated and H*(A, M) a finitely generated H*(A, k)-module?",
+  "field": "Hopf Algebras & Tensor Categories",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2004,
+  "originators": [
+    "Pavel Etingof & Viktor Ostrik (Conjecture 2.18)"
+  ],
+  "prize": {
+    "label": "Etingof–Ostrik Conjecture 2.18 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:LANGLANDS",
+    "HUB:HODGE",
+    "HUB:QUANTUM_GRAVITY"
+  ],
+  "related": [],
+  "notes": "formal_expression: dim_k A < inf  ==>  H*(A, k) finitely generated algebra & H*(A, M) f.g. H*(A, k)-module\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: arXiv papers (HopfAlgebraCohomology.cohomology_finite)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for finite group algebras (Evens/Venkov), finite group schemes (Friedlander-Suslin), and pointed/co-commutative Hopf algebras, yet open for general non-pointed Hopf algebras.\ncompeting_approaches: Friedlander-Suslin finite group-scheme cohomology, Negron-Plavnik / Mastnak-Pevtsova-Schauenburg-Witherspoon spectral sequences, finite tensor categories"
+}

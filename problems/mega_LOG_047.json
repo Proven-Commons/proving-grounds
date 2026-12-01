@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_047",
+  "title": "Decidability Frontiers in Substructural & Multiplicative Exponential Linear Logic (MELL)",
+  "statement": "Is propositional Multiplicative Exponential Linear Logic (MELL)—which strictly encodes Petri-net reachability—decidable, and what are the exact decidability boundaries across substructural relevance and non-commutative logics?",
+  "field": "Substructural & Linear Logic",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Jean-Yves Girard / Patrick Lincoln / Sylvain Schmitz / Lutz Straßburger"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Girard's Flagship Open Question)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-037",
+    "LOG-030",
+    "CS-058",
+    "CS-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: Provability(MELL) ∈? Decidable   (Known: Petri-Net Reachability ≤_m MELL; Ackermann-complete lower bound!)\nstatus_2026: Disputed Human Claim / Under Peer Review\nai_verification_nov2026: None — human proof claim by Bimbó (2015) refuted/disputed; decidability of propositional MELL remains one of logic's trickiest open/contested frontiers\nregistry_source: Linear Logic & Substructural Proof Theory Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Following the landmark 2021 proof that Petri-net reachability is Ackermann-complete (and noting flaws identified in earlier claimed MELL decision procedures), settling MELL decidability definitively remains open\ncompeting_approaches: Vector Addition Systems with States (VASS / Petri nets — Leroux & Czerwiński–Orlikowski Ackermann-completeness 2021!); proof nets & exponential boxes; phase semantics & game semantics"
+}

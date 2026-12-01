@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_061",
+  "title": "No-Three-in-Line Problem (Dudeney / Erdős–Roth)",
+  "statement": "What is the exact maximum number f(n) of grid points that can be placed in an n × n integer lattice {1,...,n}² with no three points collinear—specifically, is lim sup f(n)/n strictly less than 2 (conjectured π/√3 ≈ 1.8138) or equal to 2?",
+  "field": "Discrete & Lattice Combinatorics",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1917,
+  "originators": [
+    "Henry Dudeney (1917) / Paul Erdős & Klaus Roth / Richard Guy & Patrick Kelly"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 3,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-067",
+    "GEOM-066",
+    "COMB-034",
+    "GEOM-069"
+  ],
+  "related": [],
+  "notes": "formal_expression: f(n) = max { |S| : S ⊂ [n]², no 3 points collinear }  ==>  lim_{n→∞} f(n) / n = π/√3  or  2 ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No asymptotic closure; computational searches found exact 2n solutions up to n = 46 (and select n ≤ 60), while Guy-Kelly's heuristic predicts an asymptotic drop to (π / √3)n ≈ 1.8138 n.\nregistry_source: Brass-Moser-Pach Discrete Geometry / Guy Unsolved Problems in Number Theory (F4)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Exact value 2n is attained for all n ≤ 46 (and several larger n ≤ 60); shockingly, for large n the rigorous asymptotic window has been stuck at [1.5 n, 2 n] for HALF A CENTURY—neither proving f(n) < (2 - ε)n nor beating 1.5 n!\ncompeting_approaches: Hall-Jackson-Sudbery-Wild (1975) parabolic modular construction giving (3/2 - ε)n lower bound (still unbeaten after 50 years!); trivial pigeonhole upper bound 2n (unimproved beyond 2n - o(n)!); Guy-Kelly probabilistic heuristic π/√3 ≈ 1.8138; SAT/symmetry searches up to n = 60"
+}

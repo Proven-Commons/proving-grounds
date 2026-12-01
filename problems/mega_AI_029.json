@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_029",
+  "title": "Guaranteed Safe AI via Formal World-Model Quantitative Safety Specifications",
+  "statement": "Can we build a 'gatekeeper' architecture combining an explicitly calibrated probabilistic world model, a formal mathematical safety specification, and a machine-checked verifier that outputs quantitative high-assurance safety proofs before any frontier AI action executes?",
+  "field": "Formal AI Safety & Verification",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2024,
+  "originators": [
+    "David Dalrymple, Stuart Russell, Yoshua Bengio, Max Tegmark, Steve Omohundro (ARIA Safeguarded AI)"
+  ],
+  "prize": {
+    "label": "UK ARIA Safeguarded AI (£59M Program)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-001",
+    "AI-005",
+    "AI-018",
+    "SYS-002",
+    "AI-054"
+  ],
+  "related": [],
+  "notes": "formal_expression: Gatekeeper(π, WorldModel W, Spec Φ):  Proof( P_W(Φ(π)) ≥ 1 - ε ) checked in Formal Kernel before Execution\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active UK ARIA Safeguarded AI program frontier; no scalable formal world-model verifier exists yet for open-ended environments\nregistry_source: UK ARIA Safeguarded AI Program / Guaranteed Safe AI Blueprint (2024)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: UK ARIA's Safeguarded AI program launched dedicated gatekeeper prototypes for energy grids and cyber domains (2024-2026), yet formalizing messy real-world human harm specifications without world-model misspecification remains daunting\ncompeting_approaches: Bayesian/amortized causal world models with uncertainty quantification; probabilistic model checking & Lean/Coq proof-carrying policies; runtime shielding via Control Barrier Functions; formal specification synthesis from human norms"
+}

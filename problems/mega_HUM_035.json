@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_035",
+  "title": "Causal Architecture of the Classic Maya Collapse & Tropical Lowland Urban Resilience",
+  "statement": "Why were monumental kingdoms of the Southern Maya Lowlands (Tikal, Copán, Palenque, Calakmul) politically abandoned between 750 and 950 CE despite sophisticated water reservoirs and vast LiDAR-revealed agricultural terraces—while Northern Yucatan cities (Chichén Itzá) simultaneously thrived?",
+  "field": "Mesoamerican Archaeology & Environmental History",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "Jeremy Sabloff / David Hodell / Richardson Gill / Douglas Kennett / Marcello Canuto (LiDAR)"
+  ],
+  "prize": {
+    "label": "PACUNAM LiDAR & Mesoamerican Paleoclimate Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-031",
+    "HUM-033",
+    "HUM-034",
+    "HUB:TIPPING_POINTS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Multi-Decadal Speleothem Droughts + Escalating Inter-City Warfare + Deforestation + Elite Legitimacy Crisis  ==>  Regional Depopulation\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Airborne LiDAR Maps 60,000+ Structures — Exact Regional Collapse Mechanics Open\nregistry_source: Science / Nature Communications / PNAS Mesoamerican Archaeology\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Airborne LiDAR proved Classic Maya lowlands supported 7–11 million inhabitants in intensely engineered landscapes, ruling out 'primitive slash-and-burn' clichés, yet untangling why elite kingship disintegrated cleanly in the south while persisting in the north remains active research\ncompeting_approaches: High-Precision Stalagmite Oxygen-Isotope Drought Chronologies (Kennett, Hodell); Large-Scale Airborne LiDAR Urban-Density Mapping (Canuto, Garrison); Hieroglyphic Dynastic Warfare Epigraphy; Comparative Tropical-Urban Sustainability Modeling"
+}

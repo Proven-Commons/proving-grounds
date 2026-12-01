@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_058",
+  "title": "Meaning of Life, Axiology of Suffering & Anti-Natalism vs. Pro-Natalism Debates",
+  "statement": "What constitutes an objectively meaningful life beyond mere subjective pleasure—and does an axiological asymmetry between preventing suffering and creating happiness (Benatar's Asymmetry) render bringing new conscious beings into existence morally problematic or deeply valuable?",
+  "field": "Axiology & Existential Ethics",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1851,
+  "originators": [
+    "Arthur Schopenhauer / Albert Camus / Susan Wolf / David Benatar (2006) / Thaddeus Metz"
+  ],
+  "prize": {
+    "label": "Core Axiology & Existential Philosophy",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 2,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-041",
+    "PHIL-043",
+    "PHIL-057",
+    "ECON-048"
+  ],
+  "related": [],
+  "notes": "formal_expression: Benatar Asymmetry: Absent Pain = Good, Absent Pleasure = Not Bad  vs.  Symmetric Welfare & Objective Meaning\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Axiology & Existential Philosophy)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Intersected directly with declining global fertility debates, suffering-focused AI ethics (s-risks), and experience-machine psychology as virtual worlds approach perceptual realism\ncompeting_approaches: Fitting Fulfillment Hybrid Meaning (Susan Wolf: subjective attraction meets objective worth); Fundamentality Theory (Thaddeus Metz); Suffering-Focused Ethics & Negative Utilitarianism; Benatar's Anti-Natalism vs. Symmetric Pro-Natalism (Ord, Greaves)"
+}

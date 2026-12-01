@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_029",
+  "title": "Zygmund's Conjecture on Differentiation Along Lipschitz Vector Fields",
+  "statement": "Given a non-vanishing Lipschitz vector field v: ℝ² → S¹, is the directional maximal operator M_v f(x) = sup_{0 < ε < ε_0} (1/(2ε)) ∫_{-ε}^ε |f(x - t v(x))| dt (and corresponding directional Hilbert transform H_v) bounded on L²(ℝ²)?",
+  "field": "Harmonic & Real Analysis",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1978,
+  "originators": [
+    "Antoni Zygmund / Elias M. Stein / Michael Lacey & Xiaochun Li"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-003",
+    "ANL-024",
+    "ANL-028",
+    "ANL-025"
+  ],
+  "related": [],
+  "notes": "formal_expression: v: ℝ² → S¹ Lipschitz  ==>  ‖M_v f‖_{L²(ℝ²)} ≤ C ‖f‖_{L²(ℝ²)}  &  ‖H_v f‖_{L²} ≤ C ‖f‖_{L²} ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; time-frequency Kakeya-style analysis remains purely human frontier.\nregistry_source: Stein Harmonic Analysis Open Problems / Lacey-Li Directional Operator Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for real-analytic fields (Bourgain) and C^{1+ε} fields with restricted frequency support (Lacey-Li), and known FALSE for Hölder C^α (α < 1) via Besicovitch sets; the critical Lipschitz threshold v ∈ Lip(ℝ²) stays famously open.\ncompeting_approaches: Bourgain (1989) proof for real-analytic vector fields; Lacey-Li (2006-2010) time-frequency tiles for C^{1+ε} fields; Bateman & Guo-Lian-Wu one-variable / polynomial reductions; Kakeya-needle non-overlap estimates"
+}

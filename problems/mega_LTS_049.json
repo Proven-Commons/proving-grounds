@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_049",
+  "title": "OEIS A115366 Conjecture: Prime Density Constant for sqrt(k(k+1)(k+2)(k+3)+1) = k^2 + 3k + 1",
+  "statement": "Does the count a(n) of k <= 10^n for which k^2 + 3k + 1 = sqrt(k(k+1)(k+2)(k+3)+1) is prime satisfy the Hardy-Littlewood asymptotic ratio a(n) / pi(10^n) -> C ~ 1.77...?",
+  "field": "Quadratic Polynomial Primes (Bunyakovsky / Hardy-Littlewood)",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "OEIS A115366 Contributors"
+  ],
+  "prize": {
+    "label": "OEIS A115366 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RIEMANN",
+    "HUB:TWIN_PRIME",
+    "HUB:GOLDBACH"
+  ],
+  "related": [],
+  "notes": "formal_expression: #{ k <= x : k^2 + 3k + 1 prime } / pi(x) -> C_{HL}(k^2+3k+1)  (implies infinitely many)\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: OEIS (OeisA115366.conjecture)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Even proving infinitely many primes of the form k^2 + 3k + 1 (a special case of Landau's 4th / Bunyakovsky) remains open.\ncompeting_approaches: Iwaniec half-dimensional sieve (almost-primes P_2), Bateman-Horn singular product, circle method for sparse quadratic sequences"
+}

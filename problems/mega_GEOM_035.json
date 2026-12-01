@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_035",
+  "title": "11/8 Conjecture on Spin 4-Manifolds (Matsumoto)",
+  "statement": "Must the second Betti number b₂(M) and signature σ(M) of every closed, simply connected, smooth spin 4-manifold satisfy b₂(M) ≥ (11/8)|σ(M)| (attained by connected sums of K3 surfaces)?",
+  "field": "4-Manifold Gauge Theory",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "Yukio Matsumoto"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-002",
+    "GEOM-036",
+    "GEOM-037",
+    "HUB:YANG_MILLS"
+  ],
+  "related": [],
+  "notes": "formal_expression: M^4 closed smooth spin  ==>  b₂(M) ≥ (11/8) |σ(M)| ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; Pin(2)-equivariant homotopy refinements remain purely human algebraic topology.\nregistry_source: Kirby Problem List (Problem 4.92)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Rokhlin (1952) proved σ ≡ 0 (mod 16); Furuta (2001) proved 10/8 + 2; Hopkins-Lin-Shi-Xu (2022) pushed to 10/8 + 4 for high spin genera; closing the 10/8 to 11/8 slope gap remains open.\ncompeting_approaches: Furuta's Pin(2)-equivariant Seiberg-Witten finite-dimensional approximation (10/8+2); Hopkins-Lin-Shi-Xu (2022) equivariant Adams spectral sequence (10/8+4); Bauer-Furuta stable cohomotopy invariants"
+}

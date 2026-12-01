@@ -26,6 +26,20 @@ jobs:
           python -I -B tests/test_verify_attribution.py
           python -I -O -B tests/test_verify_attribution.py
           python -I -B -W error tests/test_verify_attribution.py
+      - name: Platform unit tests (3 modes)
+        run: |
+          python -I -B tests/test_platform.py
+          python -I -O -B tests/test_platform.py
+          python -I -B -W error tests/test_platform.py
+      - name: Registry consistency
+        run: python -I -B tools/check_registry.py
+      - name: Credit ledger chains
+        run: python -I -B scripts/verify_attribution.py verify-ledger
+      - name: Site builds deterministically
+        run: |
+          python -I -B tools/build_site.py --out "$RUNNER_TEMP/site1"
+          python -I -B tools/build_site.py --out "$RUNNER_TEMP/site2"
+          diff -r "$RUNNER_TEMP/site1" "$RUNNER_TEMP/site2"
       - name: commit_proof.sh dry run
         run: tests/commit_proof_selftest.sh
 
@@ -40,8 +54,16 @@ jobs:
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: lake build
         run: lake build
+      - name: Build pinned statements (if any)
+        run: |
+          for f in statements/PGStatements/*.lean; do
+            [ -e "$f" ] || continue
+            lake build "PGStatements.$(basename "$f" .lean)"
+          done
       - name: KernelHash self-test
         run: tests/kernel_hash_selftest.sh
+      - name: CheckStatement self-test
+        run: tests/check_statement_selftest.sh
       - name: Source gate self-test (check-ast and check-source)
         run: tests/check_ast_selftest.sh
       - name: Sandbox compile self-test

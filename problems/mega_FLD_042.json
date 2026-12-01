@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_042",
+  "title": "Supercritical Fluid Widom Line, Pseudo-Boiling & Anomalous Heat-Transfer Deterioration",
+  "statement": "Does the supercritical state split cleanly into liquid-like and gas-like dynamical regimes across the thermodynamic Widom line and dynamical Frenkel line—and what exact buoyancy-turbulence coupling triggers sudden heat-transfer deterioration (HTD) in supercritical CO2/water power cycles?",
+  "field": "Supercritical Fluids & Thermodynamics",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2005,
+  "originators": [
+    "H. Eugene Stanley, Kostya Trachenko, Vadim Brazhkin & Daniel Banuti"
+  ],
+  "prize": {
+    "label": "DOE Supercritical CO2 Power & Propulsion Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-014",
+    "FLD-015",
+    "CHEM-010",
+    "HUB:COMMERCIAL_FUSION"
+  ],
+  "related": [],
+  "notes": "formal_expression: P > P_c, T > T_c:  Max(c_p) Widom Line vs. τ_relax = τ_Debye Frenkel Line  ⇒  Pseudo-Boiling & HTD\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; inelastic X-ray scattering & supercritical DNS map Frenkel/Widom crossovers\nregistry_source: Nature Physics / Nature Communications (2020–2025 Supercritical Fluid Separation Lines)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Recent experiments and theory confirmed distinct gas-like and liquid-like supercritical domains bounded by universal scaling cones (Nature Communications/Science Advances 2023–2025), yet predicting exact wall-temperature spikes during supercritical HTD in compact sCO2 Brayton and rocket cooling channels remains open\ncompeting_approaches: Inelastic X-ray/neutron scattering detecting transverse shear-wave onset across the Frenkel line; universal supercritical-transition scaling (Li–Jin, Nature 2024); wall-resolved DNS of supercritical CO2/water turbine heat transfer"
+}

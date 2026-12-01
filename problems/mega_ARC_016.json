@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_016",
+  "title": "Human Circadian Photobiology & Dynamic Spectral Daylighting Design in Deep-Plan Buildings",
+  "statement": "Modern indoor workers live in 'biological twilight' by day and blue-rich glare at night, driving circadian misalignment, insomnia, and metabolic disease; how can architectural optics pipe natural dynamic-spectrum sunlight 30+ m into deep urban interiors and personalize melanopic lighting for shift workers?",
+  "field": "Architectural Lighting & Chronobiology Design",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2002,
+  "originators": [
+    "David Berson / Mariana Figueiro / Circadian Lighting Research Community"
+  ],
+  "prize": {
+    "label": "CIE / IES Circadian Lighting Standards",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-003",
+    "ARC-030",
+    "ARC-038",
+    "ARC-039",
+    "HUB:AGING"
+  ],
+  "related": [],
+  "notes": "formal_expression: Melanopic Equivalent Daylight Illuminance (mEDI >= 250 lx Day, <= 10 lx Night) Across Deep-Plan Indoor Floorplates\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Empirical Photobiology & Architectural Optics Frontier\nregistry_source: CIE Melanopic Metrology / WELL Building Standard / IES\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: CIE standardized melanopic EDI metrics, yet real-world longitudinal clinical trials in offices, hospitals, and night-shift factories remain confounded by personal screen exposure, individual chronotype variance, and high glazing glare\ncompeting_approaches: Heliostat fiber-optic & holographic daylight-redirecting glazing; multi-primary spectrally tunable LEDs matching solar sky transitions; personalized circadian wearables syncing ambient office/hospital luminaires"
+}

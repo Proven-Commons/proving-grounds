@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_063",
+  "title": "Gottschalk's Surjunctivity Conjecture in Symbolic Dynamics",
+  "statement": "For EVERY discrete group G and every finite alphabet A, must every continuous, G-equivariant, injective cellular automaton φ: A^G → A^G necessarily be surjective?",
+  "field": "Symbolic Dynamics & Cellular Automata",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "Walter Gottschalk"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-054",
+    "ANL-041",
+    "ANL-048",
+    "HUB:BUSY_BEAVER"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ group G, finite A, continuous G-equivariant injective φ: A^G → A^G  ==>  φ surjective ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; tied directly to whether any non-sofic group exists.\nregistry_source: Gottschalk (1973) / Gromov (1999) Endomorphisms of Symbolic Algebraic Varieties\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all sofic groups (Gromov-Weiss 1999/2000)—which encompasses EVERY explicitly known discrete group! Resolving Gottschalk's conjecture requires either proving every group is sofic, constructing a non-sofic counterexample, or proving surjunctivity without sofic approximations.\ncompeting_approaches: Gromov (1999) & Benjamin Weiss (2000) proof for ALL sofic groups (including all amenable & residually finite groups); search for non-sofic groups (Dogon, Glebsky-Rivera, Chapman-Lubotzky stability obstructions); Kaplansky direct-finiteness parallels"
+}

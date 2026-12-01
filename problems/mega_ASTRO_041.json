@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_041",
+  "title": "Solar & Stellar Coronal Heating Problem",
+  "statement": "What exact quantitative balance of magnetic reconnection nanoflares, Alfvén-wave turbulence, magnetic switchbacks, and ion-cyclotron damping heats the solar corona to >1–3 million Kelvin—hundreds of times hotter than the 5,800 K photosphere?",
+  "field": "Solar & Heliophysics",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1939,
+  "originators": [
+    "Walter Grotrian & Bengt Edlén / Eugene Parker"
+  ],
+  "prize": {
+    "label": "NASA Parker Solar Probe / ESA Solar Orbiter / NSF DKIST",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-042",
+    "ASTRO-043",
+    "HUB:TURBULENCE",
+    "HUB:FUSION_PLASMA",
+    "HUB:CLIMATE_ECS"
+  ],
+  "related": [],
+  "notes": "formal_expression: T_{photosphere} ≈ 5,800 K  ≪  T_{corona} ≈ 1–3 × 10^6 K;   F_{heat} ~ 10^7 erg cm^{-2} s^{-1} (active regions)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; Parker Solar Probe perihelion dives and DKIST/Solar Orbiter are mapping exact dissipation partition\nregistry_source: NASA Heliophysics Decadal Survey / Parker Solar Probe & Solar Orbiter\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Parker Solar Probe crossed inside the solar Alfvén critical surface and linked coronal magnetic switchbacks and interchange reconnection to fast solar-wind acceleration, yet exact energy-dissipation partitioning across quiet and active corona remains unresolved\ncompeting_approaches: NASA Parker Solar Probe ultra-close perihelia (~9.8 R_☉ inside the Alfvén surface); ESA Solar Orbiter polar/EUV 'campfire' imaging; NSF DKIST 4-meter solar telescope magnetic-braiding spectroscopy; kinetic-MHD turbulence simulations"
+}

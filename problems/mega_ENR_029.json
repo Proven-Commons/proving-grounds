@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_029",
+  "title": "Zero-Emission, Low-Cost Chemical Upcycling of Mixed Post-Consumer Polyolefin & Thermoset Plastics",
+  "statement": "Over 400 Mt/yr of plastic is produced and <9% is recycled because C-C backbones in polyethylene/polypropylene resist gentle cleavage and mixed dye/additive-contaminated streams poison catalysts; how can selective catalysis or engineered enzymes upcycle unsorted mixed plastics and cross-linked thermosets cheaper than virgin naphtha?",
+  "field": "Polymer Chemistry, Catalysis & Circular Waste Engineering",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2016,
+  "originators": [
+    "Geoffrey Coates / Gregg Beckham (BOTTLE) / Susannah Scott"
+  ],
+  "prize": {
+    "label": "DOE BOTTLE Consortium / UN Plastics Treaty",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-006",
+    "ARC-007",
+    "ENR-036",
+    "ENR-043",
+    "HUB:QUANTUM_CHEM"
+  ],
+  "related": [],
+  "notes": "formal_expression: Mixed PE/PP/PVC/Thermoset Waste (Strong C-C Bonds + Additives) -> Virgin-Grade Monomers at <$800/ton\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Polymer Catalysis & Enzymatic Depolymerization Frontier\nregistry_source: DOE BOTTLE Consortium / UN Global Plastics Treaty / ACS\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Enzymatic PET plants scaled commercially, yet polyolefins (PE/PP, >60% of waste) still rely on high-energy pyrolysis yielding low-value dirty oils with heavy char losses and toxic halogen catalyst poisoning\ncompeting_approaches: Hydrogenolysis & tandem alkane-metathesis catalysts resistant to Cl/S/food poisons; enzymatic PET/nylon/polyurethane depolymerization (Carbios/FAST-PETase); dynamic covalent vitrimer replacements for wind-blade thermosets; hyperspectral AI robotic sorting"
+}

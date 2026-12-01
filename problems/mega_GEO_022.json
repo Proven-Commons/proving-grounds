@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_022",
+  "title": "Exact Causes & Kill Mechanisms of the Big Five Mass Extinctions (Deccan/Siberian Traps vs. Impacts)",
+  "statement": "How exactly did Siberian Traps flood volcanism kill >80-90% of marine species at the End-Permian, did Deccan Traps volcanism act as co-killer alongside the Chicxulub asteroid at the K-Pg boundary, and what triggered the enigmatic Late Ordovician and Late Devonian extinctions?",
+  "field": "Paleontology, Stratigraphy & Catastrophic Earth History",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "Luis & Walter Alvarez / David Raup / Gerta Keller / Paul Wignall"
+  ],
+  "prize": {
+    "label": "EARTHTIME Geochronology / IODP",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-030",
+    "GEO-048",
+    "GEO-046",
+    "ENR-014",
+    "GEO-009"
+  ],
+  "related": [],
+  "notes": "formal_expression: LIP CO2/SO2/Halocarbon Outgassing + Impact Soot/Dust -> Hyperthermal Acidification, Anoxia & Ozone Collapse\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — Geochronology & Paleo-Earth Modeling Frontier\nregistry_source: IODP Chicxulub / Deep-Time Paleobiology / Geochronology\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Sub-millennial dating resolved End-Permian extreme warming (+10 °C), marine anoxia, and nickel-fueled methanogenesis, while debate persists over whether Deccan degassing pre-stressed K-Pg ecosystems or buffered post-impact winter\ncompeting_approaches: Ultra-high-precision U-Pb zircon & 40Ar/39Ar geochronology (<20 kyr resolution); mercury (Hg) sedimentary volcanism proxies; coupled Earth-system hyperthermal-anoxia-ozone models; modern biodiversity-collapse parallels"
+}

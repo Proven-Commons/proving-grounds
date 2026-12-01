@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XSPEC_016",
+  "title": "Multi-Month Stratospheric Endurance for Solar High-Altitude Pseudo-Satellites (HAPS)",
+  "statement": "Can ultra-lightweight solar-electric fixed-wing or airship HAPS platforms survive 18–22 km stratospheric wind shear, clear-air turbulence, and winter high-latitude 16-hour nights for continuous 6–12 month station-keeping with commercial telecom payloads?",
+  "field": "Ultra-Lightweight Aeroelasticity & Stratospheric Flight",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1999,
+  "originators": [
+    "NASA ERAST (Helios) / Airbus Zephyr / HAPS Alliance"
+  ],
+  "prize": {
+    "label": "Commercial Direct-to-Device Stratospheric Telecom & Defense ISR",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:FATIGUE_STRUCT",
+    "HUB:GRID_STORAGE",
+    "XSPEC-012",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: P_{solar,day} · η_{batt} · t_{day} ≥ (P_{aero} + P_{payload}) · 24h  at 20 km, T = -65°C, winter latitudes\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No reliable year-round winter-latitude multi-month operational fleet; Zephyr achieved 64 days in summer latitudes (2022) before aeroelastic/turbulence loss, leaving all-season endurance open\nregistry_source: HAPS Alliance / Aerospace Ultra-Long-Endurance Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Airbus Zephyr S flew 64 consecutive days in low-latitude summer (2022) and 2024–2026 flights by Zephyr, Skydweller, and stratospheric balloons extended persistence, yet simultaneous nonlinear aeroelastic gust survival and >450 Wh/kg winter overnight energy closure remain unresolved\ncompeting_approaches: >500 Wh/kg solid-state/lithium-sulfur cells or regenerative H_2 fuel cells; nonlinear active flutter suppression on ultra-high-aspect-ratio wings; tandem perovskite–silicon lightweight photovoltaics (>3 W/g)"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_008",
+  "title": "Bridging the 'Terahertz Gap' (Compact Room-Temperature Coherent THz Sources & Detectors)",
+  "statement": "Because 0.3–10 THz waves sit too fast for classical transistor electron transit yet carry photon energies (4–40 meV) comparable to room-temperature thermal noise k_B T (~26 meV), how can we build cheap, compact, >100 mW continuous-wave room-temperature solid-state THz transceivers?",
+  "field": "High-Frequency Electronics & Photonics",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "THz Electronics & Photonics Research Community"
+  ],
+  "prize": {
+    "label": "6G Sub-THz & Terahertz Photonics Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-003",
+    "HW-022",
+    "HW-025",
+    "HW-040"
+  ],
+  "related": [],
+  "notes": "formal_expression: f ∈ [0.3, 10] THz:  f > f_{max}(CMOS Transit)  ∧  h f ≈ 4–40 meV ~ k_B T_{300 K} (Thermal Inversion Wall)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Open 46-year electromagnetic engineering gap spanning 0.3–10 THz between electron-transit transistors and thermal-noise photonic lasers\nregistry_source: IEEE Transactions on Terahertz Science and Technology / 6G-7G Roadmaps\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: THz QCLs reached ~261 K pulsed operation with compact thermoelectric coolers and CMOS/InP multipliers operate near 0.3–0.6 THz, yet high-power (>100 mW) continuous-wave room-temperature 1–5 THz chips for 6G/7G and medical spectroscopy remain unrealized\ncompeting_approaches: High-temperature Quantum Cascade Lasers (QCLs reaching ~261 K pulsed); graphene/2D plasmonic Dyakonov-Shur oscillators; resonant tunneling diode (RTD) phased arrays; integrated photonic difference-frequency generation (DFG)"
+}

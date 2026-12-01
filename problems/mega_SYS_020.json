@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_020",
+  "title": "Self-Reconfiguring Modular Robotics & Autonomous Physical Self-Repair / Self-Replication",
+  "statement": "Can modular robotic assemblies autonomously morph between radically different topologies (snake, walker, crane, manipulator), detect and physically replace their own broken electromechanical parts, and ultimately close the material loop toward practical physical self-replication?",
+  "field": "Modular & Self-Replicating Robotics",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1948,
+  "originators": [
+    "John von Neumann (Universal Constructor) / Mark Yim / Hod Lipson / Daniela Rus"
+  ],
+  "prize": {
+    "label": "NASA NIAC Self-Replicating Lunar Factory Concepts",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-005",
+    "SYS-025",
+    "SYS-050",
+    "HUB:SPACE_PROPULSION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Closed-Loop Physical Closure Ratio → 1.0  +  High-Strength Power/Data Reconfigurable Connectors & Self-Healing\nstatus_2026: Completely Open\nai_verification_nov2026: Open 78-year cybernetic dream; modular robots remain mechanically fragile at connectors, and closed-loop electromechanical self-replication from raw feedstocks does not exist\nregistry_source: Von Neumann Self-Replicating Machines & Modular Robotics Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: 3D printers fabricate ~50% of their own structural plastics (RepRap) while semiconductor chips, rare-earth motors, and bearings require Earth-spanning supply chains; modular morphing robots still suffer weak connector torque-to-weight ratios\ncompeting_approaches: High-force electromagnetic/electropermanent latch modular blocks (M-Blocks / Roombots); robotic 3D printing + automated PCB pick-and-place fab-cells; in-situ lunar regolith robotic factory bootstrapping; self-healing elastomer/liquid-metal wiring"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_017",
+  "title": "Slow Slip Events, Episodic Tremor & Slip (ETS) and Their Causal Coupling to Megathrust Ruptures",
+  "statement": "Subduction zones like Cascadia, Nankai, and Hikurangi quietly release M7-equivalent energy over weeks via 'silent' slow-slip earthquakes; what exact fault-fluid friction physics stabilizes slip velocity at 10^-7 m/s instead of 1 m/s, and when does a slow-slip transient trigger a catastrophic M9 megathrust?",
+  "field": "Geodesy & Subduction-Zone Seismology",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2001,
+  "originators": [
+    "Herb Dragert / Kazushige Obara / Garry Rogers"
+  ],
+  "prize": {
+    "label": "NSF SZ4D Subduction Zones Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-001",
+    "GEO-040",
+    "GEO-014",
+    "HUB:FRACTURE",
+    "ENG-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: Rate-and-State Friction + Dilatant Pore-Fluid Pressure -> Spectrum from Creep to Slow Slip to M9 Rupture\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Subduction Fault Physics Frontier\nregistry_source: SZ4D (Subduction Zones in Four Dimensions) / USGS / GeoNet\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Slow slip preceded the 2011 M9.0 Tohoku and 2014 M8.1 Iquique earthquakes, yet hundreds of identical ETS cycles occur without triggering big quakes—leaving the physical transition threshold between silent slip and megathrust catastrophe unresolved\ncompeting_approaches: Seafloor GNSS-Acoustic geodetic arrays right above trench locking zones; deep ocean-floor borehole observatories (DONET/IODP); rate-and-state dilatant friction numerical models; ML tremor cataloging"
+}

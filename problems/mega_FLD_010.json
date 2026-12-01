@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_010",
+  "title": "Vortex Reconnection Singularity, Helicity Conservation & Knotted Vortex Tube Dynamics",
+  "statement": "Does anti-parallel vortex tube reconnection in the inviscid limit approach a finite-time vorticity singularity (or viscous self-similar δ(t) ~ √(ν(t_0-t)) scaling), and how is topological helicity conserved or converted into writhe/twist during knotted vortex unlinking?",
+  "field": "Vortex Dynamics & Topological Fluid Mechanics",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Keith Moffatt, Robert Kerr, Fazle Hussain & William Irvine"
+  ],
+  "prize": {
+    "label": "Topological Hydrodynamics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-001",
+    "FLD-026",
+    "FLD-044",
+    "HUB:EULER_BLOWUP",
+    "HUB:NAVIER_STOKES"
+  ],
+  "related": [],
+  "notes": "formal_expression: H = ∫ u · ω d^3x  (inviscid invariant);  reconnection separation δ(t) ~ √(ν|t - t_0|)  vs.  Euler blow-up?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; ultra-high-resolution adaptive DNS & 3D-printed hydrofoil knot experiments probe reconnection\nregistry_source: Annual Review of Fluid Mechanics (Yao–Hussain 2022) / Topological Fluid Dynamics\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Experiments proved trefoil vortex knots untie via stepwise reconnection while approximately conserving centerline helicity, and DNS resolved secondary vortex-bridge cascades, yet whether reconnection stays singular in the ν → 0 limit remains unresolved\ncompeting_approaches: 3D-printed knotted hydrofoils (Kleckner–Irvine); adaptive-mesh DNS at Re_Γ > 10^4 (Yao–Hussain); quantized vortex reconnection in superfluid He-4/BECs; Leray self-similar Euler singularity analyses"
+}

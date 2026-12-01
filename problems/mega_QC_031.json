@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_031",
+  "title": "Universal Quantum Memory Storage Exceeding Multi-Hour Coherence with High-Efficiency Optical Retrieval",
+  "statement": "Can a single scalable solid-state or atomic quantum memory simultaneously achieve multi-second-to-hour storage time, >90% telecom-wavelength read/write efficiency, >100-mode multiplexing, and on-demand high-fidelity retrieval?",
+  "field": "Quantum Memories & Photonics",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2001,
+  "originators": [
+    "Duan-Lukin-Cirac-Zoller (DLCZ) / Nicolas Gisin / Matthew Sellars"
+  ],
+  "prize": {
+    "label": "Quantum Internet Alliance Memory Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-008",
+    "QC-021",
+    "QC-026",
+    "HW-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: Simultaneously:  τ_{store} > 10 s  ∧  η_{read/write} > 90%  ∧  F > 99%  ∧  λ = 1550 nm  ∧  M > 100 Modes\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active photonic-memory frontier; rare-earth crystals reached 6-hour spin coherence OR >85% optical efficiency, never both simultaneously\nregistry_source: Quantum Internet Memory Specifications (QIA / DOE)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Eu:YSO crystals demonstrated 6-hour nuclear spin storage via dynamical decoupling, while separate warm-vapor/cavity systems achieved >85% efficiency—yet combining long storage, telecom wavelength, multimode capacity, and >90% efficiency in one device remains unsolved\ncompeting_approaches: Europium/Erbium-doped rare-earth solid-state crystals (AFC spin-wave memories at ZEFOZ magnetic clock transitions); cold rubidium ensembles; diamond nuclear-spin ancilla memories; nanophotonic cavity-enhanced Purcell coupling"
+}

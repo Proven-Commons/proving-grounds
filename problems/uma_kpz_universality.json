@@ -1,0 +1,53 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_kpz_universality",
+  "title": "The KPZ Universality Conjecture",
+  "statement": "A broad class of (1+1)-dimensional random growth models share universal fluctuation exponents (1/3, 2/3) and Tracy–Widom-type limit laws — the KPZ universality class.",
+  "field": "Probability Theory",
+  "subfields": [
+    "Stochastic PDE",
+    "Random Growth",
+    "Integrable Probability"
+  ],
+  "tags": [
+    "KPZ",
+    "Tracy-Widom",
+    "regularity-structures",
+    "universality"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Mehran Kardar",
+    "Giorgio Parisi",
+    "Yi-Cheng Zhang"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 86,
+    "centrality": 58,
+    "tractability": 35,
+    "css": 60.967,
+    "rank": 66,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/kpz-universality",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": "Source atlas status: active-progress."
+}

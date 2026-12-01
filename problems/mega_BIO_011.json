@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_011",
+  "title": "The C-Value Enigma & Functional Significance of Ultra-Large Eukaryotic Genomes",
+  "statement": "Why does haploid genome size vary >200,000-fold across eukaryotes—with salamanders, lungfish (91 Gb), and fork ferns (160 Gb) vastly exceeding humans (3.1 Gb)—without correlating with organismal complexity?",
+  "field": "Comparative & Evolutionary Genomics",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "C. A. Thomas Jr. / T. Ryan Gregory / Michael Lynch"
+  ],
+  "prize": {
+    "label": "Earth BioGenome Project",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-004",
+    "BIO-034",
+    "BIO-030",
+    "BIO-045"
+  ],
+  "related": [],
+  "notes": "formal_expression: Genome Size C ∈ [2.3 Mb, 160 Gb]  ⊥  Organismal Complexity / Gene Count (~20,000)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Empirical / Non-Formalizable — Telomere-to-telomere sequencing maps giant genomes (lungfish 91 Gb); adaptive vs. neutral evolutionary balance remains open\nregistry_source: Wikipedia Unsolved Problems in Biology / Comparative Genomics Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: 2024 sequencing of the 91-Gb South American lungfish and 160-Gb Tmesipteris fern confirmed rampant unchecked retrotransposon expansion and suppressed piRNA silencing, yet predicting genome-size equilibria across lineages remains incomplete\ncompeting_approaches: Lynch mutational-hazard / effective population size drift theory; nucleotypic cell-size/metabolic scaling (Cavalier-Smith); transposable element proliferation vs. deletion-rate equilibrium"
+}

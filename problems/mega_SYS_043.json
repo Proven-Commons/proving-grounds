@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_043",
+  "title": "Cybernetic Governance, Viable System Design & Real-Time Early Warning for Global Supply-Chain Bullwhip Collapse",
+  "statement": "Because private firms conceal tier-2/tier-3 supplier dependencies, how can privacy-preserving cybernetic telemetry and adaptive decentralized inventory control detect hidden choke-point single-points-of-failure and damp nonlinear bullwhip oscillations before global shortages cascade?",
+  "field": "Socio-Technical Cybernetics & Operations Systems",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1958,
+  "originators": [
+    "Jay Forrester (System Dynamics) / Stafford Beer (Viable System Model) / Hau Lee (Bullwhip Effect)"
+  ],
+  "prize": {
+    "label": "World Economic Forum / Supply-Chain Resilience Systems Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-003",
+    "AI-011",
+    "AI-038",
+    "HUB:MACRO_ECON",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Nonlinear Delayed Multi-Echelon Supply Network + Private Tier-k Opacity  ==>  Anti-Fragile Real-Time Shock Damping\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active socio-technical systems frontier; privacy-opaque tier-3+ supplier graphs & nonlinear bullwhip oscillations repeatedly cripple global food, chip & pharma supply chains\nregistry_source: System Dynamics / Global Supply-Chain Resilience Frontier\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Post-2020 pandemic, Red Sea shipping, and semiconductor bottlenecks exposed how blind global just-in-time logistics remain beyond tier-1 suppliers; building privacy-preserving global cybernetic early-warning and re-routing control without anti-competitive collusion stays open\ncompeting_approaches: Zero-knowledge / federated privacy-preserving supply-graph stress testing; Stafford Beer Viable System Model recursive autonomy; multi-agent digital-twin shock simulation; dynamic strategic buffer optimization vs. just-in-time fragility"
+}

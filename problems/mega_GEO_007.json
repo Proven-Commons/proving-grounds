@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_007",
+  "title": "Origin of Earth's Water, Volatiles & Habitability Contrast with Venus/Mars",
+  "statement": "Did Earth's oceans derive primarily from wet outer-solar-system carbonaceous asteroids, indigenous inner-disk enstatite chondrites, or hydrogen-magma reactions during nebular accretion—and how many ocean masses remain locked inside the deep mantle?",
+  "field": "Planetary Geology & Cosmochemistry",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1960,
+  "originators": [
+    "Harold Urey / Tobias Owen / Cosmochemistry Community"
+  ],
+  "prize": {
+    "label": "NASA OSIRIS-REx / JAXA Hayabusa2 / Exoplanet Water Surveys",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-005",
+    "GEO-031",
+    "GEO-039",
+    "HUB:ABIOGENESIS",
+    "GEO-008"
+  ],
+  "related": [],
+  "notes": "formal_expression: D/H & 15N/14N Isotope Ratios of Earth Oceans vs. Comets, Carbonaceous & Enstatite Chondrites\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Isotope Geochemistry & Sample-Return Frontier\nregistry_source: NASA OSIRIS-REx / JAXA Hayabusa2 / Exoplanet Volatiles\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Pristine Ryugu and Bennu asteroid return samples revealed abundant hydrated phyllosilicates and organics, yet partitioning primordial nebular vs. late-accreted water and quantifying Earth's deep mantle water reservoir remain unresolved\ncompeting_approaches: Late-veneer carbonaceous chondrite delivery; indigenous enstatite-chondrite hydrogen (Piani 2020); H2-nebula oxidation over primordial magma oceans (Young 2023); mantle transition-zone ringwoodite inclusions"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_041",
+  "title": "Asymmetric Cell Division, Stem Cell Niche Fate Decisions & Stochastic vs. Deterministic Differentiation",
+  "statement": "How do adult stem cells integrate stochastic gene-expression noise, asymmetric organelle partitioning, and niche mechanical cues to maintain lifelong tissue homeostasis without either stem-cell exhaustion or runaway hyperplasia?",
+  "field": "Stem Cell & Developmental Biology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1957,
+  "originators": [
+    "Conrad Waddington (Epigenetic Landscape) / Hans Clevers / Elaine Fuchs"
+  ],
+  "prize": {
+    "label": "ISSCR / Wellcome Stem Cell Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-022",
+    "BIO-031",
+    "BIO-036",
+    "MED-003",
+    "MED-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: Waddington Landscape U(x) + Niche Feedback + Noise η(t) ==> Exact Homeostatic Stem/Progenitor Ratio\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Single-cell optimal-transport & RNA-velocity models reconstruct trajectories; real-time fate prediction before commitment remains incomplete\nregistry_source: ISSCR / Stem Cell Biology Grand Challenges\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Live clonal imaging overturned rigid hierarchical stem-cell trees in gut and skin, proving stochastic neutral drift and plastic dedifferentiation of mature cells—yet controlling cell-fate transitions with 100% purity in regenerative manufacturing remains open\ncompeting_approaches: Intravital two-photon live lineage tracking; CRISPR-barcoded single-cell fate mapping (LARRY/CARLIN); non-equilibrium landscape dynamical systems modeling; stem-cell niche organoid reconstitution"
+}

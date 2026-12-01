@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_048",
+  "title": "Star Formation Efficiency Bottleneck & Turbulent Magnetized Cloud Collapse",
+  "statement": "Why do giant molecular clouds convert only ~1–2% of their gas mass into stars per gravitational free-fall time—rather than collapsing catastrophically 50× faster—across both local spiral disks and starburst galaxies?",
+  "field": "Interstellar Medium & Star Formation",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1974,
+  "originators": [
+    "Ben Zuckerman, Neal Evans, Christopher McKee & Eve Ostriker"
+  ],
+  "prize": {
+    "label": "ALMA / JWST PHANGS Collaboration",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-022",
+    "ASTRO-030",
+    "ASTRO-046",
+    "HUB:TURBULENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: ε_{ff} = (t_{ff} / M_{gas}) · SFR ≈ 0.01–0.02  ≪  1  (universal slow star-formation efficiency)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; multiscale MHD turbulence, magnetic fields, and protostellar feedback remain coupled across 8 decades in scale\nregistry_source: ALMA / JWST Star Formation Frontiers / Kennicutt–Schmidt Law\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: JWST + ALMA PHANGS surveys showed massive stars clear their natal molecular clouds rapidly within ~3–5 Myr of formation, shifting debate toward rapid dynamic dispersal vs. quasi-equilibrium turbulent support\ncompeting_approaches: Supersonic magnetized turbulence support vs. rapid cloud dispersal by H II radiation, stellar winds, and protostellar jets; ALMA + JWST PHANGS high-resolution molecular-cloud life-cycle surveys; cosmic-ray pressure regulation"
+}

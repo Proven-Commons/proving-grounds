@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_042",
+  "title": "Global Permafrost Abrupt Thaw (Thermokarst) Carbon–Methane Feedback Underestimated in Earth System Models",
+  "statement": "Northern permafrost stores ~1,500 Gt of frozen carbon—double the atmosphere; standard climate models simulate only slow top-down gradual thaw, omitting abrupt meter-scale ground collapse (thermokarst slumps and methane-bubbling lakes) that may double permafrost carbon emissions—how large and fast is this missing feedback?",
+  "field": "Permafrost Science & Cryosphere Biogeochemistry",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "Merritt Turetsky / Ted Schuur / Permafrost Carbon Network"
+  ],
+  "prize": {
+    "label": "Permafrost Pathways / NSF Navigating the New Arctic",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-003",
+    "GEO-038",
+    "ENG-038",
+    "GEO-050",
+    "GEO-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: Gradual Active-Layer Thaw (CMIP6) + Sub-Grid Abrupt Thermokarst & Wildfire Thaw -> Net GtC/yr Feedback\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Sub-Grid Cryosphere-Carbon Frontier\nregistry_source: Permafrost Carbon Network / Arctic Monitoring (AMAP) / IPCC\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Geopolitical breakdown since 2022 severed Western scientific access to ~60% of the Arctic's permafrost in Siberia, creating a massive observational blind spot just as Arctic tundra shifts from net carbon sink toward net carbon source\ncompeting_approaches: High-resolution satellite radar/optical thermokarst AI mapping; pan-Arctic eddy-covariance CO2/CH4 tower networks (missing Siberian data gap!); sub-grid ice-wedge hydrology & boreal-fire coupled land models"
+}

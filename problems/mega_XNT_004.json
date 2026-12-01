@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_004",
+  "title": "Erdős Problem #41 (Exact Asymptotic Upper Bound for Higher-Order B_3 Sidon Sets)",
+  "statement": "Does the maximum cardinality F_3(N) of a B_3 set A ⊆ {1, ..., N} (all triple sums a_1 + a_2 + a_3 distinct up to permutation) satisfy F_3(N) = (1 + o(1)) N^{1/3}?",
+  "field": "Additive Number Theory & B_h Sequences",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1941,
+  "originators": [
+    "Paul Erdős & Pál Turán (generalized by Bose & Chowla 1962)"
+  ],
+  "prize": {
+    "label": "Erdős Cash Prize ($500 historical B_3 / infinite B_3 variant)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-036",
+    "XNT-005",
+    "XCOMB-022"
+  ],
+  "related": [],
+  "notes": "formal_expression: F_3(N) = max{|A| : A ⊆ [1,N], distinct triple sums} ~ N^{1/3}  (currently [1, (7/2)^{1/3}] N^{1/3})\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; open on erdosproblems.com (#41) with persistent constant gap between Bose–Chowla N^(1/3) lower bound and Green's Fourier upper bound\nregistry_source: Erdős Problems Database (#41) / O'Bryant B_h Survey\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: While classical B_2 Sidon sets satisfy F_2(N) ~ N^{1/2}, for B_3 sets even the leading asymptotic constant remains unknown between 1 (Bose–Chowla) and ~1.518 (Green 2001), with analogous widening gaps for all B_h (h ≥ 3)\ncompeting_approaches: Bose–Chowla finite-field discrete-log constructions (lower bound (1+o(1))N^{1/3}); Green (2001) & Johnston–Tait Fourier/energy upper bounds ((7/2)^{1/3} ≈ 1.518 N^{1/3}); additive-energy variance methods"
+}

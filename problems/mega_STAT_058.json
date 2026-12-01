@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_058",
+  "title": "Rigorous Scaling Limits & Universality of Abelian Sandpiles (Self-Organized Criticality)",
+  "statement": "Does the stationary 2D Abelian sandpile model on ℤ² converge rigorously to a logarithmic conformal field theory (c = −2) with exact power-law avalanche exponents, and what is the exact scaling limit of the single-source sandpile identity's fractal Apollonian-like pattern?",
+  "field": "Self-Organized Criticality & Discrete Probability",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Per Bak, Chao Tang & Kurt Wiesenfeld / Deepak Dhar / Lionel Levine & Wesley Pegden"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-007",
+    "STAT-009",
+    "STAT-013",
+    "HUB:EARTHQUAKES"
+  ],
+  "related": [],
+  "notes": "formal_expression: AvSize(Sandpile_{ℤ²}) ~ s^{-τ} (conjectured τ ≈ 1.27?);   Single-source scaling limit & Pegden–Smart PDE uniqueness ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — classic open probability problem in self-organized criticality\nregistry_source: Sandpile & Self-Organized Criticality Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Pegden & Smart proved existence of the deterministic single-source scaling limit via an elliptic nonlinear PDE, and Dhar linked recurrent states to USTs, yet proving the exact avalanche size distribution exponent and full c = −2 conformal limit remains open\ncompeting_approaches: Pegden–Smart (2013) Apollonian circle-packing PDE characterization of deterministic single-source sandpile limits; Dhar's burning bijection to uniform spanning trees (UST -> SLE_2/SLE_8); Bhupatiraju–Hanson–Járai avalanche tail exponents"
+}

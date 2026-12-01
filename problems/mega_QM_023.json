@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_023",
+  "title": "Classification of 4D Interacting Conformal & Superconformal Field Theories",
+  "statement": "What is the complete space of unitary interacting Conformal Field Theories in d ≥ 3 dimensions—in particular, do any non-supersymmetric interacting CFTs exist in d = 5 or 6, and what bounds all 4D CFTs?",
+  "field": "Conformal Field Theory & Bootstrap",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1970,
+  "originators": [
+    "Alexander Polyakov, Alexander Belavin, Slava Rychkov, David Simmons-Duffin"
+  ],
+  "prize": {
+    "label": "Simons Collaboration on the Nonperturbative Bootstrap",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-021",
+    "QM-027",
+    "GR-003",
+    "GR-049",
+    "HUB:PERCOLATION"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∑_O λ_{12O} λ_{34O} G_{Δ,ℓ}(u,v) = [(u/v)^{Δ_φ}] ∑_O λ_{14O} λ_{23O} G_{Δ,ℓ}(v,u)  (Crossing + Unitarity)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI completeness proof; RL/ML assists numerical bootstrap searches for CFT spectra\nregistry_source: Simons Collaboration on the Nonperturbative Bootstrap\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Conformal bootstrap pinned 3D Ising critical exponents to world-record precision and fuzzy-sphere constructions unlocked 3D CFT spectra; full classification of 4D CFTs and existence of non-SUSY 5D/6D CFTs remain open\ncompeting_approaches: Numerical semidefinite-programming conformal bootstrap (SDPB); analytic Lorentzian inversion formula (Caron-Huot); fuzzy-sphere 3D CFT regularization; AdS/CFT dual landscape constraints"
+}

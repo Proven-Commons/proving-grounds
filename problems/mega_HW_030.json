@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_030",
+  "title": "High-Efficiency Solid-State Electrocaloric, Magnetocaloric & Thermoelectric On-Chip Active Cooling (ZT > 3)",
+  "statement": "Because electrical conductivity and thermal conductivity are tightly linked by the Wiedemann–Franz law, can nanostructured thermoelectrics (ZT > 3 at 300 K) or solid-state electrocaloric heat pumps deliver compact, compressor-free active hotspot refrigeration directly on silicon chips?",
+  "field": "Solid-State Thermal & Energy Devices",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1993,
+  "originators": [
+    "Mildred Dresselhaus, Mercouri Kanatzidis, Gang Chen, Qiming Zhang"
+  ],
+  "prize": {
+    "label": "DOE ARPA-E Solid-State Cooling Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-005",
+    "HW-031",
+    "HUB:SUPERCONDUCTIVITY",
+    "HW-044"
+  ],
+  "related": [],
+  "notes": "formal_expression: ZT = S^2 σ T / (κ_e + κ_{lattice}) > 3–4 at 300 K   or   Electrocaloric COP > 50% Carnot at > 10 W/cm^2\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Open 33-year solid-state cooling frontier; room-temperature thermoelectric ZT stubbornly hovers around ~1.0–1.5 in commercial Peltier modules vs. ZT > 3–4 needed\nregistry_source: DOE Solid-State Cooling & Thermoelectric Materials Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: High-temperature bulk SnSe and thin-film superlattices hit ZT > 2.5 at 600–800 K and multilayer electrocaloric demonstrators achieved >20 K temperature lifts at room temperature, yet high-heat-flux (>50 W/cm^2) CMOS-integrated solid-state cooling still trails liquid cooling\ncompeting_approaches: Phonon-glass electron-crystal (PGEC) & topological-insulator thermoelectrics (Bi2Te3/SnSe/Mg3Sb2 superlattices); multilayer ferroelectric polymer/ceramic electrocaloric heat pumps (demonstrating >20 K spans in 2024-2025!); active thermal switches"
+}

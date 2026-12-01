@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_054",
+  "title": "Hilbert's 12th Problem (Explicit Class Field Theory & General Stark Conjectures)",
+  "statement": "Construct explicit analytic special values (generalizing e^{2πiz} and modular j-invariants) that generate all finite abelian extensions of an arbitrary non-totally-real number field K?",
+  "field": "Algebraic Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1900,
+  "originators": [
+    "David Hilbert & Harold Stark (1971)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-008",
+    "NT-031",
+    "NT-055",
+    "NT-056"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ number field K: explicitly generate K^{ab} via special analytic values / Stark units\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Hilbert's 12th Problem (Kronecker's Jugendtraum); Stark Conjectures; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Major breakthrough by Samit Dasgupta, Mahesh Kakde, Jesse Silliman & Jiuya Wang (2021–2024) proved the full Brumer-Stark conjecture and explicit class field theory for all TOTALLY REAL number fields; general non-totally-real fields (e.g., cubic fields of mixed signature and general CM/arbitrary K) remain open\ncompeting_approaches: p-adic Gross-Stark & Brumer-Stark formulas (Dasgupta-Kakde); archimedean Stark & Rubin-Stark conjectures; quantum modular forms & Shintani-Barnes cocycles (Darmon-Vonk rigid meromorphic cocycles)"
+}

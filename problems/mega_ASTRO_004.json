@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_004",
+  "title": "The Fermi Paradox & Search for Extraterrestrial Life / Technosignatures",
+  "statement": "Given tens of billions of Earth-sized habitable-zone exoplanets in our 13.8-billion-year-old Milky Way, why have we observed zero confirmed extraterrestrial biosignatures or technological civilizations?",
+  "field": "Astrobiology & SETI",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "Enrico Fermi / Frank Drake / Michael Hart / Robin Hanson (Great Filter)"
+  ],
+  "prize": {
+    "label": "Breakthrough Listen ($100M) / NASA Habitable Worlds Observatory",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-060",
+    "ASTRO-061",
+    "ASTRO-065",
+    "HUB:ABIOGENESIS",
+    "HUB:SIMULATION_HYP"
+  ],
+  "related": [],
+  "notes": "formal_expression: N = R_* · f_p · n_e · f_l · f_i · f_c · L   (Drake Equation: f_l, f_i, f_c, L span >10 orders of magnitude)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI detection; ML anomaly-detection pipelines screen petabytes of Breakthrough Listen radio/optical SETI data\nregistry_source: NASA Astrobiology Strategy / Breakthrough Listen / SETI Institute\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: JWST characterizes rocky and sub-Neptune exoplanet atmospheres, Europa Clipper is en route to Jupiter's ocean moon, and SKA + Breakthrough Listen + NASA Habitable Worlds Observatory will search hundreds of nearby worlds\ncompeting_approaches: Early Great Filter (rare abiogenesis / eukaryogenesis); Late Great Filter (AI/bio/nuclear existential self-destruction); Grabby Aliens (Hanson); subsurface icy-ocean biosphere isolation; Breakthrough Listen & Habitable Worlds Observatory"
+}

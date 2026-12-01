@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_030",
+  "title": "Greatest Prime Factor of n^2 + 1 Approaching n^{2 - ε} (Chebyshev–Hooley Frontier)",
+  "statement": "For every ε > 0, are there infinitely many integers n such that the largest prime factor P^+(n^2 + 1) exceeds n^{2 - ε} (approaching full primality of n^2 + 1)?",
+  "field": "Sieve & Analytic Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1895,
+  "originators": [
+    "Pafnuty Chebyshev / Christopher Hooley (modern frontier: Merikoski 2022)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:TWIN_PRIME",
+    "XNT-045",
+    "XNT-044"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ε > 0:  |{n ∈ ℤ+ : P^+(n^2 + 1) > n^{2 - ε}}| = ∞  (currently proven exponent: 1.279)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof beyond n^{1.279}; Jori Merikoski (2022) advanced the record to P^+(n^2 + 1) > n^{1.279}, far below the conjectured n^{2 - ε} (and Landau's n^2 + 1 primes)\nregistry_source: Hooley 1967 / de la Bretèche–Drappeau / Merikoski 2022\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: From Chebyshev's P^+(n^2+1)/n → ∞ and Hooley's n^{1.100} (1967), Deshouillers–Iwaniec reached n^{1.202} (1982) and Merikoski (2022) jumped to n^{1.279} via bilinear Kloosterman-sum bounds; crossing even n^{1.5} remains a major open barrier\ncompeting_approaches: Deshouillers–Iwaniec Kloosterman-sum spectral methods for Maass forms; de la Bretèche–Drappeau (2020, 1.2182) & Merikoski (2022, 1.279) bilinear Type-II sieve decompositions; Selberg eigenvalue conjecture"
+}

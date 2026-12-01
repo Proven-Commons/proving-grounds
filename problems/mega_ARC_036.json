@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_036",
+  "title": "Biomimetic Structural Morphogenesis: Translating Bone/Shell Topology into Buildable Architectural Shells",
+  "statement": "Topology-optimized compression shells and bone-like ribbed floor slabs use 50-70% less concrete and steel than flat slabs—yet bespoke curved formwork costs make them uneconomical; how can reusable flexible formwork and standardized kit-of-parts unlock ultra-material-efficient architecture at mass scale?",
+  "field": "Computational Architecture & Structural Morphology",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1917,
+  "originators": [
+    "D'Arcy Wentworth Thompson / Frei Otto / Philippe Block"
+  ],
+  "prize": {
+    "label": "IASS Spatial Structures / ETH NCCR Digital Fabrication",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-003",
+    "ENG-030",
+    "ARC-004",
+    "ARC-028",
+    "ARC-019"
+  ],
+  "related": [],
+  "notes": "formal_expression: Minimize Structural Material Mass (50-70% Cut via Funicular Thrust Networks) Subject to Zero-Waste Formwork Cost\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Computational Form-Finding & Fabrication Frontier\nregistry_source: IASS Shell & Spatial Structures / ETH Block Research Group\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Funicular ribbed floor systems (Rippmann/Block) proved >60% concrete savings in real pavilions and pilot buildings, yet conservative structural codes, MEP duct integration through curved ribs, and formwork reuse logistics slow mainstream adoption\ncompeting_approaches: Knitted cable-net tensioned textile formwork (ETH KnitCandela); dry-assembled unreinforced 3D-printed masonry vaults (Striatus); reusable robotic clay/wax/ice molds; automated funicular graphic-statics CAD"
+}

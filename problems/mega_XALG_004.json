@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XALG_004",
+  "title": "Grigorchuk's Gap Conjecture on Word Growth of Finitely Generated Groups",
+  "statement": "Is there a universal growth gap forbidding ANY finitely generated group from having word-growth function γ_G(n) strictly faster than every polynomial yet strictly slower than exp(√n)?",
+  "field": "Geometric & Asymptotic Group Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1989,
+  "originators": [
+    "Rostislav Grigorchuk"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XALG-017",
+    "XALG-002",
+    "XALG-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: γ_G(n) ≺ exp(√n)  ==>  G has polynomial growth (i.e., virtually nilpotent by Gromov's theorem)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; proved for residually nilpotent, solvable, and linear groups, while general finitely generated groups remain open between polynomial and exp(√n)\nregistry_source: Grigorchuk 1989 / Kourovka Notebook (#14.48) / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Shalom & Tao (2010) proved a superpolynomial gap up to n^{c (log log n)^c}, and Grigorchuk proved the full exp(√n) gap for residually solvable and residually nilpotent groups; closing the chasm from n^{(log log n)^c} up to exp(√n) for arbitrary finitely generated groups remains completely open\ncompeting_approaches: Shalom–Tao finitary Gromov polynomial-growth theorem (gives n^{c (log log n)^c} gap); Grigorchuk–Lubotzky–Mann residually-p proofs (gap at exp(√n)); Erschler–Zheng & Brieussel–Zheng intermediate-growth automata constructions"
+}

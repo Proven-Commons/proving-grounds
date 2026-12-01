@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_011",
+  "title": "Efficient Classical Verification of Quantum Computations Without Cryptographic Assumptions",
+  "statement": "Can a purely classical polynomial-time verifier unconditionally certify the output of a single untrusted quantum computer—without assuming post-quantum cryptographic hardness (LWE) or multiple entangled non-communicating provers?",
+  "field": "Quantum Verification & Complexity",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2004,
+  "originators": [
+    "Daniel Gottesman / Urmila Mahadev (2018) / Scott Aaronson"
+  ],
+  "prize": {
+    "label": "Quantum Complexity Core Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-001",
+    "QC-019",
+    "QC-040",
+    "HUB:BQP_NP",
+    "HUB:CRYPTO_OWF"
+  ],
+  "related": [],
+  "notes": "formal_expression: BQP ⊆? IP_{classical} (Unconditional, Single Quantum Prover)  vs.  Mahadev LWE-Conditional Verification\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No unconditional single-prover proof as of Nov 20, 2026 (Mahadev 2018 relies on LWE; MIP*=RE requires multiple provers)\nregistry_source: Aaronson Ten Semi-Grand Challenges / Quantum Complexity Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Mahadev's cryptographic protocol solves single-prover verification under LWE hardness, and peaked-circuit experiments offer practical near-term verifiability, yet unconditional information-theoretic single-prover verification stays open\ncompeting_approaches: Mahadev LWE trapdoor-claw-free verification; MIP* = RE (Ji-Natarajan-Vidick-Wright-Yuen 2020) multi-prover delegation; peaked random-circuit verifiable quantum supremacy (Aaronson-Zhang); information-theoretic blind verification"
+}

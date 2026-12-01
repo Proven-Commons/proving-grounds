@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_046",
+  "title": "Universality vs. Environmental Variation of the Stellar Initial Mass Function (IMF) & Pop III Stars",
+  "statement": "Why does the Stellar Initial Mass Function appear nearly universal (Salpeter/Chabrier) across diverse local environments yet seemingly turn bottom-heavy in massive elliptical cores and top-heavy in primordial metal-free Pop III stars?",
+  "field": "Star Formation & First Stars",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1955,
+  "originators": [
+    "Edwin Salpeter, Pavel Kroupa, Gilles Chabrier & Pieter van Dokkum"
+  ],
+  "prize": {
+    "label": "JWST / ESO ELT / NASA Roman Space Telescope",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-012",
+    "ASTRO-022",
+    "ASTRO-048",
+    "ASTRO-013"
+  ],
+  "related": [],
+  "notes": "formal_expression: dN/dM ∝ M^{-α}  (Salpeter α = 2.35 for M > 1 M_☉);   M_{Pop III} ~ 10–1000 M_☉ (never directly observed!)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; JWST lensing searches for zero-metallicity Population III stars and giant-elliptical spectra actively probe IMF shifts\nregistry_source: Astro2020 First Stars & Star Formation / JWST Pop III Searches\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: JWST detected tentative He II emission hints near GN-z11 and extreme nitrogen-enriched z > 10 galaxies pointing toward supermassive/top-heavy early stars, yet an unambiguous zero-metallicity Population III stellar population remains unconfirmed\ncompeting_approaches: JWST gravitational-lensing hunts for He II λ1640 zero-metallicity Pop III halos (e.g., GN-z11 halo candidate); Roman/Rubin pair-instability supernova surveys; radiation-MHD gravoturbulent fragmentation simulations"
+}

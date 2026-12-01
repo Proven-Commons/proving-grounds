@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_052",
+  "title": "Degree–Diameter Problem for Graphs Beyond Moore Bounds",
+  "statement": "For fixed diameter k ≥ 2 and maximum degree Δ → ∞, what is the exact largest order N(Δ, k) of a graph with max degree Δ and diameter k—in particular, does N(Δ, k) achieve c_k Δ^k with c_k → 1 or strictly smaller than the Moore bound Δ^k?",
+  "field": "Extremal & Algebraic Graph Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "Bernard Elspas / Alan Hoffman & Robert Singleton / Mirka Miller & Jozef Širáň"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-051",
+    "COMB-050",
+    "COMB-026",
+    "GEOM-060"
+  ],
+  "related": [],
+  "notes": "formal_expression: N(Δ, k) = max { |V(G)| : Δ(G) ≤ Δ, diam(G) ≤ k }  vs.  Moore bound M(Δ, k) ~ Δ^k\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No general asymptotic closure; evolutionary/AI and Cayley-voltage-graph searches continually raise finite table entries while asymptotic gaps for diameter k ≥ 6 stay huge.\nregistry_source: Miller-Širáň Dynamic Survey on Moore Graphs and the Degree/Diameter Problem\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Asymptotic Moore ratio 1 is achieved ONLY for diameter k = 2 (Brown graphs), k = 3, and k = 5 (via generalized polygons); for k = 4 and all k ≥ 6, the best known constructions fall exponentially short of Δ^k, and exact defect-2 limits stay open.\ncompeting_approaches: Bannai-Ito & Damerell non-existence of Moore graphs for k ≥ 3; Erdős-Fajtlowicz-Hoffman (1980) defect-1 non-existence for k=2; Šiagiová-Širáň / Canale-Gómez / Delorme Cayley & voltage-graph constructions (~(Δ/1.58)^k for large k); generalized polygons for k = 2, 3, 5"
+}

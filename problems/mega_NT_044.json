@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_044",
+  "title": "Uniformity in Mordell's Conjecture (Caporaso-Harris-Mazur)",
+  "statement": "Does there exist a uniform constant B(g, K) bounding the number of K-rational points |C(K)| across all smooth projective curves C of genus g >= 2 over a number field K?",
+  "field": "Diophantine Geometry",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1997,
+  "originators": [
+    "Lucia Caporaso, Joe Harris & Barry Mazur"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-043",
+    "NT-037",
+    "NT-039",
+    "NT-067"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀g ≥ 2, ∀ number field K, ∃B(g, K):  ∀C/K of genus g,  |C(K)| ≤ B(g, K)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Uniform Mordell Conjecture; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Major breakthrough by Dimitrov-Gao-Habegger (2021) & Kühne (2021) proved |C(K)| <= c(g, [K:Q])^(1 + rank J(K)); removing dependence on the Jacobian Mordell-Weil rank remains open\ncompeting_approaches: Dimitrov-Gao-Habegger height inequality & Betti map rank; Kühne uniform Bogomolov theorem; Chabauty-Coleman-Kim explicit bounds"
+}

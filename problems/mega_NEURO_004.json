@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_004",
+  "title": "Mechanistic Neural Correlates of Consciousness (IIT vs. GNWT vs. Recurrent Processing / COGITATE)",
+  "statement": "Which exact minimal thalamocortical circuit architecture, recurrent feedback dynamics, and brain zones are strictly necessary and sufficient for conscious perception versus unconscious sensory processing?",
+  "field": "Systems & Cognitive Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1990,
+  "originators": [
+    "Francis Crick & Christof Koch / Stanislas Dehaene / Giulio Tononi / Victor Lamme"
+  ],
+  "prize": {
+    "label": "Templeton Accelerating Research on Consciousness (COGITATE)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-001",
+    "NEURO-005",
+    "NEURO-006",
+    "NEURO-010",
+    "NEURO-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: Posterior Hot-Zone Φ_{max} (IIT) vs. Frontoparietal Ignition (GNWT) vs. Local Recurrent Processing\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Multi-site adversarial fMRI/MEG/iEEG tests (COGITATE Nature 2025) falsified core predictions of both IIT and GNWT; revised mechanistic NCC remains open\nregistry_source: COGITATE Consortium (Nature 2025) / Templeton ARC\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: COGITATE (Nature 2025, 256 subjects across fMRI, MEG, and intracranial EEG) challenged both flagship theories—finding sustained posterior visual-content representation without predicted IIT posterior gamma synchrony and without GNWT prefrontal offset ignition\ncompeting_approaches: Global Neuronal Workspace Theory (GNWT); Integrated Information Theory (IIT 4.0); Recurrent Processing Theory (Lamme); Higher-Order Thought (Lau); Attention Schema Theory (Graziano)"
+}

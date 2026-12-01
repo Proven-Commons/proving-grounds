@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_058",
+  "title": "Anomalous Non-Gaussian Diffusion, Ergodicity Breaking & Lévy Transport in Crowded Media",
+  "statement": "What unified microscopic transport framework predicts when crowded viscoelastic environments (living cytoplasm, porous rocks, glasses, plasmas) exhibit Brownian-yet-non-Gaussian diffusion, weak ergodicity breaking (time average ≠ ensemble average), or superdiffusive Lévy flights?",
+  "field": "Anomalous Transport & Soft Non-Equilibrium Matter",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1999,
+  "originators": [
+    "Ralf Metzler, Joseph Klafter, Eli Barkai & Igor Sokolov"
+  ],
+  "prize": {
+    "label": "Anomalous Diffusion (AnDi) Benchmark & Biophysical Transport Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-054",
+    "CM-002",
+    "CHEM-014",
+    "HUB:WHOLE_CELL"
+  ],
+  "related": [],
+  "notes": "formal_expression: ⟨Δx^2(t)⟩ ~ K_α t^α (α ≠ 1)   or   ⟨Δx^2⟩ ~ t  with non-Gaussian exponential tails P(x,t) ~ exp(-|x|/λ(t))\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; single-particle tracking ML (AnDi Challenge) infers anomalous exponents from noisy trajectories\nregistry_source: Physics Reports (Metzler et al.) / Anomalous Diffusion (AnDi) International Benchmark\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Brownian-yet-non-Gaussian diffusion is ubiquitous in biological cells and colloidal suspensions and is phenomologically captured by diffusing-diffusivity models, yet deriving its microscopic origin and first-passage reaction rates in heterogeneous active cells remains open\ncompeting_approaches: Diffusing-diffusivity models (Chubinsky–Slater / Chechkin); fractional Fokker–Planck & continuous-time random walks; AnDi ML single-particle trajectory classification challenges; intracellular single-molecule optical tracking"
+}

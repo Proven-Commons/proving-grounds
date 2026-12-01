@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_048",
+  "title": "Manin's Conjecture on Rational Points of Bounded Height on Fano Varieties",
+  "statement": "Outside an explicitly characterized thin exceptional subset Z, do K-rational points of anticanonical height <= H on a Fano variety X grow as c_Peyre · H^a (log H)^(b-1)?",
+  "field": "Diophantine Geometry",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1989,
+  "originators": [
+    "Yuri Manin (refined by Peyre, Batyrev-Tschinkel & Lehmann-Tanimoto)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-049",
+    "NT-058",
+    "NT-064",
+    "NT-042"
+  ],
+  "related": [],
+  "notes": "formal_expression: N(X \\ Z, -K_X, H)  ~  c_{X,H} · H · (log H)^{ρ(X)-1}\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Batyrev-Manin-Peyre Conjecture; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Naive Zariski-closed version failed (Batyrev-Tschinkel 1996); refined thin-set version proved for toric, flag, equivariant compactifications, and smooth low-degree hypersurfaces in many variables; general cubic surfaces and del Pezzo varieties remain wide open\ncompeting_approaches: Hardy-Littlewood circle method; universal torsors (Salberger, Browning); height zeta functions & harmonic analysis on adelic groups; Lehmann-Tanimoto geometric exceptional sets"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_025",
+  "title": "Full-Ocean-Depth (11 km) Transparent & Metallic Pressure Hull Fatigue & Implosion Mechanics",
+  "statement": "At 11,000 m depth (110 MPa hydrostatic pressure), tiny geometric imperfections or cyclic micro-cracking trigger millisecond catastrophic buckling implosions; how can we certify low-cost, lightweight, reusable composite or glass/ceramic deep-sea hulls for continuous abyssal exploration?",
+  "field": "Ocean & Subsea Mechanical Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1960,
+  "originators": [
+    "Jacques Piccard & Don Walsh / Woods Hole Deep Submergence Engineers"
+  ],
+  "prize": {
+    "label": "ASME PVHO Standards / Deep Ocean Exploration Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-001",
+    "ENG-024",
+    "GEO-047",
+    "ENG-039",
+    "HUB:FRACTURE"
+  ],
+  "related": [],
+  "notes": "formal_expression: P_ext = 110 MPa: Nonlinear Imperfection-Sensitive Shell Buckling P_cr << P_classical (Knockdown Factor)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Deep-Sea Structural Mechanics Frontier\nregistry_source: MTS / ASME PVHO / UN Ocean Decade Engineering\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Following the 2023 Titan carbon-fiber hull implosion, certification bodies reaffirmed deep distrust of cyclic compressive delamination in filament-wound composite hulls; affordable deep-rated transparent acrylic/glass hulls remain thickness-limited\ncompeting_approaches: Monolithic sintered alumina/borosilicate syntactic ceramic spheres; automated acoustic-emission health monitoring; flaw-tolerant forged titanium spheres; soft oil-filled pressure-compensated autonomous ROVs"
+}

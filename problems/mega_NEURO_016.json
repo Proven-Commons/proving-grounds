@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_016",
+  "title": "Neural Mechanisms of Metacognition, Introspective Self-Awareness & Predictive Self-Models",
+  "statement": "How do anterior prefrontal (BA10) and interoceptive-insular circuits monitor the brain's own perceptual/memory uncertainty, construct a transparent continuous 'self-model', and lose insight during anosognosia or psychosis?",
+  "field": "Cognitive & Computational Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1979,
+  "originators": [
+    "John Flavell / Stephen Fleming / Hakwan Lau / Thomas Metzinger / Anil Seth"
+  ],
+  "prize": {
+    "label": "Wellcome Trust / ERC Metacognition Grants",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-001",
+    "NEURO-004",
+    "NEURO-012",
+    "NEURO-055",
+    "HUB:AI_ALIGNMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: First-Order Decision State x --> Second-Order Confidence Calibration P(Correct | x, Noise) + Predictive Self-Model\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Bayesian confidence-calibration circuits are mapped in human aPFC; why self-models produce the felt sense of being a unified 'I' remains unsolved\nregistry_source: Metacognition & Self-Model Neuroscience\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Single-neuron recordings in human patients separated domain-general metacognitive confidence cells from domain-specific sensory cells, yet how self-monitoring generates first-person ownership ('mineness') and breaks down in schizophrenia remains open\ncompeting_approaches: Bayesian hierarchical metacognitive efficiency (meta-d', Fleming); single-neuron human medial-frontal confidence/error tracking (Rutishauser); predictive interoceptive 'Beast Machine' self-models (Seth); rubber-hand/full-body ownership illusions (Blanke)"
+}

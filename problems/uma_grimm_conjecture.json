@@ -1,0 +1,50 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_grimm_conjecture",
+  "title": "Grimm's Conjecture",
+  "statement": "Consecutive composite numbers can be assigned distinct prime divisors, one dividing each.",
+  "field": "Number Theory",
+  "subfields": [
+    "Distinct Prime Factors"
+  ],
+  "tags": [
+    "primes",
+    "consecutive",
+    "factorization"
+  ],
+  "year_posed": 1969,
+  "originators": [
+    "Carl Albert Grimm"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 78,
+    "centrality": 32,
+    "tractability": 33,
+    "css": 51.3,
+    "rank": 113,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/grimm-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [
+    "lts:Grimm.grimm_conjecture"
+  ],
+  "notes": null
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_018",
+  "title": "Fine-Grained Complexity: ETH, SETH & 3SUM Tightness Hypotheses",
+  "statement": "Does k-SAT require 2^{(1−o(1))n} time as k → ∞ (SETH) and 2^{Ω(n)} for 3-SAT (ETH), and does 3SUM require n^{2−o(1)} time—implying exact tight quadratic barriers for Edit Distance, Longest Common Subsequence, Orthogonal Vectors, and Dynamic Graph Problems?",
+  "field": "Fine-Grained Complexity & Algorithms",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2001,
+  "originators": [
+    "Russell Impagliazzo & Ramamohan Paturi (ETH/SETH) / Anka Gajentaan & Mark Overmars (3SUM)"
+  ],
+  "prize": {
+    "label": "Fine-Grained Complexity Core Program",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-017",
+    "CS-001",
+    "CS-042",
+    "CS-060",
+    "LOG-033"
+  ],
+  "related": [],
+  "notes": "formal_expression: 3-SAT ∉ 2^{o(n)} (ETH);   k-SAT ∉ O((2−ε)^n) (SETH);   3SUM ∉ O(n^{2−ε})   (Chan 2018: O(n² (log log n)^{O(1)} / log² n))\nstatus_2026: AI Proof Claim (Fall/Nov 2026) — Under Verification\nai_verification_nov2026: Under active audit (Nov 2026) — Fall 2026 AI-targeted proof claims on 3SUM/ETH fine-grained reductions & bounds currently under skeptical peer verification & formalization audit\nregistry_source: Fine-Grained Complexity Registry (Vassilevska Williams / ProofAtlas 2026)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Hundreds of polynomial algorithms in genomics, strings, and geometry sit tightly locked to SETH and 3SUM; Fall 2026 AI-targeted proof claims addressing 3SUM/ETH barriers sparked intense verification audits, while no consensus unconditional separation or refutation stands verified\ncompeting_approaches: Backurs–Indyk SETH-hardness of Edit Distance; Chan–Lewenstein additive-combinatorics log-shaving for 3SUM; Carmosino et al. Non-Deterministic SETH (NSETH) refutation barriers; Fall 2026 AI-assisted proof claims on 3SUM/ETH under community audit"
+}

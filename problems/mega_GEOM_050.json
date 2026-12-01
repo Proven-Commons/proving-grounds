@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_050",
+  "title": "Zeeman's Collapsibility Conjecture",
+  "statement": "For every finite contractible 2-dimensional CW complex K (even non-collapsible ones like the dunce hat), is the product K × [0, 1] always combinatorially collapsible?",
+  "field": "Combinatorial & Piecewise-Linear Topology",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "E. Christopher Zeeman"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-047",
+    "GEOM-049",
+    "GEOM-051",
+    "GEOM-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: K finite contractible 2-complex  ==>  K × I ↘ pt (collapsible)?\nstatus_2026: Completely Open\nai_verification_nov2026: No credible AI proof claim; discrete Morse theory & SAT collapse searches test individual spines without settling the conjecture.\nregistry_source: Zeeman (1964) On the Dunce Hat / Kirby Problem List\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Famous because Zeeman proved it implies the 3D Poincaré conjecture; even after Perelman solved 3D Poincaré (2003), Zeeman's conjecture remains wide open (and false for non-standard 2-complexes if Andrews-Curtis fails in certain families).\ncompeting_approaches: Gillman-Rolfsen equivalence to special-spine 3-manifold theory; Matveev-Piergallini & Hog-Angeloni-Metzler handle calculus; discrete Morse theory; Andrews-Curtis counterexample links"
+}

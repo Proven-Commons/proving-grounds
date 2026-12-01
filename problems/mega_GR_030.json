@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_030",
+  "title": "Higher-Dimensional Black Hole Classification & Gregory–Laflamme Instability Fate",
+  "statement": "What is the complete classification of stationary black hole horizon topologies in D ≥ 5 dimensions (black rings, Saturns, multi-rings), and does generic Gregory–Laflamme black-string pinch-off violate Weak Cosmic Censorship?",
+  "field": "Higher-Dimensional General Relativity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1993,
+  "originators": [
+    "Ruth Gregory & Raymond Laflamme / Roberto Emparan & Harvey Reall (2002)"
+  ],
+  "prize": {
+    "label": "Mathematical Relativity Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-004",
+    "GR-019",
+    "GR-027",
+    "GR-056"
+  ],
+  "related": [],
+  "notes": "formal_expression: D = 4: S^2 unique (Hawking)  vs.  D = 5: S^3, S^1×S^2 (Black Ring), S^3 ∪ S^1×S^2 (Black Saturn)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI classification; complete taxonomy of D ≥ 5 stationary horizons and generic pinch-off violation of WCC stays open\nregistry_source: Higher-Dimensional Black Hole Relativity Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Numerical simulations demonstrated fractal satellite-bead pinch-off of 5D black strings and thin black rings forming classical naked singularities in D≥5, yet a complete analytical classification of D≥5 stationary solutions remains open\ncompeting_approaches: Large-D effective black-hole membrane theory (Emparan–Suzuki–Tanabe); 5D/6D adaptive numerical relativity simulations (Lehner–Pretorius, Figueras–Kunesch–Tunyasuvunakool); solution-generating integrability"
+}

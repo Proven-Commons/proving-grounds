@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_024",
+  "title": "Modern Hilbert's Second Problem: Constructive Consistency Beyond Gentzen",
+  "statement": "Given Gödel's Second Incompleteness Theorem, what is the maximal fragment of classical mathematics (beyond Peano Arithmetic and predicative analysis) whose consistency can be justified by genuinely constructive, non-circular epistemic means?",
+  "field": "Proof Theory & Foundations",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1900,
+  "originators": [
+    "David Hilbert / Kurt Gödel / Gerhard Gentzen"
+  ],
+  "prize": {
+    "label": "Hilbert's 2nd Problem",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-023",
+    "LOG-038",
+    "LOG-040",
+    "LOG-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: Con(Z_2), Con(ZFC) via constructive / functional-interpretation / realizability frameworks ?\nstatus_2026: Independent / Undecidable Suspected\nai_verification_nov2026: None — foundational metamathematical boundary\nregistry_source: Hilbert's 23 Problems (#2)\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Constructive interpretations exist for strong subsystems of analysis and constructive set theory CZF, yet a conceptually transparent constructive grounding for full impredicative Z₂ or ZFC remains an open foundational challenge\ncompeting_approaches: Gödel Dialectica functional interpretation (Kohlenbach); Krivine classical realizability; Martin-Löf type theory & inductive-recursive universes; Feferman's predicative unfolding"
+}

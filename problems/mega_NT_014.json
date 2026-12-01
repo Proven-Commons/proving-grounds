@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_014",
+  "title": "Artin's Holomorphy Conjecture",
+  "statement": "Does the Artin L-function L(s, ρ) associated to every nontrivial irreducible finite-dimensional complex representation ρ of Gal(K/F) extend to an entire function on C?",
+  "field": "Analytic & Algebraic Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1923,
+  "originators": [
+    "Emil Artin"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-008",
+    "NT-015",
+    "NT-035",
+    "ALG-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: ρ ∈ Irr(Gal(K/F)) \\ {1}  ==>  L(s, ρ) holomorphic on all of ℂ\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Artin L-Functions; Langlands Program; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for 1-dimensional (Artin reciprocity), solvable octahedral/tetrahedral GL_2 (Langlands-Tunnell), and odd icosahedral representations over Q (Khare-Wintenberger, Kisin); general even 2D and higher-dimensional non-solvable representations remain open\ncompeting_approaches: Strong Artin conjecture via Langlands automorphy (Langlands-Tunnell); potential automorphy & Brauer induction; p-adic modularity lifting theorems"
+}

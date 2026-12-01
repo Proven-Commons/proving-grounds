@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_009",
+  "title": "Hajós's Cycle Decomposition Conjecture for Eulerian Graphs",
+  "statement": "Can the edge set of EVERY simple Eulerian (all-even-degree) graph G on n vertices be partitioned into at most ⌊(n - 1) / 2⌋ edge-disjoint cycles?",
+  "field": "Graph Decomposition",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1968,
+  "originators": [
+    "György Hajós (reported by László Lovász 1968)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XCOMB-008",
+    "XCOMB-010",
+    "XCOMB-004"
+  ],
+  "related": [],
+  "notes": "formal_expression: G simple Eulerian on n vertices  ==>  E(G) = C_1 ⊔ ... ⊔ C_k  with  k ≤ ⌊(n - 1) / 2⌋\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for general Eulerian graphs; proved for planar, projective-planar, Δ ≤ 4, and large dense graphs (Girão–Granet–Kühn–Lo–Osthus), leaving sparse non-planar Eulerian graphs open\nregistry_source: Lovász 1968 / Granville–Moisiadis / Girão–Granet–Kühn–Lo–Osthus\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for all planar and projective-planar graphs, small treewidth/pathwidth graphs, Δ ≤ 4, and sufficiently large dense Eulerian graphs; for arbitrary sparse non-planar Eulerian graphs, even proving an O(n) cycle decomposition bound (without the log* n factor of Bucić–Montgomery 2023) remains open\ncompeting_approaches: Seymour (1981) planar-graph proof; Fan–Xu projective-planar proof; Girão–Granet–Kühn–Lo–Osthus (2020) linear-factor absorption for dense Eulerian graphs; Bucić–Montgomery (2023) O(n log* n) general decomposition"
+}

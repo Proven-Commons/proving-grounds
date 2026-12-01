@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_006",
+  "title": "Endogenous Growth Slowdown: Are Ideas Getting Harder to Find? (Declining Research Productivity)",
+  "statement": "Across semiconductors, crop yields, oncology drugs (Eroom's Law), and macro TFP, research productivity per scientist has fallen ~5% annually for decades—is knowledge inherently exponentially harder to uncover ('fishing out'), or can autonomous AI discovery and institutional reform reverse the slowdown?",
+  "field": "Growth Theory & Economics of Science",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2020,
+  "originators": [
+    "Paul Romer / Charles I. Jones / Nicholas Bloom, John Van Reenen & Michael Webb"
+  ],
+  "prize": {
+    "label": "NBER / Metascience & Innovation Economics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-005",
+    "ECON-014",
+    "ECON-048",
+    "HUB:DRUG_DESIGN",
+    "HUB:POST_MOORE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Idea Production:  Ȧ/A = α · S_R · A^{-β}   with Empirical β > 0 (Exponentially Rising R&D Needed for Constant Growth)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: AI Scientific Automation Tested as Counterforce — Macro Reversal Unproven\nregistry_source: American Economic Review (Bloom et al. 2020) / NBER Innovation\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Combined with plunging global fertility (shrinking future researcher pools, Jones 'Empty Planet' model), whether AI scientists can permanently decouple idea discovery from human headcount has become one of macroeconomics' central open questions\ncompeting_approaches: Semi-Endogenous Growth Theory (Jones: demographic limits constrain growth!); Burden of Knowledge & Specialization (Ben Jones); AI-Driven Automated Science & Closed-Loop Labs; Metascience Funding Reform (lotteries, fast grants, FROs)"
+}

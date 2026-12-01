@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_084",
+  "title": "Zaremba's Conjecture on Bounded Continued Fractions",
+  "statement": "Does there exist an absolute constant A (conjecturally A = 5) such that every positive integer q is the denominator of a reduced fraction p/q whose continued fraction partial quotients are all <= A?",
+  "field": "Diophantine Approximation & Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "Stanisław K. Zaremba"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-073",
+    "NT-083",
+    "NT-025",
+    "NT-079"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃A (conj. A = 5): ∀q ∈ ℤ_{>0}, ∃p coprime to q with p/q = [0; a_1,...,a_k], all a_i ≤ A\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Zaremba's Conjecture (1971); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Jean Bourgain & Alex Kontorovich (2014) proved a density-1 version for A = 50 (lowered to A = 5 by Huang 2015); recent preprints by Ilya Shkredov and Xin Zhang advanced new frameworks targeting full all-integers resolution, currently undergoing peer review\ncompeting_approaches: Bourgain-Kontorovich affine sieve & thin semigroup orbital circle method; Patterson-Sullivan Hausdorff dimension of Cantor sets; Shkredov-Zhang additive-combinatorial sum-product bounds"
+}

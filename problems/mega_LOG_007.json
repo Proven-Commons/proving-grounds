@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_007",
+  "title": "Cardinal Characteristics of the Continuum & Cichoń's Maximum Beyond ℵ_ω",
+  "statement": "Which simultaneous inequalities among the classical cardinal invariants of measure, category, and combinatorics (Cichoń's diagram, reaping/splitting/tower/ultrafilter numbers) are ZFC-consistent without large cardinals or with singular continuum?",
+  "field": "Forcing & Real-Line Set Theory",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Jacek Cichoń / Martin Goldstern, Jakob Kellner & Saharon Shelah"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-001",
+    "LOG-006",
+    "LOG-009",
+    "LOG-011"
+  ],
+  "related": [],
+  "notes": "formal_expression: Cichoń's Maximum:  ℵ_1 < add(𝒩) < cov(𝒩) < 𝔟 < non(ℳ) < cov(ℳ) < 𝔡 < non(𝒩) < cof(𝒩) < 𝔠   (without large cardinals?)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active forcing-iteration frontier\nregistry_source: Set Theory of the Reals Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Goldstern–Kellner–Shelah (2019–2023) separated all 10 entries of Cichoń's diagram (first with large cardinals, then without using submodels); full constellation consistency with Van Douwen invariants & singular 𝔠 remains open\ncompeting_approaches: Boolean ultrapowers & finitely additive measure forcing (Goldstern–Kellner–Shelah); creature forcing; ultrafilter limits eliminating strongly compact hypotheses"
+}

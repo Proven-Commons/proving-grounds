@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_003",
+  "title": "Tabletop Laboratory Quantum-Gravity Entanglement Tests (BMV Experiment)",
+  "statement": "Can two mesoscopic micro-diamonds (~10^-14 kg) placed in ~100 μm spatial superposition become measurably entangled solely via their mutual Newtonian gravitational attraction—directly ruling out classical gravity without Planck-energy colliders?",
+  "field": "Quantum Information & Fundamental Physics",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2017,
+  "originators": [
+    "Sougato Bose, Chiara Marletto, Vlatko Vedral & Collaborators"
+  ],
+  "prize": {
+    "label": "QGEM / Fundamental Quantum Gravity Grants",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-009",
+    "QC-030",
+    "HUB:QUANTUM_GRAVITY",
+    "HUB:QM_MEASUREMENT"
+  ],
+  "related": [],
+  "notes": "formal_expression: LOCC Theorem: Classical Gravity Cannot Entangle  ==>  Δφ = G m^2 t / (ℏ d) ~ O(1) ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Open experimental physics frontier; requires heroic Casimir-shielded mesoscopic interferometry\nregistry_source: QGEM / Tabletop Quantum Gravity Consortia\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Micron-scale nanoparticles have been cooled to motional quantum ground states, yet generating ~100 μm spatial superpositions of 10^-14 kg masses while suppressing Casimir forces 10^8× stronger than gravity remains an unsolved experimental tour de force\ncompeting_approaches: Levitated NV-center nanodiamond Stern-Gerlach interferometry; superconducting optomechanical mirrors; Faraday-shielded cryogenic ultra-high-vacuum Casimir-Polder suppression"
+}

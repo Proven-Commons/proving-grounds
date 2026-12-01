@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_060",
+  "title": "Neurobiology of Functional Neurological Disorders (FND) & Mind–Body Predictive Symptom Generation",
+  "statement": "How can structurally intact human nervous systems generate genuinely involuntary paralysis, blindness, tremor, and non-epileptic seizures (FND)—the second most common neurology outpatient diagnosis—via aberrant top-down predictive priors and disrupted motor-agency circuits?",
+  "field": "Clinical Neurology & Predictive Cognitive Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1887,
+  "originators": [
+    "Jean-Martin Charcot / Jon Stone / Mark Edwards / David Perez"
+  ],
+  "prize": {
+    "label": "Functional Neurological Disorder Society / NIH NINDS",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-007",
+    "NEURO-024",
+    "NEURO-016",
+    "MED-050",
+    "NEURO-055"
+  ],
+  "related": [],
+  "notes": "formal_expression: Intact Structural Wiring + Overweighted Top-Down Priors (Salience/rTPJ/SMA) ==> Involuntary Neurological Deficit\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Functional MRI reveals aberrant rTPJ agency and salience-motor connectivity; reversing severe genuine paralysis/seizures without structural lesions remains a clinical challenge\nregistry_source: Functional Neurological Disorder Society / Clinical Neurology Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Neuroimaging confirmed reproducible right-TPJ agency-network and amygdala-motor-area hyperconnectivity distinguishing FND from feigning, reframing FND as a 'software/predictive-network' brain disorder—yet standardized biomarker-guided durable cures remain limited\ncompeting_approaches: Predictive-processing aberrant prior-weighting framework (Edwards/Friston); rTPJ sense-of-agency disconnection neuroimaging; multidisciplinary motor-retraining physiotherapy & neuromodulation (TMS) restoring intact voluntary pathways"
+}

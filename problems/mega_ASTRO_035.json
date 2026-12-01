@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_035",
+  "title": "Cooling Flow Problem in Galaxy Cluster Cores & AGN Mechanical Feedback",
+  "statement": "How does mechanical energy injected by a tiny central supermassive black hole's radio jets couple smoothly and isotropically across 100-kpc hot intracluster plasma to halt runaway radiative cooling without overheating cluster cores?",
+  "field": "Galaxy Clusters & Plasma Astrophysics",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1977,
+  "originators": [
+    "Andrew Fabian, Paul Nulsen & XMM-Newton / Chandra / Hitomi / XRISM Collaborations"
+  ],
+  "prize": {
+    "label": "JAXA-NASA XRISM / ESA NewAthena / Chandra",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-024",
+    "ASTRO-030",
+    "HUB:TURBULENCE",
+    "HUB:FUSION_PLASMA"
+  ],
+  "related": [],
+  "notes": "formal_expression: L_X ~ 10^{45} erg/s  (t_{cool} < 1 Gyr)   balanced within ~10% by   P_{cav} = 4 p V / t_{buoy}\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; XRISM's 5 eV X-ray microcalorimeter is directly measuring intracluster turbulence for the first time\nregistry_source: Chandra / XRISM / NewAthena Galaxy Cluster Science Case\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Hitomi and XRISM revealed surprisingly gentle turbulence (~150–200 km/s) in cool-core cluster centers, ruling out violent shock disruption and sharpening the mystery of how narrow bipolar AGN jets distribute heat isotropically across 100 kpc\ncompeting_approaches: XRISM Resolve microcalorimeter turbulent-velocity mapping (Perseus, Centaurus, Abell 2029); buoyant X-ray cavity sound waves, internal gravity waves & cosmic-ray streaming; chaotic cold accretion self-regulation loops"
+}

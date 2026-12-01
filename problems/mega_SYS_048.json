@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_048",
+  "title": "Autonomous Disaster-Response & Urban Search-and-Rescue Robotics Across Rubble, Smoke & Collapsed Structures",
+  "statement": "Can ruggedized autonomous ground, snake, and aerial robots rapidly enter unstable collapsed earthquakes/wildfires/nuclear sites—penetrating dense smoke, clearing shifting debris, locating trapped survivors via vital-sign radar, and stabilizing hazards without endangering human rescuers?",
+  "field": "Emergency & Field Robotics",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2001,
+  "originators": [
+    "Robin Murphy / DARPA Robotics Challenge (Fukushima 2011) / Rescue Robotics Community"
+  ],
+  "prize": {
+    "label": "DARPA Robotics & SubT Legacy / XPRIZE Wildfire",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-005",
+    "SYS-011",
+    "SYS-012",
+    "SYS-025",
+    "HUB:EARTHQUAKES"
+  ],
+  "related": [],
+  "notes": "formal_expression: Unstable Yielding Rubble + Zero Comms + Smoke/Radiation/Fire  ==>  Autonomous Victim Triage & Heavy Stabilization\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active high-stakes field-robotics gap; real disaster rubble, shifting debris, radiation, dense smoke & dead comms still defeat lab-proven humanoids and drones\nregistry_source: DARPA DRC & SubT Legacy / RoboCup Rescue Grand Challenges\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Quadrupeds and small tactical drones now assist fire/police reconnaissance routinely, yet autonomous manipulation of heavy unstable debris, multi-hour survival in extreme heat/radiation, and unassisted victim extraction in real collapsed buildings remain unsolved\ncompeting_approaches: Hybrid legged-tracked-snake-drone heterogeneous rescue teams; ultra-wideband radar & thermal vital-sign through-rubble detection; self-deploying wireless mesh breadcrumb relays; shared-autonomy supervisory control over low-bitrate links"
+}

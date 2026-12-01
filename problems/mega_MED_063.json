@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_063",
+  "title": "Spaceflight Medicine: Countermeasures Against Microgravity Neuro-Ocular Syndrome, Cosmic Radiation & Bone Loss",
+  "statement": "How can humans survive multi-year deep-space transit to Mars without irreversible Spaceflight-Associated Neuro-Ocular Syndrome (SANS), accelerated renal-tubule remodeling/kidney stones, bone/muscle wasting, and carcinogenic/neurodegenerative Galactic Cosmic Ray (heavy-ion HZE) damage?",
+  "field": "Aerospace Medicine & Radiation Biology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1961,
+  "originators": [
+    "NASA Human Research Program / Christopher Mason / Scott Kelly Twins Study"
+  ],
+  "prize": {
+    "label": "NASA Human Research Program / TRISH (Translational Research Institute for Space Health)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-046",
+    "BIO-047",
+    "MED-057",
+    "MED-011",
+    "HUB:SPACE_PROPULSION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Deep-Space Mars Mission (~1 Sv GCR HZE Ions + 3 yr 0g) ==> Zero Permanent SANS, Kidney, Cancer & Cognitive Injury?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Inspiration4 / Space Omics Medical Atlas (Nature June 2024, 40+ papers) mapped acute microgravity telomere/kidney/ocular shifts; protecting astronauts during 3-year Mars deep-space GCR/microgravity missions remains unsolved\nregistry_source: NASA Human Research Program / Nature June 2024 Space Omics & Medical Atlas (SOMA)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: The June 2024 Nature SOMA package (~40 papers) revealed rapid kidney structural remodeling under galactic cosmic radiation equivalents that could endanger Mars crews and confirmed pervasive fluid-shift eye flattening (SANS)—leaving multi-year deep-space medical survival an unresolved prerequisite for interplanetary settlement\ncompeting_approaches: Short-radius artificial-gravity centrifugation + lower-body negative-pressure fluid-shift countermeasures; radioprotective drugs & tardigrade-inspired DNA-repair countermeasures (Dsup/NAD+); closed-loop autonomous AI surgical/medical habitats; synthetic torpor transit"
+}

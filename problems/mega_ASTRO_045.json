@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_045",
+  "title": "Diffuse Interstellar Bands (DIBs): Unidentified Molecular Carriers of >500 Absorption Lines",
+  "statement": "What exact gas-phase organic molecules, polycyclic aromatic hydrocarbon (PAH) cations, carbon chains, or fullerene derivatives produce the >550 mysterious Diffuse Interstellar Bands seen across every sightline in the Milky Way and external galaxies?",
+  "field": "Astrochemistry & Interstellar Medium",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1922,
+  "originators": [
+    "Mary Lea Heger (1922) / John Maier (C_60+ Identification 2015)"
+  ],
+  "prize": {
+    "label": "IAU / Laboratory Astrochemistry Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-048",
+    "ASTRO-061",
+    "HUB:QUANTUM_CHEM",
+    "HUB:HOMOCHIRALITY"
+  ],
+  "related": [],
+  "notes": "formal_expression: >550 optical/NIR ISM absorption bands (400–1300 nm):  only 5 confirmed (C_{60}^+),  >545 unidentified!\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI identification; >98% of the >550 known interstellar bands remain unmatched to any laboratory molecule after a century\nregistry_source: IAU Astrochemistry & Interstellar Medium Grand Challenges\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Over a century after Mary Lea Heger's discovery, ionized buckminsterfullerene C_60+ accounts for just 5 bands (including 9632/9577 Å); helium-matrix cryogenic spectroscopy is systematically testing large PAH and fullerene-analogue cations\ncompeting_approaches: Cryogenic helium-tagged ion-trap gas-phase spectroscopy (Basel, Nijmegen, Hefei); JWST mid-IR PAH emission correlation; Gaia/SDSS/ELT giant DIB spatial maps; quantum-chemical excited-state spectral prediction of large carbon cations"
+}

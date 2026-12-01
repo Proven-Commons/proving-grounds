@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_046",
+  "title": "OEIS A113609 Conjecture: Existence of Non-Prime Prime-Power Twins (q, q+2) Beyond (25, 27)",
+  "statement": "Besides (25, 27) = (5^2, 3^3), does there exist any other pair of proper prime powers (p^a, r^b) with a, b >= 2 differing by 2 (a special case of Pillai's conjecture)?",
+  "field": "Catalan–Pillai Exponential Diophantine Equations",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "OEIS A113609 Contributors"
+  ],
+  "prize": {
+    "label": "OEIS A113609 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:ABC",
+    "HUB:BSD",
+    "HUB:TWIN_PRIME"
+  ],
+  "related": [],
+  "notes": "formal_expression: p^a - r^b = +/- 2  with p, r prime, a, b >= 2:  any solution beyond (5^2, 3^3)?\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: OEIS (OeisA113609.conjecture)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: No second solution exists below 10^18; Mihăilescu's method for gap 1 does not immediately transfer to gap 2.\ncompeting_approaches: Mihăilescu cyclotomic proof of Catalan's conjecture (gap 1), Baker's linear forms in logarithms, ABC-conjecture finiteness implications, modular Frey-Hellegouarch curves"
+}

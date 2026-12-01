@@ -1,0 +1,96 @@
+{
+  "schema": "proving-grounds-sources-lock/0.1",
+  "retrieved": "2026-11-30",
+  "sources": [
+    {
+      "name": "unsolved-mathematics",
+      "repo": "0thernes/unsolved-mathematics",
+      "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+      "paths": [
+        "data/problems.json",
+        "data/external/lefttosolve/items/"
+      ],
+      "license": "CC BY 4.0",
+      "authors": [
+        "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+      ],
+      "stats": {
+        "read": 120,
+        "imported": 120
+      }
+    },
+    {
+      "name": "unsolved-problems-mega-atlas",
+      "repo": "0thernes/unsolved-problems-mega-atlas",
+      "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+      "paths": [
+        "src/v2_data/m01..m12"
+      ],
+      "license": "CC BY 4.0",
+      "authors": [
+        "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+      ],
+      "stats": {
+        "read": 2012,
+        "duplicate_title": 26,
+        "imported": 1986
+      }
+    },
+    {
+      "name": "lefttosolve-curated-mirror",
+      "repo": "lefttosolve2/open-math-agents",
+      "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+      "paths": [
+        "data/external/lefttosolve/items/arxiv-papers.jsonl",
+        "data/external/lefttosolve/items/books.jsonl",
+        "data/external/lefttosolve/items/conjectures-of-luc-gillibert.jsonl",
+        "data/external/lefttosolve/items/erdos-problems.jsonl",
+        "data/external/lefttosolve/items/green-s-100-open-problems.jsonl",
+        "data/external/lefttosolve/items/hilbert-s-problems.jsonl",
+        "data/external/lefttosolve/items/kourovka-notebook.jsonl",
+        "data/external/lefttosolve/items/litt-s-problems.jsonl",
+        "data/external/lefttosolve/items/millennium-prize.jsonl",
+        "data/external/lefttosolve/items/oeis.jsonl",
+        "data/external/lefttosolve/items/open-problem-garden.jsonl",
+        "data/external/lefttosolve/items/open-problems-in-information-theory-gokhanmergen.jsonl",
+        "data/external/lefttosolve/items/open-quantum-problems.jsonl",
+        "data/external/lefttosolve/items/optimization-constants.jsonl",
+        "data/external/lefttosolve/items/other.jsonl",
+        "data/external/lefttosolve/items/papers.jsonl",
+        "data/external/lefttosolve/items/wikipedia.jsonl",
+        "data/external/lefttosolve/items/written-on-the-wall-ii.jsonl"
+      ],
+      "license": "CC BY-SA 4.0",
+      "authors": [
+        "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648) (mirror)"
+      ],
+      "stats": {
+        "read": 4230,
+        "imported": 2545,
+        "duplicate_title": 65,
+        "skipped_solved": 1620
+      },
+      "note": "Curated program lists only; raw MathOverflow/OEIS-not-formalized dumps excluded."
+    }
+  ],
+  "totals": {
+    "imported": 4651,
+    "stats": {
+      "uma": {
+        "read": 120,
+        "imported": 120
+      },
+      "mega": {
+        "read": 2012,
+        "duplicate_title": 26,
+        "imported": 1986
+      },
+      "lts": {
+        "read": 4230,
+        "imported": 2545,
+        "duplicate_title": 65,
+        "skipped_solved": 1620
+      }
+    }
+  }
+}

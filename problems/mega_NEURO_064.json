@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_064",
+  "title": "Neural Mechanisms of Resilience vs. Vulnerability to Chronic Stress, Trauma & PTSD",
+  "statement": "Why do two individuals exposed to identical severe trauma diverge dramatically—one developing lifelong hypervigilant PTSD and depression while the other shows robust active resilience—and how can neurobiology flip vulnerability circuits into durable resilience?",
+  "field": "Affective & Clinical Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "Bruce McEwen / Eric Nestler / Kerry Ressler / Rachel Yehuda / Robert Sapolsky"
+  ],
+  "prize": {
+    "label": "NIH NIMH / Cohen Veterans Bioscience / DoD Trauma Research",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-014",
+    "NEURO-032",
+    "NEURO-055",
+    "NEURO-012",
+    "MED-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: Identical Trauma Stressor S --> Epigenetic + Blood-Brain Barrier + mPFC-Amygdala Gating ==> PTSD vs. Active Resilience\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Circuit-level medial PFC-amygdala-hippocampus extinction & peripheral immune-vascular permeability pathways are mapped; predicting individual trauma resilience and achieving universal PTSD cure remains open\nregistry_source: NIH NIMH / Veterans Affairs PTSD Neuroscience Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Neurobiology established that resilience is an active biological program rather than passive absence of damage—involving intact endothelial BBB integrity and specific hypothalamic-limbic transcriptional switches—yet safe biomarker-matched rapid PTSD remission across diverse patients remains unsolved\ncompeting_approaches: Active neurobiological resilience ion-channel & transcriptional programs (Nestler VTA K+ channel stabilization); stress-induced endothelial Claudin-5 BBB permeability allowing peripheral IL-6 entry (Menard); fear-extinction consolidation & psychedelic-assisted psychotherapy"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_046",
+  "title": "Fontaine-Mazur Conjecture (Higher Dimension & General Number Fields)",
+  "statement": "Does every irreducible n-dimensional p-adic Galois representation of G_K that is unramified outside finitely many places and de Rham at places above p arise from the étale cohomology of an algebraic variety?",
+  "field": "Arithmetic Geometry & Galois Representations",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Jean-Marc Fontaine & Barry Mazur"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 5,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-008",
+    "NT-033",
+    "NT-045",
+    "NT-055"
+  ],
+  "related": [],
+  "notes": "formal_expression: ρ: G_K → GL_n(ℚ̄_p) unramified a.e. & de Rham at p  ==>  ρ geometric (automorphic)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Fontaine-Mazur Conjecture (1995); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Largely settled for odd 2-dimensional representations over Q (Kisin 2009, Emerton 2011, Lue Pan 2022) and many totally real cases; general n >= 3, even 2D representations, and arbitrary number fields remain open\ncompeting_approaches: p-adic Langlands correspondence; Emerton-Gee stacks & completed cohomology; Taylor-Wiles-Kisin patching; Lue Pan's locally analytic methods"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_031",
+  "title": "Direct Electrochemical & Catalytic Upcycling of Polyolefin Plastics (PE/PP) at Mild Conditions",
+  "statement": "Can earth-abundant catalysts selectively cleave the chemically inert, non-polar C–C backbone of mixed post-consumer polyethylene and polypropylene at <200 °C (without >500 °C pyrolysis or hydrogen waste) into narrow-distribution virgin monomers or high-value chemicals?",
+  "field": "Sustainable Polymer Catalysis",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2016,
+  "originators": [
+    "Susannah Scott, Geoffrey Coates, Tobin Marks, John Hartwig & Aaron Sadow"
+  ],
+  "prize": {
+    "label": "DOE BOTTLE Consortium / Plastics Innovation Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-022",
+    "CHEM-048",
+    "CHEM-049",
+    "CHEM-038"
+  ],
+  "related": [],
+  "notes": "formal_expression: [—CH_2—CH_2—]_n (C–C BDE ≈ 350 kJ/mol, zero polarity)  →  Pure Monomers / Surfactants at T < 200 °C\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; microkinetic polymer-adsorption modeling & catalyst screening tackle mixed contaminated waste\nregistry_source: DOE Plastics Innovation Challenge / Science & Nature Reviews Chemistry Plastic Upcycling\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Low-temperature (<100 °C) chloroaluminate cracking and tandem dehydrogenation-ethenolysis converted clean PE/PP to propylene and fuels in labs, yet poisoning by trace PVC chlorine, food/ink additives, diffusion limits of viscous polymer melts, and commercial cost parity with virgin naphtha remain unsolved\ncompeting_approaches: Tandem dehydrogenation + olefin cross-metathesis / isomerizing ethenolysis (Hartwig); low-temperature ionic-liquid Lewis-acid cracking (Lercher, Science 2023); processive porous-mesoporous Pt/zeolite hydrogenolysis; impurity-tolerant catalysts resisting PVC/additives/dyes"
+}

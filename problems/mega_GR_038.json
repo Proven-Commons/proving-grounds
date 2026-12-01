@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_038",
+  "title": "Traversable Wormholes, Exotic Matter Bounds & Casimir-Supported Shortcut Stability",
+  "statement": "Can macroscopic, long-lived traversable wormholes supported purely by Standard Model quantum Casimir/fermion fluctuations (without hypothetical exotic fields) dynamically form and remain stable against quantum backreaction?",
+  "field": "Exotic Spacetimes & Quantum Gravity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "Michael Morris & Kip Thorne / Ping Gao, Daniel Jafferis & Aron Wall / Juan Maldacena"
+  ],
+  "prize": {
+    "label": "Quantum Gravity & Exotic Spacetime Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-033",
+    "GR-037",
+    "GR-045",
+    "GR-021",
+    "HUB:SPACE_PROPULSION"
+  ],
+  "related": [],
+  "notes": "formal_expression: ds^2 = -e^{2Φ} dt^2 + dr^2/(1 - b(r)/r) + r^2 dΩ^2   (requires violation of classical NEC at throat)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; whether macroscopic human-traversable or astrophysical wormholes can form dynamically remains open\nregistry_source: Gao–Jafferis–Wall & Maldacena–Milekhin–Popov Wormhole Literature\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Maldacena–Milekhin–Popov constructed explicit four-dimensional Standard-Model-like traversable wormholes using massless fermions on magnetic flux lines (always longer than exterior space), yet dynamical formation and stability remain open\ncompeting_approaches: Maldacena–Milekhin–Popov magnetically charged fermion-loop traversable wormholes (non-shortcut); Gao–Jafferis–Wall double-trace teleportation wormholes; EHT/gravitational-lensing astrophysical wormhole searches"
+}

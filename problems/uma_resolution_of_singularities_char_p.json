@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_resolution_of_singularities_char_p",
+  "title": "Resolution of Singularities in Positive Characteristic",
+  "statement": "Does every algebraic variety (or integral scheme of finite type) of arbitrary dimension d >= 4 over a field k of positive characteristic p > 0 admit a resolution of singularities — a proper birational morphism X' -> X with X' nonsingular?",
+  "field": "Algebraic Geometry",
+  "subfields": [
+    "Birational Geometry",
+    "Singularity Theory",
+    "Arithmetic Geometry"
+  ],
+  "tags": [
+    "resolution-of-singularities",
+    "characteristic-p",
+    "birational-geometry",
+    "Hironaka",
+    "algebraic-geometry"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "Oscar Zariski",
+    "Heisuke Hironaka",
+    "Shreeram Abhyankar"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 94,
+    "centrality": 83,
+    "tractability": 16,
+    "css": 75.033,
+    "rank": 15,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/resolution-of-singularities-char-p",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [
+    "lts:AlgebraicGeometry.resolution_of_singularities"
+  ],
+  "notes": "Source atlas status: active-progress."
+}

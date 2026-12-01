@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_046",
+  "title": "Biological Mechanisms of Extreme Anhydrobiosis, Cryptobiosis & Radiotolerance (Tardigrades & Bdelloids)",
+  "statement": "How do tardigrades, bdelloid rotifers, and nematodes survive near-complete desiccation, outer-space vacuum, 4,000 Gy ionizing radiation, and decades of metabolic suspension—and can their vitrifying proteins stabilize human cells or biologics?",
+  "field": "Extremophile & Stress Biology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1702,
+  "originators": [
+    "Antonie van Leeuwenhoek / Thomas Boothby / Takekazu Kunieda"
+  ],
+  "prize": {
+    "label": "NSF ATP-Bio / NASA Space Biology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-003",
+    "MED-005",
+    "MED-063",
+    "HUB:GLASS_TRANSITION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Water Loss (>97%) + High Radiation ==> Reversible Intrinsically Disordered Protein (CAHS/Dsup) Bioglass Stasis\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Intrinsically disordered protein modeling probes bioglass formation; transferring reversible full-tissue desiccation stasis to mammals remains unsolved\nregistry_source: Extremophile Biology & Cryobiology Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: 2024–2025 studies showed tardigrade CAHS proteins form reversible stress-induced protective fibrous gels slowing human cell metabolism in vitro, while newly discovered radiation-repair pathways (TRID1) revealed unexpected DNA-damage resilience\ncompeting_approaches: Tardigrade CAHS/SAHS intrinsically disordered gel-vitrification biophysics; Dsup chromatin radiation-shielding mechanisms; trehalose-independent membrane protection; engineered CAHS-expressing mammalian cells"
+}

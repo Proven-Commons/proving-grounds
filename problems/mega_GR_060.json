@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_060",
+  "title": "Spacetime Torsion, Einstein–Cartan Gravity & Spin–Torsion Coupling in the Early Universe",
+  "statement": "Does spacetime possess non-zero affine torsion T^λ_{μν} = Γ^λ_{μν} - Γ^λ_{νμ} sourced by intrinsic quantum fermion spin—potentially replacing the Big Bang singularity with a spin-repulsion bounce?",
+  "field": "Non-Riemannian Geometry & Gravity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1922,
+  "originators": [
+    "Élie Cartan, Dennis Sciama, Tom Kibble & Friedrich Hehl"
+  ],
+  "prize": {
+    "label": "Poincaré Gauge & Precision Spin-Gravity Research",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-018",
+    "GR-058",
+    "GR-059",
+    "ASTRO-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: T^λ_{μν} = Γ^λ_{μν} - Γ^λ_{νμ} ∝ (G/c^3) s^λ_{μν}   (four-fermion axial-vector contact interaction)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI discovery; torsion effects are suppressed by M_Pl^-2 except at extreme nuclear/early-universe spin densities\nregistry_source: Poincaré Gauge Theory & Einstein–Cartan Gravity Literature\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: Laboratory polarized-spin sensors tightly constrain propagating axial torsion fields, while minimal non-propagating Einstein–Cartan contact torsion remains naturally invisible below Planck-scale spin densities (~10^45 g/cm^3)\ncompeting_approaches: Spin-polarized torsion pendulums (Eöt-Wash); comagnetometer spin-gravity searches; LHC high-energy four-fermion contact bounds; Einstein–Cartan cosmic bounce & gravitational-wave polarization tests"
+}

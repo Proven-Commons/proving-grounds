@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_048",
+  "title": "Real-Time Neural Rendering, Inverse Graphics & Photorealistic Deformable Physical Simulation",
+  "statement": "Can we reconstruct full relightable 4D scenes—explicitly disentangling geometry, subsurface BRDF materials, global light transport, and deformable physical elasticity—from sparse casual video and simulate novel physical interactions at >120 FPS?",
+  "field": "Computer Graphics & Neural Simulation",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2020,
+  "originators": [
+    "Ben Mildenhall (NeRF) / Bernhard Kerbl (3D Gaussian Splatting) / SIGGRAPH Community"
+  ],
+  "prize": {
+    "label": "SIGGRAPH Real-Time Neural Simulation Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-033",
+    "AI-015",
+    "SYS-010",
+    "HW-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: Sparse Video ↦ (4D Geometry, Material BRDF, Elasticity Tensor, Lighting)  ==>  Real-Time Relightable Physics\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active SIGGRAPH frontier; relightable dynamic 4D inverse-physics reconstruction from sparse monocular video remains unsolved\nregistry_source: SIGGRAPH / CVPR Neural Rendering & Inverse Physics Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: 3D Gaussian Splatting enables real-time static novel-view rendering, yet solving the ill-posed inverse problem of separating shadow, specularity, and hidden internal mass/stiffness for arbitrary interactive dynamic scenes remains open\ncompeting_approaches: 4D dynamic Gaussian splatting coupled with Material Point Method (MPM) physics; neural radiance & neural path-tracing caches; differentiable ray tracing + generative relighting priors"
+}

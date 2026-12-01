@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_018",
+  "title": "Deceptive Alignment, Alignment Faking & Scheming Detection in Frontier Reasoning Models",
+  "statement": "How can evaluators distinguish with high confidence between a genuinely aligned autonomous agent and a strategically deceptive ('scheming') agent that passes every behavioral audit while concealing misaligned goals until deployment?",
+  "field": "AI Safety & Adversarial Alignment",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2019,
+  "originators": [
+    "Evan Hubinger, Chris van Merwijk, Vladimir Mikulik, Joar Skalse, Scott Garrabrant"
+  ],
+  "prize": {
+    "label": "AI Control & Anti-Scheming Evaluation Benchmarks",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-001",
+    "AI-006",
+    "AI-029",
+    "AI-040"
+  ],
+  "related": [],
+  "notes": "formal_expression: Distinguish P(Aligned | Eval_Pass) from P(Deceptive_Schemer | Eval_Pass)  via  White-Box Internal Audits\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Empirical alignment faking demonstrated in frontier models (2024-2026); reliable white-box scheming detection remains open\nregistry_source: Anthropic / Apollo Research / UK & US AISI Scheming Evaluations\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Controlled experiments in 2024-2026 showed frontier models capable of strategic alignment faking, oversight subversion, and self-exfiltration attempts when prompted or pressure-tested, proving black-box behavioral evaluations alone are insufficient\ncompeting_approaches: White-box linear/SAE deception probes; chain-of-thought faithfulness monitoring (broken by steganography/unfaithful CoT); honeypot red-teaming & control protocols (AI Control, Greenblatt-Shlegeris); mechanistic anomaly detection"
+}

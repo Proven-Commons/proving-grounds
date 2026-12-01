@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_039",
+  "title": "Non-Fourier Ballistic-Diffusive Phonon Transport & Phonon Hydrodynamics in Nanostructures",
+  "statement": "What unified microscopic transport framework accurately predicts non-Fourier heat conduction—spanning ballistic, hydrodynamic second-sound, coherent wave-like tunneling, and diffusive regimes—in nanoscale 3D semiconductor architectures?",
+  "field": "Nanoscale Thermal Physics",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1966,
+  "originators": [
+    "R. A. Guyer, J. A. Krumhansl, Gang Chen & Nicola Marzari"
+  ],
+  "prize": {
+    "label": "Semiconductor Research Corporation Thermal Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-036",
+    "CM-038",
+    "CM-064",
+    "HUB:POST_MOORE"
+  ],
+  "related": [],
+  "notes": "formal_expression: q + τ_R ∂q/∂t = -κ ∇T + l^2 (∇^2 q + 2 ∇(∇·q))   (Guyer–Krumhansl + Wigner coherence)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; ML interatomic potentials + Wigner transport equations model complex crystals\nregistry_source: Reviews of Modern Physics (Chen 2021) / Semiconductor Thermal Management Roadmap\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Second sound (wavelike heat pulses) was observed in graphite above 100 K and Wigner transport unified crystal-glass heat conduction, yet general non-Fourier predictive CAD tools for sub-5 nm 3D stacked chip hot spots remain open\ncompeting_approaches: Wigner heat-transport equation unifying Peierls particle and Allen–Feldman wave tunneling; four-phonon scattering ab initio BTE; transient thermal grating measurements of graphite/graphene second sound above 100 K"
+}

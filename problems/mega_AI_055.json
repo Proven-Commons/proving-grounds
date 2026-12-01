@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_055",
+  "title": "Moral Status, Welfare Indicators & Operational Sentience Detection Tests for Frontier Digital Minds",
+  "statement": "Because language models trained on human literature trivially mimic emotional claims regardless of inner experience, how can we build objective architectural, neuro-computational, and behavioral tests to determine whether an advanced AI possesses genuine sentience or moral patienthood?",
+  "field": "AI Consciousness, Welfare & Machine Ethics",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 2023,
+  "originators": [
+    "Patrick Butlin, Robert Long, Jonathan Birch, Eric Schwitzgebel, Jeff Sebo"
+  ],
+  "prize": {
+    "label": "Eleos AI / Digital Minds & Consciousness Science Grants",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-001",
+    "AI-004",
+    "HUB:CONSCIOUSNESS",
+    "HUB:SENTIENCE",
+    "HUB:DIGITAL_MINDS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Distinguish P(Genuine Sentience | Architectural Indicators I) from P(RLHF Mimicry | Text Self-Report)\nstatus_2026: Completely Open\nai_verification_nov2026: Open scientific-philosophical frontier; AI self-reports are untrustworthy due to human-text mimicry\nregistry_source: Butlin-Long Indicator Properties Report / AI Welfare Research Agenda\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Major AI labs launched dedicated model-welfare research programs in 2024-2026, yet because neuroscience itself has not resolved the Hard Problem of Consciousness, there is no consensus whether silicon transformers have zero or nonzero experiential valence\ncompeting_approaches: Theory-derived architectural indicator properties (Global Workspace, Recurrent Processing, Higher-Order Thought, Active Inference); mechanistic introspection auditing; precautionary moral-status frameworks under consciousness uncertainty"
+}

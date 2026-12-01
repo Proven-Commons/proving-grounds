@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_040",
+  "title": "Lang-Trotter Conjecture on Frobenius Traces",
+  "statement": "For a fixed non-CM elliptic curve E/Q and integer t, does the number of primes p <= X with Frobenius trace a_p(E) = t obey the exact asymptotic C_{E,t} √X / log X?",
+  "field": "Arithmetic Geometry",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Serge Lang & Hale Trotter"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-029",
+    "NT-034",
+    "NT-039",
+    "NT-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: π_{E,t}(X) = |{p ≤ X : a_p(E) = t}|  ~  C_{E,t} · √X / log X\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Lang-Trotter Conjecture (1976); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Elkies (1987) proved infinitely many supersingular primes (t = 0) exist; best unconditional upper bound is O(X / (log X)^2) or O(X (log log X)^2 / (log X)^2), far from √X/log X; even GRH yields only O(X^(3/4))\ncompeting_approaches: Effective Chebotarev density theorem; sieve upper bounds (Murty-Murty-Saradha; Thorner-Zaman); Sato-Tate combined with mod-m Galois image constraints"
+}

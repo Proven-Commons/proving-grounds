@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_021",
+  "title": "Direct Selective Partial Oxidation of Methane to Methanol at Mild Temperatures",
+  "statement": "Can a continuous catalytic process directly oxidize methane with air/O2 to methanol at <250 °C and >10% single-pass yield with >90% selectivity—overcoming the fundamental kinetic trap that methanol's C–H bond is far weaker and more reactive than methane's?",
+  "field": "Catalysis & Natural Gas Valorization",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1969,
+  "originators": [
+    "Alexander Shilov, Roy Periana, Yuriy Román-Leshkov & Methane Monooxygenase Pioneers"
+  ],
+  "prize": {
+    "label": "Holy Grail of Hydrocarbon Catalysis",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-022",
+    "CHEM-025",
+    "CHEM-038",
+    "FLD-053"
+  ],
+  "related": [],
+  "notes": "formal_expression: CH_4 (439 kJ/mol) + (1/2) O_2  →  CH_3OH (402 kJ/mol, over-oxidizes to CO_2!)   without costly H_2O_2 or syngas\nstatus_2026: Completely Open\nai_verification_nov2026: No AI resolution; high-throughput zeolite/MOF & DFT screening search selective O2-driven sites\nregistry_source: ACS 'Holy Grails in Chemistry' / Science (Sushkevich–van Bokhoven / Latimer–Nørskov)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Nørskov et al. quantified a harsh intrinsic selectivity–conversion Pareto frontier for radical C–H oxidation; Cu-zeolites achieve high selectivity only in stepwise cyclic looping at tiny (<0.1%) space-time yields, and continuous O2-only catalytic methane-to-methanol remains an unconquered Holy Grail\ncompeting_approaches: Cu- and Fe-exchanged zeolites mimicking particulate/soluble methane monooxygenase (pMMO/sMMO); protective esterification/hydrophobic-pocket product expulsion; electrochemical & photocatalytic radical-trap reactors; plasma-catalysis"
+}

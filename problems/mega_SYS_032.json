@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_032",
+  "title": "Optimal Control of Infinite-Dimensional Distributed-Parameter PDE Systems (Boundary Actuation & Sensing)",
+  "statement": "How can we design fast, provably stabilizing feedback controllers and state observers for nonlinear 3D coupled PDEs (Navier–Stokes, magnetohydrodynamics, battery electrochemistry, crowd traffic) when actuators and sensors exist ONLY on sparse spatial boundaries?",
+  "field": "Infinite-Dimensional Control Theory",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1968,
+  "originators": [
+    "Jacques-Louis Lions / Miroslav Krstic (PDE Backstepping) / Enrique Zuazua"
+  ],
+  "prize": {
+    "label": "SIAM / IEEE Infinite-Dimensional Control Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-001",
+    "SYS-015",
+    "SYS-017",
+    "AI-034",
+    "HUB:NAVIER_STOKES"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂_t u = 𝒩(u, ∇u, ∇^2 u) on Ω ⊂ ℝ^3,  Control u|_{∂Ω} = K(y|_{Γ_{obs}})  ==>  Global Stabilization & Optimality\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Active mathematical control frontier; linear/1D PDE backstepping succeeded brilliantly, yet nonlinear 3D coupled fluid-thermal-plasma PDE optimal boundary control remains open\nregistry_source: SIAM Control & PDE Boundary Stabilization Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Neural operators accelerated 1D/2D PDE backstepping gain computation by 1,000× while preserving Lyapunov stability proofs (2024-2026), yet global nonlinear controllability and output-feedback stabilization for general 3D turbulent or plasma PDEs remain unsolved\ncompeting_approaches: Infinite-dimensional PDE backstepping & neural-operator gain kernels (Krstic-Bhan-Shi 2024!); Carleman controllability estimates; adjoint-based receding-horizon PDE MPC; port-Hamiltonian energy-shaping boundary control"
+}

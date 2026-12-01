@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_031",
+  "title": "Pre-Industrial Megalithic Engineering, Ancient Maritime Voyaging & Lost Urbanism (Amazonia & Beyond)",
+  "statement": "How vast and interconnected were pre-Columbian garden-urban networks beneath the Amazon rainforest (Upano Valley, Llanos de Moxos), how did Neolithic societies transport 50-to-1,000-ton megaliths across hundreds of kilometers (Stonehenge bluestones/Altar Stone), and how far did prehistoric open-ocean voyages reach?",
+  "field": "Landscape Archaeology & Remote Sensing",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "Michael Heckenberger / Stéphen Rostain (Upano Valley 2024) / Eduardo Neves / Mike Parker Pearson"
+  ],
+  "prize": {
+    "label": "ERC / National Geographic Remote-Sensing Archaeology Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-026",
+    "HUM-030",
+    "HUM-035",
+    "HUM-022"
+  ],
+  "related": [],
+  "notes": "formal_expression: Sub-Canopy LiDAR Revelations + Petrographic Provenance (Altar Stone from Scotland!)  ==>  Revised Prehistoric Capacity\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Airborne LiDAR + Deep-Learning Mound/Road Detection Active — True Scale Unmapped\nregistry_source: Science (Rostain et al. 2024 Amazonia) / Nature / Antiquity\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: 2024 discoveries revealed 2,500-year-old interconnected garden cities in Ecuador's Upano Valley and proved Stonehenge's 6-ton Altar Stone traveled >750 km from Scotland (likely by sea!)—forcing dramatic upward revisions of prehistoric logistics and Amazonian pre-contact populations\ncompeting_approaches: Airborne & Spaceborne Canopy-Penetrating LiDAR + Deep Learning; Geochemical Isotope Provenancing (2024 Nature proof Stonehenge Altar Stone came >750 km from NE Scotland!); Experimental Archaeology & Biochar Terra-Preta Soil Mapping"
+}

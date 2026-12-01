@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_013",
+  "title": "Wills's Sausage Conjecture for Finite Sphere Packings (5 ≤ d ≤ 41)",
+  "statement": "In EVERY Euclidean dimension d ≥ 5 (specifically the unresolved window 5 ≤ d ≤ 41), is the minimum-volume convex hull of ANY finite number n of non-overlapping unit balls ALWAYS achieved by lining all n balls up in a 1D straight 'sausage'?",
+  "field": "Discrete Geometry & Finite Packings",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "László Fejes Tóth (1975) & Jörg M. Wills"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:SPHERE_PACK",
+    "XGEOM-019",
+    "XGEOM-014"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀d ≥ 5, ∀n ≥ 1:  min_{B_i disjoint} Vol(conv(⋃_{i=1}^n B_i)) = Vol(linear sausage of n balls)  [open: 5 ≤ d ≤ 41]\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof in dimensions 5 ≤ d ≤ 41; Betke–Henk–Wills famously proved the conjecture for all d ≥ 42 (1994), leaving 5 ≤ d ≤ 41 completely open\nregistry_source: Fejes Tóth 1975 / Betke–Henk–Wills 1994 / Brass–Moser–Pach\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: In 3D and 4D, sausages abruptly collapse into 3D/4D clusters above critical n ('sausage catastrophe'); Betke, Henk & Wills (1994) proved no catastrophe EVER occurs for d ≥ 42, leaving dimensions 5 ≤ d ≤ 41 open for over three decades\ncompeting_approaches: Betke–Henk–Wills (1994) Voronoi-cell & Kabatiansky–Levenshtein spherical-code proof (settled d ≥ 42); Henk–Wills parametric density functionals; 3D/4D 'sausage catastrophe' transition analysis (occurs at n = 56 in 3D and n ≈ 375,769 in 4D)"
+}

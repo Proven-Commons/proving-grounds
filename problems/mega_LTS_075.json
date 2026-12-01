@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_075",
+  "title": "Arhangel'skii Cardinality Bound for Lindelöf Tychonoff Spaces with G_delta-Singletons",
+  "statement": "Can a Lindelöf Tychonoff space in which every singleton is a G_delta set (or every homogeneous omega-monolithic compact Hausdorff space) have cardinality strictly exceeding the continuum c = 2^{aleph_0}?",
+  "field": "Set-Theoretic Topology & Cardinal Invariants",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1969,
+  "originators": [
+    "Alexander V. Arhangel'skii / Juhász"
+  ],
+  "prize": {
+    "label": "Left to Solve / Papers (CardinalityLindelof)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:CONTINUUM_HYP",
+    "HUB:SPC4",
+    "HUB:BUSY_BEAVER"
+  ],
+  "related": [],
+  "notes": "formal_expression: |X| <= 2^{aleph_0}  for Lindelöf Tychonoff X with pseudocharacter psi(X) = aleph_0 ?\nstatus_2026: Independent / Undecidable Suspected\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Papers (CardinalityLindelof.HasG-Singletons.lindelof_card)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Remains one of the longest-standing cardinal-invariant problems in general topology, tightly entangled with the Continuum Hypothesis and ZFC forcing.\ncompeting_approaches: Shelah forcing models (consistent examples of size > c under weak cardinal arithmetic), elementary submodels, ZFC vs. large-cardinal independence checks"
+}

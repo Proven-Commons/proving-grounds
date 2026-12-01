@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_021",
+  "title": "Black Hole No-Hair Theorem Breakdown: Ultralight Boson Clouds & Exotic Compact Objects",
+  "statement": "Are all astrophysical compact dark objects strictly described by the two-parameter Kerr metric (M, J), or do scalar/axion superradiant 'hair', Gauss–Bonnet scalarization, or horizonless boson stars violate no-hair uniqueness?",
+  "field": "Strong-Field Gravity & Black Hole Spectroscopy",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "Werner Israel, Brandon Carter, Stephen Hawking / EHT & LVK Collaborations"
+  ],
+  "prize": {
+    "label": "LVK / LISA / Einstein Telescope / ngEHT",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-020",
+    "GR-023",
+    "GR-029",
+    "QM-003",
+    "ASTRO-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: ω_{ℓmn}(M, a) Kerr QNM spectrum  vs.  δM_2 = Q + J^2/M ≠ 0  (quadrupole/ringdown deviation)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; high-SNR LIGO/LISA ringdown spectroscopy and ngEHT photon rings directly test Kerr uniqueness\nregistry_source: LIGO–Virgo–KAGRA / LISA / Next-Generation Event Horizon Telescope (ngEHT)\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: LVK ringdown tests and EHT M87*/Sgr A* shadows agree with Kerr to ~10–20%, leaving ample room for subtle scalar hair or horizonless mimickers; LISA EMRIs will test the Kerr quadrupole moment to 10^-4 precision\ncompeting_approaches: Multi-mode gravitational-wave black-hole spectroscopy (LVK O4/O5, Einstein Telescope, Cosmic Explorer, LISA EMRIs); ngEHT sub-microarcsecond photon-ring tests; superradiant axion-cloud continuous-GW searches"
+}

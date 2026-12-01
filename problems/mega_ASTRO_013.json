@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_013",
+  "title": "Cosmic Dawn 21-cm Signal & The EDGES Absorption Trough Anomaly (z ≈ 17)",
+  "statement": "Is the unexpectedly deep (-500 mK) 78 MHz global 21-cm absorption trough reported by EDGES from z ≈ 17 a real signature of dark-matter–baryon cooling or excess radio backgrounds, or an instrumental foreground calibration systematic?",
+  "field": "21-cm Radio Cosmology",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2018,
+  "originators": [
+    "Judd Bowman et al. (EDGES) / SARAS-3, REACH & HERA Collaborations"
+  ],
+  "prize": {
+    "label": "NASA LuSEE-Night / REACH / HERA / SKA",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-001",
+    "ASTRO-012",
+    "QM-060",
+    "ASTRO-046"
+  ],
+  "related": [],
+  "notes": "formal_expression: δT_b(z ≈ 17) ≈ -500 mK (EDGES)  vs.  Standard ΛCDM max depth ≈ -200 mK\nstatus_2026: Disputed Human Claim / Under Peer Review\nai_verification_nov2026: No AI closure; requires overcoming 10^5× brighter Galactic synchrotron foregrounds from radio-quiet deserts or the lunar farside\nregistry_source: Astro2020 21-cm Cosmology / LuSEE-Night Lunar Farside Mission\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: SARAS-3 challenged the EDGES profile as a likely antenna-ground systematic while HERA tightened upper bounds on z~8–10 fluctuations; NASA's LuSEE-Night lunar-farside radiometer aims to escape Earth's ionospheric RFI completely\ncompeting_approaches: SARAS-3 floating-lake null test (disfavoring EDGES profile at ~2σ); REACH, PRIZM, MIST ground radiometers; HERA & SKA-Low power spectrum; NASA/DOE LuSEE-Night radio telescope on the lunar farside (2026+)"
+}

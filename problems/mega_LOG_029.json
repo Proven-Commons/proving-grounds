@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_029",
+  "title": "Natural Intermediate Computably Enumerable Turing Degrees (Beyond Priority Constructions)",
+  "statement": "Although Friedberg–Muchnik proved intermediate c.e. Turing degrees strictly between 0 and 0' exist via diagonalization, does ANY natural, non-engineered mathematical decision problem have a c.e. degree strictly between decidable and halting-complete?",
+  "field": "Computability Theory & Mathematics",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1944,
+  "originators": [
+    "Emil Post / Harvey Friedman / Richard Shore"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 3,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-012",
+    "LOG-018",
+    "LOG-027",
+    "LOG-054"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ natural c.e. math problem A:   0 <_T deg_T(A) <_T 0'   (without priority-method encoding)?\nstatus_2026: Completely Open\nai_verification_nov2026: None — enduring conceptual mystery of computability theory\nregistry_source: Post's Problem Legacy / Computability Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Every natural c.e. decision problem ever encountered (Halting, Hilbert's 10th over ℤ, Word Problem in finitely presented groups, Post Correspondence) turns out to be either decidable or 0'-complete, leaving the existence of natural intermediates a deep mystery\ncompeting_approaches: Martin's Conjecture structural explanation (natural degrees are well-ordered by jump!); Diophantine & group-theoretic word problem degree spectra; algebraic naturalness formalizations"
+}

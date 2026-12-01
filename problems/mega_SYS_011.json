@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_011",
+  "title": "Real-Time Contact-Implicit Trajectory Optimization & Hybrid Impact Control in Dynamic Legged Systems",
+  "statement": "Because every limb making or breaking contact switches the equations of motion discontinuously (2^k combinatorial contact modes), how can legged and climbing robots compute globally optimal multi-contact trajectories over slippery, crumbling rubble at >100 Hz with formal stability?",
+  "field": "Dynamic Locomotion & Hybrid Control",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "Russ Tedrake, Michael Posa, Marc Raibert, Marco Hutter"
+  ],
+  "prize": {
+    "label": "IEEE Robotics & Automation Dynamic Control Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-001",
+    "SYS-023",
+    "SYS-048",
+    "SYS-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: Linear Complementarity Hybrid Dynamics:  0 ≤ φ(q) ⊥ λ ≥ 0  (2^k Contact Modes Solved at > 100 Hz)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active hybrid-control frontier; combinatorial explosion of make/break contact modes makes real-time >100 Hz global planning NP-hard\nregistry_source: IEEE TRO / Hybrid Contact-Implicit Planning Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: RL-trained quadrupeds and humanoids traverse impressive stairs and rubble blindly, yet integrating multi-contact whole-body planning (using hands + knees + feet on yielding debris) with real-time formal balance certificates remains unsolved\ncompeting_approaches: Contact-implicit differential dynamic programming (DDP) & smoothed contact relaxations; Graph-of-Convex-Sets (GCS) motion planning (Tedrake); RL policy warm-starting model-based whole-body MPC"
+}

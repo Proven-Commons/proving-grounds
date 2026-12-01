@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_047",
+  "title": "Andrews–Curtis Conjecture on Balanced Presentations and 4-Manifold Spines",
+  "statement": "Can every balanced presentation ⟨x_1,...,x_n | r_1,...,r_n⟩ of the trivial group be reduced to the standard presentation ⟨x_1,...,x_n | x_1,...,x_n⟩ using only Nielsen transformations and conjugations (equivalently, 3-deformations of contractible 2-complexes)?",
+  "field": "Low-Dimensional Topology & Combinatorial Group Theory",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "James J. Andrews & Morton L. Curtis"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-002",
+    "GEOM-034",
+    "GEOM-049",
+    "GEOM-050",
+    "HUB:BUSY_BEAVER"
+  ],
+  "related": [],
+  "notes": "formal_expression: ⟨x_1,...,x_n | r_1,...,r_n⟩ = 1  ==>  AC-equivalent to ⟨x_1,...,x_n | x_1,...,x_n⟩ ?\nstatus_2026: Completely Open\nai_verification_nov2026: No proof or disproof; deep reinforcement learning agents (Shehper et al. 2024-2025) trivialized several decades-old candidate counterexamples (including AK(2) variants), while Akbulut-Kirby AK(n) for n ≥ 3 still resist.\nregistry_source: Kirby Problem List (Problem 5.2)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Widely conjectured false, yet NO invariant has ever distinguished a single candidate counterexample from being AC-trivial; RL solvers cleared many Miller-Schupp candidates in 2024-2025 while AK(3) remains open.\ncompeting_approaches: Akbulut-Kirby homotopy 4-sphere potential counterexamples; RL/MCTS symbolic rewrite search; TQFT & representation-variety invariants; 4D handlebody calculus"
+}

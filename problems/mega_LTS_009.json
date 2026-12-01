@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_009",
+  "title": "Fair Traversal Conjecture for Vertex-Transitive Graphs (Luc Gillibert)",
+  "statement": "Does every finite connected vertex-transitive graph with at least two vertices admit a nonempty finite multiset of Hamiltonian paths in which every edge occurs the exact same number of times?",
+  "field": "Hamiltonicity & Vertex-Transitive Symmetry",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2020,
+  "originators": [
+    "Luc Gillibert"
+  ],
+  "prize": {
+    "label": "Left to Solve / Conjectures of Luc Gillibert",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:HADWIGER",
+    "HUB:RAMSEY",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: For finite connected vertex-transitive G (|V|>=2), exists multiset M of Ham. paths: count_M(e) = const\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Conjectures of Luc Gillibert (gillibert-fair-traversal)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Directly strengthens Lovász's 1969 conjecture that every connected vertex-transitive graph has a Hamiltonian path, adding uniform edge-covering symmetry across all edges.\ncompeting_approaches: Lovász Hamiltonian-path conjecture reductions, automorphism-group orbit averaging, Cayley-graph double covers, LP polytope / Birkhoff-von Neumann decompositions"
+}

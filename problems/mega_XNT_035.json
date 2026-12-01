@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_035",
+  "title": "Sierpiński's 5/n Conjecture on Three-Term Egyptian Fractions",
+  "statement": "Can every fraction 5/n for integer n ≥ 2 be expressed as the sum of at most three positive unit fractions 1/x + 1/y + 1/z?",
+  "field": "Diophantine Equations & Egyptian Fractions",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1956,
+  "originators": [
+    "Wacław Sierpiński"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 3,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-034",
+    "XNT-006",
+    "XNT-013"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀n ≥ 2, ∃x, y, z ∈ ℤ+:  5/n = 1/x + 1/y + 1/z\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; parallel sister problem to Erdős–Straus 4/n with identical modular residue bottlenecks\nregistry_source: Guy UPINT D11 / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proven for almost all n (Vaughan 1970) and verified up to n ≤ 10^{14}; remaining open residue classes reduce to primes p ≡ 1 (mod 278460) resisting algebraic polynomial identities\ncompeting_approaches: Elsholtz–Tao modular identity sieves; Mordell-type congruence class reductions; Vaughan density theorems"
+}

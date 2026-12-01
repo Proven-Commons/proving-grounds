@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_001",
+  "title": "Scalable Fault-Tolerant Quantum Computer (1,000+ Logical Qubits at <10^-12 Error)",
+  "statement": "Can physical qubit gate fidelities (>99.99%), cryogenic/photonic interconnects, and sub-microsecond syndrome decoding scale cleanly to 1,000+ logical qubits executing billions of fault-tolerant non-Clifford T-gates without correlated crosstalk or cosmic-ray bursts?",
+  "field": "Quantum Computing Engineering",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Peter Shor, Alexei Kitaev, Daniel Gottesman, John Preskill"
+  ],
+  "prize": {
+    "label": "DARPA Quantum Benchmarking Initiative ($300M+) / Global Quantum Initiatives ($40B+)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-004",
+    "QC-013",
+    "QC-015",
+    "HW-011",
+    "HUB:BQP_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: p_{phys} < p_{th} ≈ 1%  ==>  p_L ~ (p_{phys}/p_{th})^{(d+1)/2} ≤ 10^{-12}  across ≥ 10^3 Logical Qubits\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Open physical-engineering frontier; below-threshold error suppression achieved on small codes (2024-2026) but utility-scale FTQC remains years away\nregistry_source: DARPA Quantum Benchmarking Initiative / National Quantum Roadmaps\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Google Willow demonstrated exponential below-threshold surface-code suppression (d=3→5→7) and neutral-atom/trapped-ion platforms reached dozens of entangled logical qubits (2024-2026), yet scaling to 1,000+ logical qubits with universal magic-state factories and cryogenic wiring remains a monumental engineering climb\ncompeting_approaches: Superconducting transmons + surface/qLDPC codes (Google Willow below-threshold milestone); reconfigurable neutral-atom arrays (QuEra/Harvard); trapped-ion QCCD (Quantinuum); silicon spin qubits; photonic fusion-based (PsiQuantum); topological Majoranas"
+}

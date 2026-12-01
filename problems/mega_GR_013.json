@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_013",
+  "title": "Tabletop Tests of Quantum Gravity: Gravitationally Induced Entanglement (BMV)",
+  "statement": "Can two mesoscopic masses (~10^-14 kg) placed in spatial superpositions become quantum-entangled solely via their mutual Newtonian gravitational interaction—providing the first direct laboratory proof that gravity is non-classical?",
+  "field": "Experimental Quantum Gravity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2017,
+  "originators": [
+    "Sougato Bose, Anupam Mazumdar, Chiara Marletto & Vlatko Vedral (after Feynman 1957)"
+  ],
+  "prize": {
+    "label": "Tabletop Quantum Gravity International Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-001",
+    "GR-014",
+    "QM-010",
+    "GR-039"
+  ],
+  "related": [],
+  "notes": "formal_expression: |ψ⟩ = (|L⟩+|R⟩)_1(|L⟩+|R⟩)_2/2  →  e^{iΔφ_G} entangled iff gravity mediates quantum information (LOCC)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI solution; requires extreme cryogenic vacuum interferometry of ~10^-14 kg nanodiamonds\nregistry_source: BMV Quantum Gravity Tabletop Roadmap / Nature & PRL Experimental Proposals\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Experimental groups achieved milligram-scale gravitational coupling measurements (Aspelmeyer/Westphal) and ground-state cooling of nanoparticles, yet overcoming Casimir noise and scaling superpositions to ~10^-14 kg across ~100 μm remains a monumental 2030s challenge\ncompeting_approaches: Magnetically/optically levitated NV-center nanodiamond Stern–Gerlach interferometers; superconducting microsphere traps; ultra-low-vibration cryogenic Casimir-shielded vacuum towers; space microgravity platforms"
+}

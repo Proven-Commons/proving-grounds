@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XSPEC_021",
+  "title": "Urban Nighttime Light-Pollution Spectral Engineering & Nocturnal Ecosystem Restoration",
+  "statement": "Can adaptive, narrowly shielded, spectrally sculpted urban lighting simultaneously satisfy human mesopic visual safety, preserve human melanopsin circadian rhythms, protect nocturnal pollinators/migratory birds, and restore dark astronomical skies across dense megacities?",
+  "field": "Photobiology, Ecological Urbanism & Solid-State Lighting",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2013,
+  "originators": [
+    "Christopher Kyba, Travis Longcore, Catherine Rich & DarkSky Photobiology Consortia"
+  ],
+  "prize": {
+    "label": "DarkSky International / EU Urban Biodiversity & Smart-Lighting Standards",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:REGEN_CITIES",
+    "HUB:ERGONOMICS",
+    "XSPEC-024"
+  ],
+  "related": [],
+  "notes": "formal_expression: Optimize SPD S(λ, x, t):  maximize human visual safety  s.t.  min ∫ S(λ) A_{species}(λ) dλ  &  upward skyglow → 0\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Global artificial skyglow grew ~9.6%/year (Kyba et al., Science 2023) due to blue-rich white LED conversion; multi-species spectral-neutral lighting standards remain unsolved\nregistry_source: Science Citizen-Skyglow Survey (2023) / International Dark-Sky Ecological Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Satellite and citizen-science surveys revealed nearly 10%/year global skyglow brightening even as LEDs cut wattage, linked to insect declines, migratory bird collisions, and circadian endocrine disruption; reconciling conflicting spectral sensitivities across insects, sea turtles, birds, and human vision remains an open urban-design frontier\ncompeting_approaches: Narrowband amber / tunable PC-amber LEDs suppressing 440–490 nm melanopsin & insect-attraction peaks; radar/sensor-triggered adaptive dimming; urban albedo & directional shielding codes"
+}

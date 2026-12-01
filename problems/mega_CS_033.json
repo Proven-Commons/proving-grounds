@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_033",
+  "title": "Provable White-Box Cryptography & Software-Only Key Protection",
+  "statement": "Is it mathematically possible to build a practical, provably secure white-box symmetric encryption or signing implementation (preventing key extraction and code-lifting even when an adversary inspects and modifies every memory bit) WITHOUT invoking prohibitively heavy Indistinguishability Obfuscation?",
+  "field": "Applied Cryptography & Software Security",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2002,
+  "originators": [
+    "Stanley Chow, Philip Eisen, Harold Johnson & Paul van Oorschot / Mihir Bellare / Alex Biryukov"
+  ],
+  "prize": {
+    "label": "CHES WhibOx Cryptanalysis Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-027",
+    "CS-002",
+    "CS-058",
+    "CS-059"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ practical compiler W:  White-Box Adv(W(Enc_k)) cannot extract k or compress W(Enc_k)   (Incompressibility / Unbreakability)?\nstatus_2026: Completely Open\nai_verification_nov2026: None — every practical heuristic white-box AES/block-cipher scheme has been broken in WhibOx competitions\nregistry_source: CHES WhibOx Competition & Cryptographic Obfuscation Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: All heuristic white-box AES implementations have fallen rapidly to automated Differential Computation Analysis (DCA), while space-hard ciphers prevent small key extraction at the cost of massive gigabyte keys—leaving practical provable white-box crypto completely open\ncompeting_approaches: CHES WhibOx cryptographic competitions (DCA/DFA differential computation attacks broke every heuristic AES entry!); Bogdanov–Isobe / Fouque–Karpman–Kirchner–Minaud provable space-hard ciphers (ASASA / WhiteBlock); hardware-enclave hybrids"
+}

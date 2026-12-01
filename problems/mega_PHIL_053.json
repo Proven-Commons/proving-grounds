@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_053",
+  "title": "Political Legitimacy, Authority & the Paradox of Democratic Self-Limitation",
+  "statement": "By what moral right does a state coerce dissenting citizens who never explicitly consented—and how can a democracy legitimately entrench constitutional rights or restrict anti-democratic movements without betraying popular sovereignty itself?",
+  "field": "Political Philosophy & Constitutional Theory",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1945,
+  "originators": [
+    "Jean-Jacques Rousseau / Karl Popper (Paradox of Tolerance) / Jürgen Habermas / David Estlund"
+  ],
+  "prize": {
+    "label": "Core Democratic Theory Paradox",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 4,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-002",
+    "HUM-043",
+    "ECON-045",
+    "PHIL-052"
+  ],
+  "related": [],
+  "notes": "formal_expression: Popular Sovereignty (Majority May Decide X)  ∧  Self-Preservation (Majority May Not Abolish Democracy)  ==>  Paradox\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Political & Constitutional Philosophy)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / Political Theory\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Global democratic backsliding, weaponized information ecosystems, and constitutional-court polarization have put Popper's paradox of tolerance and the counter-majoritarian difficulty at the center of 2020s governance debates\ncompeting_approaches: Deliberative Epistemic Democracy (Habermas, Estlund, Landemore); Militant Democracy & Eternity Clauses (Loewenstein); Philosophical Anarchism (Simmons: no general duty to obey); Political Realism (Bernard Williams)"
+}

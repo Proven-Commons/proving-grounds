@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_009",
+  "title": "Origin of the Born Rule in Deterministic Quantum Interpretations",
+  "statement": "Can the squared-amplitude probability law P_k = |c_k|^2 be rigorously derived from deterministic unitary dynamics (Many-Worlds or Bohmian mechanics) without smuggling probabilistic assumptions into the axioms?",
+  "field": "Foundations of Quantum Mechanics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1926,
+  "originators": [
+    "Max Born / Hugh Everett (1957) / David Deutsch & David Wallace"
+  ],
+  "prize": {
+    "label": "Academic Foundations of Physics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-001",
+    "QM-012",
+    "QM-014",
+    "HUB:INDUCTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: Does unitary evolution U|ψ⟩ uniquely imply μ(branch k) = |⟨φ_k|ψ⟩|^2?\nstatus_2026: Completely Open\nai_verification_nov2026: No consensus formal proof without circular probabilistic premises\nregistry_source: Everettian & Foundations of Quantum Mechanics Literature\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Every proposed derivation faces sharp circularity critiques (e.g., implicit branch-counting weights or rationality axioms); non-equilibrium Bohmian signatures in CMB remain unconfirmed\ncompeting_approaches: Deutsch–Wallace decision-theoretic axioms; Zurek envariance (environment-assisted invariance); Sebens–Carroll epistemic separability; Gleason's theorem; Valentini Bohmian quantum-equilibrium relaxation"
+}

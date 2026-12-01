@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_039",
+  "title": "L'vov-Kaplansky Conjecture on Multilinear Polynomial Images on M_n(K)",
+  "statement": "For any multilinear noncommutative polynomial f(x_1, ..., x_m) evaluated on the n×n matrix algebra M_n(K) over an algebraically closed field K, is the image f(M_n(K)) always a vector subspace (0, K·I, sl_n(K), or M_n(K))?",
+  "field": "Noncommutative Algebra & PI-Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "Irving Kaplansky & Igor L'vov"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-040",
+    "ALG-041",
+    "HUB:MATRIX_MULT",
+    "ALG-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: f multilinear  ==>  f(M_n(K)) ∈ { {0}, K·I_n, 𝔰𝔩_n(K), M_n(K) }\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: L'vov-Kaplansky Conjecture; Dniester Notebook; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved completely for n = 2 (Kanel-Belov, Malev & Rowen 2012) and for multilinear polynomials of degree <= 4 across arbitrary n (2024–2026 advances); general degree m >= 5 on M_n(K) for n >= 3 remains open\ncompeting_approaches: Kanel-Belov-Malev-Rowen trace-ring & Zariski closure methods; Fagundes-Mello / Gargate-de Mello low-degree classifications; invariant theory of matrix tuples"
+}

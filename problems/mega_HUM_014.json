@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_014",
+  "title": "Formal Foundations of Sign Language Iconicity, Spatial Grammar & Multimodal Language Evolution",
+  "statement": "Because sign languages encode grammar simultaneously in 3D space, facial non-manuals, and graded iconicity—and emerge de novo in deaf communities within 2–3 generations (Nicaraguan, Al-Sayyid Bedouin)—how must linguistic theory expand beyond Saussurean linear arbitrary-sign speech bias?",
+  "field": "Sign Language Linguistics & Cognitive Semiotics",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1960,
+  "originators": [
+    "William Stokoe / Wendy Sandler & Diane Lillo-Martin / Ann Senghas (Nicaraguan Sign Language) / Pamela Perniss"
+  ],
+  "prize": {
+    "label": "Sign Language Linguistics & Accessibility AI Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-001",
+    "HUM-002",
+    "HUM-003",
+    "HUM-011"
+  ],
+  "related": [],
+  "notes": "formal_expression: Simultaneous 3D Spatial-Iconic Grammar  vs.  Classical 1D Linear Arbitrary-Symbol Speech Models\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: 3D Pose & Sign-Language Vision Models Active — Unified Multimodal Theory Open\nregistry_source: Sign Language & Linguistics / Annual Review of Linguistics\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Formal semanticists (Schlenker et al.) demonstrated iconicity and spatial loci operate inside strict logical grammar rather than outside it, while high-accuracy real-time continuous sign-to-speech AI still lags speech ASR severely due to scarce 3D annotated corpora\ncompeting_approaches: Emerging Sign Language Longitudinal Studies (NSL, ABSL); Formal Locus-Assignment & Classifier Semantics (Schlenker, Lillo-Martin); Integrated Gesture-Speech Multimodal Pragmatics; Real-Time 3D Bidirectional Sign-Language AI Translation"
+}

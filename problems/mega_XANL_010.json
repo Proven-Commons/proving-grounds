@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XANL_010",
+  "title": "Moser–Neumann Boundedness Problem for Smooth & Algebraic Convex Outer Billiards",
+  "statement": "Do ALL orbits of the outer billiard map outside a C^2 (or C^3, C^4) strictly convex smooth planar curve — and outside a general non-quasi-rational convex polygon such as arbitrary convex quadrilaterals or triangles — stay bounded, or can they escape to infinity?",
+  "field": "Hamiltonian Dynamical Systems & Billiards",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "Bernhard H. Neumann (1959) & Jürgen Moser (1973; post-Schwartz 2007)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XANL-011",
+    "XANL-030",
+    "XGEOM-030"
+  ],
+  "related": [],
+  "notes": "formal_expression: Outer billiard T_K on ℝ^2 \\ K:  exact smoothness threshold C^r (r ∈ [2, 6)) & polygonal classification of unbounded orbits?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for C^2/C^3 smooth tables or general polygons; Douady proved boundedness for C^6 tables via KAM, Schwartz (2007) found unbounded orbits for irrational kites, leaving low-smoothness C^2–C^5 tables and regular non-lattice polygons open\nregistry_source: Moser 1973 / Schwartz Outer Billiards on Kites / Tabachnikov Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Douady proved boundedness for C^6 strictly convex curves (sharpened toward C^5/C^4 in variants), Dolgopyat–Fayad proved unbounded orbits for the C^1 semicircle, and Schwartz proved unbounded orbits for irrational kites; determining whether C^2/C^3 convex tables or generic convex polygons (like irrational triangles!) have unbounded orbits remains open\ncompeting_approaches: Douady (1982) KAM-invariant-curve proof (requires C^6 smoothness); Boyland & Boyland–Golé / Dolgopyat–Fayad (2009) unbounded orbits for semicircle (C^1 boundary); Richard Schwartz (2007–2009) irrational-kite renormalization (proved unbounded polygonal orbits exist)"
+}

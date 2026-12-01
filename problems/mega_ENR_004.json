@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_004",
+  "title": "Industrial Artificial Photosynthesis & Direct Solar-to-Fuel Efficiency (>20% STH, Multi-Year Life)",
+  "statement": "Can monolithic photoelectrochemical 'artificial leaves' directly split water and reduce CO2 into storable hydrogen or liquid fuels using sunlight alone at >20% solar-to-fuel efficiency, earth-abundant catalysts, and >10-year outdoor durability?",
+  "field": "Solar Fuels & Photoelectrochemistry",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1972,
+  "originators": [
+    "Akira Fujishima & Kenichi Honda / Daniel Nocera / Nathan Lewis"
+  ],
+  "prize": {
+    "label": "DOE Liquid Sunlight Alliance (LiSA) / SUNERGY EU",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-017",
+    "ENR-019",
+    "ENR-036",
+    "ENR-016",
+    "HUB:QUANTUM_CHEM"
+  ],
+  "related": [],
+  "notes": "formal_expression: Sunlight + H2O (+ CO2) ==[PEC Catalyst]==> H2 / Liquid Fuel  (STH > 20%, Cost < $2/kg H2, Life > 10 yr)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Photocatalysis & Materials Stability Frontier\nregistry_source: DOE Liquid Sunlight Alliance (LiSA) / SUNERGY EU\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Lab III-V PEC cells exceed 19% STH briefly yet suffer rapid photocorrosion within hours-to-days and rely on pricey semiconductors, while low-cost earth-abundant particulate sheets sit near ~1-2% STH\ncompeting_approaches: PV + decoupled PEM/alkaline electrolyzers (current pragmatic baseline); monolithic tandem perovskite/III-V PEC cells; particulate photocatalyst sheet panels (Domen); bio-hybrid photosynthetic microbes"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_035",
+  "title": "Rotating Detonation Engine (RDE) Combustion Stability & Thermal Survival for Pressure-Gain Propulsion",
+  "statement": "Supersonic rotating detonation waves theoretically boost rocket and gas-turbine thermodynamic efficiency by 10-25% via pressure-gain combustion; how can we stabilize detonation waves across wide throttle ranges and cool combustor walls exposed to multi-kilohertz M5 shock waves?",
+  "field": "Propulsion & Combustion Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1960,
+  "originators": [
+    "B. V. Voitsekhovskii / J. A. Nicholls / Modern Pressure-Gain Combustion Community"
+  ],
+  "prize": {
+    "label": "NASA Rotating Detonation Rocket Engine / DOE Pressure-Gain Combustion",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-004",
+    "ENG-022",
+    "ENG-032",
+    "HUB:TURBULENCE",
+    "ENG-014"
+  ],
+  "related": [],
+  "notes": "formal_expression: ZND Detonation Wave Velocity D_CJ ~ 2-3 km/s in Annular Channel -> Net Total-Pressure Gain > 0 Without Wall Meltdown\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Reactive Shock-Combustion Frontier\nregistry_source: NASA/AFRL Rotating Detonation Propulsion Programs\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: NASA achieved multi-minute hot-fire RDE rocket runs (2023-2025), yet integrating supersonic pulsating RDE exhaust smoothly into air-breathing turbine blades without destroying blades or losing net pressure gain remains unsolved\ncompeting_approaches: Additively manufactured micro-channeled GRCop-42 regenerative walls; high-frequency injection-pressure coupling control; hybrid RDE-turbine expansion stages; optical/kHz-pressure wave diagnostics"
+}

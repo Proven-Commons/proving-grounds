@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_019",
+  "title": "Erdős–Gyárfás Conjecture on Power-of-Two Cycle Lengths",
+  "statement": "Does EVERY finite graph G with minimum degree δ(G) ≥ 3 necessarily contain a simple cycle whose length is an exact power of 2 (4, 8, 16, 32, ...)?",
+  "field": "Graph Theory & Cycle Structure",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Paul Erdős & András Gyárfás"
+  ],
+  "prize": {
+    "label": "Erdős Prize ($100 proof / $50 counterexample)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-014",
+    "COMB-026",
+    "COMB-016",
+    "COMB-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: δ(G) ≥ 3  ==>  ∃ k ≥ 2 such that C_{2^k} ⊂ G ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No proof; SAT and exhaustive searches (Markström, Heckman-Krinsky) verified no counterexample exists below 30 vertices for cubic graphs while Liu-Montgomery (2023) solved large average degree.\nregistry_source: Erdős Problems Registry ($100/$50) / Erdős (1997)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Liu & Montgomery (2023) solved the large-average-degree version (d ≥ C_0 forces cycle of length 2^k, and in fact every even length in a long interval); pushing the threshold all the way down to δ(G) ≥ 3 (including 3-regular graphs!) remains open.\ncompeting_approaches: Liu-Montgomery (2023, JAMS) proof for sufficiently large average degree d(G) ≥ C_0 (resolving Erdős's 1981 cycle-length conjecture!); Heckman-Krinsky planar cubic 3-connected proof; Shauger & Daniel-Shauger claw-free / K_{1,m}-free proofs"
+}

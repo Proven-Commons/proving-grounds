@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_023",
+  "title": "First Peopling of the Americas: Reconciling Pre-LGM Footprints (White Sands ~23 ka) With Genomic Clocks",
+  "statement": "When and by what route(s) did humans first reach the Americas—how do we reconcile 21,000–23,000-year-old human footprints at White Sands, New Mexico (confirmed by independent quartz OSL and conifer pollen in 2023–2025) with genetic divergence estimates placing the founding Indigenous American lineage closer to ~16,000–20,000 years ago?",
+  "field": "Archaeology, Geochronology & Paleogenomics",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1932,
+  "originators": [
+    "Edgar Howard (Clovis) / Tom Dillehay (Monte Verde) / Matthew Bennett (White Sands 2021/2023) / Eske Willerslev"
+  ],
+  "prize": {
+    "label": "National Geographic / ERC Peopling of the Americas Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-030",
+    "HUM-004",
+    "HUM-024",
+    "HUB:GENOTYPE_PHENO"
+  ],
+  "related": [],
+  "notes": "formal_expression: Direct Footprints at White Sands (21–23 ka BP, Pre-LGM!)  vs.  Ancient DNA Founding Population Bottleneck (~16–20 ka)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Not Applicable (Stratigraphic Dating & Paleogenomics Tension)\nregistry_source: Science (Pigati et al. 2023) / Nature / American Antiquity\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Independent 2023–2025 pollen and quartz-OSL dating reinforced White Sands' ~21–23 ka age (shattering Clovis-First permanently), leaving a lively tension over whether an earlier pre-LGM pulse left no surviving modern genetic descendants or whether genomic mutation clocks need recalibration\ncompeting_approaches: Independent Multi-Proxy Geochronology (OSL, U-Th, pollen vs. aquatic reservoir effect); Underwater Coastal Kelp-Highway & Beringian Shelf Coring; Ancient Sedimentary DNA (sedaDNA) from Pleistocene Cave Floors; Early South American Site Re-Evaluation"
+}

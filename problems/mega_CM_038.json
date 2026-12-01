@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_038",
+  "title": "Hydrodynamic Electron Flow, Poiseuille Viscosity & Gurzhi Effect in Ultrapure Metals",
+  "statement": "Can turbulent or Hall-viscous hydrodynamic electron flows (including electronic vortices, shock waves, and odd Hall viscosity) be engineered reproducibly in 2D/3D metals without being washed out by phonon-drag or boundary scattering?",
+  "field": "Mesoscopic & Quantum Transport",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1963,
+  "originators": [
+    "R. N. Gurzhi / Leonid Levitov / Philip Kim / Andrew Mackenzie"
+  ],
+  "prize": {
+    "label": "Mesoscopic Quantum Transport Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-004",
+    "CM-039",
+    "FLD-001",
+    "FLD-023"
+  ],
+  "related": [],
+  "notes": "formal_expression: l_{ee} ≪ W ≪ l_{mr}   ⇒   η ∇^2 v - (m/τ_{mr}) v = e E + ∇P   (Electron Navier–Stokes)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; Boltzmann-kinetic & Navier-Stokes electron solvers analyze imaging data\nregistry_source: Nature Physics / Reviews of Modern Physics (Fritz–Scaffidi 2024 Electron Hydrodynamics)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: NV-center microscopy directly imaged electron Poiseuille flow and laminar current whirlpools in ultrapure graphene and WTe2, yet unambiguous observation of nonlinear electronic turbulence, odd Hall viscosity quantization, and phonon-drag separation remains open\ncompeting_approaches: NV-center magnetometry & scanning SET imaging of Poiseuille profiles in graphene, WTe2, and PdCoO2; tomographic odd-even relaxation regimes; plasmonic terahertz Dyakonov–Shur instabilities"
+}

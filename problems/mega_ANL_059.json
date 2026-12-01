@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ANL_059",
+  "title": "Rokhlin's Multiple Mixing Problem",
+  "statement": "Does every strongly 2-fold mixing measure-preserving transformation T of a probability space automatically satisfy k-fold mixing for ALL k ≥ 3 (i.e., μ(A_0 ∩ T^{-n_1}A_1 ∩ ... ∩ T^{-n_{k-1}}A_{k-1}) → ∏ μ(A_j) as min |n_i - n_j| → ∞)?",
+  "field": "Ergodic Theory",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1949,
+  "originators": [
+    "Vladimir A. Rokhlin"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ANL-058",
+    "ANL-051",
+    "ANL-062",
+    "HUB:ARROW_OF_TIME"
+  ],
+  "related": [],
+  "notes": "formal_expression: T 2-mixing  ==>  T k-mixing for all k ≥ 3 ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; Host-Kalikow-Ryzhikov joinings solved singular-spectrum and rank-one classes while general mixing systems stay open.\nregistry_source: Rokhlin (1949) On Endomorphisms of Compact Commutative Groups / Thouvenot Survey\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for K-systems, Gaussian, singular-spectrum (Host), finite-rank (Ryzhikov), and smooth unipotent flows, whereas Ledrappier proved 2-mixing does NOT imply 3-mixing for ℤ²-actions; for single ℤ-actions, Rokhlin's problem remains open after 77 years.\ncompeting_approaches: Host (1991) proof for singular-spectrum systems; Kalikow (1984) proof for rank-one systems; Ryzhikov proof for finite-rank systems; Mozes & Marcus proofs for algebraic/horocycle/K-systems; Ledrappier counterexample for ℤ²-actions (3-dot system!)"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_051",
+  "title": "Planet Nine / Outer Solar System Orbital Clustering & TNO Anomalies",
+  "statement": "Does an undiscovered ~5–7 Earth-mass ninth planet orbiting at ~300–500 AU shepherd the clustered eccentric orbits of extreme Trans-Neptunian Objects (eTNOs) and detached sednoids, or are those alignments caused by observational bias or a past stellar flyby?",
+  "field": "Solar System Dynamics & Planetary Science",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2014,
+  "originators": [
+    "Chadwick Trujillo, Scott Sheppard, Konstantin Batygin & Mike Brown"
+  ],
+  "prize": {
+    "label": "Vera C. Rubin Observatory / Subaru HSC",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 10,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-052",
+    "ASTRO-053",
+    "ASTRO-056",
+    "ASTRO-064"
+  ],
+  "related": [],
+  "notes": "formal_expression: M_9 ≈ 5–7 M_⊕,   a_9 ≈ 380–500 AU,   i_9 ≈ 15–20°  (vs. survey selection bias / collective self-gravity)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI discovery; Vera C. Rubin Observatory (LSST) will either discover Planet Nine or exhaustively close the sky within ~2–4 years\nregistry_source: Planetary Science Decadal Survey / Vera C. Rubin Observatory LSST\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Pan-STARRS and DES ruled out ~78% of the original Planet Nine parameter space (pushing any survivor toward fainter aphelion near the Galactic plane); Rubin LSST's first years of full operations provide the decisive discovery-or-refutation test\ncompeting_approaches: Vera C. Rubin Observatory (LSST) 10-year deep southern-sky survey reaching V ~ 24.5; Pan-STARRS + Subaru HSC northern searches; Cassini/New Horizons outer-planet ranging residuals; alternate stellar-flyby & primordial-disk dynamics"
+}

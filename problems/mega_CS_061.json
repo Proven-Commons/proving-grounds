@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_061",
+  "title": "Optimal Constant-Rate Locally Testable Codes (LTCs) & Single-Shot Quantum LDPC Decoding",
+  "statement": "Following the landmark 2021 constructions of constant-rate, constant-distance, constant-query LTCs (c³-LTCs) and asymptotically good quantum LDPC codes, can we optimize query complexity down to the theoretical minimum (3 queries with near-optimal rate-distance trade-off) and achieve linear-time single-shot fault-tolerant logical gates on good qLDPC codes?",
+  "field": "Coding Theory & Quantum Error Correction",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2002,
+  "originators": [
+    "Oded Goldreich & Madhu Sudan / Irit Dinur / Pavel Panteleev & Gleb Kalachev"
+  ],
+  "prize": {
+    "label": "STOC Best Paper Lineage (2022)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-050",
+    "CS-051",
+    "CS-025",
+    "HUB:FAULT_TOL_QC",
+    "HUB:QUANTUM_PCP"
+  ],
+  "related": [],
+  "notes": "formal_expression: Optimal (Rate R, Distance δ, Query q=3) LTCs;   Good qLDPC [[n, Θ(n), Θ(n)]] with O(n) single-shot fault-tolerant logic ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — post-2021 c³-LTC & good qLDPC breakthrough frontier\nregistry_source: STOC/FOCS Coding & Quantum LDPC Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: The 2021 breakthroughs resolved the 20-year existence questions for both c³-LTCs and asymptotically good qLDPC codes, yet shrinking their astronomical constant overheads into hardware-viable architectures supporting universal single-shot fault-tolerant quantum gates remains a top frontier\ncompeting_approaches: Dinur–Evra–Livne–Lubotzky–Mozes (2021) left-right Cayley square complexes; Panteleev–Kalachev (2021) & Leverrier–Zémor quantum Tanner codes; Lin–Hsieh & Gu–Pattison–Tang linear-time qLDPC decoders; Breuckmann–Eberhardt / Xu–Bonilla Ataides fault-tolerant qLDPC surgery"
+}

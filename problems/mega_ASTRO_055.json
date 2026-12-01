@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_055",
+  "title": "M-Dwarf Rocky Exoplanet Atmospheric Retention & The Cosmic Shoreline",
+  "statement": "Can temperate rocky planets orbiting ubiquitous red-dwarf stars (75% of all stars, including TRAPPIST-1 d/e/f) retain stable secondary atmospheres against a billion years of ferocious stellar XUV superflares, or are M-dwarf worlds overwhelmingly bare rocks?",
+  "field": "Exoplanet Habitability & Atmospheres",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2017,
+  "originators": [
+    "Kevin Zahnle & David Catling / JWST TRAPPIST-1 & Rocky Worlds Teams"
+  ],
+  "prize": {
+    "label": "JWST Rocky Worlds DDT / ESO ELT / NASA HWO",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 10,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-004",
+    "ASTRO-054",
+    "ASTRO-061",
+    "ASTRO-063",
+    "ASTRO-041"
+  ],
+  "related": [],
+  "notes": "formal_expression: Cosmic Shoreline:  I_{XUV} ∝ v_{esc}^4  (TRAPPIST-1 b & c found bare-rock / tenuous by JWST MIRI!)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI closure; JWST 500-hour Director's Discretionary Rocky Worlds program is testing whether M-dwarf planets keep any atmosphere\nregistry_source: JWST 500-Hour Rocky Worlds DDT Program / Astro2020 Habitability\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Early JWST MIRI observations found inner TRAPPIST-1 b, c and GJ 486 b largely stripped or atmosphere-poor, making the 2025–2027 JWST 500-hour Rocky Worlds survey decisive for whether 75% of the galaxy's stars can host surface life\ncompeting_approaches: JWST MIRI 15-μm secondary-eclipse thermal mapping (500-hr Rocky Worlds DDT across 15+ M-dwarf rocky planets); TRAPPIST-1 e/f/g transit spectroscopy overcoming stellar-spot contamination; ELT high-resolution cross-correlation; outgassing vs. hydrodynamic escape models"
+}

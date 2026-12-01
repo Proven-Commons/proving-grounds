@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_027",
+  "title": "Semantic Paradoxes (Liar & Curry Paradoxes) & Unified Formal Theory of Truth",
+  "statement": "Can a semantically closed formal language contain its own unrestricted truth predicate T(⌈φ⌉) obeying the naive T-schema T(⌈φ⌉) ↔ φ without exploding into triviality via the Liar ('This sentence is false'), Curry's paradox, or Revenge Paradoxes?",
+  "field": "Mathematical & Philosophical Logic",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Formal-Deductive"
+  ],
+  "year_posed": -350,
+  "originators": [
+    "Eubulides / Alfred Tarski (1933) / Saul Kripke (1975) / Hartry Field"
+  ],
+  "prize": {
+    "label": "Foundations of Logic Core Paradox",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:CONTINUUM_HYP",
+    "HUB:BUSY_BEAVER",
+    "PHIL-026",
+    "PHIL-040",
+    "HUM-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: λ ↔ ¬T(⌈λ⌉)  (Liar);   κ ↔ (T(⌈κ⌉) → ⊥)  (Curry — Without Even Using Negation)\nstatus_2026: Completely Open\nai_verification_nov2026: No Verified Resolution (Revenge Paradoxes Remain Open)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / Association for Symbolic Logic\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Substructural logics dropping Contraction or Transitivity (ST/TS logics) avoid Curry's paradox neatly, yet every known formal framework encounters a 'Revenge Paradox' when expressing its own semantic defectiveness predicate\ncompeting_approaches: Tarskian Metalanguage Hierarchy; Kripke Fixed-Point Partial Truth; Paraconsistent Dialetheism (Graham Priest: true contradictions); Revision Theory of Truth (Gupta-Belnap); Substructural & Non-Classical Conditional Logics (Field, Ripley)"
+}

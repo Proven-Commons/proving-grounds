@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_003",
+  "title": "The Simulation Hypothesis & Empirical Testability of Computational Reality",
+  "statement": "Is physical reality a fundamental continuous substrate or an ancestor simulation / discrete computation—and could any falsifiable physical anomaly (spacetime lattice anisotropy, cosmic-ray cutoffs, finite-precision drift) ever distinguish them?",
+  "field": "Digital Physics, Simulations & Metaphysics",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 2003,
+  "originators": [
+    "Nick Bostrom / Konrad Zuse (1969) / John Archibald Wheeler ('It from Bit')"
+  ],
+  "prize": {
+    "label": "Foundational Philosophy & Digital Physics Debate",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 1,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-004",
+    "HUB:QUANTUM_GRAVITY",
+    "HUB:HOLOGRAPHY",
+    "HUB:DIGITAL_MINDS"
+  ],
+  "related": [],
+  "notes": "formal_expression: P(Simulated | f_{posthuman} > 0, N_{sims} ≫ 1) ≈ 1  (Bostrom Trilemma)  vs.  Empirical Falsifiability?\nstatus_2026: Completely Open\nai_verification_nov2026: Philosophical & empirical physics open apory; outside formal theorem-proving scope\nregistry_source: Digital Physics & Philosophy of Computation Literature\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Ultra-high-energy cosmic-ray and gamma-ray Lorentz-invariance bounds detect zero spacetime lattice discreteness down to Planck-scale ratios (~10^-35 m), yet a dynamically patched or continuous-hardware simulation stays unfalsifiable\ncompeting_approaches: Bostrom's probabilistic trilemma; Beane-Davoudi-Savage lattice-QCD GZK anisotropy tests; quantum-resource intractability critique (simulating quantum reality needs quantum compute); Wheeler 'It from Qubit' & hypergraph physics"
+}

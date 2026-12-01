@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_057",
+  "title": "Classification of Simple Modular Lie Algebras in Characteristics 2 and 3",
+  "statement": "Complete the classification of all finite-dimensional simple Lie algebras over algebraically closed fields of prime characteristics p = 2 and p = 3.",
+  "field": "Lie Algebras",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1966,
+  "originators": [
+    "Alexei Kostrikin & Igor Shafarevich (Strade-Premet Program)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-055",
+    "ALG-040",
+    "ALG-018",
+    "ALG-041"
+  ],
+  "related": [],
+  "notes": "formal_expression: Classify all finite-dimensional simple Lie algebras 𝔤 over k̄  with  char(k̄) ∈ {2, 3}\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Kostrikin-Shafarevich / Premet-Strade Classification; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Block, Wilson, Premet & Strade completely finished the monumental classification for all primes p >= 5 (2004–2017); characteristics p = 3 and especially p = 2 harbor exotic non-restricted and deformed families (Frank, Ermolaev, Skryabin, Brown, Shen) whose full classification remains open\ncompeting_approaches: Kostrikin-Shafarevich Cartan-type & Melikian filtration recognition; Premet-Strade Weisfeiler filtration & toral rank analysis; Skryabin-Kuznetsov & Bouarroudj-Lebedev-Leites computer-assisted p = 2, 3 discovery"
+}

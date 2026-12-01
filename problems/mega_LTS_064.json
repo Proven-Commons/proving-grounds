@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_064",
+  "title": "Pittel's Stable-Matching Hyperbola Threshold Conjecture (arXiv:2406.10319)",
+  "statement": "In a uniformly random n x n Gale-Shapley stable-matching instance with edge probability p(n), what is the exact threshold p*(n) (between (9/4)(log n)^2/n and 1) where the rank pairs of all stable matchings concentrate tightly along the Pittel hyperbola?",
+  "field": "Random Stable Matchings & Game Theory",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2024,
+  "originators": [
+    "Boris Pittel (arXiv:2406.10319)"
+  ],
+  "prize": {
+    "label": "arXiv:2406.10319 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:PERCOLATION",
+    "HUB:SOCIAL_CHOICE",
+    "HUB:MACRO_ECON"
+  ],
+  "related": [],
+  "notes": "formal_expression: Threshold p*(n) in [(9/4)(log n)^2 / n, 1] for stable-matching rank hyperbola concentration\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: arXiv papers (Arxiv.2406.10319.pittel_hyperbola_threshold)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Formalized directly in Lean 4 on Left to Solve from arXiv:2406.10319; governs market-design fairness in sparse matching markets.\ncompeting_approaches: Pittel's integral formula for stable matchings, Cai-Thomas / Ashlagi-Kanoria-Leshno unbalanced-market asymptotics, random bipartite graph percolation"
+}

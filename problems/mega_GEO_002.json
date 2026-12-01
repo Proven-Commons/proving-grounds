@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_002",
+  "title": "Equilibrium Climate Sensitivity (ECS) Tight Constraint & Cloud–Aerosol Feedback Physics",
+  "statement": "Exactly how much will Earth warm upon doubling CO2 (current IPCC likely range 2.5-4.0 °C, with the 2023-2025 heat/albedo anomaly fueling high-ECS alarms), and how do sub-kilometer marine stratocumulus clouds and declining shipping aerosols govern planetary albedo?",
+  "field": "Atmospheric Physics & Climate Science",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1979,
+  "originators": [
+    "Jule Charney / Syukuro Manabe / Bjorn Stevens"
+  ],
+  "prize": {
+    "label": "WCRP / ESA EarthCARE / Destination Earth / IPCC AR7",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-003",
+    "GEO-027",
+    "GEO-035",
+    "ENR-005",
+    "HUB:TURBULENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: ECS = -F_{2xCO2} / lambda_total  (Dominant Uncertainty: lambda_cloud & Aerosol-Cloud Indirect Forcing ΔF_aci)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Multiscale Climate Physics Frontier (AI neural GCMs active)\nregistry_source: WCRP Grand Challenges / IPCC AR6-AR7 / ESA EarthCARE\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Record 2023-2025 planetary warming and historically low Earth albedo (partially linked to 2020 IMO marine-fuel sulfur cuts and low-cloud thinning) exposed stubborn gaps in stratocumulus feedback and sea-surface pattern physics\ncompeting_approaches: Global kilometer-scale storm-resolving climate models (DYAMOND/ICON/SCREAM); hybrid physics-ML emulators (NeuralGCM); EarthCARE satellite cloud-aerosol lidar/radar; paleoclimate constraints"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_010",
+  "title": "Water's 70+ Thermodynamic Anomalies & Direct Experimental Proof of the Liquid–Liquid Critical Point (LLCP)",
+  "statement": "Do liquid water's 70+ anomalies (density maximum at 4 °C, diverging isothermal compressibility κ_T and heat capacity c_p upon supercooling) stem from a genuine second Liquid–Liquid Critical Point separating Low-Density (LDL) and High-Density (HDL) liquid water deep inside 'No Man's Land' (~200–225 K)?",
+  "field": "Physical Chemistry & Liquid State",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1992,
+  "originators": [
+    "Peter H. Poole, Francesco Sciortino, H. Eugene Stanley, Pablo Debenedetti & Anders Nilsson"
+  ],
+  "prize": {
+    "label": "XFEL Ultrafast Physical Chemistry Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-011",
+    "CHEM-013",
+    "CHEM-014",
+    "CM-002",
+    "CM-041"
+  ],
+  "related": [],
+  "notes": "formal_expression: LDL (ρ ≈ 0.94 g/cm^3, tetrahedral)  ⇄  HDL (ρ ≈ 1.15 g/cm^3, interstitial)  at T_c ≈ 190–225 K, P_c ≈ 50–150 MPa ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; deep-potential ab initio MD (Debenedetti–Car) & XFEL femtosecond probes narrow No Man's Land\nregistry_source: Science / Nature Reviews Chemistry (Gallo et al. / Nilsson–Pettersson) / Water Anomalies Canon\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Ab initio ML water models (Gartner–Debenedetti–Car, PNAS/PRL 2022–2024) confirmed an authentic Ising-universality LLCP, and XFEL pulses captured transient LDL/HDL separation at ~205 K after heating amorphous ice (Kim–Nilsson, Science 2020–2024), yet direct equilibrium traversal of the bulk critical point before crystallization remains pending\ncompeting_approaches: Ultrafast femtosecond X-ray free-electron laser (XFEL) evaporative droplet supercooling & high-pressure laser-heating of amorphous ice (HDA/LDA/MDA); MB-pol & SCAN-DFT deep-potential quantum MD (Debenedetti–Car); nanoconfined non-freezing water probes"
+}

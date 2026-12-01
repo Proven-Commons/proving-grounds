@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_039",
+  "title": "Physical Principles of Active Biological Matter, Cytoskeletal Self-Organization & Collective Cell Migration",
+  "statement": "What universal non-equilibrium statistical mechanics laws govern ATP-driven active biological materials—where topological defects in cytoskeletal nematics guide tissue folding, wound healing, and invasive collective tumor migration?",
+  "field": "Soft-Matter Biophysics & Mechanobiology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Tamás Vicsek / Sriram Ramaswamy / Frank Jülicher / Cristina Marchetti"
+  ],
+  "prize": {
+    "label": "Max Planck / NSF Physics of Living Systems",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-022",
+    "BIO-035",
+    "BIO-024",
+    "HUB:GLASS_TRANSITION",
+    "HUB:TURBULENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂_t Q + v·∇Q = Active Stress ∇·(−ζ Q) + Chemical Feedback  (Non-Equilibrium Living Nematics)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Active nematic PDEs predict topological defects; coupling active mechanics with biochemical gene feedback in 3D tissues remains unsolved\nregistry_source: Active Matter Physics & Mechanobiology Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Experiments confirmed +1/2 and −1/2 nematic topological defects direct cell extrusion and Hydra tentacle morphogenesis, yet a unified constitutive theory bridging molecular motors to 3D visco-active organs remains open\ncompeting_approaches: Active nematic liquid-crystal hydrodynamics; tissue jamming/unjamming glass-transition models (Manning/Fredberg); optogenetic myosin force patterning; 3D traction-force microscopy"
+}

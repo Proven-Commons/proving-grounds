@@ -39,3 +39,26 @@ rm -f "$marker"
 khash PGFixtures.PInit PGFixture.target >/dev/null
 [ ! -e "$marker" ] || { rm -f "$marker"; fail "importing PInit ran its initializer"; }
 echo "ok PInit imported without running its initializer"
+
+# Axiom profiles: `--axioms constructive` rejects Classical.choice (exit 3) and
+# accepts proofs using only propext / Quot.sound; the profile never changes
+# the serialization, so accepted proofs hash the same under both profiles.
+for m in AlphaA PInit PConstructive; do
+  same "$m hash independent of axiom profile" "$(khash PGFixtures.$m PGFixture.target)" \
+    "$(khash --axioms constructive PGFixtures.$m PGFixture.target)"
+done
+khash PGFixtures.PChoice PGFixture.target >/dev/null || fail "PChoice rejected under the default profile"
+echo "ok PChoice accepted under the default profile"
+set +e
+err=$(lake exe kernel-hash --axioms constructive PGFixtures.PChoice PGFixture.target 2>&1 >/dev/null)
+rc=$?
+set -e
+[ "$rc" -eq 3 ] || fail "PChoice not rejected under --axioms constructive (exit $rc, want 3)"
+case "$err" in *"Classical.choice"*"constructive axiom profile"*) ;; *) fail "PChoice rejected for the wrong reason: $err";; esac
+echo "ok PChoice rejected under --axioms constructive (exit 3): ${err#kernel-hash: }"
+set +e
+lake exe kernel-hash --axioms classical PGFixtures.AlphaA PGFixture.target >/dev/null 2>&1
+rc=$?
+set -e
+[ "$rc" -eq 1 ] || fail "unknown axiom profile not a usage error (exit $rc, want 1)"
+echo "ok unknown axiom profile rejected (exit 1)"

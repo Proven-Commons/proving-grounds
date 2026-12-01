@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_010",
+  "title": "Mereology & the Special Composition Question (When Do Parts Compose a Whole?)",
+  "statement": "Under what exact necessary and jointly sufficient conditions do several material objects (atoms, cells) compose a single further composite object—never (Nihilism), always (Unrestricted Composition), or only for living organisms (Organicism)?",
+  "field": "Metaphysics & Formal Ontology",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1990,
+  "originators": [
+    "Peter van Inwagen ('Material Beings') / David Lewis / Theodore Sider"
+  ],
+  "prize": {
+    "label": "Core Analytic Mereology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 2,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-007",
+    "PHIL-014",
+    "PHIL-016",
+    "PHIL-017",
+    "PHIL-026"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃y (y is composed of the xs)  <==>  ?   (Nihilism vs. Universalism vs. Brutalism / Organicism)\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Analytic Metaphysics)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Vagueness arguments (Sider) push sharply against moderate common-sense composition, while quantum entanglement non-separability has strengthened Schaffer's Priority Monism (the whole cosmos as primary)\ncompeting_approaches: Mereological Universalism (Lewis, Sider: every set composes a fusion); Mereological Nihilism (only simples exist arranged table-wise); Van Inwagen's Organicism (only lives compose); Brutal Composition (Markosian); Priority Monism (Schaffer)"
+}

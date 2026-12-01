@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_003",
+  "title": "Universal Grammar vs. Usage-Based Statistical Learning & the Poverty of the Stimulus",
+  "statement": "How much of human grammatical competence requires an innate, domain-specific biological Universal Grammar (UG) to overcome sparse child input ('Poverty of the Stimulus'), versus domain-general statistical learning, construction grammar, and social-pragmatic interaction?",
+  "field": "Syntax, Biolinguistics & Language Acquisition",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "Noam Chomsky / Michael Tomasello / Adele Goldberg / Steven Piantadosi"
+  ],
+  "prize": {
+    "label": "Biolinguistics & BabyLM Acquisition Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-001",
+    "HUM-009",
+    "HUM-012",
+    "HUB:OOD_AGI",
+    "PHIL-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: Child Input (~10–50M Words)  ==>  Hierarchical Recursive Grammar:   Innate UG Bias vs. General Statistical Induction?\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: BabyLM Low-Data Transformer Experiments Challenge Poverty-of-Stimulus — Debated\nregistry_source: Annual Review of Linguistics / Cognitive Science / BabyLM Challenge\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Transformers trained on child-scale corpora (BabyLM 2023–2026) mastered complex hierarchical agreement without explicit innate syntax—reigniting fierce debate over whether neural networks refute classical Poverty-of-the-Stimulus or still fail human sample efficiency and grounded generalization\ncompeting_approaches: Minimalist Program & Innate Merge (Chomsky, Berwick); Usage-Based Construction Grammar (Tomasello, Goldberg); BabyLM Developmentally Plausible Neural Language Models (10M–100M token budgets); Cross-Linguistic Pediatric Neuroimaging"
+}

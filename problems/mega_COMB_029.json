@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_029",
+  "title": "Erdős–Sós Conjecture on Trees in Dense Graphs",
+  "statement": "Does EVERY finite graph G with average degree strictly greater than k - 1 (equivalently, more than ½(k - 1)n edges) necessarily contain EVERY tree T on k + 1 vertices as a subgraph?",
+  "field": "Extremal Graph Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1963,
+  "originators": [
+    "Paul Erdős & Vera T. Sós"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-006",
+    "COMB-020",
+    "COMB-019",
+    "COMB-024"
+  ],
+  "related": [],
+  "notes": "formal_expression: |E(G)| > ((k - 1)/2) |V(G)|  ==>  T ⊂ G  for every tree T of order k + 1 ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; Ajtai-Komlós-Simonovits-Szemerédi's famous large-k proof announcement remains unpublished in complete journal form while small/general k remains open.\nregistry_source: Erdős (1964) / Bondy-Murty Graph Theory Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for paths (Erdős-Gallai 1959), stars, spiders, graphs of girth ≥ 5, bounded-degree trees, and announced for sufficiently large k (AKSS); a complete published proof valid for ALL k ≥ 1 remains open after 63 years.\ncompeting_approaches: Ajtai-Komlós-Simonovits-Szemerédi regularity-method program for sufficiently large k (announced 1990s, multi-part manuscript still incomplete); Rozhoň / Besomi-Pavez-Signé-Stein bounded-degree & dense-host cases; girth ≥ 5, bipartite, and spider/caterpillar proofs"
+}

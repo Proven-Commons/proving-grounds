@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_006",
+  "title": "Hilbert's 13th Problem (Algebraic Resolvent Degree Form)",
+  "statement": "What is the exact algebraic resolvent degree RD(n) — the minimum number of parameters required in nested algebraic functions — needed to solve the general degree-n polynomial equation (specifically, is RD(6) = 2 or 3, and RD(7) = 3)?",
+  "field": "Field Theory & Algebraic Equations",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1900,
+  "originators": [
+    "David Hilbert (Modern Form: Vladimir Arnold / Benson Farb & Jesse Wolfson 2019)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-007",
+    "ALG-005",
+    "ALG-001",
+    "ALG-064"
+  ],
+  "related": [],
+  "notes": "formal_expression: Determine exact  RD(n) = min d  s.t. general degree-n root lies in d-parameter algebraic tower\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Hilbert's 13th Problem (Algebraic); Farb-Wolfson (2019); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: While Kolmogorov-Arnold (1957) resolved the *continuous* superposition version, Hilbert's original *algebraic* question remains completely open: RD(5) = 1 (Bring-Jerrard), RD(6) <= 2 (Hamilton), RD(7) <= 3, RD(9) <= 4 (Sutherland/Wolfson), yet NO nontrivial lower bound RD(n) >= 2 has ever been proved for any n!\ncompeting_approaches: Essential dimension & versal G-varieties (Buhler-Reichstein); Klein icosahedral & Bring-Jerrard reductions; birational geometry of moduli spaces M_{0,n} & rational hypersurfaces (Farb-Wolfson)"
+}

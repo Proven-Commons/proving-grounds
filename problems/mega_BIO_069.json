@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_069",
+  "title": "Marine Biological Carbon Pump & Mesopelagic Twilight-Zone Respiration Budget Discrepancy",
+  "statement": "Why do measurements of sinking organic particle flux from the sunlit surface ocean frequently fall 2–3× short of balancing measured microbial and zooplankton respiration in the 200–1,000 m mesopelagic twilight zone?",
+  "field": "Biological Oceanography & Biogeochemistry",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "John Martin / Ken Buesseler / David Siegel"
+  ],
+  "prize": {
+    "label": "NASA EXPORTS / Woods Hole Ocean Twilight Zone Project",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-057",
+    "BIO-053",
+    "HUB:CLIMATE_ECS",
+    "HUB:CARBON_CAPTURE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Export Flux (Gravitational + Diel Migrant + Mixing Pumps) ≈ 5–12 GtC/yr  ≠  Mesopelagic Respiration Demand?\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Empirical / Non-Formalizable — Autonomous BGC-Argo floats & optical plankton AI narrow flux gaps; vertical carbon export estimates still diverge 2–3× across ocean models\nregistry_source: NASA EXPORTS / IPCC Ocean Carbon Budget\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: NASA EXPORTS and global BGC-Argo arrays proved physical eddy subduction and daily animal vertical migrations contribute ~20–40% of missing twilight-zone carbon, yet global ocean carbon-pump predictions under warming still disagree on sign and magnitude\ncompeting_approaches: Autonomous BGC-Argo profiling floats & neutrally buoyant sediment traps; quantification of diel vertical migration ('active migrant pump') and physical subduction pumps; eDNA & underwater vision profilers"
+}

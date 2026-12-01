@@ -1,5 +1,10 @@
 name = "proving-grounds"
-defaultTargets = ["kernel-hash", "check-ast"]
+defaultTargets = ["kernel-hash", "check-ast", "check-statement"]
+
+[[lean_lib]]
+name = "PGKernel"
+srcDir = "lean"
+roots = ["PGKernel"]
 
 [[lean_lib]]
 name = "KernelHash"
@@ -22,8 +27,33 @@ root = "CheckAst"
 srcDir = "lean"
 supportInterpreter = true
 
+[[lean_lib]]
+name = "CheckStatement"
+srcDir = "lean"
+roots = ["CheckStatement"]
+
+[[lean_exe]]
+name = "check-statement"
+root = "CheckStatement"
+srcDir = "lean"
+supportInterpreter = true
+
+# Pinned problem statements: statements/PGStatements/<id>.lean, module
+# PGStatements.<id>, declaring `def <id>_target : Prop := ...`. Built only from
+# the trusted base branch in the verify pipelines.
+[[lean_lib]]
+name = "PGStatements"
+srcDir = "statements"
+globs = ["PGStatements.+"]
+
 # Self-test fixtures for KernelHash; built by tests/kernel_hash_selftest.sh.
 [[lean_lib]]
 name = "PGFixtures"
 srcDir = "tests/fixtures"
 globs = ["PGFixtures.+"]
+
+# Self-test fixtures for CheckStatement; built by tests/check_statement_selftest.sh.
+[[lean_lib]]
+name = "PGStmtFixtures"
+srcDir = "tests/fixtures"
+globs = ["PGStmtFixtures.+"]

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_011",
+  "title": "Sensory-Inclusive & Neurodivergent-Affirming Architectural & Urban Design Standards",
+  "statement": "Conventional building codes address wheelchair ramps but ignore lighting flicker, acoustic reverberation, visual clutter, and spatial legibility that disable neurodivergent (autistic, ADHD, sensory-processing, dementia) occupants; how can spaces satisfy conflicting hypo- and hyper-sensory needs simultaneously?",
+  "field": "Inclusive Architecture & Environmental Accessibility",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "Magda Mostafa (ASPECTSS) / Universal & Neuro-Inclusive Design Community"
+  ],
+  "prize": {
+    "label": "BSI PAS 6463 / AIA Universal Design",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-003",
+    "ARC-001",
+    "ARC-020",
+    "ARC-026",
+    "ARC-045"
+  ],
+  "related": [],
+  "notes": "formal_expression: Conflicting Sensory Optima (Sensory-Seeking vs. Sensory-Avoiding) -> Zoned Adaptive Sensory Architecture\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Participatory Empirical Architecture Frontier\nregistry_source: BSI PAS 6463 Design for the Mind / AIA / Inclusive Design Research\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: National guidelines like BSI PAS 6463 emerged in the 2020s, yet quantitative sensory thresholds for diverse neurotypes and enforceable universal building-code adoption across public transit and schools remain largely absent\ncompeting_approaches: Sensory zoning & acoustic transition buffers (ASPECTSS); flicker-free tunable lighting; intuitive wayfinding landmarks for dementia care; customizable personal micro-environments in transit hubs, schools, and offices"
+}

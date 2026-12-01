@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_044",
+  "title": "Next-Generation Non-Volatile High-Endurance Ferroelectric AlScN/HfO2 Memory & Logic Co-Integration",
+  "statement": "What atomic-scale oxygen-vacancy and domain-wall pinning mechanisms limit cycling endurance (<10^11 cycles) and cause imprint/wake-up degradation in CMOS-compatible doped HfO2 and wurtzite AlScN ferroelectrics—and can interface engineering push endurance past 10^15 cycles?",
+  "field": "Ferroelectric Nanoelectronics",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2011,
+  "originators": [
+    "Thomas Mikolajick, Uwe Schroeder (HfO2 Ferroelectricity) / Roy Olsson (Wurtzite AlScN)"
+  ],
+  "prize": {
+    "label": "IEEE IEDM / Ferroelectric Memory Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-006",
+    "HW-012",
+    "HW-023",
+    "HW-043"
+  ],
+  "related": [],
+  "notes": "formal_expression: CMOS-Compatible HZO / AlScN Ferroelectric:  Endurance > 10^{15} Cycles, V_{write} < 1 V, Retention > 10 yr at 85 °C\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active CMOS-compatible ferroelectric frontier; HfO2 & AlScN integrate cleanly into silicon fabs yet wake-up fatigue & 10^6–10^10 endurance lag DRAM's 10^16 cycles\nregistry_source: IEEE IEDM Ferroelectric Devices Roadmap\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Ferroelectric HZO capacitors reached ~10^11–10^12 endurance in lab prototypes and 600 °C-capable AlScN non-volatile memory emerged, yet in FeFET transistors interfacial oxide charge trapping still caps endurance near ~10^6–10^8 cycles\ncompeting_approaches: Interlayer-free epitaxial/strained HZO films; wurtzite AlScN / AlBN ultrathin (<5 nm) ferroelectric diodes with huge memory windows; oxygen-scavenging electrode engineering eliminating interfacial SiO2 charge trapping; 3D vertical FeNAND"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_013",
+  "title": "Deterministic Polynomial Identity Testing (PIT ∈ P) & Algebraic Derandomization",
+  "statement": "Does there exist a deterministic polynomial-time algorithm deciding whether an arithmetic circuit computes the identically zero polynomial (both white-box and black-box hitting sets)—which Kabanets–Impagliazzo showed would force major circuit lower bounds?",
+  "field": "Algebraic Complexity & Derandomization",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1980,
+  "originators": [
+    "Jacob Schwartz & Richard Zippel / Valentine Kabanets & Russell Impagliazzo"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-006",
+    "CS-012",
+    "CS-004",
+    "LOG-045"
+  ],
+  "related": [],
+  "notes": "formal_expression: PIT ∈? P   (Known: PIT ∈ coRP [Schwartz–Zippel];  PIT ∈ P  ==>  NEXP ⊄ P/poly  ∨  Perm ∉ VP)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active algebraic-derandomization frontier boosted by LST 2021 constant-depth bounds\nregistry_source: Algebraic Complexity Open Problems (Shpilka–Yehudayoff / Saxena)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Non-commutative rational identity testing was solved in deterministic polynomial time (GGOW) and LST (2021) yielded subexponential deterministic PIT for all constant-depth circuits, yet polynomial-time deterministic PIT for general arithmetic circuits (and even depth-3/4 circuits) remains open\ncompeting_approaches: Limaye–Srinivasan–Tavenas (2021) subexponential hitting sets for constant-depth circuits; Guo–Kumar–Saptharishi–Solomon algebraic bootstrapping (tiny hitting-set improvements imply full PIT!); non-commutative PIT (Garg–Gurvits–Oliveira–Wigderson solved in P!)"
+}

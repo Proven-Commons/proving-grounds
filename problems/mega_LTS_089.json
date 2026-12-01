@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_089",
+  "title": "Wolfram Rule 30 Prize Problems 1 & 2: Non-Periodicity & Equal Bit Frequency of the Center Column",
+  "statement": "Starting from a single black cell, is the center column of elementary cellular automaton Rule 30 strictly non-eventually-periodic (Problem 1), and do 0s and 1s occur with limiting asymptotic frequency 1/2 (Problem 2)?",
+  "field": "Elementary Cellular Automata & Computational Irreducibility",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2019,
+  "originators": [
+    "Stephen Wolfram (Rule 30 Prize, $30,000)"
+  ],
+  "prize": {
+    "label": "Wolfram Rule 30 Prizes ($30,000) / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:BUSY_BEAVER",
+    "HUB:CRYPTO_OWF",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: Rule 30 (p XOR (q OR r)):  center(t) not eventually periodic & lim (1/T) sum_{t<T} center(t) = 1/2\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Other (Rule30.centerColumn_not_eventually_periodic)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Despite $30,000 in active Wolfram prizes and verification of statistical randomness across billions of steps, even non-periodicity of the center column remains unproved.\ncompeting_approaches: Algebraic/symbolic dynamics of surjective cellular automata, light-cone entropy bounds, cryptanalytic SAT/BDD bias analysis, Lean 4 formal verification"
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_028",
+  "title": "Real-Rootedness Conjecture for Kazhdan–Lusztig Polynomials of Matroids",
+  "statement": "For EVERY matroid M, do ALL complex roots of the matroid Kazhdan–Lusztig polynomial P_M(t) (defined by Elias–Proudfoot–Wakefield) lie strictly on the negative real axis (implying ultra-log-concavity of intersection-cohomology Betti numbers)?",
+  "field": "Algebraic Combinatorics & Matroid Hodge Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2016,
+  "originators": [
+    "Katie Gedeon, Nicholas Proudfoot & Benjamin Young"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XCOMB-016",
+    "XCOMB-017",
+    "XALG-027"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ matroid M, ∀z ∈ ℂ:  P_M(z) = 0  ==>  z ∈ (-∞, 0) ⊂ ℝ\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; Braden–Huh–Matherne–Proudfoot–Wang (2020) proved non-negativity via singular Hodge theory of matroids, while real-rootedness (and even log-concavity) of P_M(t) remains open\nregistry_source: Gedeon–Proudfoot–Young 2017 / Braden–Huh–Matherne–Proudfoot–Wang 2020\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Non-negativity of P_M(t) was famously proved for all matroids by Braden–Huh–Matherne–Proudfoot–Wang (2020), and real-rootedness is proved for uniform matroids, braid matroids of small rank, sparse paving matroids of small rank, and verified on millions of matroids; a general proof (or counterexample) remains open\ncompeting_approaches: Braden–Huh–Matherne–Proudfoot–Wang (2020) singular Hodge theory & Lefschetz package on intersection cohomology of matroids (proved P_M(t) has non-negative coefficients); Brändén–Huh Lorentzian polynomials; interlacing-roots induction for uniform & paving matroids (Ferroni–Vecchi)"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_065",
+  "title": "Neutral Theory vs. Niche Theory Unification in Community Assembly & Speciation Rates",
+  "statement": "Why do Hubbell's neutral demographic drift models—assuming all individuals are ecologically equivalent—accurately fit tropical forest species-abundance curves despite clear niche differentiation, and what unified statistical theory bridges neutral drift and deterministic niche filtering?",
+  "field": "Theoretical Ecology & Evolutionary Biogeography",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2001,
+  "originators": [
+    "Stephen Hubbell / David Tilman / Peter Chesson / Mark Vellend"
+  ],
+  "prize": {
+    "label": "ForestGEO / Smithsonian Tropical Research Institute",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-055",
+    "BIO-056",
+    "BIO-057",
+    "BIO-066"
+  ],
+  "related": [],
+  "notes": "formal_expression: Community Dynamics = Niche Stabilizing Differences (Chesson) + Equalizing Fitness + Stochastic Ecological Drift\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Hybrid Computational-Empirical — Stochastic spatial ecological models fit rank-abundance curves; identifying minimal predictive parameters across biomes remains open\nregistry_source: Theoretical Ecology Foundations / Ecological Society of America\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Long-term tropical forest census datasets (Barro Colorado Island, Pasoh) show strong conspecific negative density dependence (niche/pathogens) coexisting with neutral-like macroscopic distributions, yet predictive bottom-up assembly rules remain incomplete\ncompeting_approaches: Chesson modern coexistence theory (stabilizing vs. equalizing mechanisms); emergent neutrality along trait axes; stochastic niche-neutral continuum models tested on 50-hectare ForestGEO plots"
+}

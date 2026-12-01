@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_047",
+  "title": "Hydrothermal Alkaline Vents vs. Subaerial Warm-Pond Geochemical Discriminant for Abiogenesis",
+  "statement": "Did Earth's first self-replicating protocells emerge in submarine alkaline hydrothermal vents (powered by natural pH/redox gradients) or subaerial volcanic wet-dry cycling ponds (powered by UV cyanosulfidic chemistry)—and can geochemical/biochemical fossils decide unambiguously?",
+  "field": "Prebiotic Geochemistry & Origin of Life",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "Michael Russell / Nick Lane / David Deamer / John Sutherland"
+  ],
+  "prize": {
+    "label": "Simons Collaboration on the Origins of Life / NASA",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:ABIOGENESIS",
+    "HUB:HOMOCHIRALITY",
+    "HUB:FERMI_PARADOX",
+    "SUB-019"
+  ],
+  "related": [],
+  "notes": "formal_expression: Submarine Vent (ΔpH Proton Gradient, FeS Catalysis)  vs.  Subaerial Pond (Wet-Dry Condensation, UV Cyanosulfidic)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI proof claim; sharp empirical clash between chemiosmotic deep-sea vents and UV wet-dry land ponds.\nregistry_source: Origin of Life / NASA Astrobiology Open Problems\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Moody et al. (2024) dated LUCA to ~4.2 Ga with anaerobic acetogenic Wood–Ljungdahl traits favoring hydrothermal chemistry, whereas nucleotide synthesis still works far more cleanly under subaerial UV wet-dry cycles.\ncompeting_approaches: Microfluidic hydrothermal FeS chimney reactors, wet-dry lipid-RNA polymerization experiments, phylogenetic reconstruction of LUCA's core metabolism (~4.2 Ga)"
+}

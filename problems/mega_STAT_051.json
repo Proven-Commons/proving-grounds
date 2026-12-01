@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_051",
+  "title": "High-Dimensional Multivariate Extreme Value Theory & Compound Tail Dependence",
+  "statement": "How can we accurately model, estimate, and extrapolate joint extremal tail dependencies and cascading compound tail events in high dimensions (d ≫ 100) from scarce tail observations—covering both asymptotic dependence and asymptotic independence simultaneously?",
+  "field": "Extreme Value Statistics & Risk Theory",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1977,
+  "originators": [
+    "Laurens de Haan / Sidney Resnick / Sebastian Engelke / Jonathan Tawn"
+  ],
+  "prize": {
+    "label": "Climate & Systemic Risk Statistics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-029",
+    "STAT-039",
+    "HUB:TIPPING_POINTS",
+    "HUB:CASCADING_NETS",
+    "HUB:EARTHQUAKES"
+  ],
+  "related": [],
+  "notes": "formal_expression: ℙ(X_1 > u_1, …, X_d > u_d)   as u_j → x_F   for d ≫ 100 under mixed asymptotic (in)dependence ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active statistical risk & climate-extremes frontier\nregistry_source: Multivariate Extremes & Graphical Models Canon\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Extremal graphical models (Engelke–Hitz) brought sparsity and structure learning to high-dimensional extremes, yet seamlessly unifying asymptotic dependence and subtle asymptotic independence in high-dimensional non-stationary climate/financial tails remains open\ncompeting_approaches: Engelke–Hitz extremal graphical models (2020–2025); hidden regular variation & geometric extreme value theory (Wadsworth–Campbell); max-stable & Hüsler–Reiss Pareto processes; physics-informed rare-event importance sampling"
+}

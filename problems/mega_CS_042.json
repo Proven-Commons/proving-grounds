@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_042",
+  "title": "Breaking Conditional Barriers in Fully Dynamic Graph Algorithms",
+  "statement": "Under edge insertions and deletions against an adaptive adversary, can we maintain (1+ε)-approximate Maximum Matching, exact Single-Source Shortest Paths, or exact Minimum Cut in polylogarithmic worst-case update time—or are polynomial n^c update barriers (via OMv/3SUM/APSP) unavoidable?",
+  "field": "Dynamic Graph Algorithms & Fine-Grained Complexity",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Monika Henzinger / Mikkel Thorup / Aaron Bernstein / Thatchaphol Saranurak"
+  ],
+  "prize": {
+    "label": "FOCS/STOC Dynamic Algorithms Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-017",
+    "CS-018",
+    "CS-038",
+    "CS-035"
+  ],
+  "related": [],
+  "notes": "formal_expression: Fully Dynamic (1+ε)-Matching / SSSP / Min-Cut:  UpdateTime =? O(polylog n)  against adaptive adversary\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — rapidly advancing algorithms frontier (expander decompositions & adaptive-adversary breakthroughs 2022–2026)\nregistry_source: Dynamic Graph Algorithms Open Problems (Henzinger / Saranurak)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Deterministic dynamic expander decompositions yielded near-optimal dynamic connectivity and (1+ε)-SSSP on undirected graphs (2022–2025), yet beating polynomial update time for (1+ε)-approximate dynamic matching and directed shortest paths remains wide open\ncompeting_approaches: Dynamic expander decompositions & deterministic hierarchy maintenance (Chuzhoy–Saranurak, Bernstein–Probst Gutenberg–Saranurak); Behnezhad / Bhattacharya–Kiss–Saranurak sub-polynomial-time (1+ε)-matching progress (2023–2025); OMv (Online Matrix-Vector) conditional lower bounds"
+}

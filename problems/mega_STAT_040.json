@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_040",
+  "title": "Optimal Conditional & Distribution-Shift Relaxations in Conformal Prediction",
+  "statement": "Because exact finite-sample distribution-free conditional coverage ℙ(Y ∈ C(X) | X = x) ≥ 1 − α is provably impossible for continuous X, what are the sharp minimax optimal relaxations (group-conditional, localized, online adversarial, and non-exchangeable shift guarantees) that preserve tight prediction-set width?",
+  "field": "Distribution-Free Inference & Uncertainty Quantification",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1999,
+  "originators": [
+    "Vladimir Vovk / Rina Foygel Barber, Emmanuel Candès, Aaditya Ramdas & Ryan Tibshirani"
+  ],
+  "prize": {
+    "label": "Academic / High-Impact Statistics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-041",
+    "STAT-060",
+    "STAT-036",
+    "HUB:SAFE_AUTONOMY"
+  ],
+  "related": [],
+  "notes": "formal_expression: ℙ(Y_{n+1} ∈ C(X_{n+1}) | X_{n+1} ∈ G) ≥ 1 − α  ∀G ∈ 𝒢   under unknown shift Q ≠ P ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — rapidly evolving statistical inference frontier\nregistry_source: Conformal Prediction & Distribution-Free UQ Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Conditional conformal frameworks now deliver finite-sample coverage across rich overlapping function classes and online adversarial streams (2023–2026), yet optimal finite-sample adaptation under abrupt covariate/label shift without sacrificing set sharpness remains open\ncompeting_approaches: Gibbs–Cherian–Candès conditional conformal via quantile-regression function classes; Barber–Candès–Ramdas–Tibshirani weighted non-exchangeable conformal; online Adaptive Conformal Inference (ACI); multicalibration bridges"
+}

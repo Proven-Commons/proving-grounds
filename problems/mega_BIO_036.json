@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_036",
+  "title": "Origins & Functional Consequences of Somatic Mosaicism Across Healthy Aging Human Tissues",
+  "statement": "Every healthy adult tissue is a Darwinian patchwork of mutant clones carrying classic cancer-driver mutations (NOTCH1, TP53, DNMT3A)—how do normal tissues prevent malignant takeover, and how much does mosaicism drive aging and neurodegeneration?",
+  "field": "Somatic Genomics & Aging Biology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "Inigo Martincorena / Peter Campbell / Christopher Walsh"
+  ],
+  "prize": {
+    "label": "NIH Common Fund SMaHT Network ($140M)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-002",
+    "BIO-019",
+    "BIO-024",
+    "BIO-034",
+    "MED-052"
+  ],
+  "related": [],
+  "notes": "formal_expression: Somatic Mutation Rate (~15–40 SNVs/cell/yr) + Clonal Selection ==> Tissue Resilience vs. Organ Decline\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Ultra-low-error duplex sequencing (NanoSeq) maps single-molecule mutations; functional impact on non-cancer organ decline remains open\nregistry_source: NIH SMaHT Network (Somatic Mosaicism Across Human Tissues)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: 2023–2025 studies revealed clonal hematopoiesis (CHIP) elevates cardiovascular mortality independently of leukemia and showed non-dividing neurons accumulate thousands of lifelong SNVs—yet causal thresholds separating benign mosaicism from organ failure remain open\ncompeting_approaches: Duplex single-molecule sequencing across 15+ human organs (SMaHT); spatial lineage tracing of clonal hematopoiesis (CHIP) and brain somatic mosaicism; competitive normal-clone tumor suppression models"
+}

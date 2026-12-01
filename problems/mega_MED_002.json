@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_002",
+  "title": "Zero-Failure In Silico Drug Design & Accurate Human In Vivo Toxicity/Efficacy Prediction",
+  "statement": "Why do ~90% of drug candidates that pass molecular affinity screens and animal models still fail in human clinical trials—and can AI virtual cells plus multi-organ human microphysiological chips predict human clinical efficacy and idiosyncratic toxicity prior to Phase I?",
+  "field": "Pharmacology, Cheminformatics & Translational Science",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1990,
+  "originators": [
+    "Jack Scannell (Eroom's Law) / Modern Medicinal Chemistry & Systems Pharmacology"
+  ],
+  "prize": {
+    "label": "FDA Modernization Act 2.0 / ARPA-H / AI Pharma Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-005",
+    "BIO-003",
+    "MED-022",
+    "MED-025",
+    "HUB:QUANTUM_CHEM"
+  ],
+  "related": [],
+  "notes": "formal_expression: In Vitro Potency + Animal Preclinical Success ≠=> Human Phase II/III Clinical Approval (~10% Success)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Generative AI & Boltz-2/FEP slash preclinical hit-to-lead timelines; Phase II/III human clinical attrition remains ~88–90% due to emergent human physiology\nregistry_source: FDA Modernization Act 2.0 / Eroom's Law Pharma Grand Challenge\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: AI-designed molecules reached dozens of Phase I/II trials in record timelines by 2025–2026 and the FDA advanced non-animal New Approach Methodologies (NAMs), yet predicting emergent human efficacy and rare liver/cardiac toxicity remains fundamentally unsolved\ncompeting_approaches: Structure-based generative chemistry + alchemical FEP physics (Boltz-2/OpenFE); interconnected human vascularized multi-organ-on-chip platforms; AI Virtual Human PK/PD/QSP twins; human-genetic GWAS causal target validation (2–3× higher Phase II odds)"
+}

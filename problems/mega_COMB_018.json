@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_018",
+  "title": "Woodall's Conjecture on Dijoins and Directed Cuts",
+  "statement": "In EVERY directed graph D, is the minimum cardinality τ of a directed cut (dicut) always equal to the maximum number of pairwise edge-disjoint dijoins (edge sets meeting every dicut)?",
+  "field": "Directed Graph Theory & Combinatorial Optimization",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1978,
+  "originators": [
+    "Douglas R. Woodall"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-016",
+    "COMB-017",
+    "COMB-028",
+    "COMB-043"
+  ],
+  "related": [],
+  "notes": "formal_expression: min { |C| : C is a dicut of D }  =  max { k : ∃ k edge-disjoint dijoins in D } ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; Chudnovsky-Edwards-Kim-Scott-Seymour and Abdi-Cornuéjols-Zlatin (2022-2024) circular-ones/packing breakthroughs revitalized the conjecture.\nregistry_source: Woodall (1978) Menger and König Systems / Schrijver Combinatorial Optimization\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: The dual Lucchesi-Younger theorem is classic, and τ = 2 is easy; Abdi, Cornuéjols & Zlatin (2022-2024) made major breakthroughs on τ = 3 and 2-packing via hypergraph idealness, yet EVEN τ = 3 (does every digraph with min dicut 3 have 3 disjoint dijoins?) remains open in full generality!\ncompeting_approaches: Lucchesi-Younger (1978) dual theorem (min dijoin = max disjoint dicuts!); Schrijver (1980) counterexample to Edmonds-Giles (showing fractional/weighted version fails); Chudnovsky-Edwards-Kim-Scott-Seymour (2016) & Abdi-Cornuéjols-Zlatin (2022-2024) τ=3 / planar / sinks-sources breakthroughs"
+}

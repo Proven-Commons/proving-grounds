@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_055",
+  "title": "Biological Root Etiology & Mechanistic Circuit Biotypes of Severe Psychiatric Disorders",
+  "statement": "What exact polygenic, neurodevelopmental, immune-pruning, and circuit-level pathophysiologies cause schizophrenia, bipolar disorder, and treatment-resistant major depression—and why do symptom-checklist DSM categories fail to map cleanly onto biological brain biotypes?",
+  "field": "Psychiatric & Clinical Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1899,
+  "originators": [
+    "Emil Kraepelin / Thomas Insel (RDoC) / Steven McCarroll / Karl Deisseroth / Leanne Williams"
+  ],
+  "prize": {
+    "label": "Psychiatric Genomics Consortium / Wellcome Mental Health / NIMH",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-004",
+    "NEURO-012",
+    "NEURO-038",
+    "NEURO-064",
+    "MED-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: 1000s Polygenic Loci (C4A, SETD1A, GRIN2A) + Early Stress ==> Heterogeneous Circuit Biotypes ≠ DSM Labels\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Multimodal fMRI biotyping (Nature Medicine 2024) & GWAS map risk loci; objective diagnostic blood/brain tests and root curative therapies remain absent\nregistry_source: Psychiatric Genomics Consortium / NIMH RDoC / WHO Mental Health\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: FDA approval of muscarinic agonist Cobenfy (2024) broke a 70-year dopamine-antagonist deadlock in schizophrenia and neuroimaging defined six clinical depression biotypes, yet objective diagnostic biological tests and root cures across severe mental illness remain missing\ncompeting_approaches: Precision fMRI depression biotyping predicting antidepressant/TMS response (Williams, Nature Medicine 2024); complement C4A microglial synaptic-pruning genetics; non-dopamine M1/M4 muscarinic antipsychotics (Cobenfy FDA 2024!); closed-loop personalized DBS"
+}

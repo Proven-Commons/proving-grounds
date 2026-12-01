@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_028",
+  "title": "Closed-Loop Artificial Pancreas, Adaptive Neurostimulation & Physiological Homeostasis Control",
+  "statement": "How can implantable closed-loop medical controllers overcome huge physiological transport delays, noisy drifting biosensors, unannounced meals/exercise/stress, and circadian non-stationarity to achieve fully autonomous zero-intervention homeostasis for diabetes, Parkinson's, epilepsy, and ICU anesthesia?",
+  "field": "Biomedical Control & Cybernetics",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1974,
+  "originators": [
+    "Biomedical Control Community (Francis Doyle, Boris Kovatchev, Closed-Loop DBS Pioneers)"
+  ],
+  "prize": {
+    "label": "JDRF / NIH Closed-Loop Bioelectronic Medicine Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-002",
+    "SYS-019",
+    "HW-007",
+    "HW-033",
+    "HUB:ALZHEIMERS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Delayed Nonlinear Uncertain Human Physiology (τ_{delay} ~ 45 min)  ==>  Zero-Input Strict Safe Homeostasis\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active clinical-cybernetics frontier; hybrid insulin pumps still need manual meal announcements due to 45-min subcutaneous insulin-absorption delay, and adaptive DBS faces non-stationary brain drift\nregistry_source: NIH / IEEE Biomedical Control Systems Grand Challenges\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Hybrid automated insulin delivery improved glycemic control dramatically and adaptive DBS entered clinical Parkinson's care, yet fully unannounced meal-free artificial pancreases and closed-loop neuropsychiatric/ICU controllers remain blocked by sensor lag and individual physiological drift\ncompeting_approaches: Dual-hormone (insulin + glucagon) & intraperitoneal fast-acting closed-loop MPC; adaptive sensing-enabled deep brain stimulation (aDBS, FDA-cleared breakthroughs 2024-2025!); personalized physiological digital twins; safe RL with hard physiological barriers"
+}

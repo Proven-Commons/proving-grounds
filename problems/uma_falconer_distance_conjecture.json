@@ -1,0 +1,50 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_falconer_distance_conjecture",
+  "title": "The Falconer Distance Conjecture",
+  "statement": "A compact set in R^d with Hausdorff dimension greater than d/2 has a distance set of positive Lebesgue measure.",
+  "field": "Geometric Measure Theory",
+  "subfields": [
+    "Harmonic Analysis",
+    "Fractal Geometry"
+  ],
+  "tags": [
+    "distance-sets",
+    "dimension",
+    "Kakeya",
+    "Guth-Iosevich-Ou-Wang"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Kenneth Falconer"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 85,
+    "centrality": 55,
+    "tractability": 32,
+    "css": 60.033,
+    "rank": 72,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/falconer-distance-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": "Source atlas status: active-progress."
+}

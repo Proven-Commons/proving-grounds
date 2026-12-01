@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_022",
+  "title": "Kagome Metals (AV3Sb5) Chiral Charge Density Waves & Time-Reversal Symmetry Breaking",
+  "statement": "Does the charge-density-wave state in kagome superconductors AV3Sb5 (A = K, Rb, Cs) genuinely break time-reversal symmetry via spontaneous orbital loop currents, or are reported chiral signatures extrinsic strain and magnetic-field artifacts?",
+  "field": "Frustrated & Topological Metals",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2019,
+  "originators": [
+    "Brenden R. Ortiz, Stephen D. Wilson & M. Zahid Hasan"
+  ],
+  "prize": {
+    "label": "Emerging Quantum Materials Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-005",
+    "CM-012",
+    "CM-023",
+    "CM-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: Kagome van Hove fillings  ⇒  3Q CDW + Flux Loop Currents Φ ≠ 0  (TRSB?) + Double-Dome T_c\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI resolution; high-resolution Kerr, μSR, STM, and torque experiments yield conflicting TRS-breaking verdicts\nregistry_source: Nature / Nature Physics Kagome Metals Debates (2021–2026)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Zero-field Kerr measurements by Kapitulnik et al. found null TRS breaking in CsV3Sb5 whereas μSR, STM magnetic-field-switchable chirality, and nonlinear transport indicate subtle orbital magnetism, leaving intrinsic loop-current order fiercely contested\ncompeting_approaches: Zero-field Sagnac polar Kerr interferometry; μSR under uniaxial strain; scanning superconducting quantum interference microscopy; functional renormalization group (fRG) for kagome van Hove singularities"
+}

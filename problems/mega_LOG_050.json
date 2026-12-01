@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LOG_050",
+  "title": "Tight Complexity of Real Quantifier Elimination & Cylindrical Algebraic Decomposition",
+  "statement": "While general real quantifier elimination is inherently doubly exponential in the number of quantifier alternations, what is the tight optimal complexity for fixed quantifier alternation (e.g., ∃∀ / ∀∃) and practical cylindrical algebraic decomposition (CAD) projections?",
+  "field": "Computable Real Algebra & Decision Procedures",
+  "subfields": [
+    "Mathematical Logic, Set Theory & Computability",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "Alfred Tarski / George Collins / James Davenport & Joos Heintz (1988)"
+  ],
+  "prize": {
+    "label": "Academic / Symbolic Computation Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "LOG-014",
+    "LOG-045",
+    "CS-058",
+    "CS-064"
+  ],
+  "related": [],
+  "notes": "formal_expression: QE(ℝ, +, ·) with k alternations:  (s d)^{O(n)^k}  (Basu–Pollack–Roy)  vs.  Optimal practical CAD ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — core symbolic-computation complexity problem\nregistry_source: Real Algebraic Geometry & Symbolic Computation Open Problems\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Cylindrical algebraic coverings dramatically accelerated practical nonlinear real arithmetic in cvc5/Z3 (2021–2025), yet closing the gap between singly-exponential critical-point theory and usable quantifier-elimination implementations remains open\ncompeting_approaches: Basu–Pollack–Roy critical-point methods; McCallum–Brown–Lazard improved CAD projection operators; NLSAT / cylindrical algebraic coverings (Ábrahám–Davenport–England 2021–2025) inside SMT solvers"
+}

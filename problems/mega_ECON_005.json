@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_005",
+  "title": "The AI Productivity Paradox & Solow Residual: Measuring Intangible Capital & TFP",
+  "statement": "Why do transformative general-purpose technologies (computing, broadband, generative AI) produce massive micro-level task speedups and trillions in market cap while measured aggregate Total Factor Productivity (TFP) growth lags—mismeasurement of free digital goods, J-curve organizational lag, or Baumol's cost disease?",
+  "field": "Growth Economics & Economic Measurement",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1987,
+  "originators": [
+    "Robert Solow ('You can see the computer age everywhere but in the productivity statistics') / Erik Brynjolfsson"
+  ],
+  "prize": {
+    "label": "NBER / Brookings Productivity Measurement Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-004",
+    "ECON-006",
+    "ECON-054",
+    "HUB:OOD_AGI"
+  ],
+  "related": [],
+  "notes": "formal_expression: Y = A·F(K_tangible, K_intangible, L):   Micro AI Task Gains (+20–50%)  vs.  Sluggish Macro ΔA/A (TFP)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Active Econometric Measurement of GenAI Productivity — Macro Gap Persists\nregistry_source: NBER Productivity & Innovation / Stanford Digital Economy Lab\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Debate sharpened dramatically between cautious macro projections (~0.5–1% decade TFP gain, Acemoglu 2024) and rapid R&D-automation acceleration forecasts as AI coding/science tools diffused faster than aggregate GDP statistics moved\ncompeting_approaches: Brynjolfsson Productivity J-Curve (complementary organizational capital lag); GDP-B welfare valuation of zero-price digital goods; Baumol Cost-Disease Bottleneck Sectors (healthcare, housing, education); Acemoglu vs. Aghion-Bunel macro-TFP bounds"
+}

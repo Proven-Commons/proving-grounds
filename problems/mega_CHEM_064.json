@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_064",
+  "title": "Selective Separation of Trace Critical Elements (Li, Co, REE, U) from Seawater & Brines via Biomimetic Membranes",
+  "statement": "How can synthetic nanoporous membranes and electrochemical sorbents replicate biological ion channels' >10,000:1 selectivity to extract sub-ppm lithium (0.18 ppm) or uranium (3 ppb) from seawater and low-grade brines against 100,000× excess Na+ and Mg2+ with minimal energy and chemical waste?",
+  "field": "Separation Science & Resource Chemistry",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2010,
+  "originators": [
+    "David S. Sholl, Ryan P. Lively, Menachem Elimelech & Benny Freeman"
+  ],
+  "prize": {
+    "label": "National Academies Separation Science Grand Challenge (~15% Global Energy)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-012",
+    "CHEM-028",
+    "CHEM-055",
+    "FLD-023",
+    "CM-030"
+  ],
+  "related": [],
+  "notes": "formal_expression: Selectivity S(Li^+/Mg^{2+}) > 10^3  or  S(UO_2^{2+}/Na^+) > 10^6   (r_{hyd}(Li^+) ≈ 3.82 Å vs. r_{hyd}(Mg^{2+}) ≈ 4.28 Å)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; ML nanopore-desolvation design & electrodialysis pilot trials push ion selectivity\nregistry_source: National Academies 'A Research Agenda for Transforming Separation Science' / Nature (Sholl–Lively)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Electrochemical Direct Lithium Extraction (DLE) works on concentrated geothermal/salars brines (~100–1,000 ppm) and sub-nanometer MOF channels demonstrated ~100:1 Li+/Mg2+ selectivity in labs, yet scaling defect-free angstrom membranes resistant to real-ocean biofouling and beating land-mining economics for seawater Li/U remain unsolved\ncompeting_approaches: Sub-nanometer MOF/COF/2D-slit membranes exploiting partial dehydration energy barriers (Elimelech, Geim); intercalation electrochemical lithium pumping (LiFePO4/λ-MnO2, Yi Cui); bio-engineered lanmodulin protein resins for rare-earth separations; amidoxime anti-biofouling uranium fibers"
+}

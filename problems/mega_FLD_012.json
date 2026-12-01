@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_012",
+  "title": "Aeroacoustic Sound Generation & Broadband Trailing-Edge Noise Prediction in High-Speed Flows",
+  "statement": "How can tiny 10^-5 acoustic energy radiation fractions be accurately separated from chaotic hydrodynamic pressure fluctuations in supersonic jets, open-rotor eVTOLs, and wind turbines from first principles to design ultra-quiet propulsion?",
+  "field": "Aeroacoustics & Compressible Fluids",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1952,
+  "originators": [
+    "M. James Lighthill, J. E. Ffowcs Williams & M. S. Howe"
+  ],
+  "prize": {
+    "label": "NASA X-59 / Quiet Aviation & Urban Air Mobility Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-001",
+    "FLD-006",
+    "FLD-007",
+    "CM-060"
+  ],
+  "related": [],
+  "notes": "formal_expression: (∂^2/∂t^2 - c_0^2 ∇^2) ρ' = ∂^2 T_{ij} / (∂x_i ∂x_j)   (Lighthill quadrupole tensor with 10^{-5} acoustic efficiency)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; hybrid compressible LES + ML acoustic-analogy surrogates speed up jet/rotor noise modeling\nregistry_source: NASA Quiet Aircraft Technology / AIAA Aeroacoustics Grand Challenges\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Resolvent wavepacket theory explained low-angle supersonic jet-noise peaks, yet accurate broadband prediction for multi-rotor urban air mobility (eVTOL) interacting wakes and next-gen quiet supersonic flight remains computationally prohibitive\ncompeting_approaches: Resolvent wavepacket jet-noise models; bio-inspired owl-feather serrated/porous trailing edges; high-order lattice Boltzmann & compressible WMLES; acoustic metamaterial engine liners"
+}

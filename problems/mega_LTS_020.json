@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_020",
+  "title": "Written on the Wall II Conjecture 372 (Tree Matching Number vs. Total Domination & Path Cover)",
+  "statement": "For every tree T of order at least two, does its vertex-cover / transversal invariant satisfy tau(T) <= gamma_t(T) * max(1, p(T) - 1), where gamma_t(T) is total domination and p(T) is path cover number?",
+  "field": "Tree Invariants & Path Cover Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "Ermelinda DeLaViña (WOWII #372)"
+  ],
+  "prize": {
+    "label": "Written on the Wall II / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:HADWIGER",
+    "HUB:RAMSEY",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: tau(T) <= gamma_t(T) * max(1, p(T) - 1)  for all trees T (|V(T)| >= 2)\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Written on the Wall II (WrittenOnTheWallII.GraphConjecture372.conjecture372)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Regularized and two-path (p(T) <= 2 -> tau(T) <= gamma_t(T)) variants are formalized directly in Lean 4 on Left to Solve.\ncompeting_approaches: Structural tree induction on support vertices and caterpillars, path-decomposition pruning, automated Lean 4 decision procedures on bounded tree families"
+}

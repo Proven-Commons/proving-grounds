@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_053",
+  "title": "Curative Beta-Cell Replacement & Immune-Evading Therapy for Type 1 Diabetes Without Immunosuppression",
+  "statement": "How can we manufacture scalable, glucose-responsive human stem-cell pancreatic islets that evade both allogeneic graft rejection AND recurrent autoimmune anti-beta-cell destruction—permanently curing Type 1 diabetes with zero immunosuppressive drugs?",
+  "field": "Endocrinology, Cell Therapy & Transplant Immunology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1921,
+  "originators": [
+    "Frederick Banting / Douglas Melton / Timothy Kieffer / Tobias Deuse / Hongkui Deng"
+  ],
+  "prize": {
+    "label": "Breakthrough T1D / NIH NIDDK / CIRM",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 10,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-038",
+    "MED-049",
+    "MED-004",
+    "MED-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: iPSC/ESC Beta Cells + Hypoimmune Gene Editing / Encapsulation ==> Lifelong Insulin Independence (Zero Immunosuppression)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Stem-cell islets (zimislecel/VX-880) and autologous chemically reprogrammed islets (Cell Sept 2024) achieved human insulin independence; achieving permanent off-the-shelf allogeneic islet function with ZERO immunosuppression remains unsolved\nregistry_source: Breakthrough T1D (formerly JDRF) / Cell 2024 & NEJM Clinical Milestones\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: 2024–2025 brought historic T1D milestones: an autologous reprogrammed-islet recipient reached >1 year insulin independence (Cell 2024) and early gene-edited hypoimmune islets survived in a human without immunosuppression—yet proving multi-year safety, autoimmune durability, and mass-scale affordability remains open\ncompeting_approaches: Stem-cell derived islets (VX-880/zimislecel achieving insulin independence in Phase I/II with immunosuppression); hypoimmune CRISPR-edited universal donor islets (B2M/CIITA KO + CD47 overexpression — first human zero-immunosuppression survival 2025!); autologous chemically reprogrammed CiPSC islets (Cell Sept 2024); fibrotic-resistant macro-encapsulation devices"
+}

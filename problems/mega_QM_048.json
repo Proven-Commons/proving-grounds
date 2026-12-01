@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_048",
+  "title": "Precision Electroweak Boson Mass Tensions (CDF II vs. LHC W-Boson Mass)",
+  "statement": "Why did Fermilab's CDF II measure a W-boson mass of 80,433.5 ± 9.4 MeV—7σ above the Standard Model global fit—while CMS (2024), ATLAS, and LHCb match the Standard Model near 80,360 MeV?",
+  "field": "Electroweak Precision Physics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2022,
+  "originators": [
+    "CDF II Collaboration (Fermilab) vs. ATLAS, CMS & LHCb"
+  ],
+  "prize": {
+    "label": "CERN LHC / Proposed FCC-ee Electroweak Program",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-004",
+    "QM-039",
+    "QM-053",
+    "QM-057"
+  ],
+  "related": [],
+  "notes": "formal_expression: M_W^{CDF II} = 80.4335 GeV  vs.  M_W^{CMS 2024} = 80.3602 GeV  vs.  M_W^{SM} = 80.354 GeV\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI resolution; requires reconciling Tevatron CDF II tracker/PDF calibration against LHC and future e+e- threshold scans\nregistry_source: PDG Electroweak Global Fit / LHC–Tevatron W-Mass Working Group\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: CMS (2024) achieved 9.9 MeV precision completely agreeing with the Standard Model and ATLAS, strongly isolating the CDF II anomaly as an unresolved experimental or PDF systematic discrepancy under active audit\ncompeting_approaches: Joint LHC–Tevatron parton distribution function (PDF) and QED radiative-correction audits; HL-LHC low-pileup W-mass runs; FCC-ee / CEPC WW threshold scan reaching ±0.5 MeV precision"
+}

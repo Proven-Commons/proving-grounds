@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_019",
+  "title": "Berkovich's Non-Inner Automorphism Conjecture for Finite p-Groups",
+  "statement": "Does every finite non-abelian p-group G admit at least one non-inner automorphism of order p?",
+  "field": "Finite Group Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "Yakov Berkovich"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-018",
+    "ALG-020",
+    "ALG-022",
+    "ALG-021"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ finite non-abelian p-group G:  ∃φ ∈ Aut(G) \\ Inn(G)  with  ord(φ) = p ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Kourovka Notebook (#4.13); Berkovich Conjecture; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Gaschütz (1966) proved every non-abelian p-group has a non-inner automorphism of p-power order; Berkovich's order-p strengthening is proved for nilpotency class 2, p-groups of coclass <= 3, regular p-groups, and odd-order groups with certain centralizer properties; general finite p-groups remain open\ncompeting_approaches: Gaschütz's theorem (existence of some non-inner p-power automorphism); cohomological criteria via H^1(G/Z(G), Z(G)) (Deaconescu-Silberberg, Abdollahi); coclass & nilpotency class 2–3 reductions"
+}

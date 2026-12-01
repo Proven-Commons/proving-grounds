@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_021",
+  "title": "Catastrophic Loss of Plasticity & Online Weight Rejuvenation in Non-Stationary Deep RL",
+  "statement": "Why do deep neural networks trained continuously on changing tasks progressively lose their ability to learn new concepts—collapsing in effective feature rank and dead units—and what general optimizer sustains infinite plasticity without erasing old skills?",
+  "field": "Continual Learning & Reinforcement Learning",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2021,
+  "originators": [
+    "Shibhansh Dohare, Richard Sutton, A. Rupam Mahmood, Clare Lyle"
+  ],
+  "prize": {
+    "label": "Alberta Plan / Continual AI Research Community",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-002",
+    "AI-024",
+    "AI-028",
+    "HUB:NEURAL_CODE"
+  ],
+  "related": [],
+  "notes": "formal_expression: lim_{t→∞} AdaptationSpeed(θ_t, Task_{new}) > c > 0  without  Catastrophic Forgetting of Task_{1..t-1}\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active continual-learning bottleneck highlighted in Nature (2024) and 2025-2026 online RL research\nregistry_source: Alberta Plan for AI Research (Sutton) / Continual Learning Frontier\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Selective unit recycling restores plasticity in small-to-medium RL networks, yet scaling lossless lifelong plasticity to billion-parameter multimodal agents without wrecking retained skills remains unresolved\ncompeting_approaches: Continual backpropagation (selective unit re-initialization, Dohare et al. Nature 2024); L2-init & spectral norm regularization; Parseval/orthogonal weight preservation; neurogenesis & modular sparse sub-networks"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_070",
+  "title": "Irrationality & Transcendence of the Euler-Mascheroni Constant (gamma)",
+  "statement": "Is the Euler-Mascheroni constant γ = lim_{n→∞} (1 + 1/2 + ... + 1/n - ln n) ≈ 0.57721566... irrational (and transcendental)?",
+  "field": "Transcendental Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1734,
+  "originators": [
+    "Leonhard Euler"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-071",
+    "NT-068",
+    "NT-075",
+    "NT-072"
+  ],
+  "related": [],
+  "notes": "formal_expression: γ = lim_{n→∞} (H_n - ln n) ∉ ℚ  (and ∉ ℚ̄) ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Euler's Constant Problem; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: If γ = p/q is rational, its denominator must exceed 10^242080 (Papanikolaou / Havil); Aptekarev & Rivoal proved irrationality of certain linear combinations involving γ, yet irrationality of γ itself remains completely open\ncompeting_approaches: Padé approximants to exponential integrals (Aptekarev, Rivoal); Bessel function linear forms; Kontsevich-Zagier exponential period theory (γ is an exponential period)"
+}

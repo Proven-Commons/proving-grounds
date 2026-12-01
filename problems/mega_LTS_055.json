@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_055",
+  "title": "Four-Exponentials-Type Integrality Conjecture: 2^x and 3^x Integers Imply x Integer (MO 17560)",
+  "statement": "If x is a real number such that both 2^x and 3^x are integers, must x necessarily be an integer (known if 2^x, 3^x, 5^x are all integers via Six Exponentials)?",
+  "field": "Transcendence & Exponential Integrality",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1966,
+  "originators": [
+    "Siegel / Lang / MathOverflow #17560"
+  ],
+  "prize": {
+    "label": "MathOverflow #17560 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RIEMANN",
+    "HUB:ABC",
+    "HUB:LANGLANDS"
+  ],
+  "related": [],
+  "notes": "formal_expression: x in R,  2^x in Z and 3^x in Z  ==>  x in Z  (Four Exponentials Conjecture special case)\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: MathOverflow (Mathoverflow17560.mathoverflow_17560)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Classic crown-jewel consequence of the Four Exponentials Conjecture; adding 5^x in Z already forces x in Z via the Six Exponentials Theorem.\ncompeting_approaches: Four Exponentials Conjecture, Schanuel's Conjecture, Alaoglu-Erdős six-exponentials theorem (which resolves three primes 2,3,5), Padé/zero-estimate transcendence proofs"
+}

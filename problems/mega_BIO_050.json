@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_050",
+  "title": "Biological Basis of Olfactory Structure–Odor Mapping (Predicting Smell From Molecular Structure)",
+  "statement": "Unlike color (wavelength) or pitch (frequency), why do nearly identical chemical structures smell completely different while unrelated scaffolds smell identical—and can we map molecular graphs mechanistically through ~400 human GPCR receptors to human odor percepts?",
+  "field": "Sensory Biophysics & Chemosensation",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1949,
+  "originators": [
+    "John Amoore / Linda Buck & Richard Axel / Leslie Vosshall / Alex Wiltschko"
+  ],
+  "prize": {
+    "label": "DREAM Olfaction Challenge / Monell Chemical Senses Center",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-003",
+    "BIO-026",
+    "NEURO-002",
+    "MED-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: Molecular Graph M (or Mixture {M_i}) --> ~400 OR GPCR Combinatorial Code --> Perceptual Odor Space\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — Principal Odor Map GNNs (Science 2023) match human panels on single odorants; predicting complex mixtures, receptor binding, and enantiomer flips remains open\nregistry_source: Nobel 2004 Olfaction Follow-on / Sensory AI Benchmarks\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: First cryo-EM structures of human olfactory receptors (2023) and GNN odor maps transformed single-molecule smell prediction, yet predicting nonlinear multi-component odor mixtures (like coffee or rose) and de-orphaning >80% of human ORs remains unsolved\ncompeting_approaches: Cryo-EM structures of human odorant GPCRs (OR51E2 breakthrough 2023–2025); graph neural networks (Principal Odor Map); combinatorial mixture antagonism/synergy psychophysics; electronic-nose biomimetic sensors"
+}

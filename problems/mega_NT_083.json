@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_083",
+  "title": "Markov Uniqueness Conjecture",
+  "statement": "Is every Markov number c uniquely determined as the largest element of a single ordered positive integer triple (a, b, c) satisfying the Markov Diophantine equation a^2 + b^2 + c^2 = 3abc?",
+  "field": "Diophantine Equations & Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1913,
+  "originators": [
+    "Ferdinand Georg Frobenius (after Andrei Markov 1879)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-074",
+    "NT-084",
+    "ALG-027",
+    "HUB:SPHERE_PACK"
+  ],
+  "related": [],
+  "notes": "formal_expression: a^2 + b^2 + c^2 = 3abc (a ≤ b ≤ c)  ==>  c uniquely determines (a, b)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Frobenius-Markov Uniqueness Conjecture; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved when c is a prime power p^k, 2p^k, 3p^k, or certain structured products (Button, Baragar, Zhang, Rabideau-Schiffler); verified computationally up to astronomical bounds (z <= 10^500000); general composite Markov numbers remain open\ncompeting_approaches: Christoffel words & Cohn matrices in SL_2(Z); cluster algebras & snake graphs; hyperbolic geometry of the once-punctured torus; Bourgain-Gamburd-Sarnak strong approximation"
+}

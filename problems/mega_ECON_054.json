@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_054",
+  "title": "Attention Economy Externalities, Persuasive Tech & Welfare Metrics for Non-Market Digital Goods",
+  "statement": "When zero-price engagement-maximizing platforms and AI companions generate massive stated consumer surplus yet simultaneously induce self-control addiction traps and collective coordination lock-in (e.g., teen social media), how do we separate true revealed welfare from exploited behavioral vulnerability?",
+  "field": "Behavioral Welfare Economics & Digital Economics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2019,
+  "originators": [
+    "Herbert Simon (Attention Scarcity 1971) / Hunt Allcott, Matthew Gentzkow & Lena Song / Erik Brynjolfsson"
+  ],
+  "prize": {
+    "label": "NBER Digital Welfare & Attention Economics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-005",
+    "ECON-037",
+    "ECON-046",
+    "ECON-050",
+    "PHIL-059"
+  ],
+  "related": [],
+  "notes": "formal_expression: Revealed Time Spent T_digital ≫ Normative Desired Time T*  ==>  Welfare = Consumer Surplus - Addiction & Coordination Loss\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Not Applicable (Digital Welfare & Behavioral Addiction Economics)\nregistry_source: American Economic Review / NBER Digital Economics\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Breakthrough experiments (Bursztyn et al., AER 2023–2025) revealed many young users would pay money for *everyone* to deactivate social platforms despite staying active individually—proving classical individual revealed preference fails under social lock-in\ncompeting_approaches: Bursztyn-Handel-Jimenez-Roth Collective Product-Trap Experiments (negative willingness-to-accept if peers also quit!); Allcott-Gentzkow Digital Addiction Welfare Estimation; Brynjolfsson GDP-B Choice Experiments; Commitment-Device & Friction Regulation"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_017",
+  "title": "Breaking the RuBisCO Carboxylation–Oxygenation Catalytic Efficiency Pareto Frontier",
+  "statement": "Is the well-known catalytic trade-off between RuBisCO's CO₂ turnover speed (k_cat) and CO₂/O₂ specificity (S_c/o) a hard quantum-chemical transition-state law, or can engineered enzymes / C4-into-C3 rice boost global crop yields by 30–50%?",
+  "field": "Photosynthetic Enzymology & Plant Biotech",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "George Bowes / Spencer Whitney / Ron Milo"
+  ],
+  "prize": {
+    "label": "RIPE Consortium / Gates Foundation / DOE",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:CATALYSIS_N2",
+    "HUB:PROTEIN_DYNAMICS",
+    "HUB:QUANTUM_CHEM",
+    "HUB:CARBON_CAPTURE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Pareto Frontier: max (k_cat^{CO2}, S_{c/o})  |  Photorespiration Loss ≈ 25–35% in C3 Crops\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; AI protein design + synthetic CO₂-concentrating mechanisms racing against a 3.5B-yr evolutionary wall.\nregistry_source: DOE / RIPE Global Food Security Grand Challenge\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Synthetic photorespiration bypasses boosted tobacco/soybean biomass 20–40% in field trials, yet a faster-AND-more-selective C3-compatible RuBisCO breaking the evolutionary Pareto bound remains elusive.\ncompeting_approaches: Directed evolution in bacterial RuBisCO-dependent screens, generative protein language models, cyanobacterial carboxysome transplantation, synthetic photorespiration bypasses"
+}

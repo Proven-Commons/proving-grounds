@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_053",
+  "title": "Quantum Tunneling & Conformational Dynamics Coupling in Enzymatic Rate Enhancement",
+  "statement": "How much of enzymes' astonishing 10^10–10^20× rate acceleration arises purely from pre-organized active-site electrostatic stabilization (Warshel) versus fast femtosecond–picosecond 'promoting vibrations' modulating quantum hydrogen/hydride tunneling barriers (Klinman/Schwartz)?",
+  "field": "Physical Organic & Biophysical Chemistry",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1989,
+  "originators": [
+    "Judith P. Klinman, Arieh Warshel, Sharon Hammes-Schiffer & Nigel Scrutton"
+  ],
+  "prize": {
+    "label": "Biophysical Enzymology & De Novo Catalysis Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-013",
+    "CHEM-008",
+    "CHEM-022",
+    "HUB:PROTEIN_DYNAMICS"
+  ],
+  "related": [],
+  "notes": "formal_expression: k_{enz} / k_{uncat} ~ 10^{10}–10^{20}:   k_H / k_D (KIE up to 80 in lipoxygenase)   ⇒   Electrostatics vs. Dynamic Tunneling?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; QM/MM path-integral simulations & kinetic isotope effects (KIE) test dynamical coupling\nregistry_source: Nobel Lineage (Warshel 2013) / Chemical Reviews (Klinman–Hammes-Schiffer) / Enzyme Catalysis Debate\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Stark spectroscopy directly proved enormous ~100 MV/cm pre-organized electrostatic fields inside active sites (accounting for vast catalysis), while temperature-independent KIEs confirm deep proton tunneling; yet why de novo AI-designed enzymes still lag natural enzymes by 10^3–10^6× in k_cat/K_M highlights missing dynamical-conformational physics\ncompeting_approaches: Heavy-isotope-labeled 'Born–Oppenheimer enzymes' (Schramm) testing vibrational mass shifts; temperature-dependent KIEs in soybean lipoxygenase; vibrational Stark-effect electric-field measurements (Boxer, Science); full path-integral QM/MM & de novo AI enzyme design benchmarks"
+}

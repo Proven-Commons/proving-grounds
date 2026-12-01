@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_042",
+  "title": "Ryser's Conjecture on Full Transversals in Odd-Order Latin Squares",
+  "statement": "Does EVERY Latin square of ODD order n necessarily contain a full transversal—a selection of n cells, one in each row and one in each column, containing all n distinct symbols?",
+  "field": "Design Theory & Latin Squares",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "Herbert J. Ryser"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-041",
+    "COMB-040",
+    "COMB-043",
+    "COMB-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: L is an n × n Latin square with n odd  ==>  L contains a transversal of size n ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No full-transversal proof; Richard Montgomery's Oct 2023 breakthrough proved the Brualdi-Stein n - 1 partial transversal bound for large n, leaving Ryser's exact full-transversal n conjecture for odd n wide open.\nregistry_source: Ryser (1967) Neuere Entwicklungen der Kombinatorik / Wanless Transversal Survey\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Richard Montgomery (Oct 2023) proved the celebrated Ryser-Brualdi-Stein conjecture (partial transversal of size n - 1 for all sufficiently large n, solving the even-order sharp bound!); Ryser's stronger conjecture that EVERY ODD-order Latin square has a FULL transversal of size n remains open!\ncompeting_approaches: Hatami-Shor (2008) n - O(log² n); Keevash-Pokrovskiy-Sudakov-Yepremyan (2022) n - O(log n / log log n); Montgomery (Oct 2023) resolution of Brualdi-Stein (n - 1 transversal for all large n) via iterative absorption; Hall-Paige theorem for group multiplication tables"
+}

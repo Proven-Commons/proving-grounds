@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_005",
+  "title": "Universal Cryopreservation & Reversible Vitrification / Nanowarming of Full-Scale Human Organs",
+  "statement": "Can full-sized human transplant organs (~150–1,500 cm^3) be vitrified into an ice-free glassy state at -150 to -196 °C for indefinite global organ banking and uniformly rewarmed with zero ice devitrification, cryoprotectant toxicity, or thermo-mechanical cracking?",
+  "field": "Cryobiology & Organ Bioengineering",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1984,
+  "originators": [
+    "Gregory Fahy / John Bischof / Erik Finger / Mehmet Toner"
+  ],
+  "prize": {
+    "label": "NSF ATP-Bio Engineering Research Center / Organ Preservation Alliance",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-046",
+    "BIO-047",
+    "MED-004",
+    "HUB:GLASS_TRANSITION",
+    "HUB:FRACTURE"
+  ],
+  "related": [],
+  "notes": "formal_expression: dT/dt > CCR (Cooling) & > CWR (Rewarming) uniformly across V ~ 300–1500 cm^3 with Thermal Stress σ < σ_{fracture}\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Multiphysics RF-heating simulations guide coil design; scaling rat-kidney nanowarming success (2023) 100× to human organs without thermal fracture remains unsolved\nregistry_source: NSF ATP-Bio Engineering Research Center / Cryobiology Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Following 2023 full life-sustaining transplants of 100-day vitrified rat kidneys, 2024–2026 porcine kidney nanowarming pilots scaled vascular perfusion dramatically—yet achieving uniform sub-second heating without fracture or microvascular endothelial injury in human-scale organs remains open\ncompeting_approaches: Iron-oxide nanoparticle alternating-magnetic-field RF nanowarming (Bischof/Finger Nature Comms 2023 100-day vitrified rat kidney transplant!); isochoric (constant-volume) supercooling; low-toxicity ice-recrystallization inhibitors & tardigrade-inspired protectants"
+}

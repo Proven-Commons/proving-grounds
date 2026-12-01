@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_044",
+  "title": "Origin of Fast Blue Optical Transients (FBOTs), Ultra-Long GRBs & Long-Period Radio Transients",
+  "statement": "What astrophysical engines power luminous Fast Blue Optical Transients (brighter than supernovae yet fading in days, e.g., AT2018cow) and ultra-long-period (18–54 minute) coherent radio transients sitting far below the pulsar death line?",
+  "field": "Extreme Time-Domain Transients",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2018,
+  "originators": [
+    "AT2018cow ('The Cow') / Natasha Hurley-Walker (GLEAM-X J1627) / ZTF & Rubin Teams"
+  ],
+  "prize": {
+    "label": "Vera C. Rubin Observatory / ULTRASAT / SKA",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-025",
+    "ASTRO-028",
+    "ASTRO-037",
+    "ASTRO-038"
+  ],
+  "related": [],
+  "notes": "formal_expression: L_{FBOT} ~ 10^{44} erg/s, t_{rise} ~ 2 d;   P_{LPRT} ~ 10^3–3×10^3 s  (below pulsar death line B/P^2)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; Rubin LSST, ULTRASAT, and SKA will expand rare transient catalogs from dozens to thousands\nregistry_source: Astro2020 Time-Domain Frontiers / Rubin LSST & ULTRASAT Science\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Discovery of repeating 21-minute (GPM J1839-10, active for >35 years) and 54-minute radio transients plus optical-binary white-dwarf counterparts (ILT J1101) cracked one sub-class, while the central engine of luminous FBOTs like AT2018cow stays wide open\ncompeting_approaches: Failed supernovae forming accreting black holes or millisecond magnetars; IMBH tidal disruption of white dwarfs; ultra-slow magnetic white-dwarf binaries vs. ultra-long-period magnetars; Rubin LSST + ULTRASAT rapid UV/X-ray/radio follow-up"
+}

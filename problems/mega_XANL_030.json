@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XANL_030",
+  "title": "Herman's Positive-Entropy Conjecture Near Elliptic Fixed Points (ICM 1998)",
+  "statement": "For EVERY real-analytic, area-preserving diffeomorphism f of a surface with a non-degenerate elliptic fixed point (whose Birkhoff twist invariant is non-zero), must arbitrarily small neighborhoods of that elliptic fixed point contain a positive-Lebesgue-measure set with positive Lyapunov exponents (positive metric entropy) — or can an analytic non-integrable map have ZERO metric entropy?",
+  "field": "Symplectic & Smooth Hamiltonian Dynamics",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Michael R. Herman (ICM 1998 Plenary Problem)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Herman ICM 1998 Plenary Problem)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XANL-021",
+    "XANL-001",
+    "XANL-010",
+    "XGEOM-030"
+  ],
+  "related": [],
+  "notes": "formal_expression: f real-analytic area-preserving on ℝ^2, elliptic twist fixed point 0:  ∀ε > 0, h_{Leb}(f|_{B(0,ε)}) > 0 ? (unless integrable)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for real-analytic maps; Berger–Turaev (2019) proved C^∞ genericity of positive entropy near elliptic points, while Herman's REAL-ANALYTIC conjecture remains completely open\nregistry_source: Herman ICM 1998 / Berger–Turaev 2019 / Hamiltonian Chaos Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: While KAM theory proves invariant circles fill almost full measure near an elliptic fixed point, Berger & Turaev (2019) proved positive metric entropy is C^∞-dense near elliptic points; for REAL-ANALYTIC area-preserving maps (including the real-analytic standard map & celestial three-body resonant zones), proving positive metric entropy in the complementary Birkhoff instability zones remains comp…\ncompeting_approaches: KAM invariant-torus density (measures 1 - O(ε^a) near 0, squeezing chaotic seas exponentially thin!); Berger–Turaev (2019, Inventiones) C^∞ positive-entropy perturbation proof; Fayad–Krikorian real-analytic Herman-last-geometric-theorem bounds"
+}

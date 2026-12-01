@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_002",
+  "title": "The Quantum PCP Conjecture (Macroscopic Room-Temperature Entanglement Hardness)",
+  "statement": "Is approximating the ground-state energy of a local quantum Hamiltonian to within a constant fraction of total interaction energy QMA-complete—implying macroscopic quantum entanglement can survive constant-temperature thermal noise?",
+  "field": "Quantum Complexity Theory",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "Dorit Aharonov, Itai Arad, Zeph Landau, Umesh Vazirani"
+  ],
+  "prize": {
+    "label": "Quantum Complexity Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-004",
+    "QC-019",
+    "QC-032",
+    "HUB:P_VS_NP",
+    "HUB:BQP_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: Local Hamiltonian(a, b) with b - a = Ω(m)  ∈?  QMA-complete\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No verified Lean 4 or peer-reviewed proof as of Nov 20, 2026 (unclaimed in Oct/Nov 2026 AI proof waves; NLTS prerequisite proved 2022)\nregistry_source: Quantum Complexity Theory Crown-Jewel Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proving the prerequisite NLTS (No Low-Energy Trivial States) conjecture using Panteleev–Kalachev qLDPC codes removed the biggest potential refutation path, yet proving full constant-gap QMA-hardness remains wide open\ncompeting_approaches: NLTS Theorem proved by Anshu-Breuckmann-Nirkhe (STOC 2023) via good qLDPC codes; quantum expanders & gap amplification; overcoming the quantum no-cloning barrier that blocks classical Dinur-style PCP proofs"
+}

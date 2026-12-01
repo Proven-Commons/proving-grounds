@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_011",
+  "title": "Causal Dynamical Triangulations (CDT) Continuum Limit & Matter Coupling",
+  "statement": "Does the Lorentzian non-perturbative sum over causal 4-simplices in CDT exhibit a true second-order UV phase transition yielding a continuum 4D quantum gravity theory coupled to chiral Standard Model matter?",
+  "field": "Lattice Quantum Gravity",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Jan Ambjørn, Jerzy Jurkiewicz & Renate Loll"
+  ],
+  "prize": {
+    "label": "Lattice Quantum Gravity Program",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-001",
+    "GR-004",
+    "GR-009",
+    "QM-024"
+  ],
+  "related": [],
+  "notes": "formal_expression: Z_{CDT} = ∑_{T ∈ Causal} (1/C_T) e^{i S_{Regge}[T]};   d_s(UV) ≈ 2 → d_s(IR) = 4  (emergent de Sitter)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof; locating a genuine second-order UV critical point in 4D CDT with matter remains open\nregistry_source: Lattice Quantum Gravity / CDT Research Program\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: 4D CDT dynamically generates a macroscopic 4D de Sitter-like universe with UV spectral dimension flowing from 4 to ~2; establishing an exact continuum UV fixed point and coupling chiral fermions remain open\ncompeting_approaches: Large-scale Monte Carlo CDT phase-diagram mapping (bifurcation & de Sitter phases); quantum Ricci curvature observables; coupling scalar/gauge/fermion fields; comparison with Asymptotic Safety"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_001",
+  "title": "Unified Micro-to-Macro Non-Equilibrium Economic Theory (Beyond Representative-Agent DSGE)",
+  "statement": "Since the Sonnenschein-Mantel-Debreu theorem proves rational individual agents do NOT aggregate into a well-behaved 'representative agent', what mathematically tractable non-equilibrium framework unifies heterogeneous boundedly rational agents, money, credit, and macro cycles?",
+  "field": "Macroeconomics & Complexity Economics",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1936,
+  "originators": [
+    "John Maynard Keynes / Friedrich Hayek / Sonnenschein-Mantel-Debreu / W. Brian Arthur"
+  ],
+  "prize": {
+    "label": "INET / Santa Fe Complexity Economics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-018",
+    "ECON-008",
+    "ECON-029",
+    "ECON-044",
+    "HUB:CASCADING_NETS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Sonnenschein-Mantel-Debreu Breakdown  ==>  Heterogeneous Agent (HANK) + Out-of-Equilibrium Network Dynamics\nstatus_2026: Completely Open\nai_verification_nov2026: AI-Assisted Heterogeneous ABM & HANK Solvers Active — Unified Theory Open\nregistry_source: Journal of Economic Literature / INET / Santa Fe Complexity Economics\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Central banks transitioned from simplistic representative-agent DSGE toward HANK and neural-network-solved heterogeneous models after post-pandemic inflation surprises, yet real-time forecasting of nonlinear regime shifts and AI-driven structural change remains deeply fragile\ncompeting_approaches: Heterogeneous Agent New Keynesian (HANK) models; Empirically calibrated Agent-Based Models (Doyne Farmer, Poledna); Econophysics & statistical mechanics; Deep-reinforcement-learning macro solvers; Modern Behavioral Macroeconomics"
+}

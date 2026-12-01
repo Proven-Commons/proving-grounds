@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_STAT_060",
+  "title": "Provable Uncertainty Calibration Under Strategic & Performative Distribution Shift",
+  "statement": "When a deployed statistical model actively changes the data distribution it predicts (performative prediction—as in credit scoring, epidemics, traffic, and financial markets), how can we guarantee calibrated uncertainty, fast convergence to performative optima, and welfare-aligned equilibria without knowing the strategic response map?",
+  "field": "Statistical Decision Theory & Performative Prediction",
+  "subfields": [
+    "Probability, Stochastic Processes & Statistics",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2020,
+  "originators": [
+    "Juan Perdomo, Tijana Zrnic, Celestine Mendler-Dünner & Moritz Hardt / Aaron Roth"
+  ],
+  "prize": {
+    "label": "Trustworthy ML & Econometrics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "STAT-040",
+    "STAT-045",
+    "STAT-055",
+    "HUB:AI_ALIGNMENT",
+    "HUB:MACRO_ECON"
+  ],
+  "related": [],
+  "notes": "formal_expression: θ^* = argmin_θ 𝔼_{Z ~ D(θ)}[ℓ(θ; Z)]   +   Online Multicalibration under unknown reactive D(θ) ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — active frontier at intersection of statistics, game theory, and deployed AI\nregistry_source: Performative Prediction & Omniprediction Open Problems\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Repeated retraining converges to performatively stable points under small sensitivity, yet locating globally performatively optimal policies under non-convex strategic feedback—and maintaining reliable multi-group calibration when agents game forecasts—remains open\ncompeting_approaches: Perdomo–Zrnic–Mendler-Dünner–Hardt performative stability vs. optimality; Hébert-Johnson–Kim–Reingold–Rothblum multicalibration & omniprediction; online adversarial calibration (Foster–Vohra); derivative-free performative optimization"
+}

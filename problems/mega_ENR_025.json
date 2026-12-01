@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_025",
+  "title": "Reversing Global Soil Degradation, Topsoil Erosion & Verifiable Permanent Soil Organic Carbon Sequestration",
+  "statement": "A third of Earth's arable soil is moderately to severely degraded while topsoil erodes 10-100x faster than bedrock weathering replaces it; how can regenerative farming rebuild durable mineral-associated soil carbon (MAOM) at scale—and measure 0.1% soil carbon shifts affordably across millions of farms without carbon-credit fraud?",
+  "field": "Soil Science, Regenerative Agriculture & Land Systems",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1935,
+  "originators": [
+    "Hugh Hammond Bennett / Rattan Lal / Global Soil Partnership"
+  ],
+  "prize": {
+    "label": "FAO Global Soil Partnership / World Food Prize Priorities",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-013",
+    "ENR-030",
+    "ENR-035",
+    "ENR-014",
+    "ENR-003"
+  ],
+  "related": [],
+  "notes": "formal_expression: Soil Erosion Rate >> Pedogenesis (~0.05 mm/yr); Separate Labile POC vs. Century-Stable Mineral-Associated MAOM\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Biogeochemical Soil Sensing Frontier\nregistry_source: FAO Global Soil Partnership / 4 per 1000 Initiative / IPCC Land\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Audits exposed massive over-crediting and easy reversal (one plowing resets years of gain) in soil carbon markets, pushing science toward deep-root perennial crops, mineral-bound MAOM tracking, and biochar durability\ncompeting_approaches: Perennial grain crops (Kernza/perennial rice) & deep-root biochar amendments; inelastic neutron scattering & mid-IR field spectroscopy soil-carbon MRV; fungal mycorrhizal necromass stabilization; no-till + cover-crop microbial engineering"
+}

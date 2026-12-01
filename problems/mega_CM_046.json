@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_046",
+  "title": "Ultrafast Electron-Phonon Coupling & Non-Thermal Photoinduced Structural Phase Transitions",
+  "statement": "How can tailored sub-picosecond optical pulses deterministically steer correlated solids (VO2, 1T-TaS2, WTe2) into hidden metastable crystalline phases that do not exist anywhere on the equilibrium temperature-pressure phase diagram?",
+  "field": "Ultrafast Condensed Matter",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1999,
+  "originators": [
+    "Keith Nelson, Nuh Gedik, Hrvoje Petek & R. J. Dwayne Miller"
+  ],
+  "prize": {
+    "label": "DOE BES Ultrafast Science Initiative",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-009",
+    "CM-019",
+    "CM-025",
+    "CM-042",
+    "CHEM-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂E_{PES}(Q, n_e(t)) / ∂Q = 0  ⇒  Hidden metastable phase Q* stabilized for τ ≫ τ_{e-ph}\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; real-time TDDFT + ML phonon potentials track femtosecond potential-energy surfaces\nregistry_source: DOE Basic Energy Sciences Ultrafast Workshop / Nature Materials\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: XFEL and UED experiments mapped sub-100-fs atomic trajectories in VO2 and hidden metallic 1T-TaS2 states, yet a quantitative predictive theory of metastable basin lifetimes and non-thermal energy pathways across general solids remains open\ncompeting_approaches: MeV ultrafast electron diffraction (UED) & XFEL coherent diffractive imaging; non-adiabatic electron-phonon Boltzmann dynamics; strain-clamped metastable hidden CDW switching in 1T-TaS2"
+}

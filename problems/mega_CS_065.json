@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_065",
+  "title": "Optimal Multi-Item Bayesian Auction Mechanism Design & Revenue Maximization",
+  "statement": "Whereas Myerson (1981) solved optimal single-item auctions cleanly, can we structurally characterize and efficiently compute (or tightly approximate with simple menus) the revenue-maximizing Bayesian incentive-compatible auction for m ≥ 2 heterogeneous items and n ≥ 2 bidders—where optimal mechanisms can require randomized lotteries and infinite menu complexity?",
+  "field": "Algorithmic Mechanism Design & Computational Economics",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1981,
+  "originators": [
+    "Roger Myerson / Sergiu Hart & Noam Nisan / Costis Daskalakis, Alan Deckelbaum & Christos Tzamos"
+  ],
+  "prize": {
+    "label": "Nobel Economics / EC Frontier Lineage (Myerson 2007)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-044",
+    "STAT-034",
+    "CS-056",
+    "HUB:SOCIAL_CHOICE",
+    "HUB:MACRO_ECON"
+  ],
+  "related": [],
+  "notes": "formal_expression: max_{BIC, IR Mechanism (x, p)} 𝔼_{v ~ D}[∑_i p_i(v)]   for m ≥ 2 items:   Simple constant-approx vs. Optimal menu structure ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — central open problem at the interface of CS and economic theory\nregistry_source: Algorithmic Mechanism Design Open Problems (Nisan / Cai / Roughgarden)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Duality proofs showed simple posted-pricing / bundling captures a constant fraction of optimal revenue under independent valuations, yet for correlated distributions, interdependent valuations, and exact multi-bidder multi-item characterizations (even 2 bidders, 2 items!), optimal revenue design remains wide open\ncompeting_approaches: Daskalakis–Deckelbaum–Tzamos (2017) optimal-transport duality for multi-item auctions; Cai–Devanur–Weinberg unified LP duality proving simple (item vs. grand-bundle) O(1)-approximations for additive/subadditive independent valuations; correlated-valuation infinite menu gap (Briest–Chawla–Kleinberg–Weinberg)"
+}

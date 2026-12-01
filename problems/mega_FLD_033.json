@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_033",
+  "title": "Fluid–Structure Interaction (FSI), Vortex-Induced Vibration & Nonlinear Flutter Suppression",
+  "statement": "Can we predict and globally suppress nonlinear subcritical aeroelastic flutter, transonic buffeting, and multi-mode vortex-induced vibrations (VIV) of ultra-slender high-aspect-ratio wings, 300-meter offshore wind blades, and flexible marine risers?",
+  "field": "Aeroelasticity & Coupled Continuum Mechanics",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1940,
+  "originators": [
+    "Theodore Theodorsen, Earl Dowell & Charles Williamson"
+  ],
+  "prize": {
+    "label": "NASA Subsonic Green Wing & Offshore Energy Aeroelasticity Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-001",
+    "FLD-007",
+    "FLD-011",
+    "HUB:OPTIMAL_CONTROL",
+    "HUB:FATIGUE_STRUCT"
+  ],
+  "related": [],
+  "notes": "formal_expression: M q̈ + C q̇ + K q = F_{fluid}(q, q̇, Re, M_∞)  ⇒  Hopf / subcritical limit-cycle flutter & lock-in bifurcation\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; reduced-order neural operators & RL active control damp transonic limit-cycle flutter\nregistry_source: AIAA Aeroelasticity / Annual Review of Fluid Mechanics (Williamson–Govardhan)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Ultra-high-aspect-ratio truss-braced aircraft wings and 15+ MW flexible wind turbines operate near nonlinear geometric-deflection regimes where linear flutter theory breaks down; reliable real-time prediction of transonic shock-buffet FSI remains unsolved\ncompeting_approaches: Partitioned vs. monolithic high-order compressible LES–FEM coupling; data-driven resolvent & Koopman reduced-order models; active morphing trailing edges & nonlinear energy sinks (NES); bio-inspired flexible-wing damping"
+}

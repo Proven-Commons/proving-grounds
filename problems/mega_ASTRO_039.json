@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_039",
+  "title": "Type Ia Supernova Progenitor Problem (Single- vs. Double-Degenerate & Detonation Physics)",
+  "statement": "What exact binary white-dwarf progenitor systems (accretion from a non-degenerate companion vs. double-white-dwarf merger vs. sub-Chandrasekhar helium double-detonation) produce Type Ia supernovae, and why does their luminosity depend on host-galaxy mass?",
+  "field": "Stellar Explosions & Standardizable Candles",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1960,
+  "originators": [
+    "Fred Hoyle & William Fowler / Icko Iben & Alexander Tutukov"
+  ],
+  "prize": {
+    "label": "Vera C. Rubin Observatory / JWST / NASA Roman",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-002",
+    "ASTRO-003",
+    "ASTRO-050",
+    "HUB:TURBULENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: M_{WD} ≤ M_{Ch} ≈ 1.44 M_☉  (Chandrasekhar deflagration-to-detonation vs. sub-M_{Ch} He-shell detonation)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; resolving exact progenitor pathways directly controls systematics in Hubble Tension & dark energy surveys\nregistry_source: Rubin LSST & Roman Type Ia Cosmology / JWST Nebular Spectroscopy\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Discovery of hypervelocity runaway white dwarfs (D^6 stars) with Gaia and JWST infrared spectra strongly boosted sub-Chandrasekhar double-detonation white-dwarf mergers, yet the exact mix of progenitor channels and the host-galaxy mass-step systematic remain open\ncompeting_approaches: JWST mid-infrared nebular-phase nickel/cobalt line spectroscopy; Gaia hypervelocity surviving white-dwarf donor searches (D^6 stars); Rubin LSST early-flash UV/optical shock interaction curves; 3D turbulent thermonuclear flame simulations"
+}

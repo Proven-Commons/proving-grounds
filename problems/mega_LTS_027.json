@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_027",
+  "title": "Ben Green Problem 21: Partition Regularity Chromatic Bounds for Non-Rado Equations",
+  "statement": "For integer coefficients a_1,...,a_k violating Rado's columns condition, how many colors are needed to avoid monochromatic solutions to a_1 x_1 + ... + a_k x_k = 0 on N as a function of the coefficients?",
+  "field": "Ramsey Theory & Rado Equations",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2024,
+  "originators": [
+    "Ben Green (Problem 21)"
+  ],
+  "prize": {
+    "label": "Ben Green's 100 Open Problems / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RAMSEY",
+    "HUB:HADWIGER",
+    "HUB:CONTINUUM_HYP"
+  ],
+  "related": [],
+  "notes": "formal_expression: min colors r avoiding monochromatic sum_{i=1}^k a_i x_i = 0 when sum_{i in I} a_i != 0 for all I != empty\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Green's 100 Open Problems (Green21.green_21)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Rado's 1933 theorem guarantees a finite coloring exists, yet sharp quantitative bounds on the minimum number of colors remain wide open.\ncompeting_approaches: Rado's p-adic valuation colorings, Bohr-set colorings, quantitative Ramsey bounds, Hindman/ultrafilter partition methods"
+}

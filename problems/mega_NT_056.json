@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_056",
+  "title": "Greenberg's Conjecture in Iwasawa Theory",
+  "statement": "For every totally real number field K and every prime p, do both Iwasawa invariants λ_p(K) and μ_p(K) vanish for the cyclotomic Z_p-extension K_∞/K?",
+  "field": "Algebraic Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Ralph Greenberg"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-053",
+    "NT-055",
+    "NT-054",
+    "NT-052"
+  ],
+  "related": [],
+  "notes": "formal_expression: K totally real  ==>  λ_p(K_∞/K) = 0  and  μ_p(K_∞/K) = 0  (class groups bounded in tower)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Greenberg Conjecture (1976); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Ferrero-Washington (1979) proved μ = 0 for all abelian extensions of Q; Greenberg's λ = 0 verified for vast families of real quadratic fields, yet remains open even for all real quadratic fields at p = 3\ncompeting_approaches: Iwasawa main conjecture (Wiles); p-adic L-function zero calculations; capitulation of ideal classes & capitulation kernels; computational quadratic/cubic tests"
+}

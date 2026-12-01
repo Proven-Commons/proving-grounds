@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_021",
+  "title": "Early Supermassive Black Holes & JWST 'Little Red Dots' (z > 10)",
+  "statement": "How did 10^7–10^9 M_☉ black holes (such as UHZ1 at z=10.1 and GN-z11) and abundant compact, X-ray-weak 'Little Red Dots' assemble within 400 Myr of the Big Bang—far exceeding both Eddington growth rates and local M_BH/M_* ratios?",
+  "field": "High-Redshift Black Holes & AGN",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2001,
+  "originators": [
+    "SDSS Quasar Surveys / JWST NIRCam & NIRSpec Teams (2022–2026)"
+  ],
+  "prize": {
+    "label": "JWST / ESA LISA / NewAthena X-Ray Observatory",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-015",
+    "ASTRO-022",
+    "ASTRO-025",
+    "ASTRO-012"
+  ],
+  "related": [],
+  "notes": "formal_expression: M_{BH}(t) = M_0 exp(t / t_{Salpeter})  falls short of 10^9 M_☉ at z > 7;   M_{BH}/M_* ~ 0.1–0.5 (vs. 0.001 locally)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI closure; JWST spectroscopy, X-ray stacking, and LISA high-z mergers are actively testing heavy-seed vs. super-Eddington channels\nregistry_source: JWST Science Highlights / Astro2020 SMBH Seed Formation\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: JWST revealed hundreds of compact broad-line 'Little Red Dots' at z = 4–9 that are mysteriously X-ray silent (possibly Compton-thick cocoons, super-Eddington atmospheres, or compact starbursts); LISA will directly measure the z > 10 seed mass spectrum\ncompeting_approaches: Direct Collapse Black Holes (10^4–10^5 M_☉ heavy seeds); sustained super-Eddington accretion with photon trapping (explaining X-ray weakness of Little Red Dots); Primordial Black Hole seeds; runaway dense nuclear star cluster mergers"
+}

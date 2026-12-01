@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_034",
+  "title": "Systems Collapse of the Late Bronze Age (~1200 BCE) & the Identity of the 'Sea Peoples'",
+  "statement": "Why did an interconnected network of great Late Bronze Age empires (Hittites, Mycenaeans, Ugarit, Mitanni, Cypriot cities) collapse within ~50 years around 1200–1150 BCE—what exact causal weight belonged to severe multi-year megadrought, trade-network tin/copper fragility, earthquakes, internal rebellions, and the mysterious 'Sea Peoples'?",
+  "field": "Ancient Mediterranean History & Paleoclimatology",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1970,
+  "originators": [
+    "Robert Drews / Eric Cline ('1177 B.C.') / Sturt Manning (2023 Dendrochronology) / Jesse Millek"
+  ],
+  "prize": {
+    "label": "Mediterranean Paleoclimate & Collapse Archaeology Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-033",
+    "HUM-016",
+    "HUM-035",
+    "ECON-013",
+    "HUB:CASCADING_NETS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Coupled Megadrought (1198–1196 BCE) + Hyper-Connected Tin/Copper Trade + Migrations + Rebellions  ==>  Cascading Systems Collapse\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Not Applicable (Multi-Proxy Paleoclimate & Archaeological Synthesis)\nregistry_source: Nature (Manning et al. 2023) / Princeton Ancient History / Biblical Archaeology\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Tree-ring isotopes (2023) pinpointed an extreme consecutive 3-year Anatolian megadrought right at the Hittite Empire's collapse, while aDNA confirmed European/Aegean admixture in Early Iron Age Ashkelon—yet exact origins of all nine Sea Peoples groups and why Egypt/Assyria survived remain open\ncompeting_approaches: High-Resolution Juniper Tree-Ring Drought Reconstruction (Manning et al., Nature 2023 pinpointing 3-year Hittite megadrought); Ancient DNA Tracking of Philistine/Aegean Mobility (Feldman et al.); Jesse Millek Re-Evaluation of Destruction Layers; Network Contagion Modeling (Cline)"
+}

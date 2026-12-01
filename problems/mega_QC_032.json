@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_032",
+  "title": "Existence of Self-Correcting Quantum Memories in Three Spatial Dimensions (3D Thermal Stability)",
+  "statement": "Does there exist a local, translation-invariant 3D physical Hamiltonian that acts as a true thermally stable self-correcting quantum memory (analogous to the 2D classical Ising ferromagnet)—storing quantum bits for exponentially long times below a critical temperature T_c without active error correction?",
+  "field": "Quantum Many-Body Physics & Coding Theory",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2002,
+  "originators": [
+    "Eric Dennis, Alexei Kitaev, Andrew Landahl, John Preskill / Jeongwan Haah / Sergey Bravyi"
+  ],
+  "prize": {
+    "label": "OPLQIT Classic Theoretical Physics Problem",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-002",
+    "QC-004",
+    "QC-012",
+    "HUB:PERCOLATION"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∃ 3D Local Hamiltonian H:  τ_{mem}(L, T < T_c) ~ exp(c L^α)  for all L → ∞  (Without Active Syndrome Extraction?)\nstatus_2026: Completely Open\nai_verification_nov2026: No verified proof or counterexample as of Nov 20, 2026; 4D toric code self-corrects, 2D is impossible (Bravyi-Terhal), 3D remains famously open!\nregistry_source: OPLQIT & Topological Matter Open Problems\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: While 4D toric codes self-correct passively and 2D local stabilizer codes are proven impossible, 3D local space sits on a knife-edge: fracton codes (Haah) get tantalizingly close with sub-exponential lifetimes before thermal entropy wins at huge lattice size\ncompeting_approaches: Haah's 3D cubic fracton code (achieves partial logarithmic energy barrier, fails at L → ∞); non-stabilizer & subsystem 3D codes; dissipative/driven-open local cellular-automata self-correctors; no-go theorem searches extending Bravyi-Terhal"
+}

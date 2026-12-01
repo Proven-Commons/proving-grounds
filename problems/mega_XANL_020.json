@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XANL_020",
+  "title": "Large-Slope Global Regularity vs. Breakdown for the 2D/3D Muskat Free-Boundary Interface PDE",
+  "statement": "For two immiscible incompressible fluids of different densities in a porous medium governed by Darcy's law (the 2D and 3D Muskat problem), do arbitrary smooth stably-stratified (heavier fluid below) graphical interfaces with arbitrarily large slope ALWAYS stay globally smooth, or can non-turning finite-time curvature blowup occur?",
+  "field": "Free-Boundary Fluid PDEs & Porous Media",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1934,
+  "originators": [
+    "Morris Muskat (modern PDE frontier: Córdoba–Gancedo, Castro–Fefferman, Alazard–Nguyen)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:NAVIER_STOKES",
+    "HUB:EULER_BLOWUP",
+    "XANL-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂_t f(x, t) = (Δρ / 2π) p.v. ∫ (x - y)(f'(x) - f'(y)) / ((x - y)^2 + (f(x) - f(y))^2) dy:  global regularity for arbitrary large ‖f'_0‖_∞ ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof for arbitrary large-slope stable graphs; global regularity proved for slope < 1 (Constantin et al.) and critical H^{3/2} small data (Alazard–Lazar), while large-slope non-turning interfaces and 3D Muskat remain open\nregistry_source: Córdoba–Gancedo 2007 / Alazard–Lazar 2020 / Free-Boundary PDE Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Castro et al. (2012) proved smooth interfaces CAN turn over vertically into the Rayleigh–Taylor unstable regime and lose smoothness, while Cameron and Alazard–Lazar–Nguyen proved global existence for moderate slopes and critical-regularity small data; whether a globally graph-preserving large-slope interface in 2D or 3D can form a cusp/corner without turning over remains open\ncompeting_approaches: Córdoba–Gancedo maximum principle (global regularity for ‖f'_0‖_∞ < 1); Castro–Córdoba–Fefferman–Gancedo–López-Fernández (2012, Annals) finite-time turnover into unstable regime & splash; Cameron–Alazard–Lazar–Nguyen critical Besov/Sobolev H^{3/2} scaling"
+}

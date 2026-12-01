@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_039",
+  "title": "OEIS A153330 Conjecture: Asymptotic Sign Symmetry of Consecutive Collatz Stopping Differences",
+  "statement": "In the sequence of differences between consecutive Collatz total stopping times, does the ratio of occurrences of +m to -m converge to 1 as n -> infinity for every |m| not in {1,3,6,11,...}?",
+  "field": "Collatz Dynamics & OEIS Conjectures",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2024,
+  "originators": [
+    "Ya-Ping Lu (OEIS A153330)"
+  ],
+  "prize": {
+    "label": "OEIS A153330 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:COLLATZ",
+    "HUB:BUSY_BEAVER",
+    "HUB:PERCOLATION"
+  ],
+  "related": [],
+  "notes": "formal_expression: lim_{N->inf} #{n<=N : Delta_C(n) = m} / #{n<=N : Delta_C(n) = -m} = 1\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: OEIS (OeisA153330.conjecture4)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Formalized in Lean 4 on Left to Solve; empirical checks up to 10^9 support symmetry while rigorous proof appears nearly as deep as Collatz convergence.\ncompeting_approaches: Tao's almost-all logarithmic Collatz bounds, Syracuse parity-vector equidistribution, Markov random-walk heuristics on stopping-time increments"
+}

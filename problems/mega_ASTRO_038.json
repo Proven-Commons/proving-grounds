@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_038",
+  "title": "Core-Collapse Supernova Explosion Mechanism (3D Neutrino Revival & Magnetorotational Engines)",
+  "statement": "How exactly does the stalled accretion shock of a collapsing massive-star iron core revive into a 10^51-erg explosion—what exact roles do 3D neutrino-driven convection, SASI turbulence, collective fast neutrino flavor oscillations, and magnetic rotation play?",
+  "field": "Stellar Explosions & Computational Astrophysics",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1966,
+  "originators": [
+    "Stirling Colgate, Richard White, Hans Bethe & James Wilson"
+  ],
+  "prize": {
+    "label": "DOE Exascale Astrophysics / SNEWS 2.0 / Hyper-K & DUNE",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-035",
+    "ASTRO-026",
+    "ASTRO-029",
+    "ASTRO-040",
+    "HUB:TURBULENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: E_{bind} ~ 3 × 10^{53} erg (99% ν)  →  ~1% deposited behind stalled shock  ⟹  E_{kin} ~ 10^{51} erg (1 Bethe)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; 3D general-relativistic radiation-MHD simulations with fast flavor neutrino conversions are still pushing toward observed explosion energies\nregistry_source: Exascale Core-Collapse Supernova Initiative / Hyper-K & DUNE Galactic SN Watch\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Modern 3D multi-second neutrino-driven simulations now successfully explode many 9–25 M_☉ progenitors, yet incorporating nonlinear quantum-kinetic fast neutrino flavor conversions and explaining hypernovae/failed-supernova black-hole islands remain open\ncompeting_approaches: Exascale 3D GR-RMHD supernova simulations (Burrows, Janka, Müller); quantum kinetic fast neutrino flavor conversion (FFC); next-Galactic-supernova multimessenger neutrino + gravitational-wave detection (Hyper-K, DUNE, IceCube, LVK)"
+}

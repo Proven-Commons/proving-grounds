@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QC_043",
+  "title": "Quantum Causal Structures, Indefinite Causal Order (Quantum Switch) & Physical Realizability",
+  "statement": "Can quantum mechanics support genuinely indefinite causal order—violating causal inequalities where neither event A precedes B nor B precedes A—as a real physical resource in quantum computing and quantum gravity, rather than an interferometric optical relabeling?",
+  "field": "Quantum Foundations & Information Theory",
+  "subfields": [
+    "Quantum Computing & Quantum Information",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "Ognyan Oreshkov, Fabio Costa, Časlav Brukner, Giulio Chiribella"
+  ],
+  "prize": {
+    "label": "FQXi / Quantum Causal Structure Research Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QC-003",
+    "QC-010",
+    "HUB:QUANTUM_GRAVITY",
+    "HUB:ARROW_OF_TIME"
+  ],
+  "related": [],
+  "notes": "formal_expression: Process Matrix W ∉ Conv(A ≺ B, B ≺ A)  ==>  Violate Causal Inequality & Achieve Quantum-Switch Advantage?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active foundational frontier; photonic tabletop 'quantum switches' work interferometrically, yet genuine gravitational indefinite causal order stays untested\nregistry_source: Process-Matrix Formalism & Quantum Gravity Interface Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Photonic quantum-switch experiments demonstrated communication advantages over fixed-order channels, yet foundational critics note tabletop setups live inside definite background spacetime and no physical experiment has violated a device-independent causal inequality\ncompeting_approaches: Process-matrix formalism (Oreshkov-Costa-Brukner); gravitational quantum switch via mass-superposition time dilation; photonic quantum-switch channel-capacity activation demos; causal-inequality-violating physical implementations"
+}

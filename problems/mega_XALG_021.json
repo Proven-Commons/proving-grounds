@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XALG_021",
+  "title": "Carlsson's Homological Conjecture on Free (ℤ/p)^r-Actions on Products of Spheres",
+  "statement": "If an elementary abelian p-group E = (ℤ/p)^r acts freely and cellularly on a finite CW complex X, must the total mod-p homology dimension satisfy ∑_i dim_{𝔽_p} H_i(X; 𝔽_p) ≥ 2^r (generalizing Buchsbaum–Eisenbud–Horrocks over differential graded modules)?",
+  "field": "Commutative Algebra, Group Cohomology & Equivariant Topology",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1986,
+  "originators": [
+    "Gunnar Carlsson"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XALG-022",
+    "XALG-019",
+    "XGEOM-033"
+  ],
+  "related": [],
+  "notes": "formal_expression: E = (ℤ/p)^r acts freely on finite CW X  ==>  ∑_i dim_{𝔽_p} H_i(X; 𝔽_p) ≥ 2^r\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for general r ≥ 4; Walker (2017) proved the algebraic total-rank bound for p odd (and dim ≥ 2), while characteristic p = 2 and topological free actions remain open\nregistry_source: Carlsson 1986 / Walker 2017 Annals / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for r ≤ 3 (Carlsson, Adem–Browder) and for algebraic local rings at odd primes (Walker 2017); Iyengar & Walker (2018) stunned algebraists by disproving the purely algebraic DG-module generalization over 𝔽_2 for r ≥ 8, sharpening focus on whether geometric free (ℤ/p)^r-actions on finite CW complexes still obey ≥ 2^r\ncompeting_approaches: Mark Walker (2017, Annals) Adams-operations proof of commutative-algebra total-rank conjecture for p ≠ 2; Iyengar–Walker (2018) counterexample to strict algebraic DG-module version over 𝔽_2 (leaving geometric CW actions open); Adem–Browder–Hanke equivariant cohomology"
+}

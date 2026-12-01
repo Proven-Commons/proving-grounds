@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XNT_028",
+  "title": "Piltz Higher-Order Divisor Problem Exponent (Δ_k(x) = O(x^{(k-1)/(2k) + ε}), k ≥ 3)",
+  "statement": "For every integer k ≥ 3, does the remainder Δ_k(x) = ∑_{n ≤ x} d_k(n) - x P_{k-1}(log x) for k-fold divisor counts satisfy the sharp bound Δ_k(x) = O_ε(x^{(k-1)/(2k) + ε})?",
+  "field": "Analytic Number Theory & Zeta Moments",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1881,
+  "originators": [
+    "Adolf Piltz"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 3,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XNT-027",
+    "XNT-026",
+    "HUB:RIEMANN"
+  ],
+  "related": [],
+  "notes": "formal_expression: α_k = inf{θ : Δ_k(x) = O(x^θ)} = (k - 1)/(2k)  for all k ≥ 3  (for k = 3: conj. 1/3 vs. best 43/96)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; tightly equivalent to the Lindelöf Hypothesis as k → ∞\nregistry_source: Piltz 1881 / Titchmarsh Theory of the Riemann Zeta-Function\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Even for k = 3, Kolesnik's 1981 bound α_3 ≤ 43/96 ≈ 0.4479 remains far from conjectured 1/3; for large k, Bourgain–Demeter–Guth decoupling sharpened Vinogradov bounds to α_k ≤ 1 - c k^{-2/3}, still well above 1/2 (Lindelöf implies α_k ≤ 1/2 for all k)\ncompeting_approaches: Kolesnik (1981) 3D exponential-sum bound α_3 ≤ 43/96 ≈ 0.4479; Vinogradov mean-value theorem (Bourgain–Demeter–Guth 2015) for large k; high moments of ζ(1/2 + it)"
+}

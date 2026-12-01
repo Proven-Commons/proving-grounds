@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SUB_002",
+  "title": "Aneural Spatial Computation & Distributed Memory in Physarum polycephalum Slime Molds",
+  "statement": "How does a single multinucleated acellular slime mold with zero neurons or synapses solve shortest-path mazes, balance multi-nutrient diets, habituate to repellents, and store transferrable spatial memories via cytoplasmic shuttle-streaming tubes?",
+  "field": "Basal & Non-Neural Cognition",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "Toshiyuki Nakagaki"
+  ],
+  "prize": {
+    "label": "NSF / HFSP Basal Cognition Grants",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:SENTIENCE",
+    "HUB:NEURAL_CODE",
+    "HUB:OPTIMAL_CONTROL",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: dD_ij/dt = f(|Q_ij|) - γ D_ij  (Hydrodynamic Tube-Diameter Plasticity Encoding Spatial Graphs)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; active biophysics and unconventional-computing experimental frontier.\nregistry_source: Basal Cognition / Unconventional Computing Open Problems\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Tero-Nakagaki adaptive-network equations reproduce Tokyo-rail-like transport graphs and Kramar-Alim showed nutrient memory stored in tube diameter hierarchies, yet the upper computational complexity class of Physarum remains unknown.\ncompeting_approaches: Oscillatory microfluidic network models, chemical memory encoding via softened tube walls, decentralized optimization theory, basal cognition frameworks"
+}

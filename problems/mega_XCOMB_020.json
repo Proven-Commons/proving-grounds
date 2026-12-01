@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XCOMB_020",
+  "title": "Existence of Three Mutually Orthogonal Latin Squares (3 MOLS) of Order 10",
+  "statement": "Do there exist THREE Mutually Orthogonal Latin Squares (a 3-MOLS triple, or orthogonal array OA(100, 5, 10, 2)) of order n = 10?",
+  "field": "Combinatorial Design Theory",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1959,
+  "originators": [
+    "Raj Chandra Bose, Sharadchandra Shrikhande & Ernest T. Parker"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Smallest Unresolved Order of MOLS)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XCOMB-019",
+    "XCOMB-021",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: N(10) = max{k : ∃k pairwise orthogonal Latin squares of order 10} ≥ 3 ?   (currently 2 ≤ N(10) ≤ 6)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof or construction; 2 MOLS of order 10 exist (refuting Euler 1959), while 9 MOLS cannot exist (Lam 1989 ruled out projective plane of order 10), leaving N(10) ∈ {2, 3, 4, 5, 6} completely open\nregistry_source: Colbourn–Dinitz Handbook of Combinatorial Designs / McKay–Meynert–Myrvold\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Egan & Wanless (2016) proved NO triple of order-10 MOLS can have ANY non-trivial symmetry (not even an involution), and massive distributed searches over millions of order-10 orthogonal pairs have never found a single orthogonal third mate; order 10 is the smallest order where N(n) is unknown\ncompeting_approaches: McKay–Meynert–Myrvold & Egan–Wanless (2016) exhaustive symmetry/transversal screening (ruled out all 3-MOLS of order 10 having any non-trivial automorphism of order ≥ 2!); SAT/ILP transversal-mate searches on >10^9 random/structured order-10 Latin squares"
+}

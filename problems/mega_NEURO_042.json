@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_042",
+  "title": "Molecular & Circuit Mechanisms Controlling Opening, Closure & Reopening of Developmental Critical Periods",
+  "statement": "What molecular clocks open and lock developmental critical periods (vision, native phonology, social bonding, motor recovery)—and how can we safely reopen transient juvenile plasticity in adult humans without destabilizing existing memories or triggering epilepsy?",
+  "field": "Developmental Neurobiology & Plasticity",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1963,
+  "originators": [
+    "David Hubel & Torsten Wiesel / Takao Hensch / Gül Dölen"
+  ],
+  "prize": {
+    "label": "NIH NEI / NINDS Neuroplasticity Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-012",
+    "NEURO-026",
+    "NEURO-041",
+    "MED-036",
+    "MED-011"
+  ],
+  "related": [],
+  "notes": "formal_expression: PV+ Interneuron Maturation + Perineuronal Nets (PNNs) + Lynx1/Otx2 Brakes ==> Adult Stability vs. Reversible Reopening\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Parvalbumin-interneuron & perineuronal-net (PNN) brakes are mapped in rodents; safely reopening human adult critical periods for stroke/amblyopia/language remains open\nregistry_source: Nobel 1981 Vision Plasticity Follow-on / Neurorehabilitation Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Dölen et al. revealed diverse psychedelics universally reopen social-reward critical periods in mice by remodeling extracellular matrix genes, while clinical trials test juvenile-plasticity restoration for adult amblyopia and chronic stroke—yet precise targeted reopening without forgetting remains open\ncompeting_approaches: Enzymatic perineuronal net remodeling & Otx2/Lynx1 brake modulation (Hensch); psychedelic/MDMA extracellular-matrix critical-period reopening (Dölen, Nature 2023); paired vagus-nerve/sensory closed-loop rehabilitation for post-stroke recovery"
+}

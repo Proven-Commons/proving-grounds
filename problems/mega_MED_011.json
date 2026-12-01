@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_011",
+  "title": "Complete Restoration of Vision in Retinal Degeneration, Glaucoma & Optic Nerve Injury",
+  "statement": "How can we regenerate functional photoreceptors, retinal ganglion cells (RGCs), and millimeter-to-centimeter retinotopic optic-nerve projections into the brain's LGN to restore natural high-acuity vision in advanced glaucoma, AMD, and optic neuropathy?",
+  "field": "Ophthalmology & Neuroregeneration",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1990,
+  "originators": [
+    "Botond Roska / Masayo Takahashi / Zhigang He / José-Alain Sahel / Jeffrey Goldberg"
+  ],
+  "prize": {
+    "label": "NIH NEI Audacious Goals Initiative / ARPA-H THEA Whole-Eye Transplant",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "MED-007",
+    "MED-003",
+    "NEURO-042",
+    "NEURO-052"
+  ],
+  "related": [],
+  "notes": "formal_expression: RGC Replacement / Optic Axon Regrowth + Accurate LGN Retinotopic Synaptogenesis ==> Natural 20/20 Sight\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Optogenetics, PRIMA subretinal photovoltaic chips (NEJM 2025), and CRISPR-LCA10 restore partial vision; high-acuity natural color/motion vision via optic-nerve regeneration remains unsolved\nregistry_source: NEI Audacious Goals Initiative / Foundation Fighting Blindness\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Photovoltaic PRIMA implants restored letter-reading acuity in dry-AMD blindness and CRISPR/gene therapies improved inherited retinal dystrophies, yet regenerating human optic nerves across the optic chiasm to rebuild natural 20/20 retinotopy remains unsolved\ncompeting_approaches: Partial OSK epigenetic reprogramming reversing optic-nerve aging (Sinclair/Ksander human trials 2025–2026); high-density photovoltaic subretinal implants (PRIMA enabling reading in geographic atrophy AMD, 2024–2025!); optogenetic bipolar-cell restoration (Roska/Sahel); human retinal organoid sheet transplantation"
+}

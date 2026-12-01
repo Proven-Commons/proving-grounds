@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_038",
+  "title": "Atiyah Conjecture on L^2-Betti Numbers of Torsion-Free Groups",
+  "statement": "For every torsion-free discrete group G and every matrix A over Q[G] (or C[G]), is the von Neumann L^2-dimension of ker(A) on l^2(G)^n always an integer?",
+  "field": "Group Rings & Operator Algebras",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Michael Atiyah"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-035",
+    "ALG-031",
+    "ALG-025",
+    "ALG-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: G torsion-free,  A ∈ M_{m×n}(ℚ[G])  ==>  dim_{𝒩(G)} ker(A) ∈ ℤ_{≥0}\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Atiyah L^2-Betti Conjecture (1976); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved by Linnell (1993) for free/elementary amenable groups and by Jaikin-Zapirain & López-Álvarez (2020) for locally indicable groups (implying Kaplansky zero-divisor over C for them); Tim Austin (2013) refuted the strong version for groups WITH torsion, while the torsion-free case remains wide open\ncompeting_approaches: Linnell's division closure D(G) inside affiliated operators U(G); Schick & Jaikin-Zapirain approximation theorems for residually torsion-free nilpotent / sofic groups; Lück's L^2-invariants"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_018",
+  "title": "Physical Substrate of Long-Term Memory Engrams, Systems Consolidation & Representational Drift",
+  "statement": "How are episodic and semantic memories stably preserved for 80+ years despite continuous turnover of synaptic proteins (days) and dendritic spines—and how does ubiquitous daily 'representational drift' in single neurons coexist with rock-solid behavioral recall?",
+  "field": "Neurobiology of Memory",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "Karl Lashley / Donald Hebb / Eric Kandel / Susumu Tonegawa / Sheena Josselyn"
+  ],
+  "prize": {
+    "label": "NIH BRAIN / Memory Engram Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-002",
+    "NEURO-026",
+    "NEURO-032",
+    "BIO-043",
+    "MED-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: Synaptic Protein Turnover τ ~ days  &  Neural Drift  vs.  Autobiographical Memory Retention τ ~ 80 yr\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Optogenetic engram tagging and KIBRA-PKMζ discovery (2024) advance molecular tagging; 80-year persistence amid synaptic turnover and representational drift remains unsolved\nregistry_source: NIH BRAIN Initiative / Science 125 Unsolved Questions\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: 2024 breakthroughs revealed KIBRA anchors PKMζ continuously at active synapses to preserve memory and TLR9-mediated neuronal DNA-repair marks engram cells, yet how complex human autobiographical narratives survive decades of dendritic remodeling and cortical drift remains unsolved\ncompeting_approaches: Persistent synaptic molecular tagging (KIBRA-PKMζ complex, Science Advances 2024!); intracellular epigenetic/chromatin/DNA-damage engram encoding (Nature 2024 TLR9 memory inflammation); manifold-invariant readout overcoming single-cell drift; hippocampal-cortical sharp-wave ripple consolidation"
+}

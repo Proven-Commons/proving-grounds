@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_046",
+  "title": "Lightning Initiation Paradox, Stepped-Leader Propagation & Terrestrial Gamma-Ray Flashes",
+  "statement": "How does lightning initially ignite inside thunderclouds when maximum measured electric fields (~1–3 kV/cm) are an order of magnitude below the conventional air dielectric breakdown threshold (~30 kV/cm)—and what links initiation to stepped leaders and Terrestrial Gamma-Ray Flashes (TGFs)?",
+  "field": "Atmospheric Electricity & Plasma Discharges",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1752,
+  "originators": [
+    "Benjamin Franklin, C. T. R. Wilson, Aleksandr Gurevich & Joseph Dwyer"
+  ],
+  "prize": {
+    "label": "Atmospheric Electrodynamics Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-045",
+    "FLD-052",
+    "FLD-053",
+    "HUB:CLIMATE_ECS"
+  ],
+  "related": [],
+  "notes": "formal_expression: E_{cloud} ≈ 0.1–0.3 MV/m  ≪  E_{breakdown} ≈ 3 MV/m   ⇒   Relativistic Runaway Electron Avalanche (RREA) + Hydrometeor Corona?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; broadband VHF radio interferometry & aircraft gamma-ray flights (ALOFT) resolve cloud cores\nregistry_source: Physics Reports (Dwyer–Uman 2014) / Nature (2024 ALOFT Gamma-Ray Glow Campaign)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: 2024 Nature papers from the ALOFT aircraft campaign discovered ubiquitous simmering gamma-ray glows and flickering flashes inside tropical thunderclouds, tightly linking relativistic electron avalanches to lightning onset, yet exact microscale ice-corona vs. RREA triggering and stepped-leader pausing physics remain open\ncompeting_approaches: Relativistic Runaway Electron Avalanches (RREA) seeded by cosmic rays & relativistic feedback (Dwyer); polarized ice-hydrometeor corona streamer cascades (Fast Positive Breakdown); NASA ER-2 ALOFT gamma-ray cloud overflights (2023–2024)"
+}

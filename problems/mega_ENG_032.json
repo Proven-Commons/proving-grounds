@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_032",
+  "title": "High-Temperature Structural Ceramics & Refractory Multi-Principal-Element Alloys Above 1,800 °C",
+  "statement": "Nickel superalloys melt near 1,400 °C, capping jet-engine and gas-turbine Carnot efficiency; can refractory multi-principal-element alloys (RMPEAs) or tough ceramic-matrix composites survive >1,800 °C in oxidizing flows without brittle fracture or rapid oxidation ('pesting')?",
+  "field": "High-Temperature Materials & Propulsion Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1975,
+  "originators": [
+    "Jet Turbine & Refractory Metallurgy Community / Brian Cantor"
+  ],
+  "prize": {
+    "label": "DOE Ultra-High-Temperature Materials / Clean Aviation",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-004",
+    "ENG-001",
+    "ENR-001",
+    "ENG-035",
+    "HUB:QUANTUM_CHEM"
+  ],
+  "related": [],
+  "notes": "formal_expression: Simultaneous T_use > 1,800 C + Room-Temp Fracture Toughness K_Ic > 20 MPa*m^0.5 + Slow Parabolic Oxidation\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Alloy Discovery Frontier (AI high-entropy alloy design active)\nregistry_source: DARPA / NASA Ultra-High-Temperature Materials / DOE\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: SiC/SiC CMCs entered hot sections of commercial jet engines near ~1,300 °C, yet no bulk metallic alloy achieves both >1,600 °C creep strength, ambient ductility, and unassisted oxidation immunity in water-vapor combustion streams\ncompeting_approaches: Refractory high-entropy alloys (Nb-Mo-Ta-W-Cr-Al-Ti); SiC/SiC ceramic matrix composites with environmental barrier coatings (EBCs); AI combinatorial phase-diagram screening; liquid-cooling hybrid turbine blades"
+}

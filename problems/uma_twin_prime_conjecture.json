@@ -1,0 +1,53 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_twin_prime_conjecture",
+  "title": "The Twin Prime Conjecture",
+  "statement": "There are infinitely many primes p such that p + 2 is also prime.",
+  "field": "Number Theory",
+  "subfields": [
+    "Sieve Theory",
+    "Analytic Number Theory"
+  ],
+  "tags": [
+    "primes",
+    "gaps",
+    "sieve",
+    "bounded-gaps"
+  ],
+  "year_posed": 1849,
+  "originators": [
+    "Alphonse de Polignac",
+    "Euclid (antiquity, informal)"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 90,
+    "centrality": 82,
+    "tractability": 28,
+    "css": 79.6,
+    "rank": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "pinned-statement",
+    "statement_decl": "uma_twin_prime_conjecture_target",
+    "type_sha256": "dc18936266a20a6735b4d662b5f45623945a0973983088702385b29ced66a2d7"
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/twin-prime-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [
+    "lts:TwinPrimes.twin_primes"
+  ],
+  "notes": "Source atlas status: active-progress."
+}

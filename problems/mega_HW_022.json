@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_022",
+  "title": "Monolithic Heterogeneous Integration of III-V Compound Photonic & RF Devices Directly onto Silicon CMOS",
+  "statement": "How can direct-bandgap III-V semiconductors (InP, GaAs, GaN) be epitaxially grown directly on standard 300 mm CMOS silicon wafers—suppressing threading dislocations below 10^5 cm^-2—to yield monolithic CMOS-integrated lasers, amplifiers, and THz transistors?",
+  "field": "Compound Semiconductors & Optoelectronics",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1984,
+  "originators": [
+    "Optoelectronic Integration & Epitaxy Community"
+  ],
+  "prize": {
+    "label": "AIM Photonics / Compound Semiconductor Integration Roadmaps",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-003",
+    "HW-008",
+    "HW-016",
+    "HW-035"
+  ],
+  "related": [],
+  "notes": "formal_expression: Lattice Mismatch Δa/a ≈ 4–8% (GaAs/InP on Si)  ==>  Suppress Threading Dislocations < 10^5 cm^{-2} at < 450 °C\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active 40-year materials-integration frontier; lattice mismatch (~4–8%) & thermal expansion mismatch cause crystal-killing threading dislocations\nregistry_source: IEEE Photonics & III-V-on-Silicon Integration Roadmap\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Heterogeneous wafer-bonding works commercially (Intel silicon-photonics transceivers) and quantum-dot lasers grown directly on silicon hit >100,000-hour lifetimes in labs, yet monolithic 300 mm foundry co-integration without thermal-budget damage to CMOS remains open\ncompeting_approaches: Aspect-ratio trapping (ART) & nano-ridge selective-area epitaxy; dislocation-tolerant InAs quantum-dot active regions; micro-transfer printing & wafer-scale hybrid die bonding; metamorphic buffer layers"
+}

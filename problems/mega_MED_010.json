@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_010",
+  "title": "Restoring Adult Human Sensorineural Hearing Loss (Cochlear Hair-Cell & Spiral Ganglion Regeneration)",
+  "statement": "Birds and fish effortlessly regenerate damaged inner-ear sensory hair cells within weeks—why are adult mammalian cochlear hair cells epigenetically locked against regeneration, and how can we rebuild organized tonotopic stereocilia and ribbon synapses in noise- and age-damaged human ears?",
+  "field": "Otology & Regenerative Medicine",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1988,
+  "originators": [
+    "Jeffrey Corwin & Douglas Cotanche / Albert Edge / Stefan Heller / Zheng-Yi Chen"
+  ],
+  "prize": {
+    "label": "Hearing Health Foundation Restoration Project / NIH NIDCD",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-031",
+    "MED-016",
+    "NEURO-059",
+    "MED-003"
+  ],
+  "related": [],
+  "notes": "formal_expression: Cochlear Supporting Cells --> Atoh1 + Epigenetic Unlocking (Myc/Notch/Gfi1/Pou4f3) ==> Polarized Functional Hair Cells\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Otoferlin (OTOF) gene therapy dramatically restored congenital deafness in children (Lancet 2024); regenerating lost adult mechanosensory hair cells for >430M age/noise-deafened people remains unsolved\nregistry_source: WHO World Report on Hearing / Hearing Restoration Project (HHF)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Bilateral AAV-OTOF gene therapy restored near-normal hearing and speech in congenitally deaf children (2024–2025), yet clinical trials of small-molecule progenitor activators (FX-322) failed in common adult sensorineural deafness—leaving adult hair-cell regeneration open\ncompeting_approaches: Multi-transcription-factor epigenetic reprogramming of adult supporting cells (Chen/Groves); AAV gene replacement for monogenic deafness (OTOF clinical breakthrough 2024–2025!); ribbon-synapse neurotrophin-3 repair for hidden hearing loss; optogenetic cochlear implants"
+}

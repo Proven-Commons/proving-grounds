@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_001",
+  "title": "Many-Body Electronic Structure & Exponential Wall of Quantum Chemistry",
+  "statement": "Can we compute ground- and excited-state electronic energies to chemical accuracy (≤ 1 kcal/mol) in polynomial time for large strongly correlated multireference molecules and catalytic transition-metal active sites?",
+  "field": "Quantum Chemistry",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1929,
+  "originators": [
+    "Paul A. M. Dirac / Walter Kohn / John Pople"
+  ],
+  "prize": {
+    "label": "Quantum Chemistry & Fault-Tolerant QC Grand Benchmark",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-004",
+    "CHEM-006",
+    "CM-001",
+    "CM-008",
+    "HUB:FAULT_TOL_QC"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ĥ Ψ(r_1, ..., r_N) = E Ψ   (Fock space grows as O(k^N); Ground-State Local Hamiltonian is QMA-complete)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; deep neural VMC wavefunctions (FermiNet, Psiformer, LapNet) push accuracy on small-medium molecules\nregistry_source: Nobel Lineage (Kohn–Pople 1998) / Quantum Chemistry & Fault-Tolerant QC Benchmark\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Neural-network QMC and DMRG push near-exact accuracy to ~50–100 correlated electrons and orbitals, yet Lee et al. (Nature Comm. 2023) underscored that proving exponential quantum advantage over classical heuristics on real chemical Hamiltonians remains subtle and general strong correlation remains hard\ncompeting_approaches: Neural-network variational Monte Carlo (FermiNet, Psiformer); DMRG & tree tensor networks; selected configuration interaction (SHCI); fault-tolerant quantum phase estimation (QPE) & sample-based quantum diagonalization"
+}

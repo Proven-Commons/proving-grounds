@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENR_028",
+  "title": "Eliminating Global Post-Harvest Food Loss & Cold-Chain Waste (~30% of All Food Produced)",
+  "statement": "Roughly 1.3 billion tons (~30%) of global food is lost or wasted annually—accounting for ~8-10% of total GHG emissions—via missing rural cold chains in the Global South and retail/household spoilage in rich nations; how can solar-thermal off-grid cooling, edible breathable biopolymer coatings, and dynamic spoilage sensors slash loss >50%?",
+  "field": "Food Systems Engineering, Cold Chains & Packaging",
+  "subfields": [
+    "Energy, Environment, Food & Sustainability",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2011,
+  "originators": [
+    "FAO Global Food Losses / UN SDG 12.3 / Cold-Chain Engineering Community"
+  ],
+  "prize": {
+    "label": "UN SDG 12.3 / Rockefeller Foundation YieldWise",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-037",
+    "ENR-044",
+    "ENR-014",
+    "ENR-006",
+    "ARC-025"
+  ],
+  "related": [],
+  "notes": "formal_expression: 30% Global Caloric Loss (~8-10% Global GHG) -> Solar Cold Chains + Zero-Plastic Smart Preservation\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Post-Harvest Materials & Logistics Optimization Frontier\nregistry_source: UN SDG 12.3 (Halve Food Waste) / FAO / ReFED / World Resources Institute\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Despite SDG 12.3 commitments, global food waste barely budged by 2026 because decentralized cold-chain finance fails small farmers while cheap plastic packaging and conservative supermarket date-labeling rules drive massive retail dumping\ncompeting_approaches: Off-grid solar phase-change thermal cold rooms for smallholders; plant-derived edible moisture-barrier coatings (Apeel-class) replacing plastic wrap; low-cost colorimetric real-time freshness RFID labels replacing arbitrary 'best-by' dates; AI dynamic supply-chain routing"
+}

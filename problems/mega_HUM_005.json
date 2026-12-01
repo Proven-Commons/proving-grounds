@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_005",
+  "title": "Quantitative Boundaries of Linguistic Relativity (Sapir–Whorf Effect Strength)",
+  "statement": "To what precise causal extent do grammatical structures of one's native language (gender, absolute cardinal space, color boundaries, evidentiality, numeral bases) genuinely reshape permanent non-linguistic thought, perception, and memory rather than transient verbal recoding?",
+  "field": "Psycholinguistics & Cognitive Anthropology",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1940,
+  "originators": [
+    "Edward Sapir & Benjamin Lee Whorf / Stephen Levinson / Lera Boroditsky / John McWhorter"
+  ],
+  "prize": {
+    "label": "Cross-Linguistic Cognitive Science Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-002",
+    "HUM-010",
+    "HUM-014",
+    "ECON-055"
+  ],
+  "related": [],
+  "notes": "formal_expression: Language Structure L  ==[Causal Effect Size d?]==>  Non-Verbal Perception, Spatial Cognition & Moral Framing\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Multilingual LLM Representation Probing Active — Human Causal Depth Debated\nregistry_source: Annual Review of Psychology / Cross-Linguistic Cognitive Science\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Strong linguistic determinism is refuted, while specific perceptual/spatial effects (Russian blue boundary, Guugu Yimithirr cardinal navigation, exact numeracy without number words) replicate; isolating deep non-verbal restructuring from online language labeling remains contested\ncompeting_approaches: Neo-Whorfian Habitual-Thought Framing (Boroditsky, Levinson); Universalist Language-of-Thought Critique (Fodor, Pinker, McWhorter); Large-Sample Pre-Registered Cross-Cultural Neuroimaging & Verbal-Interference Paradigms"
+}

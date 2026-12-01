@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_015",
+  "title": "Sharp Irrationality Measure of Gamma(1/4) (Tao Optimization Constant 7b)",
+  "statement": "What is the exact irrationality measure mu(Gamma(1/4)) (conjectured equal to 2 by standard normality/Diophantine heuristics, while effective upper bounds remain astronomical)?",
+  "field": "Transcendence & Diophantine Approximation",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "G. V. Chudnovsky / Terence Tao (Optimization Constant 7b)"
+  ],
+  "prize": {
+    "label": "Tao's Optimization Constants / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:RIEMANN",
+    "HUB:BSD",
+    "HUB:ABC"
+  ],
+  "related": [],
+  "notes": "formal_expression: mu(Gamma(1/4)) = inf { mu : |Gamma(1/4) - p/q| < q^{-mu} has finitely many solns } = 2 ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Optimization Constants (Constant7b.c7b_upper_bound_improved)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Nesterenko (1996) proved Gamma(1/4) is transcendental and algebraically independent of pi, yet proving mu(Gamma(1/4)) < 10^10 or approaching 2 remains deeply open.\ncompeting_approaches: Nesterenko algebraic independence of pi, e^pi, Gamma(1/4), modular-form Padé approximants, elliptic period Mahler-type linear forms, hypergeometric series"
+}

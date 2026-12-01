@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_043",
+  "title": "General Transition-Metal-Free & Base-Metal Replacements for Precious-Metal Cross-Coupling Catalysis",
+  "statement": "Can earth-abundant first-row base metals (Fe, Co, Cu, Mn) or organocatalysts match the broad functional-group tolerance, ultralow ppm catalyst loading, and two-electron predictability of palladium, rhodium, and iridium across industrial C–C and C–N cross-couplings?",
+  "field": "Sustainable Organometallic Catalysis",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "Paul Chirik, Gregory Fu, Phil Baran, Melanie Sanford & Bruce Lipshutz"
+  ],
+  "prize": {
+    "label": "ACS Green Chemistry Pharmaceutical Roundtable Priority",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-022",
+    "CHEM-030",
+    "CHEM-040",
+    "CHEM-062"
+  ],
+  "related": [],
+  "notes": "formal_expression: Pd/Rh/Ir (2e^- cycle, <100 ppm)  ⇒  Replaced by Fe/Co/Cu/Mn (1e^- radical propensity) at industrial pharma scale\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; ligand-field ML & HTE optimize 3d-metal (Fe, Co, Ni, Cu, Mn) redox manifolds\nregistry_source: ACS Green Chemistry Institute Pharmaceutical Roundtable / Nature Reviews Chemistry\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Nickel and copper photoredox/electrochemical couplings transformed C(sp3)–C(sp2) drug discovery, yet industrial scale-up still relies heavily on palladium because base-metal catalysts require 10–100× higher loadings, stricter air-free conditions, and suffer competing 1-electron radical side pathways\ncompeting_approaches: Redox-active non-innocent ligands enforcing 2-electron pathways on Fe/Co (Chirik); metallaphotoredox & electroreductive Ni/Cu C(sp2)–C(sp3) couplings; micellar aqueous ppm-loading catalysis (Lipshutz); single-atom & ligand-stabilized base-metal nanomaterials"
+}

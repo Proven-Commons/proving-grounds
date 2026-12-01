@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_043",
+  "title": "Rota's Basis Conjecture",
+  "statement": "Given n pairwise disjoint bases B_1,...,B_n of a rank-n matroid M (or even n bases of an n-dimensional vector space), can their n² elements ALWAYS be arranged in an n × n grid with row i equal to B_i such that every column is also a basis of M?",
+  "field": "Matroid Theory & Combinatorial Linear Algebra",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1989,
+  "originators": [
+    "Gian-Carlo Rota / Rosa Huang & Gian-Carlo Rota"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-044",
+    "COMB-042",
+    "COMB-063",
+    "COMB-010"
+  ],
+  "related": [],
+  "notes": "formal_expression: B_1,...,B_n bases of rank-n matroid M  ==>  ∃ n disjoint transversal bases T_1,...,T_n ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No exact n-transversal proof; Pokrovskiy (2020) reached (1 - o(1))n disjoint transversal bases while exact n disjoint bases remain open even for real vector spaces!\nregistry_source: Huang-Rota (1994) On the Relations of Various Conjectures on Latin Squares and Straightening Coefficients\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for paving matroids, rank ≤ 4, and for char-0 vector spaces when n = p ± 1 (Drisko/Glynn via Alon-Tarsi); Pokrovskiy (2020) achieved (1 - o(1))n disjoint transversal bases for ALL matroids, leaving the exact final o(n) gap (and arbitrary n for real vector spaces!) open.\ncompeting_approaches: Huang-Rota equivalence to Alon-Tarsi Latin square sign conjecture for even n over char 0 (Drisko 1997 / Glynn 2010 proved for n = p ± 1); Geelen-Humphries (paving matroids); Bucić-Kwan-Pokrovskiy-Sudakov-Tran-Wagner (2020) (½ - o(1))n & Pokrovskiy (2020) (1 - o(1))n disjoint transversal bases!"
+}

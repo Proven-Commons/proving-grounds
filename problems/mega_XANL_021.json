@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XANL_021",
+  "title": "Fermi–Pasta–Ulam–Tsingou (FPUT) Thermalization Threshold & Rigorous Equipartition Scaling",
+  "statement": "In the thermodynamic limit N → ∞ of weakly nonlinear 1D/2D/3D anharmonic FPUT crystal lattices at arbitrarily low specific energy ε = E / N > 0, does energy ALWAYS thermalize to Boltzmann equipartition (with exact power-law/stretched-exponential timescale τ(ε)), or does a sharp non-zero stochasticity/KAM-like threshold persist?",
+  "field": "Nonlinear Hamiltonian Dynamics & Statistical Mechanics",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1955,
+  "originators": [
+    "Enrico Fermi, John Pasta, Stanisław Ulam & Mary Tsingou"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Foundational 71-Year Nonlinear Science Enigma)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XANL-030",
+    "XANL-022",
+    "HUB:ARROW_OF_TIME",
+    "HUB:TURBULENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: H = ∑ (p_j^2/2 + (q_{j+1}-q_j)^2/2 + (α/3)(q_{j+1}-q_j)^3 + (β/4)(q_{j+1}-q_j)^4):  lim_{N→∞} τ_{eq}(ε, N) = ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No rigorous thermodynamic-limit proof; wave-turbulence resonances (Onorato–Lvov–Nazarenko) predict finite equipartition times even for arbitrarily small energy density ε → 0, yet rigorous PDE/KAM proofs for N → ∞ remain open\nregistry_source: FPUT Los Alamos Report (1955) / Gallavotti–Benettin–Ponno–Bambusi Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: For finite N, KAM tori block thermalization at tiny E, while for large N → ∞ numerical simulations and wave-turbulence theory indicate metastable Toda/KdV plateaus eventually thermalizing on algebraic timescales τ ~ ε^{-a}; a rigorous proof of equipartition (or persistent non-ergodicity) in the N → ∞ limit remains completely open after 71 years\ncompeting_approaches: KdV/Toda integrable-envelope metastability (Zabusky–Kruskal, Benettin–Ponno); Onorato–Vozella–Proment–Lvov 6-wave kinetic-turbulence scaling τ ~ ε^{-8} / ε^{-4}; Bambusi–Ponno Nekhoroshev normal forms in the thermodynamic limit"
+}

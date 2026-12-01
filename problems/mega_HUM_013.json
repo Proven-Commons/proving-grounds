@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_013",
+  "title": "Decoding Non-Human Animal Communication Systems (Cetaceans, Elephants, Corvids) & Syntax Thresholds",
+  "statement": "Do sperm-whale combinatorial codas, dolphin signature whistles, elephant individual name-calls, and primate alarm combinations encode compositional semantics or syntax—and can AI bioacoustics achieve genuine interactive two-way translation with a non-human species?",
+  "field": "Bioacoustics, Zoosemiotics & Comparative Linguistics",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "Roger Payne / Diana Reiss / Project CETI (David Gruber, Shafi Goldwasser, Jacob Andreas) / Michael Pardo"
+  ],
+  "prize": {
+    "label": "Project CETI ($33M TED Audacious) / Coller Dolittle Challenge ($10M Prize!)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-001",
+    "HUM-002",
+    "PHIL-049",
+    "PHIL-019",
+    "HUB:SENTIENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Observed Bioacoustic Stream {c_t}  ==[Zero Bilingual Dictionary]==>  Verified Semantic Mapping & Interactive Comprehension\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: AI Bioacoustic Foundation Models Map Whale 'Phonetic Alphabet' — Semantic Translation Open\nregistry_source: Project CETI / Nature Communications / Science / Earth Species Project\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: 2024–2026 breakthroughs uncovered combinatorial rhythm/rubato structure in sperm-whale codas (Nature Comm) and arbitrary non-imitative individual names in wild African elephants (Nature Ecology & Evolution), yet proving genuine propositional meaning or syntax remains wide open\ncompeting_approaches: Project CETI Multi-Modal Sperm Whale Recording + Self-Supervised AI; Earth Species Project Cross-Species Foundation Models; Playback-Experiment Behavioral Verification (Pardo 2024 African Elephant Names); Information-Theoretic Entropy/Zipf Profiling"
+}

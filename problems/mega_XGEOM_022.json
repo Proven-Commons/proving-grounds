@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_022",
+  "title": "Thomson Problem Minimal Electrostatic Configurations & Asymptotic Constant on S^2",
+  "statement": "For arbitrary N points on the unit sphere S^2 minimizing the Coulomb energy ∑_{i<j} 1/|x_i - x_j|, what are the exact global minimizers (open even for N = 7, 8) and does the next-order constant C_{1,2} equal the triangular-lattice Epstein zeta value?",
+  "field": "Discrete Geometry & Potential Theory",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1904,
+  "originators": [
+    "Joseph John Thomson (modern asymptotic form: Kuijlaars–Saff / Brauchart–Hardin–Saff)"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Linked to Smale's 7th Problem)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:SPHERE_PACK",
+    "XGEOM-013",
+    "XGEOM-019"
+  ],
+  "related": [],
+  "notes": "formal_expression: E(N) = min_{|X|=N ⊂ S^2} ∑_{i<j} ‖x_i - x_j‖^{-1} = N^2/2 + C_{1,2} N^{3/2} + o(N^{3/2});  C_{1,2} = ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for general N; Schwartz (2013) proved N = 5, leaving N = 7, 8, 9, ... and the exact next-order Riesz constant C_{1,2} open\nregistry_source: Thomson 1904 / Smale Problem #7 Neighbor / Saff–Kuijlaars Canon\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Rigorous global minimizers proven ONLY for N ∈ {2, 3, 4, 5, 6, 12}; Cohn–Kumar–Miller–Radchenko–Viazovska (2022) proved universal optimality of E_8 and Leech in ℝ^8, ℝ^{24}, while on S^2 even N = 7 and the triangular-lattice crystallization constant C_{1,2} ≈ -1.106103 remain open\ncompeting_approaches: Cohn–Kumar universal optimality & modular-form linear programming (solved N=2,3,4,6,12); Schwartz computer-assisted interval proof (N=5, 2013); Sandier–Serfaty renormalized Coulomb-gas energy & Abrikosov lattice crystallization"
+}

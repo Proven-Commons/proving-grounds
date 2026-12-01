@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_042",
+  "title": "Ultra-High-Density Chiplets, UCIe Sub-Micron Hybrid Bonding Yield & Standardized Multi-Vendor Interoperability",
+  "statement": "Can multi-vendor chiplets fabricated on disparate nodes (2 nm logic, 28 nm analog, Si photonics, HBM) be seamlessly assembled via sub-micron pitch direct hybrid bonding on glass interposers with >99.9% Known-Good-Die test yield and plug-and-play coherency?",
+  "field": "Advanced Packaging & Heterogeneous Integration",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2021,
+  "originators": [
+    "Universal Chiplet Interconnect Express (UCIe) / IEEE HIR / TSMC & Intel Packaging Teams"
+  ],
+  "prize": {
+    "label": "UCIe Consortium / CHIPS National Advanced Packaging Program ($3B)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 10,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-001",
+    "HW-005",
+    "HW-017",
+    "HW-028",
+    "HW-032"
+  ],
+  "related": [],
+  "notes": "formal_expression: Hybrid Bond Pitch < 0.5 μm (> 4×10^6 Connects/mm^2)  ∧  Multi-Vendor Coherent UCIe Interop  ∧  >99.9% Yield\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Core 2026 semiconductor scaling engine; sub-1 μm Cu-Cu hybrid bonding demands ultra-clean sub-nanometer surface flatness and known-good-die testability\nregistry_source: IEEE Heterogeneous Integration Roadmap (HIR) / UCIe Consortium\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Single-vendor chiplet superchips (Blackwell, MI350, Xeon) dominate 2026 AI compute, yet true cross-vendor open chiplet marketplaces remain stalled by incompatible thermomechanical stress models, micro-particle bonding defects, and pre-bond testing gaps\ncompeting_approaches: Sub-micron dielectric-to-dielectric & Cu-Cu hybrid bonding; ultra-flat glass-core substrates replacing organic warpage; standardized UCIe-3D protocols; non-contact known-good-die wafer testing before bonding; unified multi-physics thermal-stress EDA"
+}

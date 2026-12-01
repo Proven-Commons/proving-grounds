@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_011",
+  "title": "Long-Range Zero-Emission Commercial Electric & Cryogenic Liquid-Hydrogen Aviation",
+  "statement": "Jet fuel delivers ~12,000 Wh/kg versus ~300 Wh/kg for commercial batteries; can >800 Wh/kg battery packs, megawatt superconducting motors, or lightweight cryogenic LH2 airframes power >150-passenger medium-to-long-haul flights?",
+  "field": "Aerospace Propulsion & Aircraft Design",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "Clean Aviation Community / NASA Electrified Aircraft Propulsion"
+  ],
+  "prize": {
+    "label": "Clean Aviation EU / NASA Electrified Powertrain Flight Demonstration",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENR-016",
+    "ENR-020",
+    "ENG-034",
+    "ENG-006",
+    "HUB:SUPERCONDUCTIVITY"
+  ],
+  "related": [],
+  "notes": "formal_expression: Breguet Range R_elec = (E_batt / g)(L/D) eta (m_batt / m_0)  (Jet-A ~ 40x Pack Energy Density)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Aerospace Hardware & Energy-Density Frontier\nregistry_source: Clean Aviation EU / IATA Net-Zero 2050 / NASA EAP\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Short-haul 9-to-19 seat electric and H2-electric demonstrators flew, yet gravimetric tank index, LH2 airport logistics, contrail warming physics, and battery pack ceilings still lock single-aisle and widebody aviation to liquid hydrocarbons\ncompeting_approaches: Cryogenic LH2 fuel-cell & H2-combustion blended-wing-body airframes; high-power-density superconducting motors (>20 kW/kg); structural battery skins; ultra-high-energy lithium-metal/air aviation cells"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_059",
+  "title": "Ankeny-Artin-Chowla Conjecture",
+  "statement": "For every prime p ≡ 1 (mod 4), if ε = (t + u√p)/2 is the fundamental unit of Q(√p), does p always fail to divide u?",
+  "field": "Algebraic Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1952,
+  "originators": [
+    "Nesmith Ankeny, Emil Artin & Sarvadaman Chowla"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 3,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 3,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-052",
+    "NT-055",
+    "NT-081",
+    "NT-053"
+  ],
+  "related": [],
+  "notes": "formal_expression: p ∈ ℙ, p ≡ 1 (mod 4), ε = (t + u√p)/2 fundamental unit  ==>  p ∤ u\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Ankeny-Artin-Chowla Problem; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Verified computationally for all primes p ≡ 1 (mod 4) up to 2×10^11 (van der Poorten-te Riele-Williams / Reinhart); notably, the analogous conjecture for composite squarefree d has rare counterexamples (e.g., d = 46), making the prime case doubly mysterious\ncompeting_approaches: Congruences linking class number h(p), Bernoulli numbers B_{(p-1)/2}, and fundamental unit u (Ankeny-Artin-Chowla congruence); p-adic L-functions; Mordell's p ≡ 3 (mod 4) analogue"
+}

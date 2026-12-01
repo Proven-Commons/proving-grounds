@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_020",
+  "title": "Wigner Crystallization & Quantum Melting of Interacting 2D Electron Gases",
+  "statement": "What exact sequence of microemulsion, hexatic, or spin-ordered intermediate phases bridges the quantum melting transition between a solid 2D Wigner crystal and a metallic Fermi liquid near r_s ≈ 30–40?",
+  "field": "Strongly Correlated 2D Systems",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1934,
+  "originators": [
+    "Eugene Wigner / Boris Spivak & Steven Kivelson"
+  ],
+  "prize": {
+    "label": "Fundamental Many-Body Physics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-008",
+    "CM-014",
+    "CM-015",
+    "CHEM-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: r_s = (π n)^{-1/2} / a_B*  ≫ 1   ⇒   V_{Coulomb} ~ 1/r_s  ≫  K_{Fermi} ~ 1/r_s^2\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; neural-network variational Monte Carlo (FermiNet/Psiformer) resolves intermediate r_s energetics\nregistry_source: Classic Condensed Matter Problems / Nature (2024 Direct Wigner Crystal Imaging)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: Princeton STM experiments (Tsui et al., Nature 2024) directly imaged a magnetic-field-induced Wigner crystal and its quantum melting in Bernal bilayer graphene, yet zero-field critical r_s, spin-exchange magnetism, and microemulsion phases remain open\ncompeting_approaches: Cryogenic STM direct imaging of bilayer graphene & TMD Wigner crystals (Yazdani 2024); quantum Monte Carlo & neural VMC; Spivak–Kivelson microemulsion theory banning direct first-order 2D melting"
+}

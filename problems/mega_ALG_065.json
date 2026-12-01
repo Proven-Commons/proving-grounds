@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_065",
+  "title": "Classification of Fusion Categories & Modular Tensor Categories",
+  "statement": "Classify all unitary modular tensor categories (MTCs) and weakly integral fusion categories — specifically determining whether every odd-dimensional braided fusion category is weakly group-theoretical, characterizing the Witt group of non-degenerate braided fusion categories, and determining the origin of exotic (Haagerup-type) fusion categories.",
+  "field": "Tensor Category Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2005,
+  "originators": [
+    "Pavel Etingof, Dmitri Nikshych & Viktor Ostrik"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-058",
+    "ALG-060",
+    "HUB:FAULT_TOL_QC",
+    "HUB:YANG_MILLS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Is every odd-dim braided fusion category weakly group-theoretical?  Determine structure of 𝒲(MTC)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Etingof-Nikshych-Ostrik Tensor Category Program; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Rank-finiteness of MTCs was proved (Bruillard-Ng-Rowell-Wang 2016) and low-rank MTCs classified up to rank 6–7 (Plavnik-Rowell-Wang et al.); however, whether odd-dimensional fusion categories are solvable/weakly group-theoretical, whether all MTCs arise from RCFT/VOAs, and the infinite zoo of exotic Haagerup-like categories remain open\ncompeting_approaches: Bruillard-Ng-Rowell-Wang rank-finiteness theorem (proved finite per rank!); Davydov-Müger-Nikshych-Ostrik Witt group; subfactor planar algebras (Jones, Grossman-Snyder); conformal field theory & anyon realization"
+}

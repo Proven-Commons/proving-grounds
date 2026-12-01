@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_BIO_016",
+  "title": "Evolvability: Can Natural Selection Optimize a Lineage's Future Capacity to Evolve?",
+  "statement": "Because natural selection has no foresight, can modular gene regulatory networks, developmental bias, and neutral fitness-landscape topology actually be selected FOR future adaptability, or is evolvability strictly a byproduct?",
+  "field": "Theoretical & Quantitative Evolutionary Biology",
+  "subfields": [
+    "Biology, Evolution, Origin of Life & Ecology",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1996,
+  "originators": [
+    "Günter Wagner & Lee Altenberg / Marc Kirschner & John Gerhart"
+  ],
+  "prize": {
+    "label": "John Templeton Foundation / Santa Fe Institute",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-008",
+    "BIO-004",
+    "BIO-017",
+    "BIO-022"
+  ],
+  "related": [],
+  "notes": "formal_expression: Genotype-Phenotype Map G-->P : Second-Order Selection for Modularity & Accessible Phenotypic Space?\nstatus_2026: Completely Open\nai_verification_nov2026: Hybrid Computational-Empirical — Digital evolution & protein fitness-landscape ML quantify mutational robustness; causal second-order selection in nature remains debated\nregistry_source: Extended Evolutionary Synthesis / Santa Fe Institute\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Deep mutational scanning and microbial evolution confirm that fluctuating selection can elevate mutation-rate and regulatory modularity, yet quantifying evolvability selection vs. neutral drift across macroevolution remains unresolved\ncompeting_approaches: Fluctuating-environment second-order selection (Kashtan/Alon); Andreas Wagner neutral-network epistasis geometry; facilitated variation (Kirschner/Gerhart); protein language model landscape mapping"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_049",
+  "title": "Turbulent Magnetic Dynamo Saturation, Small-Scale vs. Large-Scale α-Effect & Quenching",
+  "statement": "How does a high-magnetic-Reynolds-number (Rm ≫ 10^6) turbulent plasma escape catastrophic magnetic-helicity 'α-quenching' to generate coherent large-scale planetary, solar (11-year cycle), and galactic magnetic fields in the presence of vigorous small-scale fluctuation dynamos?",
+  "field": "Magnetohydrodynamics & Dynamo Theory",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1919,
+  "originators": [
+    "Joseph Larmor, Eugene Parker, Max Steenbeck, Keith Moffatt & Alexander Schekochihin"
+  ],
+  "prize": {
+    "label": "Geodynamo & Astrophysical Dynamo Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-001",
+    "FLD-043",
+    "FLD-044",
+    "HUB:EARTHQUAKES"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂B/∂t = ∇×(u×B) + η ∇^2 B,   E_mean = α B̄ - β ∇×B̄   (Catastrophic quenching α ~ Rm^{-1} vs. helicity fluxes)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; high-Rm MHD DNS & liquid-sodium lab dynamos (DRESDYN, Madison) test saturation\nregistry_source: Physics Reports (Brandenburg–Subramanian) / Geodynamo & Solar Dynamo Reviews\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: High-Rm DNS confirmed fluctuation dynamos at low magnetic Prandtl number Pm (as in liquid metals and stellar interiors), yet reproducing Earth's dipole polarity reversals and the Sun's 22-year magnetic butterfly diagram from first principles at realistic Rm/Pm remains open\ncompeting_approaches: Magnetic helicity escape fluxes through open boundaries; DRESDYN liquid-sodium precession dynamo experiment; extreme-Prandtl-number Rm DNS; convective-zone helioseismology vs. tachocline solar-dynamo models"
+}

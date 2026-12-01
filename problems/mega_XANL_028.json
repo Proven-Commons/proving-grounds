@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XANL_028",
+  "title": "Large-Data Global Regularity & Galactic Stability of the 3D Einstein–Vlasov System",
+  "statement": "For the coupled 3D Einstein–Vlasov system modeling self-gravitating collisionless dark-matter halos and galaxies, what is the sharp global regularity vs. black-hole formation threshold for large non-spherical data, and are steady-state relativistic galaxy models (King/polytrope solutions) nonlinearly orbitally stable?",
+  "field": "Mathematical General Relativity & Relativistic Kinetic PDEs",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Existence/Uniqueness Proof",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1993,
+  "originators": [
+    "Gerhard Rein & Alan D. Rendall (modern frontier: Fajman–Joudioux–Smulevici, Lindblad–Taylor, Bigorgne)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XANL-022",
+    "HUB:DARK_MATTER",
+    "HUB:QUANTUM_GRAVITY"
+  ],
+  "related": [],
+  "notes": "formal_expression: G_{μν}(g) = 8π T_{μν}[f],  L_g f = 0 (geodesic Vlasov):  large-data global regularity & stationary-galaxy stability?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof for large non-symmetric data or trapped-surface collapse dynamics; small-data Minkowski stability was solved (2017–2021), while large-data global existence and nonlinear stability of stationary relativistic galaxies remain open\nregistry_source: Rein–Rendall / Lindblad–Taylor–Fajman–Joudioux–Smulevici Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Small-data global stability of Minkowski space for both massive and massless 3D Einstein–Vlasov was solved (Taylor 2017, Lindblad–Taylor 2020, Fajman–Joudioux–Smulevici 2021); however, large-data gravitational collapse away from spherical symmetry and nonlinear stability of stationary relativistic star clusters remain wide open\ncompeting_approaches: Lindblad–Taylor & Fajman–Joudioux–Smulevici (2017–2021) vector-field proof of small-data Minkowski stability; Moschidis (2018–2023) AdS Einstein–Vlasov instability; Hadžić–Rein–Straub variational orbital stability (proved in Newtonian Vlasov–Poisson, open in full GR)"
+}

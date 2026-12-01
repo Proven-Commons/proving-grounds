@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_003",
+  "title": "Exact Thresholds & Early Warnings of Planetary Climate Tipping Points (AMOC, Ice Sheets, Permafrost)",
+  "statement": "At what exact global temperature and warming rate do irreversible Earth-system bifurcations trigger—specifically Atlantic Meridional Overturning Circulation (AMOC) collapse, West Antarctic marine ice-sheet disintegration, Amazon rainforest dieback, and abrupt Arctic permafrost release?",
+  "field": "Earth System Science & Tipping Dynamics",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "Tim Lenton / Hans Joachim Schellnhuber / Stefan Rahmstorf"
+  ],
+  "prize": {
+    "label": "Global Tipping Points / International Thwaites Glacier Collaboration",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-002",
+    "GEO-018",
+    "GEO-042",
+    "ENR-005",
+    "HUB:CASCADING_NETS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Bifurcation Parameter mu -> mu_c: Hysteretic Tipping Cascades Across Ocean, Cryosphere & Biosphere\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Nonlinear Earth-System Bifurcation Frontier\nregistry_source: Global Tipping Points Report / WCRP / Future Earth\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Eddy-resolving and CESM physics simulations confirmed sharp AMOC tipping thresholds, yet direct RAPID array observations span only ~22 years—too short to settle whether AMOC collapse sits decades or centuries away\ncompeting_approaches: Freshwater-flux AMOC stability diagnostic F_ovS (van Westen-Dijkstra 2024); Thwaites sub-ice-shelf autonomous robots; variance/autocorrelation critical-slowing-down early warnings; paleoclimate Dansgaard-Oeschger analogues"
+}

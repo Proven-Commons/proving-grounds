@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_063",
+  "title": "Atomki X17 Anomaly (17 MeV Boson Claim in 8Be, 4He & 12C Nuclear Transitions)",
+  "statement": "Do the anomalous >6σ e+e- angular-correlation bumps at invariant mass ~16.9 MeV reported by ATOMKI in 8Be, 4He, and 12C internal pair creation signal a protophobic fifth-force X17 boson, or an unrecognized nuclear/detector systematic?",
+  "field": "Low-Energy Nuclear & BSM Anomalies",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "Attila Krasznahorkay et al. (ATOMKI Debrecen) / Jonathan Feng et al."
+  ],
+  "prize": {
+    "label": "PSI MEG II / Frascati PADME / CERN NA64",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 6,
+    "tractability_2050": 10,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-055",
+    "QM-046",
+    "GR-061"
+  ],
+  "related": [],
+  "notes": "formal_expression: N^* → N + X17 (→ e^+ e^-),   m_{X17} ≈ 16.9 MeV,   θ_{e^+e^-} ≈ 140° (8Be) / 115° (4He)\nstatus_2026: Disputed Human Claim / Under Peer Review\nai_verification_nov2026: No AI resolution; independent international replication experiments (MEG II, PADME, NA64) are the decisive test\nregistry_source: ATOMKI Publications / CERN NA64, PSI MEG II & Frascati PADME Audits\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: MEG II's 2024–2025 independent 7Li(p, e+e-)8Be search saw no significant X17 signal (with modest tension against ATOMKI) while PADME reported a mild ~2σ excess near 16.9 MeV; definitive multi-lab verdict is imminent\ncompeting_approaches: Independent nuclear pair-spectrometer replications (PSI MEG II 8Be run, Montreal, Prague, LNL/INFN); positron-annihilation resonant production (Frascati PADME); CERN NA64 & LHCb dark-boson bounds"
+}

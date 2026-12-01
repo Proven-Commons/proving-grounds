@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_002",
+  "title": "True Out-of-Distribution Causal Reasoning, Continual Lifelong Learning & AGI",
+  "statement": "How can an artificial agent construct compact causal world models from minimal experience, generalize compositionally out-of-distribution, and continuously learn online over years without catastrophic forgetting or loss of plasticity?",
+  "field": "Artificial General Intelligence & Reasoning",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1950,
+  "originators": [
+    "Alan Turing / Judea Pearl / François Chollet / Yann LeCun"
+  ],
+  "prize": {
+    "label": "ARC Prize ($1M+) / $100B+ Global AGI Race",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-001",
+    "AI-021",
+    "AI-026",
+    "HUB:CAUSAL_INFERENCE",
+    "HUB:NEURAL_CODE"
+  ],
+  "related": [],
+  "notes": "formal_expression: θ_{t+1} = U(θ_t, x_t)  with  OOD Causal Generalization / (Prior Data + Compute) ≥ Human Efficiency & Plasticity(t) > 0\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Open architectural frontier; 2025-2026 test-time reasoning models beat ARC-AGI-1 via search but lag humans on fluid low-compute ARC-AGI-2/3\nregistry_source: ARC Prize / DARPA / Global AGI Research Frontier\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Frontier reasoning models conquered static benchmarks via heavy test-time compute, yet remain largely weight-frozen post-training and underperform human toddlers in sample-efficient novel causal abstraction and lifelong online adaptation\ncompeting_approaches: Test-time compute RL & program synthesis; Joint Embedding Predictive Architectures (JEPA world models); Test-time training (TTT) & fast-weight episodic memory; neuro-symbolic causal induction; continual backpropagation rejuvenation"
+}

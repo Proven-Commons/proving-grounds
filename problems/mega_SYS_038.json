@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_SYS_038",
+  "title": "Whole-Body Compliant Physical Interaction & Safe High-Force Human-Exoskeleton Gait Co-Adaptation",
+  "statement": "How can powered wearable exoskeletons, bionic limbs, and collaborative robots co-adapt seamlessly with a human's changing biomechanics, neural intent, and balance—cutting metabolic walking/lifting cost >30% across diverse daily activities without fighting the wearer or risking high-force injury?",
+  "field": "Rehabilitation Robotics, Cobots & Physical HRI",
+  "subfields": [
+    "Systems, Control, Robotics & Cybernetics",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1985,
+  "originators": [
+    "Neville Hogan (Impedance Control) / Hugh Herr / Conor Walsh / Sami Haddadin"
+  ],
+  "prize": {
+    "label": "Cybathlon / NIH & NSF Wearable Robotics Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "SYS-006",
+    "SYS-008",
+    "HW-007",
+    "HUB:ERGONOMICS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Coupled Human-in-the-Loop Co-Adaptation (Human Motor Cortex ↔ Exoskeleton Controller) Reducing Metabolic Cost > 30%\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active wearable-robotics frontier; co-adapting exoskeleton assistance in real time as the human's own motor cortex simultaneously adapts remains a coupled two-learner stability puzzle\nregistry_source: IEEE / Wearable Robotics & Physical HRI Grand Challenges\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: A 2024 Nature breakthrough trained an experiment-free sim-to-real exoskeleton policy cutting walking/running metabolic energy ~15–24% immediately, yet seamless transitions across stairs, uneven gravel, fall recovery, and multi-joint full-body spinal/upper-limb assistance remain open\ncompeting_approaches: Human-in-the-loop (HIL) Bayesian & RL exoskeleton optimization (Stanford/NC State 2024 Nature universal controller!); agonist-antagonist myoneural interface (AMI) bionic legs (MIT Herr); lightweight soft exosuits; variable-stiffness impedance safety limits"
+}

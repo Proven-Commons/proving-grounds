@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_050",
+  "title": "Neurobiological Mechanisms of Chronic Pain, Non-Opioid Analgesia (Nav1.8 Suzetrigine & Beyond) & Placebo Effects",
+  "statement": "Why does acute injury transition into persistent centralized neuropathic pain long after tissues heal, how do conscious expectations physically activate descending brainstem analgesic circuits (Nature 2024 placebo circuit!), and how can we achieve potent chronic analgesia with zero addiction?",
+  "field": "Pain Medicine & Sensory Neurobiology",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "Ronald Melzack & Patrick Wall / David Julius & Ardem Patapoutian / Stephen Waxman / Fabrizio Benedetti"
+  ],
+  "prize": {
+    "label": "NIH HEAL Initiative ($2B+)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-014",
+    "NEURO-006",
+    "NEURO-059",
+    "NEURO-065",
+    "NEURO-057"
+  ],
+  "related": [],
+  "notes": "formal_expression: Peripheral Nociceptors (Nav1.7/1.8) + Spinal Central Sensitization + Descending Brainstem Priors ==> Chronic Pain\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — FDA approved peripheral Nav1.8 inhibitor suzetrigine (Jan 2025) for acute pain, while its sciatica chronic-pain Phase II missed vs. placebo; curing centralized neuropathic chronic pain without addiction remains unsolved\nregistry_source: NIH HEAL Initiative ($2B+) / Nobel 2021 Pain Receptors Follow-on\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Jan 2025 FDA approval of suzetrigine delivered the first new non-opioid analgesic class in >20 years for acute pain, and Nature 2024 decoded the exact brain circuit powering placebo analgesia—yet suzetrigine struggled in chronic lumbosacral radiculopathy vs. huge placebo effects, leaving severe chronic neuropathic pain unsolved\ncompeting_approaches: Selective peripheral sodium-channel blockers (Nav1.8 suzetrigine FDA-approved Jan 2025 for acute pain; Nav1.7/1.9 & CRISPR epigenetic DRG silencing next); anterior cingulate-to-pontine-to-cerebellar placebo pain circuit (Chen-Scherrer Nature July 2024!); closed-loop intracranial/spinal neuromodulation"
+}

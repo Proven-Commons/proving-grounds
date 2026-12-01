@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_001",
+  "title": "First-Principles Multiscale Prediction of Structural Fatigue, Creep & Stress-Corrosion Failure",
+  "statement": "Why do identically manufactured metal and composite aerospace or civil structures exhibit 10x scatter in fatigue life under variable random loading, and can we predict crack initiation from atomic dislocation glide up to 50-year structural lifespans?",
+  "field": "Structural & Mechanical Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1860,
+  "originators": [
+    "August Wöhler / Paul Paris / Structural Mechanics Community"
+  ],
+  "prize": {
+    "label": "NASA/FAA Structural Integrity & Digital Twin Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:FRACTURE",
+    "ENG-003",
+    "ENG-014",
+    "ENG-021",
+    "ENG-027"
+  ],
+  "related": [],
+  "notes": "formal_expression: da/dN = C (ΔK)^m (Empirical Paris Law) vs. First-Principles 3D Microstructure-to-Component Failure\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: None — Multiscale Physical Frontier (AI surrogate fracture models active)\nregistry_source: NAE Engineering Frontiers / ASME / NASA Structural Integrity\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Airlines, bridges, and reactors still rely on empirical S-N curves, conservative safety factors (1.5-4x), and scheduled teardown inspections because rare microstructural inclusions and corrosive micro-cracks defy exact first-principles lifetime forecasting\ncompeting_approaches: Crystal plasticity finite element (CPFEM) coupled with phase-field fracture; embedded fiber-optic & acoustic-emission SHM digital twins; physics-informed ML fatigue life prediction; X-ray synchrotron defect tomography"
+}

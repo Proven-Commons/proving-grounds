@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XGEOM_005",
+  "title": "Garoufalidis AJ Conjecture Relating Colored Jones Polynomials to the A-Polynomial",
+  "statement": "For EVERY knot K ⊂ S^3, does the minimal q-difference recurrence operator (the noncommutative A-polynomial A_q(K)) annihilating its N-colored Jones polynomials specialize at q = 1 to the classical SL_2(ℂ) character-variety A-polynomial A_K(M, L)?",
+  "field": "Quantum Topology & Character Varieties",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2004,
+  "originators": [
+    "Stavros Garoufalidis"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XGEOM-006",
+    "XALG-028",
+    "XALG-029"
+  ],
+  "related": [],
+  "notes": "formal_expression: A_q(K)|_{q=1}  =  f(M) · A_K(M, L)   (up to polynomial factor in M alone)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof for arbitrary knots; proved for most 2-bridge knots (Le–Tran 2015) and certain pretzel knots, while general hyperbolic knots remain open\nregistry_source: Garoufalidis 2004 / Le–Tran Quantum Topology Program / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for torus knots, almost all 2-bridge knots (Lê–Tran 2015), and specific pretzel/double-twist families; however, non-trivial knot complements with reducible character varieties or hidden peripheral-skein torsion obstruct a general proof\ncompeting_approaches: Kauffman bracket skein modules of knot complements (Frohman–Gelca–Lofaro, Lê); Sikora–Przytycki SL_2(ℂ) character-variety quantization; Dimofte–Gukov–Hollands quantum modularity"
+}

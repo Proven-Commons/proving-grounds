@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XSPEC_019",
+  "title": "Continental-Scale Optical Clock Networks for Chronometric Relativistic Geodesy",
+  "statement": "Can rugged, unattended 10^{-19}-class transportable optical lattice clocks linked across continents by phase-stabilized fiber and free-space optical satellite links create a real-time global relativistic geoid sensing millimeter-scale magma inflation, sea-level rise, and pre-seismic mass shifts?",
+  "field": "Relativistic Geodesy & Gravitational Redshift Sensing",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2010,
+  "originators": [
+    "Chin-Wen Chou, David Wineland, Hidetoshi Katori & European Clocks-for-Geodesy Consortia"
+  ],
+  "prize": {
+    "label": "BIPM SI Second Redefinition / ESA–PTB–NIST Chronometric Geodesy",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XSPEC-002",
+    "HUB:EARTHQUAKES",
+    "HUB:QUANTUM_GRAVITY",
+    "HUB:CLIMATE_ECS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δν / ν = g Δh / c^2 ≈ 1.09 × 10^{-18} per cm  ==>  1 mm geopotential resolution requires 10^{-19} network\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No global continuous chronometric geoid deployed; 10^{-18} laboratory clocks already resolve 1 cm elevation via Einstein redshift, while rugged transportable clocks and intercontinental phase-coherent links remain open\nregistry_source: BIPM Redefinition of the Second (2030 Target) / European ROCIT Geodesy\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: Laboratory Sr optical lattice clocks hit 8 × 10^{-19} systematic uncertainty (JILA 2024) and transportable clocks demonstrated cm-scale mountain height differences (Tokyo Skytree, Modane tunnel); scaling to rugged, unattended, intercontinental real-time relativistic geodesy ahead of the ~2030 SI second redefinition remains an active frontier\ncompeting_approaches: Transportable Sr/Yb optical lattice clocks (PTB, RIKEN/Katori); continental phase-stabilized optical fiber loops + free-space optical satellite links (ACES/space clocks); fusion with GRACE-FO gravimetry"
+}

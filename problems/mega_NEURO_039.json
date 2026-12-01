@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_039",
+  "title": "Neural Basis of Spontaneous Thought, Mind-Wandering & Default Mode Network Intrinsic Dynamics",
+  "statement": "Why does the brain expend ~95% of its metabolic energy on intrinsic spontaneous activity when seemingly 'at rest'—and how does the Default Mode Network orchestrate mind-wandering, autobiographical simulation, rumination, and creative incubation?",
+  "field": "Cognitive & Network Neuroscience",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 2001,
+  "originators": [
+    "Marcus Raichle / Randy Buckner / Jonathan Smallwood / Kalina Christoff"
+  ],
+  "prize": {
+    "label": "Human Connectome Project / NIH BRAIN",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-012",
+    "NEURO-016",
+    "NEURO-044",
+    "NEURO-047",
+    "NEURO-055"
+  ],
+  "related": [],
+  "notes": "formal_expression: Resting Intrinsic Metabolic Energy (~95%) >> Task-Evoked ΔE (~1–5%) : Default Mode Subnetworks (DN-A vs. DN-B)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Precision individual fMRI splits the DMN into parallel subnetworks; why ~95% of brain metabolic energy fuels intrinsic resting activity remains poorly explained\nregistry_source: Network Neuroscience / Raichle 'Dark Energy of the Brain'\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: High-precision single-subject mapping dismantled the monolithic 'DMN' into tightly interdigitated parallel subnetworks serving memory, social inference, and language, yet the core functional purpose of massive ongoing resting metabolic 'dark energy' remains unresolved\ncompeting_approaches: Precision individual-subject fMRI separating episodic-projection (DN-A) from social-theory-of-mind (DN-B) subnetworks (Braga/Buckner); intracranial human ripple-coupled spontaneous thought decoding; dynamic functional connectivity & rumination circuit targeting"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_065",
+  "title": "Inverse Design of Synthesizable Inorganic Crystals (Synthesizability & Thermodynamic Hull Gap)",
+  "statement": "Why do thousands of computationally predicted 'on-hull' inorganic crystals fail to synthesize while real chemistry routinely makes metastable phases far above the convex hull—and can we predict exact kinetic synthesis recipes (precursors, T, P, atmosphere) ab initio?",
+  "field": "Computational Materials Discovery",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Design / Optimization Frontier",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2011,
+  "originators": [
+    "Gerbrand Ceder, Kristin Persson & Materials Project / GNoME Consortium"
+  ],
+  "prize": {
+    "label": "Materials Genome Initiative / Autonomous Lab Grand Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-003",
+    "CM-030",
+    "CM-049",
+    "CHEM-032",
+    "CHEM-041"
+  ],
+  "related": [],
+  "notes": "formal_expression: ΔE_{hull}(C) ≤ 0  ⇏  Synthesizable;  Need Kinetic Pathway P(Precursors, T, t) → Target Crystal C\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; GNoME/MatterGen predict millions of low-hull crystals, yet synthesis-recipe & metastability bottlenecks persist\nregistry_source: Materials Genome Initiative / Nature (2023–2025 Autonomous Synthesis Debates)\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: AI crystal generators (GNoME, MatterGen) expanded predicted stable crystals 10×, yet independent audits of autonomous synthesis labs (e.g., A-Lab XRD debates 2024) highlighted severe gaps in phase purity, kinetic precursor selectivity, and metastable solid-state reaction modeling\ncompeting_approaches: Autonomous closed-loop solid-state synthesis robots (A-Lab); reaction-network thermodynamic-selectivity graphs; ML interatomic potentials modeling amorphous precursor crystallization; negative-result open synthesis registries"
+}

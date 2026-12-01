@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CS_004",
+  "title": "Matrix Multiplication Exponent (Is ω = 2?)",
+  "statement": "Can two n × n matrices be multiplied in essentially quadratic O(n^{2+ε}) arithmetic operations for every ε > 0—that is, is the asymptotic exponent of matrix multiplication ω equal to 2?",
+  "field": "Algebraic Complexity & Algorithms",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Computational Complexity Separation",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1969,
+  "originators": [
+    "Volker Strassen / Don Coppersmith & Shmuel Winograd / Virginia Vassilevska Williams"
+  ],
+  "prize": {
+    "label": "Algorithmic Complexity Core Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CS-012",
+    "CS-017",
+    "CS-049",
+    "STAT-048",
+    "HUB:POST_MOORE"
+  ],
+  "related": [],
+  "notes": "formal_expression: ω = inf { r : MM(n) ∈ O(n^r) } =? 2   (Best bound 2024–2026: 2 ≤ ω < 2.371339 [Alman–Duan–V.Williams–Xu–Xu–Zhou])\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active AI-assisted search — DeepMind AlphaTensor / AlphaEvolve discovered improved small-matrix schemes (2022–2025), while asymptotic ω = 2 remains mathematically open\nregistry_source: Algebraic Complexity & STOC/FOCS Core Frontier\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Alman, Duan, Vassilevska Williams, Xu, Xu & Zhou (2024) pushed the world record down to ω < 2.371339, yet Alman & Vassilevska Williams proved fundamental barrier theorems showing the Coppersmith–Winograd laser method alone CANNOT reach ω = 2\ncompeting_approaches: Asymmetric laser method on higher Coppersmith–Winograd tensor powers (Alman et al. 2024: ω < 2.371339); Cohn–Umans group-theoretic FFT framework; Strassen asymptotic spectrum of tensors; AI/RL tensor-rank search (AlphaTensor / AlphaEvolve)"
+}

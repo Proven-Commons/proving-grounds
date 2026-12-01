@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_045",
+  "title": "Ball Lightning: Physical Mechanism, Containment & Reproducible Laboratory Generation",
+  "statement": "What self-contained physical mechanism enables luminous, decimeter-scale spheres of ball lightning to float freely for 1–30 seconds in ambient air, pass through glass windows, and sometimes detonate—and how can true long-lived ball lightning be reproducibly synthesized in a lab?",
+  "field": "Atmospheric Plasma & Electrodynamics",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1838,
+  "originators": [
+    "François Arago, Pyotr Kapitza, John Abrahamson & Jianyong Cen (2014 Spectrum)"
+  ],
+  "prize": {
+    "label": "Classic Open Mystery of Atmospheric Physics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-046",
+    "FLD-051",
+    "FLD-053",
+    "FLD-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: E_{stored} ~ 10^3–10^6 J  in R ~ 10 cm sphere lasting τ ~ 1–30 s  at 1 atm (far exceeding simple plasma recombination τ ~ ms)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI resolution; scarce natural spectroscopic records and non-reproducible lab fireballs keep problem open\nregistry_source: Physics Reports (Shmatov–Stephan 2019) / Classic Unsolved Atmospheric Physics\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Only one accidental natural optical spectrum (2014, Qinghai, China) has ever been recorded, showing soil Si/Fe/Ca lines consistent with burning silicon aerosols, yet no laboratory apparatus has reproduced a multi-second, buoyant, glass-penetrating glowing sphere in open air\ncompeting_approaches: Vaporized soil silicon-nanoparticle oxidation aerosol (Abrahamson–Dinniss, backed by Cen's 2014 Si/Fe/Ca optical spectrum); relativistic microwave bubble cavity (Wu); dusty/hydrated-ion plasma vortex; transcranial magnetic phosphene artifacts (for subset of sightings)"
+}

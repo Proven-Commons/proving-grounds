@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_013",
+  "title": "Minimal Conscious States in Developing Human Fetuses, Neonates & Premature Infants",
+  "statement": "At what exact stage of fetal or early postnatal thalamocortical maturation does raw phenomenal consciousness first ignite in human development—and what is the qualitative structure of infant experience?",
+  "field": "Developmental Cognitive Neuroscience & Bioethics",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2009,
+  "originators": [
+    "Hugo Lagercrantz / Tim Bayne / Lorina Naci / Joel Frohlich"
+  ],
+  "prize": {
+    "label": "ERC / Neonatal Brain Development Consortia",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-003",
+    "NEURO-004",
+    "NEURO-014",
+    "MED-054",
+    "HUB:ETHICS_IS_OUGHT"
+  ],
+  "related": [],
+  "notes": "formal_expression: Thalamocortical Ingrowth (~24–26 Gestational Wks) + Global-Effect MEG/fMRI Markers ==> First Conscious Onset?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Fetal MEG/fMRI detects thalamocortical wiring (~24–26 wks); inferring first onset of phenomenal awareness vs. reflex remains fundamentally inferential\nregistry_source: Trends in Cognitive Sciences 2023–2026 / Neonatal Neurology\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: fMEG detected late-gestation (~35-week) hierarchical auditory novelty responses and resting-state functional networks prior to birth, narrowing the earliest plausible window to late second/third trimester yet leaving the precise onset ethically and empirically unsettled\ncompeting_approaches: Fetal magnetoencephalography (fMEG) auditory local-global oddball paradigm; resting-state neonatal fMRI DMN/frontoparietal integration; developmental cluster-of-markers framework (Bayne et al. 2023)"
+}

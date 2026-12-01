@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_096",
+  "title": "Wilf's Conjecture on Numerical Semigroups (Conductor vs. Embedding Dimension)",
+  "statement": "For every numerical semigroup S subseteq N with finite complement (genus g, Frobenius number F = c - 1, conductor c, embedding dimension e, and n = |S intersect [0, c)| sporadic elements), does the inequality c <= e * n always hold?",
+  "field": "Numerical Semigroups & Commutative Monoids",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1978,
+  "originators": [
+    "Herbert S. Wilf"
+  ],
+  "prize": {
+    "label": "Wikipedia / Left to Solve (WilfNumericalSemigroupConjecture)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:ABC",
+    "HUB:RAMSEY",
+    "HUB:P_VS_NP"
+  ],
+  "related": [],
+  "notes": "formal_expression: c(S) <= e(S) * |S intersect [0, c(S))|   equivalently   g(S) <= (1 - 1/e(S)) * c(S)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: Wikipedia (WilfNumericalSemigroupConjecture.wilf_numerical_semigroup_conjecture)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Verified exhaustively for all numerical semigroups of genus <= 60 (over 10^13 semigroups) and asymptotically for almost all semigroups (Zhai), yet an unconditional proof for all finite numerical semigroups remains open.\ncompeting_approaches: Eliahou's Wilf-number criterion (proved for c <= 3m and large ratios), Zhai's asymptotic proof as genus g -> inf, Fromentin-Hivert tree verification up to genus g <= 60"
+}

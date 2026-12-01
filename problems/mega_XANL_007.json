@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XANL_007",
+  "title": "Multivariable Corona Problem on the Unit Ball and Polydisc in ℂ^n (n ≥ 2)",
+  "statement": "On the open unit ball 𝔹_n or polydisc 𝔻^n in ℂ^n (n ≥ 2), if bounded holomorphic functions f_1, ..., f_m ∈ H^∞ satisfy ∑ |f_j(z)| ≥ δ > 0 everywhere, do there always exist g_1, ..., g_m ∈ H^∞ such that ∑ f_j g_j = 1?",
+  "field": "Several Complex Variables & Functional Analysis",
+  "subfields": [
+    "Analysis, Calculus, PDEs & Dynamics",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1962,
+  "originators": [
+    "Lennart Carleson (1D solved 1962; higher-dim open)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "XANL-006",
+    "XANL-001",
+    "XANL-008"
+  ],
+  "related": [],
+  "notes": "formal_expression: f_1,...,f_m ∈ H^∞(𝔹_n), ∑|f_j| ≥ δ > 0  ==>  ∃g_1,...,g_m ∈ H^∞(𝔹_n):  ∑ f_j g_j ≡ 1 ?\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof; open for both the unit ball 𝔹_n and polydisc 𝔻^n in ℂ^n (n ≥ 2) despite Trent–Wick L^2/BMO progress\nregistry_source: Carleson 1962 / Krantz Several Complex Variables / ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Carleson (1962) solved n = 1 via Carleson measures; Sibony (1987) constructed a smooth pseudoconvex domain where the corona theorem fails, yet for the symmetric unit ball 𝔹_n and polydisc 𝔻^n in ℂ^n (n ≥ 2), H^∞ corona remains completely open despite H^p and Besov-space solutions\ncompeting_approaches: Koszul complex ∂̄-equations with L^∞ estimates (Varopoulos, Andersson–Carlsson); Costea–Sawyer–Wick (2011) Drury–Arveson space corona theorem; Sibony counterexample to general pseudoconvex domains"
+}

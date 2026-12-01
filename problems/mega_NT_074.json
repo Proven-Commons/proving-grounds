@@ -1,0 +1,58 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_074",
+  "title": "Lehmer's Mahler Measure Problem",
+  "statement": "Does there exist a universal constant c > 1 such that every non-cyclotomic monic integer polynomial P(x) has Mahler measure M(P) >= c (conjecturally attained by Lehmer's degree-10 polynomial ≈ 1.17628)?",
+  "field": "Algebraic & Transcendental Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1933,
+  "originators": [
+    "Derrick Henry Lehmer"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-067",
+    "NT-073",
+    "NT-083",
+    "ALG-027"
+  ],
+  "related": [
+    "lts:LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem"
+  ],
+  "notes": "formal_expression: ∃c > 1: ∀P ∈ ℤ[x] monic non-cyclotomic,  M(P) = ∏ max(1, |α_i|) ≥ c  (c = 1.1762808... ?)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Lehmer's Mahler Measure Problem (1933); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Dobrowolski (1979) gave M(P) > 1 + c(log log d / log d)^3; Smyth proved M(P) >= 1.3247 for non-reciprocal polynomials; Dimitrov solved the related Schinzel-Zassenhaus conjecture (2019), but Lehmer's uniform lower bound > 1 remains open for reciprocal polynomials and Salem numbers\ncompeting_approaches: Dobrowolski's auxiliary polynomial lower bound; Dimitrov's cyclotomic/hedgehog method (which proved Schinzel-Zassenhaus in 2019); Salem numbers & hyperbolic 3-manifold volumes"
+}

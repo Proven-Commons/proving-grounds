@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_056",
+  "title": "Exact Connective Constant and Scaling Limit of Self-Avoiding Walks on ℤ² and ℤ³",
+  "statement": "What is the exact connective constant μ = lim_{n→∞} c_n^{1/n} for self-avoiding walks on the square lattice ℤ² and cubic lattice ℤ³, and does the 2D scaling limit rigorously converge to Schramm–Loewner Evolution SLE_{8/3} with Flory exponent ν = 3/4?",
+  "field": "Enumerative Combinatorics & Lattice Statistical Physics",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1949,
+  "originators": [
+    "Paul Flory / John Hammersley & K. W. Morton / Oded Schramm"
+  ],
+  "prize": {
+    "label": "Academic Prestige (Fields Medal Lineage)",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-057",
+    "COMB-058",
+    "ANL-030",
+    "HUB:PERCOLATION",
+    "HUB:PROTEIN_DYNAMICS"
+  ],
+  "related": [],
+  "notes": "formal_expression: c_n(ℤ²) ~ A μ^n n^{γ-1}  (μ = ?, γ = 43/32, ν = 3/4, limit = SLE_{8/3} ?);  ℤ³: ν ≈ 0.5876 ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No proof for ℤ²/ℤ³; massive transfer-matrix & Monte Carlo enumerations pin μ(ℤ²) ≈ 2.63815853..., while rigorous SLE_{8/3} convergence and exact connective constant stay open.\nregistry_source: Madras-Slade The Self-Avoiding Walk / Smirnov-Duminil-Copin ICM Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Duminil-Copin & Smirnov solved the HONEYCOMB connective constant √(2+√2) in 2012, and lace expansion / RG solved d ≥ 4; remarkably, BOTH the square-lattice constant μ(ℤ²), the 2D SLE_{8/3} scaling limit (even on the honeycomb lattice!), and the entire 3D polymer exponent ν ≈ 0.5876 remain rigorously open!\ncompeting_approaches: Duminil-Copin & Smirnov (2012, Annals of Math, Fields Medal) parafermionic-observable proof of μ(hex) = √(2 + √2); Hara-Slade lace expansion (solved d ≥ 5: Gaussian scaling ν = 1/2!); Bauerschmidt-Brydges-Slade renormalization group for d = 4; conformal invariance & SLE_{8/3}"
+}

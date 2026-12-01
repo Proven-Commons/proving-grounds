@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ECON_026",
+  "title": "Shadow Banking, Non-Bank Financial Intermediation (NBFI) & Hidden Leverage Opacity",
+  "statement": "Because tightening capital rules on regulated banks pushes trillions into opaque non-bank intermediaries (private credit, hedge-fund basis trades, money-market funds, pension LDI derivatives), how can regulators map and contain hidden leverage before dash-for-cash liquidity crises force central-bank bailouts?",
+  "field": "Financial Intermediation & Macroprudential Regulation",
+  "subfields": [
+    "Economics, Game Theory, Finance & Social Systems",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "Gary Gorton / Tobias Adrian & Hyun Song Shin / Zoltan Pozsar / Financial Stability Board"
+  ],
+  "prize": {
+    "label": "Financial Stability Board NBFI Resilience Agenda",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ECON-018",
+    "ECON-023",
+    "ECON-029",
+    "ECON-007"
+  ],
+  "related": [],
+  "notes": "formal_expression: Regulatory Boundary Problem:  Tighten Bank Capital  ==>  Migration of Maturity & Leverage Mismatch to Opaque NBFI\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Not Applicable (Systemic Telemetry & Regulatory Arbitrage)\nregistry_source: FSB Global Monitoring Report on NBFI / BIS / IMF GFSR\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: NBFI now accounts for nearly half of global financial assets (> $230T); episodes like the 2020 Treasury dash-for-cash, 2022 UK LDI meltdown, and booming opaque private-credit funds show hidden synthetic leverage remains an unsolved blind spot\ncompeting_approaches: Central Clearing Mandates for Treasury/Repo Markets; Privacy-Preserving Zero-Knowledge Systemic Leverage Reporting; Countercyclical Margin & Haircut Floors; Activity-Based Rather Than Entity-Based Macroprudential Rules"
+}

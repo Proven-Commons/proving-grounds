@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NEURO_061",
+  "title": "Non-Invasive Single-Neuron-Resolution Whole-Brain Imaging & Neuromodulation Through Intact Human Skull",
+  "statement": "Can we bypass skull optical scattering and acoustic diffraction to both READ and WRITE millimeter-to-single-cell neural activity anywhere deep inside the intact human brain at millisecond resolution—without craniotomy?",
+  "field": "Neuroimaging & Biomedical Physics",
+  "subfields": [
+    "Neuroscience, Consciousness & Sentience",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1990,
+  "originators": [
+    "Seiji Ogawa (fMRI) / Mikhail Shapiro / Nir Grossman / Optical & Ultrasound Physics Pioneers"
+  ],
+  "prize": {
+    "label": "NIH BRAIN Initiative / DARPA Next-Gen Nonsurgical Neurotechnology",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NEURO-002",
+    "NEURO-062",
+    "NEURO-063",
+    "MED-015"
+  ],
+  "related": [],
+  "notes": "formal_expression: Intact Human Cranium (~7 mm Bone Scattering/Attenuation) --> Target: < 10 μm Space × < 1 ms Time Non-Invasive Read/Write\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Empirical / Non-Formalizable — Physics-informed wavefront-shaping AI improves skull aberration correction; defeating optical scattering and acoustic attenuation to reach millisecond single-cell resolution non-invasively remains unsolved\nregistry_source: DARPA N3 / NIH BRAIN Next-Gen Human Neuroimaging\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Human temporal-interference stimulation successfully modulated deep hippocampal memory non-invasively, and wearable OPM-MEG improved spatial resolution ~3–5× over EEG—yet non-invasive single-neuron resolution across whole human cortex still confronts severe physical scattering barriers\ncompeting_approaches: Temporal-interference deep electric stimulation (Grossman, Nature Neuroscience 2023 human trials); functional ultrasound imaging (fUS) & sonogenetics; optically pumped magnetometer (OPM) wearable MEG; time-domain functional near-infrared / acoustic-optic wavefront shaping"
+}

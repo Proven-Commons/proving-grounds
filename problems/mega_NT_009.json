@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_009",
+  "title": "Lindelöf Hypothesis",
+  "statement": "Does the Riemann zeta function grow slower than any positive power of |t| along the critical line Re(s) = 1/2?",
+  "field": "Analytic Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1908,
+  "originators": [
+    "Ernst Lindelöf"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-001",
+    "NT-018",
+    "NT-025",
+    "HUB:KAKEYA"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∀ε > 0:  |ζ(1/2 + it)| = O_ε((1 + |t|)^ε)  as |t| → ∞\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Analytic Number Theory Canon; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Bourgain (2017) achieved exponent 13/84 ≈ 0.15476; Guth-Maynard (2024) sharpened large-value estimates for Dirichlet polynomials (improving Ingham's zero-density bound); full Lindelöf remains open unconditionally (pending RH verification)\ncompeting_approaches: Exponential sum decoupling & Bombieri-Iwaniec method; subconvexity via amplified moments & shifted convolution sums; implied by RH"
+}

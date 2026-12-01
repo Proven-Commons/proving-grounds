@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ALG_007",
+  "title": "Essential Dimension of Finite & Algebraic Groups",
+  "statement": "Determine the exact essential dimension ed_k(G) — the minimal transcendence degree of a field of definition for a generic G-torsor — for symmetric groups S_n, PGL_n, and Spin_n.",
+  "field": "Galois Cohomology & Field Theory",
+  "subfields": [
+    "Algebra, Group & Category Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1997,
+  "originators": [
+    "Joe Buhler & Zinovy Reichstein"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ALG-006",
+    "ALG-037",
+    "ALG-054",
+    "ALG-005"
+  ],
+  "related": [],
+  "notes": "formal_expression: Compute exact  ed_k(S_n),  ed_k(PGL_n),  and  ed_k(Spin_n)  for general n\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claimed; tracked in ProofAtlas / algebraic formalization efforts\nregistry_source: Buhler-Reichstein Essential Dimension Program; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Known for p-groups (Karpenko-Merkurjev), S_n for n <= 6 (Duncan 2010 proved ed(S_6) = 3), and PGL_4 (ed = 5 by Rost); exact values remain unknown even for S_7 (known to be 4 or 5), PGL_p for primes p >= 5 (upper-bounded by (p-1)(p-2)/2 via Lemire), and high-rank Spin groups\ncompeting_approaches: Karpenko-Merkurjev p-group essential dimension theorem; Galois cohomology invariants & Rost invariants; canonical dimension of projective homogeneous varieties; Brosnan-Reichstein-Vistoli bounds"
+}

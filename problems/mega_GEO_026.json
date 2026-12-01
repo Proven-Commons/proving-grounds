@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEO_026",
+  "title": "Jet Stream Waviness, Arctic Amplification & Mid-Latitude Persistent Atmospheric Blocking Dynamics",
+  "statement": "Stalled jet-stream Rossby-wave blocks caused catastrophic heat domes (Pacific Northwest 2021, Europe 2022-2025) and mega-floods; does 4x faster Arctic warming force wavier, more stuck jet streams—and why do climate models systematically under-simulate blocking frequency and wave resonance?",
+  "field": "Dynamic Meteorology & Extreme Weather",
+  "subfields": [
+    "Geology, Geophysics, Earth, Ocean & Climate",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "Jennifer Francis / Tim Woollings / Ted Shepherd / Dynamic Meteorology Community"
+  ],
+  "prize": {
+    "label": "WCRP PAMIP / ECMWF Extreme Weather",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEO-011",
+    "GEO-036",
+    "GEO-002",
+    "GEO-050",
+    "HUB:CAUSAL_INFERENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Quasi-Resonant Rossby Wave Amplification (Wavenumber 5-7) + Reduced Meridional Temperature Gradient ∂T/∂y\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: None — Geophysical Fluid Dynamics Frontier\nregistry_source: WCRP Explaining & Predicting Earth System Change / WMO\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Climate models still disagree sharply on whether Arctic sea-ice loss increases mid-latitude blocking, and systematically underpredict observed multi-week extreme heat-dome persistence across Eurasia and North America\ncompeting_approaches: PAMIP multi-model polar-amplification experiments; high-resolution eddy-feedback jet models; diabatic latent-heat wave-breaking theory; causal-network analysis separating Arctic vs. tropical sea-surface forcing"
+}

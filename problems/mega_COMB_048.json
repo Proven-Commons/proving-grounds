@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_048",
+  "title": "Exact Exponential Growth Rate of Cap Sets in 𝔽₃ⁿ",
+  "statement": "What is the exact asymptotic cap-set capacity C = lim_{n→∞} c(n)^{1/n} ∈ [2.2202, 2.7551]—the exponential base of the largest subset of 𝔽₃ⁿ containing no 3-term arithmetic progression (no affine line)?",
+  "field": "Additive Combinatorics & Polynomial Method",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1971,
+  "originators": [
+    "Giuseppe Pellegrino / Roy Meshulam / Jordan Ellenberg & Dion Gijswijt"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-039",
+    "COMB-033",
+    "COMB-049",
+    "HUB:MATRIX_MULT"
+  ],
+  "related": [],
+  "notes": "formal_expression: C = lim_{n→∞} (max { |A| : A ⊂ 𝔽₃ⁿ contains no x, y, z with x + y + z = 0 })^{1/n} ∈ [2.2202, 2.7551]\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No exact base proof; DeepMind's FunSearch (Dec 2023) & AlphaEvolve-style evolutionary LLM searches discovered record finite cap sets (including dimension 8 = 512) and nudged asymptotic lower bounds above 2.2202^n while leaving the gap to 2.7551^n open.\nregistry_source: Ellenberg-Gijswijt (2017, Annals of Math) / Tao Slice-Rank Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Ellenberg & Gijswijt proved C ≤ 2.7551 (solving the qualitative cap-set conjecture); AI-assisted program synthesis (FunSearch 2023-2025) boosted constructive lower bounds to ~2.2202^n and solved exact cap-set records in dim 8, yet closing the wide [2.2202, 2.7551] gap (and improving 2.7551 exponentially!) remains open.\ncompeting_approaches: Ellenberg-Gijswijt (2016) & Tao slice-rank polynomial method upper bound 2.7551^n (with Jiang 2021 tiny o(1) sharpening); Edel (2004) 2.2174^n, Tyrrell (2022) 2.2180^n, Romera-Paredes et al. (FunSearch 2023) & Grochow / Elsholtz-Lipnik improvements to ~2.2202^n; tensor rank & Strassen laser method"
+}

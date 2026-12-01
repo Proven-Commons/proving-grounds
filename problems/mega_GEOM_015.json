@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_015",
+  "title": "Strominger–Yau–Zaslow (SYZ) Special Lagrangian Fibration Conjecture",
+  "statement": "Near a large complex structure limit, does every Calabi–Yau manifold admit a special Lagrangian torus fibration whose dual torus fibration (with instanton corrections) reconstructs its mirror manifold?",
+  "field": "Complex & Symplectic Differential Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1996,
+  "originators": [
+    "Andrew Strominger, Shing-Tung Yau & Eric Zaslow"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 4,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-013",
+    "GEOM-014",
+    "GEOM-020",
+    "HUB:DIMENSIONS",
+    "HUB:QUANTUM_GRAVITY"
+  ],
+  "related": [],
+  "notes": "formal_expression: π: X^{2n} → B^n  with generic fiber L ≅ T^n,  ω|_L = 0, Im(e^{-iθ}Ω)|_L = 0\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; PDE existence of singular special Lagrangian fibrations resists both analytic and computational methods.\nregistry_source: Strominger-Yau-Zaslow (1996) Mirror Symmetry is T-Duality\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Yang Li proved a metric SYZ fibration exists on an arbitrarily large fraction of volume near large complex structure limit for Fermat-type Calabi-Yau manifolds; global fibration across discriminant locus remains open.\ncompeting_approaches: Gross-Siebert logarithmic mirror symmetry; Yang Li (2022-2024) metric SYZ on generic region of Fermat hypersurfaces; Joyce special Lagrangian singularity analysis; non-Archimedean Berkovich geometry"
+}

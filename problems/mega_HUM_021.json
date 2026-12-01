@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HUM_021",
+  "title": "Decoding the Phaistos Disc, Cypro-Minoan & Byblos Syllabary Enigmas",
+  "statement": "What languages and functions lie behind the unique stamped spiral clay Phaistos Disc (45 signs, 241 tokens—an isolated Bronze Age Cretan hapax), the ~250 Cypro-Minoan inscriptions of Bronze Age Cyprus, and the ~10 monumental copper/stone texts of the Byblos pseudo-hieroglyphic syllabary?",
+  "field": "Mediterranean & Levantine Epigraphy",
+  "subfields": [
+    "Linguistics, Archaeology, History, Law & Aesthetics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1908,
+  "originators": [
+    "Luigi Pernier (Phaistos Disc) / Maurice Dunand (Byblos) / Silvia Ferrara (Cypro-Minoan)"
+  ],
+  "prize": {
+    "label": "Mediterranean Bronze Age Epigraphy Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUM-016",
+    "HUM-028",
+    "HUM-034",
+    "HUM-017"
+  ],
+  "related": [],
+  "notes": "formal_expression: Hapax / Micro-Corpus (N < 300 Texts) + Unknown Phonology  ==>  Fundamental Information-Theoretic Underdetermination\nstatus_2026: Completely Open\nai_verification_nov2026: Computational Paleography Maps Sign Inventories — Small-Corpus Impasse Unsolved\nregistry_source: Wikipedia Undeciphered Scripts / Mediterranean Epigraphy\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Information theory confirms a single 241-token artifact like the Phaistos Disc cannot be uniquely deciphered without discovering sister inscriptions; Cypro-Minoan scholarship has consolidated its sign inventory (~70 signs) awaiting longer bilingual texts\ncompeting_approaches: Cypro-Minoan Unified Script Corpora & Eteocypriot Links (Ferrara, Steele); Thermoluminescence/Context Authenticity Debates on Phaistos Disc; Semitic/Phoenician Precursor Analysis for Byblos Syllabary; New Bronze Age Stratigraphic Excavations"
+}

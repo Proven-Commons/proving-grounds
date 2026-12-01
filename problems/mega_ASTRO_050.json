@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_050",
+  "title": "Common-Envelope Binary Evolution, Luminous Red Novae & LBV Giant Eruptions",
+  "statement": "What exact energy-deposition efficiency α_CE governs common-envelope orbital inspiral and envelope ejection in interacting binaries—and what explosive instability triggers giant non-terminal Luminous Blue Variable eruptions like Eta Carinae?",
+  "field": "Binary Stellar Evolution & Mass Loss",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1976,
+  "originators": [
+    "Bohdan Paczyński / Eta Carinae 1843 Great Eruption / Binary Evolution Community"
+  ],
+  "prize": {
+    "label": "Vera C. Rubin Observatory / ESA Gaia / LVK",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 6,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-029",
+    "ASTRO-039",
+    "ASTRO-038",
+    "ASTRO-044"
+  ],
+  "related": [],
+  "notes": "formal_expression: α_{CE} ΔE_{orb} + α_{rec} E_{recomb} = E_{bind}(envelope)   (α_{CE} uncertain by an order of magnitude!)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI closure; constitutes the single largest systematic uncertainty in predicting double compact-object GW merger rates\nregistry_source: Binary Astrophysics & Gravitational-Wave Population Synthesis\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: 3D simulations incorporating hydrogen/helium recombination energy and magnetic jets finally achieved partial envelope ejection, yet predicting final orbital separations for gravitational-wave binary progenitors from first principles remains unsolved\ncompeting_approaches: 3D moving-mesh radiation-hydrodynamic common-envelope simulations including H/He recombination & dust opacity (Ohlmann, Röpke, Lau); Rubin LSST Luminous Red Nova merger surveys; Gaia astrometric compact-object binaries"
+}

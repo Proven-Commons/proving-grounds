@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GR_052",
+  "title": "Proof of the Quantum Focusing Conjecture (QFC) & Covariant Entropy Bounds",
+  "statement": "Does the quantum expansion Θ = (4G/ℏ) δS_gen / δ𝒜 of any light-sheet never increase along null generators (δΘ/δλ ≤ 0), thereby unifying the Generalized Second Law, Bousso's covariant entropy bound, and QNEC?",
+  "field": "Semiclassical Gravity & Holographic Bounds",
+  "subfields": [
+    "Spacetime, Gravity, Time, Dimensions & Holography",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "Raphael Bousso, Zachary Fisher, Stefan Leichenauer & Aron Wall"
+  ],
+  "prize": {
+    "label": "Holographic Entropy & Gravity Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GR-002",
+    "GR-037",
+    "GR-044",
+    "GR-048"
+  ],
+  "related": [],
+  "notes": "formal_expression: Θ' = dΘ/dλ ≤ 0   where   S_{gen} = Area/(4 G ℏ) + S_{out}   (Quantum Focusing Conjecture)\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof; full curved-spacetime proof of the Quantum Focusing Conjecture beyond perturbative regimes stays open\nregistry_source: Bousso Covariant Entropy Bound / Quantum Focusing Program\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Restricted QFC (valid at extremal quantum surfaces) was proved for holographic brane-world models and implies the Generalized Second Law and quantum singularity theorems, while the unrestricted QFC for generic interacting fields remains open\ncompeting_approaches: Restricted Quantum Focusing Conjecture (Shahbazi-Moghaddam); holographic brane-world proofs; modular-flow inequalities in curved spacetime; quantum singularity theorem extensions (Wall)"
+}

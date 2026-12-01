@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_HW_010",
+  "title": "Scalable DNA & Molecular Data Storage with Fast Random Access, Rewriting & Low-Cost Synthesis",
+  "statement": "Can enzymatic parallel DNA/polymer synthesis, microfluidic nanopore readout, and epigenetic/molecular random-access indexing slash write/read costs by 1,000,000× and cut random-access latency from hours to milliseconds for exabyte cold archival storage?",
+  "field": "Molecular Storage & Bio-Hardware",
+  "subfields": [
+    "Electronics, Photonics & Computing Hardware",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2012,
+  "originators": [
+    "George Church, Nick Goldman, Karin Strauss, Luis Ceze"
+  ],
+  "prize": {
+    "label": "DNA Data Storage Alliance / IARPA MIST",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HW-006",
+    "HW-034",
+    "HUB:WHOLE_CELL",
+    "HUB:CRYPTO_OWF"
+  ],
+  "related": [],
+  "notes": "formal_expression: Density ~ 1 EB/mm^3, Retention > 1,000 yr  ∧  Write Cost < $100/TB  ∧  Random-Access Read < 1 s\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Active archival-storage frontier; DNA hits >10^18 B/mm^3 density and 1,000-year longevity, yet synthesis cost ($/MB) remains ~10^6× too expensive vs. tape\nregistry_source: DNA Data Storage Alliance / IARPA MIST Program\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Epigenetic DNA bit-printing (Nature 2024) bypassed slow de-novo phosphoramidite synthesis in demos, yet achieving gigabyte/second throughput and tape-competitive $/TB economics remains a six-order-of-magnitude systems engineering hurdle\ncompeting_approaches: Template-independent TdT enzymatic CMOS-array synthesis; epigenetic methylation 'epi-bit' stamping onto pre-made DNA templates (Nature 2024!); magnetic-bead/CRISPR random-access PCR retrieval; high-throughput nanopore sequencing ASICs"
+}

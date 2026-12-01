@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_052",
+  "title": "Relativistic QED Plasmas, Pair-Production Cascades & Radiation-Reaction Turbulence",
+  "statement": "How do nonlinear Breit–Wheeler e+e- pair cascades, radiation-reaction friction, and self-generated magnetic fields transform collective plasma turbulence and reconnection when fields approach the Schwinger quantum-electrodynamic limit (I > 10^23 W/cm²)?",
+  "field": "Extreme-Field & Relativistic Plasma Physics",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2008,
+  "originators": [
+    "Anthony R. Bell, John G. Kirk, Alexander Fedotov & Dmitri Uzdensky"
+  ],
+  "prize": {
+    "label": "ELI / SLAC LUXE Strong-Field QED Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-043",
+    "FLD-044",
+    "FLD-046",
+    "HUB:YANG_MILLS"
+  ],
+  "related": [],
+  "notes": "formal_expression: χ_e = (e ℏ / m^3 c^4) |F_{μν} p^ν| ≥ 1   ⇒   γ + n γ_L → e^+ + e^-  avalanche plasma screening\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; QED-PIC supercomputers & multi-petawatt lasers (ELI, ZEUS, CoReLS) approach χ ~ 1\nregistry_source: Reviews of Modern Physics (Fedotov et al. 2023) / Extreme Light Infrastructure (ELI) Science Case\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Energy / Experimental Scale Limit\nclosest_progress_2026: Petawatt experiments (CoReLS reached 10^23 W/cm²) detected preliminary signatures of quantum radiation reaction, while SLAC E-320 and ELI prepare first direct strong-field Breit–Wheeler pair-plasma cascades; fully collective self-sustained lab QED plasmas remain unrealized\ncompeting_approaches: Multi-petawatt laser + GeV wakefield electron collisions (ELI-NP, ZEUS, SLAC E-320, LUXE); QED-PIC simulations of pulsar magnetospheres and magnetar flares; quantum radiation-reaction stochastic straggling diagnostics"
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "uma_novikov_conjecture",
+  "title": "The Novikov Conjecture",
+  "statement": "The higher signatures of a closed oriented manifold are homotopy invariants, for every discrete group appearing as its fundamental group.",
+  "field": "Geometric Topology",
+  "subfields": [
+    "K-theory",
+    "Surgery Theory",
+    "Coarse Geometry"
+  ],
+  "tags": [
+    "higher-signatures",
+    "K-theory",
+    "assembly-map",
+    "groups"
+  ],
+  "year_posed": 1965,
+  "originators": [
+    "Sergei Novikov"
+  ],
+  "prize": null,
+  "scores": {
+    "difficulty": 89,
+    "centrality": 68,
+    "tractability": 25,
+    "css": 67.567,
+    "rank": 34,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-mathematics",
+    "path": "data/problems.json",
+    "commit": "c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-mathematics/tree/c2bdb31ade4f240b07ed83963b9f9aaa8c3e131e/problems/novikov-conjecture",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "related": [],
+  "notes": "Source atlas status: active-progress."
+}

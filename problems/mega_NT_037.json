@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_037",
+  "title": "Boundedness vs. Unboundedness of Elliptic Curve Ranks over Q",
+  "statement": "Is the Mordell-Weil rank of elliptic curves over Q uniformly bounded above, or do curves of arbitrarily large rank exist?",
+  "field": "Arithmetic Geometry",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1922,
+  "originators": [
+    "Louis Mordell (Modern Debate: Honda vs. Park-Poonen-Voight-Wood 2019)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-006",
+    "NT-038",
+    "NT-036",
+    "NT-044"
+  ],
+  "related": [],
+  "notes": "formal_expression: sup_{E/ℚ} rank E(ℚ) < ∞  or  = ∞ ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Mordell-Weil Rank Boundedness Problem; PPVW (2019); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Current world record rank >= 29 discovered by Noam Elkies & Zev Klagsbrun (August 2024); strikingly, Park-Poonen-Voight-Wood heuristic predicts rank <= 21 for all but finitely many curves over Q, reversing decades of unboundedness orthodoxy\ncompeting_approaches: Random alternating matrix heuristics for Selmer groups (PPVW 2019); explicit K3 / Mestre constructions of high-rank curves; function-field rank growth (Ulmer)"
+}

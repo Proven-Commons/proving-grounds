@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_010",
+  "title": "Rationality of Smooth Cubic Fourfolds",
+  "statement": "Is a very general smooth cubic hypersurface in ℙ^5 irrational, and is a smooth cubic fourfold rational if and only if its Kuznetsov component is equivalent to the derived category of a K3 surface?",
+  "field": "Birational Algebraic Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Classification / Structural Problem",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1972,
+  "originators": [
+    "C. Herbert Clemens & Phillip Griffiths / Brendan Hassett / Alexander Kuznetsov"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-001",
+    "GEOM-007",
+    "GEOM-014",
+    "GEOM-008"
+  ],
+  "related": [],
+  "notes": "formal_expression: X_3 ⊂ ℙ^5 rational  <==>  Ku(X_3) ≃ D^b(S) for some K3 surface S?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No credible AI proof claim; derived-category and degeneration methods continue as active human research.\nregistry_source: Birational Geometry Grand Challenge / Kuznetsov Conjecture\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Not a single smooth cubic fourfold has been proved irrational yet, though dense countable unions of rational loci (Russo-Staglianò) and Schreieder's higher-dimensional breakthroughs fuel optimism.\ncompeting_approaches: Hodge-theoretic Hassett divisors C_d; derived categories & Bridgeland stability conditions; Kontsevich-Tschinkel specialization of birational types; motivic/Griffiths-group obstructions"
+}

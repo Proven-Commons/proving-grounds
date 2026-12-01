@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_011",
+  "title": "Primordial Lithium-7 Problem in Big Bang Nucleosynthesis (BBN 3× Overprediction)",
+  "statement": "Why do ancient metal-poor Milky Way halo stars (the Spite plateau) contain ~3 times less Lithium-7 than standard Big Bang Nucleosynthesis predicts—despite deuterium and helium-4 matching BBN to ~1% accuracy?",
+  "field": "Nuclear Astrophysics & Early Universe",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1982,
+  "originators": [
+    "François & Monique Spite / BBN Collaborations"
+  ],
+  "prize": {
+    "label": "LUNA Underground Lab / ESO VLT & ELT",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-041",
+    "QM-046",
+    "ASTRO-043",
+    "ASTRO-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: (^7Li / H)_{BBN} ≈ 4.7 × 10^{-10}   vs.   (^7Li / H)_{Spite Halo Stars} ≈ 1.6 × 10^{-10}  (>5σ gap)\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: No AI closure; nuclear reaction rates largely ruled out, leaving stellar depletion vs. non-standard BBN physics\nregistry_source: PDG Big Bang Nucleosynthesis Review / LUNA Underground Nuclear Lab\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: LUNA and nuclear facilities ruled out missing resonant nuclear destruction reactions for 7Be/7Li, narrowing the solution to either universal stellar surface depletion (supported by globular-cluster turnoff trends) or new physics at T ~ 100 keV\ncompeting_approaches: 3D non-LTE stellar atmospheric turbulence & atomic diffusion/rotation depletion models (Korn et al.); underground nuclear cross-section measurements (LUNA/Gran Sasso); late-decaying BSM particles or primordial magnetic fields during BBN; extragalactic low-Z gas 7Li"
+}

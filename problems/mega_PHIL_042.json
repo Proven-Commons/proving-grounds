@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_042",
+  "title": "Parfit's Non-Identity Problem & Moral Obligations to Future Contingent Persons",
+  "statement": "Because major climate, energy, or genetic policies change *which specific future individuals* are conceived, a reckless depletion policy does not make any specific future person 'worse off than they otherwise would have been'—so on what exact moral ground is depleting the planet wrong?",
+  "field": "Population Ethics & Intergenerational Ethics",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1984,
+  "originators": [
+    "Derek Parfit / Robert Adams / Gregory Kavka / Elizabeth Harman"
+  ],
+  "prize": {
+    "label": "Core Intergenerational Ethics Paradox",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 3,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-041",
+    "PHIL-051",
+    "PHIL-050",
+    "ECON-003",
+    "HUB:TIPPING_POINTS"
+  ],
+  "related": [],
+  "notes": "formal_expression: Policy P_bad Creates Group G_2 (Life > 0) Instead of G_1  ==>  ∀x∈G_2, P_bad Did Not Counterfactually Harm x\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Normative Ethics)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / Intergenerational Justice\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Frequently cited in international climate-litigation rulings (e.g., European Court of Human Rights & ICJ advisory proceedings on obligations to future generations), yet philosophers remain split between impersonal welfare and non-comparative harm solutions\ncompeting_approaches: Impersonal Consequentialism (Parfit's Theory X); Threshold / Non-Comparative Harm Accounts (Shiffrin, Harman); Contractualist Rights of Future Role-Holders (Kumar); Deontic Duty of Care Regardless of Identity"
+}

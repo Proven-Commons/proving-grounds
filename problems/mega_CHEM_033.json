@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CHEM_033",
+  "title": "Rational Control of Kinetic Polymorph Selection & Co-Crystal Nucleation (Disappearing Polymorphs)",
+  "statement": "Why can a previously reproducible crystal form suddenly become impossible to crystallize worldwide once a more stable polymorph appears (as in the 1998 Ritonavir crisis)—and how can we predict solvent, additive, and laser-templated routes to isolate any targeted polymorph on demand?",
+  "field": "Crystallization & Solid-Form Chemistry",
+  "subfields": [
+    "Chemistry, Catalysis & Molecular Sciences",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1995,
+  "originators": [
+    "Jack D. Dunitz, Joel Bernstein & Michael D. Ward"
+  ],
+  "prize": {
+    "label": "Pharmaceutical Solid-State Chemistry Challenge",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CHEM-011",
+    "CHEM-032",
+    "CHEM-008",
+    "HUB:DRUG_DESIGN"
+  ],
+  "related": [],
+  "notes": "formal_expression: Ostwald Rule of Stages:  J_{kin}(Form I) vs. J_{kin}(Form II)  controlled by solvent-specific ΔG‡_{nuc} & trace seeding\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI resolution; solvent-explicit enhanced-sampling MD begins probing polymorph nucleation barriers\nregistry_source: Accounts of Chemical Research (Dunitz–Bernstein / Bučar–Lancaster–Bernstein 'Disappearing Polymorphs')\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Recent studies recovered long-lost 'disappearing' forms (like Ritonavir Form I and Ranitidine) via tailored seeding and polymer templating, yet a quantitative theory linking solvent-solute pre-nucleation dimers to polymorphic outcome remains open\ncompeting_approaches: Non-photochemical laser-induced nucleation (NPLIN); tailored molecular-imprinted polymer heteronucleants; explicit-solvent metadynamics computing crystal-growth attachment rates; microfluidic high-throughput polymorph screening"
+}

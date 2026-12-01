@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_CM_048",
+  "title": "Quantum Geometric Tensor & Superfluid Weight in Flat-Band Condensed Matter",
+  "statement": "How does the Fubini–Study quantum metric g_μν(k) rigorously bound superfluid stiffness, electron-phonon coupling, and correlated phase stability in isolated flat bands where conventional effective mass diverges (m* → ∞)?",
+  "field": "Quantum Geometry of Solids",
+  "subfields": [
+    "Condensed Matter, Solid-State & Quantum Materials",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 2015,
+  "originators": [
+    "Sebastiano Peotta, Päivi Törmä, B. Andrei Bernevig & Liang Fu"
+  ],
+  "prize": {
+    "label": "Quantum Geometry of Condensed Matter Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "CM-001",
+    "CM-003",
+    "CM-014",
+    "CM-015",
+    "CM-047"
+  ],
+  "related": [],
+  "notes": "formal_expression: D_s = D_s^{conv}(=0) + D_s^{geom}  ≥  (2 Δ / π) ∫ |Ω(k)| d^2k   (Quantum Metric Lower Bound)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claim; analytical lower bounds and DMRG test flat-band pairing in moiré & kagome lattices\nregistry_source: Nature Reviews Physics (Törmä–Peotta–Bernevig) / Quantum Geometry Frontier\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Experiments in twisted bilayer graphene (Tian et al., Nature 2023) and kagome CoSn (2025) provided direct evidence of quantum-metric-driven superfluid weight and Bloch-state geometry, yet general strongly interacting multi-band bounds beyond BCS mean field remain open\ncompeting_approaches: Minimal quantum metric & Wannier function localization bounds; direct ARPES/optical-sum-rule measurement of quantum metric tensor (Kang et al., Nature Physics 2025); flat-band Lieb, kagome, and moiré superconductors"
+}

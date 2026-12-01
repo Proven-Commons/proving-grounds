@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ASTRO_065",
+  "title": "Technosignature Search Completeness: Dyson Spheres, Laser Beacons & Lurker Probes",
+  "statement": "Given that humanity has searched less than a 'hot tub's worth of the Earth's oceans' in the 9-dimensional cosmic haystack (frequency, bandwidth, sky, sensitivity, time, modulation, optical, IR waste heat), what upper bounds truly exist on Kardashev Type II–III megastructures and local solar-system artifacts?",
+  "field": "SETI & Technosignature Astronomy",
+  "subfields": [
+    "Astrophysics, Cosmology & Astrobiology",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1960,
+  "originators": [
+    "Giuseppe Cocconi, Philip Morrison, Freeman Dyson & Nikolai Kardashev"
+  ],
+  "prize": {
+    "label": "Breakthrough Listen ($100M) / PANOSETI / SKA",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 8,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ASTRO-004",
+    "ASTRO-052",
+    "ASTRO-061",
+    "HUB:SPACE_PROPULSION",
+    "HUB:SIMULATION_HYP"
+  ],
+  "related": [],
+  "notes": "formal_expression: Cosmic Haystack fraction searched < 10^{-6};   Dyson waste heat: T_{IR} ~ 100–600 K mid-IR excess (WISE/Gaia)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI confirmation; Project Hephaistos (2024) Dyson-sphere candidates & Breakthrough Listen ML searches highlight huge unexplored search volume\nregistry_source: Breakthrough Listen / NASA Technosignatures Report / Project Hephaistos\nverification_type: Astronomical / Observational Evidence\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Project Hephaistos (2024) flagged 7 M-dwarf mid-IR excess candidates out of 5 million stars (several later linked to background hot dust-obscured galaxies via radio/VLBI follow-up), while MeerKAT and SKA expand radio technosignature coverage by orders of magnitude\ncompeting_approaches: Breakthrough Listen on MeerKAT, SKA, Parkes, and Green Bank; PANOSETI all-sky nanosecond optical/IR pulse cameras; Gaia + WISE + JWST mid-infrared Dyson-sphere candidate vetting (Project Hephaistos); Rubin LSST solar-system co-orbital 'lurker' searches"
+}

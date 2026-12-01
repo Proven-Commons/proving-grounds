@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_038",
+  "title": "Goldfeld's Conjecture on Average Rank of Quadratic Twists",
+  "statement": "Among all quadratic twists E_d of a fixed elliptic curve E/Q ordered by |d|, do asymptotically 50% have rank 0 and 50% have rank 1 (giving average rank 1/2)?",
+  "field": "Arithmetic Geometry",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1979,
+  "originators": [
+    "Dorian Goldfeld"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 5,
+    "civilizational_impact": 6,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-006",
+    "NT-037",
+    "NT-041",
+    "NT-057"
+  ],
+  "related": [],
+  "notes": "formal_expression: lim_{X→∞} (1/N(X)) ∑_{|d|≤X} rank E_d(ℚ) = 1/2\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Goldfeld Conjecture (1979); ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Alexander Smith (2022–2025) proved Goldfeld's conjecture conditionally on BSD (and unconditionally for 2^∞-Selmer ranks) for elliptic curves over Q with full rational 2-torsion and no cyclic 4-isogeny; unconditional proof without BSD remains open\ncompeting_approaches: 2-Selmer and 2^∞-Selmer group Markov chain distributions (Alexander Smith); Waldspurger formulas & half-integral weight modular forms; Katz-Sarnak orthogonal symmetry"
+}

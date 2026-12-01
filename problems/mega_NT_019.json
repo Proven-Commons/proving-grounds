@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_NT_019",
+  "title": "Cramér's Conjecture on Maximal Prime Gaps",
+  "statement": "Do maximal gaps between consecutive primes grow strictly on the order of (log p_n)^2, and what is the exact limsup constant (1 vs. 2e^(-γ) ≈ 1.1229)?",
+  "field": "Analytic Number Theory",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1936,
+  "originators": [
+    "Harald Cramér (refined by Andrew Granville 1995)"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 3,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "NT-018",
+    "NT-004",
+    "NT-001",
+    "NT-017"
+  ],
+  "related": [],
+  "notes": "formal_expression: lim sup_{n→∞} (p_{n+1} - p_n) / (log p_n)^2 = c  (conjectured c ∈ [1, 2e^{-γ}])\nstatus_2026: Completely Open\nai_verification_nov2026: No AI proof claimed; statement tracked in ProofAtlas / Lean 4 Mathlib ecosystem\nregistry_source: Cramér-Granville Conjecture; ProofAtlas\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Even RH yields only O(√p_n log p_n); lower bounds reached c(log p)(log log p)(log log log log p)/(log log log p) (FGKMT 2016); numerical checks up to 4×10^18 align with O((log p)^2)\ncompeting_approaches: Probabilistic Cramér-Granville models; Ford-Green-Konyagin-Maynard-Tao large prime gap constructions; zero-free region & pair correlation methods"
+}

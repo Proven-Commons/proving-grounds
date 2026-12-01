@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_MED_028",
+  "title": "Programmable Synthetic Gene Circuits & Closed-Loop Sense-and-Respond Living Cell Therapeutics",
+  "statement": "Can we engineer human cells and commensal microbes with reliable multi-input Boolean logic (AND/NOT synNotch receptors), proportional-integral feedback controllers, and fail-safe kill switches that autonomously sense local disease microenvironments and secrete exact drug doses for years without mutating?",
+  "field": "Synthetic Biology & Cell Engineering",
+  "subfields": [
+    "Medicine, Pharmacology, Longevity & Bioengineering",
+    "Life, Mind & Medicine"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2000,
+  "originators": [
+    "Michael Elowitz / James Collins / Wendell Lim / Ron Weiss / Ahmad Khalil"
+  ],
+  "prize": {
+    "label": "NSF Synthetic Biology / ARPA-H Living Medicines",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "BIO-005",
+    "MED-029",
+    "MED-047",
+    "HUB:OPTIMAL_CONTROL"
+  ],
+  "related": [],
+  "notes": "formal_expression: Local Biomarker Vector y(t) --> Cellular Synthetic Logic & Integral Feedback --> Precision Local Therapy u(t)\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: Hybrid Computational-Empirical — AI designs orthogonal protein logic gates; overcoming evolutionary silencing, metabolic burden, and stochastic noise in living mammalian therapeutic circuits over years remains unsolved\nregistry_source: Synthetic Biology & Living Medicines Grand Challenge\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Multiscale Coupling Complexity\nclosest_progress_2026: Brain-localized synNotch CAR-T cells recognizing organ-specific extracellular matrix selectively destroyed mouse glioblastoma without off-tumor toxicity (Science Dec 2024), yet genetic drift, epigenetic silencing of large payloads, and clinical scalability remain formidable hurdles\ncompeting_approaches: synNotch & SNIPR multi-antigen logic-gated CAR-T cells (Lim, Science 2024 brain-specific glioblastoma targeting!); synthetic humanized zinc-finger transcription factors avoiding viral immunogenicity (Khalil); integral-feedback molecular controllers; engineered tumor-homing bacteria"
+}

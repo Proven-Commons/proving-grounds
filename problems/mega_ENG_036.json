@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_036",
+  "title": "High-Speed Vacuum-Tube Maglev (Hyperloop) Aerodynamics, Tube Expansion & Emergency Evacuation Engineering",
+  "statement": "Can 1,000 km/h evacuated-tube maglev systems overcome Kantrowitz transonic flow choking, kilometer-scale steel thermal expansion, seismic misalignment, ultra-high-speed track switching, and rapid depressurization life-safety at lower lifecycle cost than high-speed rail?",
+  "field": "Transportation & Mechanical Systems Engineering",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 1909,
+  "originators": [
+    "Robert Goddard / Swissmetro / Modern Evacuated-Tube Transport Community"
+  ],
+  "prize": {
+    "label": "European Hyperloop Center / Global High-Speed Rail Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 7,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-006",
+    "ENG-013",
+    "ENG-005",
+    "ARC-024",
+    "ENR-016"
+  ],
+  "related": [],
+  "notes": "formal_expression: Kantrowitz Blockage Ratio A_pod/A_tube at M ~ 0.8 + P_tube ~ 100 Pa -> Viable Capex & Safety Certification\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Megascale Systems Engineering Frontier\nregistry_source: EU Hyperloop Development Program / TransPod / Hardt\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Materials / Physical Limit\nclosest_progress_2026: Despite European test-center launches (EHC 2024) and China's T-Flight superconducting tube trials, major commercial ventures folded over astronomical guideway precision costs, vacuum maintenance, and lack of certified emergency egress protocols\ncompeting_approaches: Onboard nose-compressor bypass ducts; electrodynamic passive maglev suspension; electromagnetic contactless high-speed switches; concrete-steel composite vacuum viaducts"
+}

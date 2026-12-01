@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_AI_013",
+  "title": "Unbreakable Digital Provenance, Hardware-Attested Media (C2PA) & Synthetic Information Integrity",
+  "statement": "When synthetic video, voice, and text are statistically indistinguishable from authentic physical capture, can privacy-preserving hardware cryptographic provenance (C2PA + zero-knowledge editing) preserve societal epistemic trust without enabling authoritarian surveillance?",
+  "field": "AI Security, Cryptography & Digital Trust",
+  "subfields": [
+    "Artificial Intelligence, ML & Digital Simulations",
+    "AI, Quantum Tech, Hardware & Systems"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2022,
+  "originators": [
+    "Coalition for Content Provenance and Authenticity (C2PA) & Security Community"
+  ],
+  "prize": {
+    "label": "C2PA / NIST GenAI Provenance Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 8,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "AI-008",
+    "AI-020",
+    "HW-036",
+    "HUB:CRYPTO_OWF"
+  ],
+  "related": [],
+  "notes": "formal_expression: Adv_Gen(x) ≈_poly Real(x)  ==>  Passive Detection Fails; Requires Hardware Capture Attestation + ZK-Redaction\nstatus_2026: Experimental Tension / Crisis\nai_verification_nov2026: Active socio-technical crisis; passive deepfake detectors proven mathematically fragile against adaptive generation\nregistry_source: C2PA Standard / NIST AI Content Provenance Initiatives\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Passive statistical AI detectors continually lose against next-generation generative models and re-encoding; C2PA hardware capture signing is rolling into flagship cameras, yet metadata stripping, analog re-filming, and whistleblower anonymity tensions remain unsolved\ncompeting_approaches: C2PA hardware-signed CMOS camera sensors with zero-knowledge crop/edit proofs; cryptographic proof-of-personhood decentralized identity; metadata-resilient perceptual hashing; analog-hole countermeasures"
+}

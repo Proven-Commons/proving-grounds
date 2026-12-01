@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_035",
+  "title": "Origin of Neutrino Mass, Mass Ordering & Majorana vs. Dirac Nature",
+  "statement": "What mechanism generates tiny non-zero neutrino masses (< 0.45 eV), is the mass ordering normal or inverted, do neutrinos violate CP symmetry, and are they Majorana fermions (their own antiparticles)?",
+  "field": "Neutrino & Particle Physics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Empirical-Explanatory"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Bruno Pontecorvo / Super-Kamiokande & SNO Collaborations"
+  ],
+  "prize": {
+    "label": "DUNE / Hyper-K / JUNO / LEGEND Megaprojects",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-005",
+    "QM-036",
+    "QM-052",
+    "ASTRO-020"
+  ],
+  "related": [],
+  "notes": "formal_expression: m_ν ~ y^2 v^2 / M_R  (Seesaw);   0νββ decay: (A, Z) → (A, Z+2) + 2e^- ?\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No AI solution; experimental oscillation and neutrinoless double-beta decay searches are decisive\nregistry_source: PDG / Snowmass Neutrino Frontier / DUNE–Hyper-K–JUNO Science Case\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Measurement / Instrumentation Limit\nclosest_progress_2026: KATRIN tightened m_ν < 0.45 eV (90% CL) and JUNO began reactor-neutrino data taking to determine mass ordering; DUNE, Hyper-K, and LEGEND-1000 target leptonic δ_CP and Majorana mass m_ββ\ncompeting_approaches: Type I/II/III Seesaw + Leptogenesis; neutrinoless double-beta decay (LEGEND-1000, nEXO, KamLAND-Zen); reactor & long-baseline oscillations (JUNO, DUNE, Hyper-Kamiokande); tritium beta-endpoint (KATRIN, Project 8)"
+}

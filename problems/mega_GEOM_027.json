@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_GEOM_027",
+  "title": "Markus Conjecture on Complete Affine Manifolds",
+  "statement": "Is a closed flat affine manifold geodesically complete if and only if its linear holonomy lies in SL±(n, ℝ) (i.e., it admits a parallel volume form)?",
+  "field": "Affine Differential Geometry",
+  "subfields": [
+    "Geometry & Topology",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1962,
+  "originators": [
+    "Lawrence Markus"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 4,
+    "civilizational_impact": 3,
+    "interdisciplinarity": 4,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "GEOM-026",
+    "GEOM-028",
+    "GEOM-048"
+  ],
+  "related": [],
+  "notes": "formal_expression: M closed flat affine:  geodesically complete  <==>  hol(M) ⊂ SL±(n, ℝ) ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; developing-map surjectivity for non-Riemannian manifolds remains open.\nregistry_source: Markus (1962) / Goldman Affine Manifolds Survey\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for dim 2 (Benzécri), Lorentzian flat manifolds (Carrière), and nilpotent/solvable holonomy in low dimensions; open in general for dim ≥ 3 with general holonomy.\ncompeting_approaches: Carrière proof for Lorentzian flat manifolds (1989); Fried-Goldman dim 3 solvable holonomy; radiant affine manifolds & Benzécri-Vey convexity; Margulis invariants"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ARC_031",
+  "title": "3D Urban Micro-Wind Canyon Modeling & Pedestrian-Level Gust Comfort Around Skyscraper Clusters",
+  "statement": "Tall-building clusters channel lethal Venturi downdraft gusts that knock pedestrians over while trapping stagnant diesel/PM2.5 pollution in street canyons; how can real-time street-resolved wind modeling shape urban zoning to guarantee both gust safety and pollutant flushing?",
+  "field": "Urban Aerodynamics & Building Physics",
+  "subfields": [
+    "Architecture, Urbanism, Design & Ergonomics",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1972,
+  "originators": [
+    "Alan Davenport / Bert Blocken / Computational Wind Engineering Community"
+  ],
+  "prize": {
+    "label": "IAWE Computational Wind Engineering",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ARC-009",
+    "ARC-013",
+    "ENG-028",
+    "HUB:TURBULENCE",
+    "ARC-002"
+  ],
+  "related": [],
+  "notes": "formal_expression: 3D Urban Canopy LES (Re ~ 10^7): Balance Pedestrian Gust Limit (v_gust < 15 m/s) vs. Stagnant Canyon Pollution Dispersion\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Urban LES Fluid Modeling Frontier (AI surrogate wind fields active)\nregistry_source: IAWE Wind Engineering / City of London & Toronto Wind Guidelines\nverification_type: Computational / Algorithmic Demonstration\nprimary_bottleneck: Computational Complexity Barrier\nclosest_progress_2026: RANS CFD misses intermittent extreme corner-vortex gusts that topple pedestrians and destabilize eVTOLs, yet full city-district transient LES remains too slow for iterative architectural massing exploration\ncompeting_approaches: GPU-accelerated Large Eddy Simulation (LES) + graph neural wind surrogates; podium setback & porous facade wind-deflection rules; urban tree-aerodynamic pollutant dispersion modeling; drone-safe urban gust mapping"
+}

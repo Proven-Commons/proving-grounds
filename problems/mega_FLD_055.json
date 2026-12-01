@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_055",
+  "title": "Macroscopic Fluctuation Theory (MFT) & Dynamical Phase Transitions in Driven Diffusive Systems",
+  "statement": "Can exact large-deviation functionals and non-local long-range correlations of Macroscopic Fluctuation Theory be solved generally in 2D/3D driven systems, revealing universal laws for dynamical phase transitions, traveling-wave current fluctuations, and hydrodynamic chaos?",
+  "field": "Non-Equilibrium Statistical Physics",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2001,
+  "originators": [
+    "Lorenzo Bertini, Alberto De Sole, Davide Gabrielli, Giovanni Jona-Lasinio & Bernard Derrida"
+  ],
+  "prize": {
+    "label": "Mathematical Statistical Mechanics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 6,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-054",
+    "FLD-056",
+    "FLD-057",
+    "HUB:PERCOLATION"
+  ],
+  "related": [],
+  "notes": "formal_expression: P[{ρ(x,t), j(x,t)}] ~ exp(-L^d I_{MFT}[ρ, j]),   I_{MFT} = ∫ dt dx (j + D(ρ)∇ρ)^2 / (4 χ(ρ))\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; integrable inverse-scattering methods solved select 1D MFT models in 2022–2025\nregistry_source: Reviews of Modern Physics (Bertini et al. 2015) / Mathematical Statistical Physics\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Exact inverse-scattering solutions for 1D KMP and symmetric exclusion MFT large deviations broke through in 2022–2025, yet extending MFT to turbulent fluids, non-diffusive active matter, and general higher-dimensional non-integrable driven lattices remains open\ncompeting_approaches: Classical inverse-scattering & integrability solutions of 1D MFT (Krajenbrink–Le Doussal / Bettelheim–Smith–Meerson); ballistic Macroscopic Fluctuation Theory (BMFT) for integrable quantum chains; cloning/importance-sampling Monte Carlo for rare dynamical transitions"
+}

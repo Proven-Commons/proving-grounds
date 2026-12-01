@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_ENG_027",
+  "title": "Self-Monitoring Civil Infrastructure Digital Twins: Inverse Damage Localization Under Environmental Noise",
+  "statement": "Diurnal temperature swings shift a bridge's natural vibration frequencies more than a dangerous structural crack does; how can continuous low-cost sensor networks reliably isolate early structural damage from traffic, wind, and thermal noise across millions of aging assets?",
+  "field": "Structural Health Monitoring & Civil Systems",
+  "subfields": [
+    "Mechanical, Aerospace, Structural & Civil Engineering",
+    "Engineering, Design, Earth & Energy"
+  ],
+  "tags": [
+    "Measurement / Experimental Frontier",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1993,
+  "originators": [
+    "Charles Farrar & Keith Worden / SHM Engineering Community"
+  ],
+  "prize": {
+    "label": "ASCE Grand Challenge / Smart Infrastructure Programs",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 9,
+    "civilizational_impact": 9,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "ENG-001",
+    "ENG-010",
+    "ENG-033",
+    "ENG-039",
+    "HUB:CAUSAL_INFERENCE"
+  ],
+  "related": [],
+  "notes": "formal_expression: Δf(Damage) << Δf(Temperature, Wind, Traffic)  ==>  Zero-False-Alarm Structural Inverse Damage ID\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: None — Sensor-Physics Inverse Problem Frontier (AI anomaly detection active)\nregistry_source: ASCE Infrastructure Report Card / ISHMII\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Data / Observational Horizon Limit\nclosest_progress_2026: Tens of thousands of bridges remain structurally deficient globally; despite dense academic SHM pilots, environmental confounding, sensor drift, and uncalibrated baseline models still cause high false-alarm rates in field deployment\ncompeting_approaches: Crowd-sourced smartphone vehicle-bridge drive-by vibration sensing; distributed optical fiber strain networks (DAS/DTS); physics-informed neural digital twins; satellite InSAR millimeter subsidence tracking"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_013",
+  "title": "Superdeterminism, Retrocausality & Bell-Inequality Loophole Independence",
+  "statement": "Can a physically natural, non-conspiratorial superdeterministic or retrocausal local hidden-variable theory reproduce all quantum predictions without destroying scientific inference and statistical independence?",
+  "field": "Foundations of Quantum Mechanics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1964,
+  "originators": [
+    "John S. Bell / Huw Price / Gerard 't Hooft / Sabine Hossenfelder"
+  ],
+  "prize": {
+    "label": "FQXi / Bell-Test Experimental Collaborations",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-001",
+    "QM-008",
+    "GR-033",
+    "HUB:CAUSAL_INFERENCE",
+    "HUB:FREE_WILL"
+  ],
+  "related": [],
+  "notes": "formal_expression: P(λ | a, b) ≠ P(λ)  (violation of Measurement Independence to preserve Bell locality)\nstatus_2026: Completely Open\nai_verification_nov2026: No AI resolution; empirical falsifiability of statistical-independence violations remains deeply contested\nregistry_source: Bell Theorem Canon / Cosmic Bell Experiments (MIT/Vienna)\nverification_type: Reproducible Laboratory Experiment\nprimary_bottleneck: Conceptual / Paradigmatic Gap\nclosest_progress_2026: Loophole-free Bell tests and quasar-driven Cosmic Bell experiments confirm Bell violations to astronomical causal separation, yet no concrete predictive superdeterministic toy model has reproduced the Standard Model\ncompeting_approaches: Cosmic Bell tests using high-redshift quasars (pushing correlations back >7.8 Gyr); 't Hooft cellular-automaton interpretation; Two-State Vector Formalism (Aharonov); invariant-set theory (Palmer)"
+}

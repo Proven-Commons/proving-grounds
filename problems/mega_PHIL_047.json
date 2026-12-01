@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_PHIL_047",
+  "title": "The Trolley Problem, Doctrine of Double Effect & Doing vs. Allowing Harm",
+  "statement": "Why do most moral agents endorse diverting a runaway trolley to kill one and save five (Switch), yet condemn pushing one person off a footbridge to achieve the identical 1-for-5 rescue—is there a principled non-arbitrary moral distinction between intending harm as a means vs. foreseeing it as a side effect?",
+  "field": "Normative & Applied Ethics",
+  "subfields": [
+    "Philosophy, Metaphysics, Epistemology & Ethics",
+    "Philosophy, Social & Humanities"
+  ],
+  "tags": [
+    "Paradox / Foundational Apory",
+    "Normative-Philosophical"
+  ],
+  "year_posed": 1967,
+  "originators": [
+    "Philippa Foot / Judith Jarvis Thomson / Frances Kamm / Joshua Greene"
+  ],
+  "prize": {
+    "label": "Core Normative & Autonomous-Systems Ethics",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 7,
+    "tractability_2050": 3,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 9,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "PHIL-004",
+    "PHIL-045",
+    "PHIL-056",
+    "HUB:SAFE_AUTONOMY"
+  ],
+  "related": [],
+  "notes": "formal_expression: Switch (5 Saved, 1 Foreseen Side-Effect)  ≠_Moral?  Footbridge (5 Saved, 1 Used as Causal Means)\nstatus_2026: Completely Open\nai_verification_nov2026: Not Applicable (Normative Ethics; Autonomous-Systems Policy Input)\nregistry_source: Stanford Encyclopedia of Philosophy (SEP) / PhilPapers\nverification_type: Philosophical / Reflective Consensus\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: MIT's global Moral Machine dataset (40M+ decisions) exposed huge cross-cultural divergences in autonomous-vehicle harm trade-offs, underscoring that neither neuroscience nor moral theory has achieved a universal rule for lethal allocation\ncompeting_approaches: Doctrine of Double Effect (Aquinas, Foot, Quinn); Act-Consequentialist Debunking of Intuitions (Singer, Greene); Rights-Based Deontology (Thomson, Kamm); Contractualist Scanlonian Principles; Statistical Risk-Allocation Frameworks for Autonomous Systems"
+}

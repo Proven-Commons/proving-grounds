@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_FLD_035",
+  "title": "Rarefied Gas Dynamics Beyond Navier–Stokes (High-Knudsen Continuum Breakdown & R13/Burnett Stability)",
+  "statement": "What mathematically well-posed, linearly stable, thermodynamically consistent macroscopic moment PDEs accurately govern non-equilibrium rarefied gases across the transition regime (0.01 < Kn < 10) where Navier–Stokes fails and Burnett equations suffer Bobylev short-wave blow-up?",
+  "field": "Kinetic Theory & Rarefied Gases",
+  "subfields": [
+    "Fluids, Gases, Plasmas & Non-Equilibrium Matter",
+    "Matter, Materials & Chemistry"
+  ],
+  "tags": [
+    "Theoretical Unification",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1872,
+  "originators": [
+    "Ludwig Boltzmann, David Burnett (1935), Harold Grad (1949) & Henning Struchtrup"
+  ],
+  "prize": {
+    "label": "Hilbert's 6th Problem / Rarefied Aerothermodynamics Frontier",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 7,
+    "civilizational_impact": 8,
+    "interdisciplinarity": 8,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "FLD-007",
+    "FLD-038",
+    "FLD-039",
+    "FLD-040",
+    "HUB:NAVIER_STOKES"
+  ],
+  "related": [],
+  "notes": "formal_expression: ∂f/∂t + v·∇f = Q(f, f)  (Boltzmann)  ⇒  Stable macroscopic moment PDEs + boundary conditions for Kn = λ/L ~ O(1)?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No AI proof claim; Deng–Hani–Ma (2025) achieved major human mathematical breakthrough on Boltzmann/NS derivation\nregistry_source: Hilbert's 6th Problem Extension / Rarefied Gas Dynamics Symposia\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Deng, Hani & Ma (2025) announced a landmark rigorous long-time derivation of the Boltzmann and classical fluid equations from hard-sphere dynamics (Hilbert's 6th milestone), yet globally stable nonlinear macroscopic transition-regime PDEs with general gas-surface boundary laws remain open\ncompeting_approaches: Regularized 13-moment (R13) & R26 equations (Struchtrup–Torrilhon); Direct Simulation Monte Carlo (DSMC); Unified Gas-Kinetic Scheme (UGKS); Deng–Hani–Ma (2025) long-time hard-sphere derivation of Boltzmann & Navier–Stokes"
+}

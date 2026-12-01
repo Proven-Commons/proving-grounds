@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_COMB_007",
+  "title": "Reed's ω, Δ, χ Conjecture",
+  "statement": "Does the chromatic number of EVERY finite graph G satisfy the sharp midpoint interpolation between its clique number ω(G) and Brooks's bound Δ(G) + 1: χ(G) ≤ ⌈(Δ(G) + ω(G) + 1) / 2⌉?",
+  "field": "Graph Coloring",
+  "subfields": [
+    "Combinatorics & Graph Theory",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 1998,
+  "originators": [
+    "Bruce Reed"
+  ],
+  "prize": {
+    "label": "Academic Prestige",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 8,
+    "tractability_2050": 6,
+    "civilizational_impact": 4,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "COMB-004",
+    "COMB-005",
+    "COMB-006",
+    "COMB-001"
+  ],
+  "related": [],
+  "notes": "formal_expression: χ(G) ≤ ⌈ (Δ(G) + ω(G) + 1) / 2 ⌉   for every finite graph G ?\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No credible AI proof claim; Hurley-de Joannis de Verclos-Kang (2022) improved the convex-combination weight without reaching 1/2.\nregistry_source: Reed (1998) ω, Δ, and χ / Molloy-Reed Graph Colouring and the Probabilistic Method\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Proved for claw-free graphs, line graphs, and with convex weight ε = 1/26 (Hurley et al. 2022) for large Δ; closing ε from 1/26 all the way to the conjectured sharp weight 1/2 (and all finite Δ) remains open.\ncompeting_approaches: Reed (1998) probabilistic Lovász Local Lemma proof of (1-ε)(Δ+1) + ε ω for ε ≈ 10^{-8}; Bonamy-Perrett-Postle & Hurley-de Joannis de Verclos-Kang (2022) pushed ε up to 1/26 for large Δ; King proof for line graphs & claw-free graphs"
+}

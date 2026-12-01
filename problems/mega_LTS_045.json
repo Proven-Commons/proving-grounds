@@ -1,0 +1,55 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_LTS_045",
+  "title": "OEIS A113213 Conjecture: Cubic Gap Bound O(n^3) for Prime Pairs 2^n +/- m",
+  "statement": "Let a(n) be the least positive integer m such that both 2^n - m and 2^n + m are prime (Goldbach split centered at 2^n). Does a(n) always exist and satisfy a(n) = O(n^3)?",
+  "field": "Exponential-Center Prime Gaps",
+  "subfields": [
+    "Number Theory & Arithmetic",
+    "Pure Mathematics"
+  ],
+  "tags": [
+    "Conjecture",
+    "Formal-Deductive"
+  ],
+  "year_posed": 2006,
+  "originators": [
+    "OEIS A113213 Contributors"
+  ],
+  "prize": {
+    "label": "OEIS A113213 / Left to Solve",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 4,
+    "civilizational_impact": 5,
+    "interdisciplinarity": 5,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:GOLDBACH",
+    "HUB:TWIN_PRIME",
+    "HUB:RIEMANN"
+  ],
+  "related": [],
+  "notes": "formal_expression: a(n) = min { m >= 1 : 2^n - m, 2^n + m both prime } = O(n^3)\nstatus_2026: Completely Open\nai_verification_nov2026: Tracked live on lefttosolve.com/programs (google-deepmind/formal-conjectures); no consensus resolution as of Nov 26, 2026.\nregistry_source: Left to Solve (lefttosolve.com/programs; google-deepmind/formal-conjectures) — Program: OEIS (OeisA113213.conjecture)\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Strictly stronger than Goldbach's conjecture restricted to powers of 2, combining additive Goldbach representation with Cramér-type local gap bounds.\ncompeting_approaches: Cramér-Granville random-prime models predicting O(n^2 log n), Hardy-Littlewood singular series, Goldbach circle-method minor-arc bounds"
+}

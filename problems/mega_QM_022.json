@@ -1,0 +1,57 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_QM_022",
+  "title": "Exact Dynamical Mechanism of Quark Color Confinement & Chiral Symmetry Breaking",
+  "statement": "What exact microscopic non-perturbative field configurations bind quarks and gluons permanently into color-singlet hadrons with linear flux-tube tension V(r) = σr and spontaneously break chiral symmetry?",
+  "field": "Quantum Chromodynamics",
+  "subfields": [
+    "Quantum Mechanics, QFT & Particle Physics",
+    "Fundamental Physics & Cosmos"
+  ],
+  "tags": [
+    "Fundamental Mystery",
+    "Hybrid Formal-Empirical"
+  ],
+  "year_posed": 1973,
+  "originators": [
+    "Murray Gell-Mann, Harald Fritzsch, Kenneth Wilson"
+  ],
+  "prize": {
+    "label": "Electron-Ion Collider (EIC) / Clay Yang–Mills Link",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 10,
+    "tractability_2050": 5,
+    "civilizational_impact": 7,
+    "interdisciplinarity": 7,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "listed",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "listed",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "QM-002",
+    "QM-021",
+    "QM-044",
+    "ASTRO-026",
+    "HUB:SUPERCONDUCTIVITY"
+  ],
+  "related": [],
+  "notes": "formal_expression: ⟨W(C)⟩ ~ exp(-σ · Area(C))  (Wilson Area Law)  &  ⟨q̄q⟩ ≠ 0 in 4D non-SUSY QCD\nstatus_2026: Partially Solved / Special Cases\nai_verification_nov2026: No verified AI analytic proof for 4D non-SUSY QCD confinement\nregistry_source: Clay Yang–Mills Companion / Electron-Ion Collider (EIC) Science Case\nverification_type: Formal Mathematical Proof\nprimary_bottleneck: Mathematical Tools Missing\nclosest_progress_2026: Analytic confinement proved in N=2 SUSY Yang–Mills (Seiberg–Witten) and 3D Polyakov models; lattice simulations confirm flux tubes and center-vortex dominance, yet a rigorous analytic proof in real 4D QCD remains open\ncompeting_approaches: Dual Meissner superconductor (abelian monopole condensation); center vortices; Gribov–Zwanziger horizon; holographic AdS/QCD; Dyson–Schwinger & functional RG; Electron-Ion Collider tomography"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "proving-grounds-problem/0.1",
+  "id": "mega_XSPEC_023",
+  "title": "Hardware-Verified Global Sovereign AI Compute Governance & Cryptographic Treaty Verification",
+  "statement": "Can mutually distrustful nations verify binding treaties limiting unauthorized frontier AI training runs (>10^{26}–10^{28} FLOPs) via tamper-evident on-chip cryptographic hardware attestation and zero-knowledge proofs WITHOUT exposing proprietary weights, trade secrets, or national-security workloads?",
+  "field": "Hardware Security, Cryptography & AI Treaty Verification",
+  "subfields": [
+    "Computer Science, Complexity, Crypto & Info Theory",
+    "Logic, Statistics & Computing"
+  ],
+  "tags": [
+    "Hard Engineering Challenge",
+    "Constructive-Technological"
+  ],
+  "year_posed": 2023,
+  "originators": [
+    "Yonadav Shavit, Mauricio Baker, RAND Compute Governance & Cryptographic Verification Consortia"
+  ],
+  "prize": {
+    "label": "International AI Safety Institutes / Global Compute Treaty Initiatives",
+    "note": "Offered by a third party; proving-grounds pays nothing."
+  },
+  "scores": {
+    "difficulty": 9,
+    "tractability_2050": 7,
+    "civilizational_impact": 10,
+    "interdisciplinarity": 10,
+    "note": "Scores are curated editorial estimates carried over from the source atlas; they are not objective measurements."
+  },
+  "verification": {
+    "contract": "lean-proof",
+    "mode": "named-theorem",
+    "statement_decl": null,
+    "type_sha256": null
+  },
+  "status": "open",
+  "source": {
+    "repo": "0thernes/unsolved-problems-mega-atlas",
+    "path": "src/v2_data/",
+    "commit": "bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/0thernes/unsolved-problems-mega-atlas/tree/bbf1178034658a79de2584756a5be4cbd0bf75c9",
+    "authors": [
+      "Alexander S. Donahue (@0thernes, ORCID 0009-0006-8168-9648)"
+    ],
+    "retrieved": "2026-11-30"
+  },
+  "references": [
+    "HUB:AI_ALIGNMENT",
+    "HUB:CRYPTO_OWF",
+    "XSPEC-014",
+    "HUB:COLLECTIVE_ACTION"
+  ],
+  "related": [],
+  "notes": "formal_expression: ZK-Verify(FLOPs, model_safety_eval | H_TEE, signed chip telemetry)  s.t.  zero IP leakage ∧ tamper resistance\nstatus_2026: Active Breakthroughs / Frontier\nai_verification_nov2026: No deployed international tamper-proof compute-verification treaty; privacy-preserving proof-of-training and sovereign-trusted hardware telemetry remain active 2026 research frontiers\nregistry_source: RAND Hardware-Enabled Governance / International AI Safety Report 2025–2026\nverification_type: Working Engineering Prototype / Benchmark\nprimary_bottleneck: Ethical / Normative Ambiguity\nclosest_progress_2026: Confidential computing (H100/B200-class TEEs) demonstrated basic encrypted inference attestation, yet scaling cryptographic proof-of-training to 10^5-GPU clusters, preventing side-channel/interposer spoofing by state actors, and securing geopolitical treaty accession remain completely unsolved\ncompeting_approaches: Hardware root-of-trust flex-HEG (Hardware-Enabled Governance) telemetry & physical unclonable functions; zero-knowledge proofs of training/inference (zkML at frontier scale); decentralized satellite/power-grid thermal & lithography audits"
+}
