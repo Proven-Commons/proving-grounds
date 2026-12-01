@@ -230,7 +230,8 @@ policy, and prints the canonical serialization — `--what type` prints the
 pinned statement's canonical form, so `verification.type_sha256` is
 reproducible from either tool. `--mode reduction` instead peels the named
 hypothesis binders (`def Hi : Prop` in the proof module) and checks the
-remaining target.
+remaining target; it rejects vacuous hypotheses (one defeq to `False`, one
+defeq to the parent target, or two defeq to each other).
 
 ## Agent quickstart
 

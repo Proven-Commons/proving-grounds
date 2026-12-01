@@ -2,7 +2,8 @@
 # CheckStatement self-test. A proof whose type is defeq to the pinned statement
 # is accepted (and its type hash equals kernel-hash --type), a different type
 # is rejected with exit 3, reduction mode peels exactly the named hypotheses
-# and rejects swapped ones, and the trust policy still applies.
+# and rejects swapped ones and vacuous ones (self-assuming, False, duplicate),
+# and the trust policy still applies.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -47,6 +48,7 @@ err=$(lake exe check-statement --mode reduction --hypotheses H1,H2 \
 rc=$?
 set -e
 [ "$rc" -eq 3 ] || fail "swapped hypotheses not rejected (exit $rc, want 3)"
+case "$err" in *"binder domain is not hypothesis"*) ;; *) fail "swap rejection was not the binder check: $err";; esac
 echo "ok swapped-hypothesis reduction rejected (exit 3): ${err#check-statement: }"
 
 # Trust policy: a sorry-backed proof of the right type is rejected with exit 3.
@@ -75,3 +77,29 @@ rc=$?
 set -e
 [ "$rc" -eq 3 ] || fail "Type-valued hypothesis not rejected (exit $rc, want 3)"
 echo "ok Type-valued hypothesis rejected (exit 3): ${err#check-statement: }"
+
+# Reduction mode: vacuous hypotheses are rejected with exit 3 and a specific
+# reason. Args: hypotheses, proof module, proof decl, expected message.
+reject_vacuous() {
+  local hyps=$1 mod=$2 decl=$3 want=$4 err rc
+  set +e
+  err=$(lake exe check-statement --mode reduction --hypotheses "$hyps" \
+    PGStmtFixtures.S1 S1_target "PGStmtFixtures.$mod" "$decl" 2>&1 >/dev/null)
+  rc=$?
+  set -e
+  [ "$rc" -eq 3 ] || fail "$mod.$decl --hypotheses $hyps not rejected (exit $rc, want 3)"
+  case "$err" in *"$want"*) ;; *) fail "$mod.$decl rejected for the wrong reason: $err";; esac
+  echo "ok $mod.$decl rejected (exit 3): ${err#check-statement: }"
+}
+
+# Self-assuming: the hypothesis is the parent target, directly or behind
+# let / have / ascription wrappers.
+reject_vacuous H R4 main "defeq to the parent target"
+reject_vacuous HLet R4 mainLet "defeq to the parent target"
+reject_vacuous HHave R4 mainHave "defeq to the parent target"
+reject_vacuous HAsc R4 mainAsc "defeq to the parent target"
+# Vacuous: the hypothesis is False.
+reject_vacuous H R5 main "defeq to False"
+# Duplicate: two names for one proposition, and one name listed twice.
+reject_vacuous H1,H2 R6 main "are defeq (duplicate reduction step)"
+reject_vacuous H1,H1 R6 mainRepeat "listed more than once"
