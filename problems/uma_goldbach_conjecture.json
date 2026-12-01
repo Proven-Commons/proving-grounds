@@ -29,9 +29,9 @@
   },
   "verification": {
     "contract": "lean-proof",
-    "mode": "named-theorem",
-    "statement_decl": null,
-    "type_sha256": null
+    "mode": "pinned-statement",
+    "statement_decl": "uma_goldbach_conjecture_target",
+    "type_sha256": "34320845e043f22a687406922caef57d7fef5c0f5bc0c10b995d7010c10f85b3"
   },
   "status": "open",
   "source": {
