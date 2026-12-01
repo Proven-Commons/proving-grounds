@@ -171,15 +171,25 @@ jobs:
           echo "::stop-commands::$stop"
           # leanchecker and kernel-hash read untrusted data: no workflow command files.
           # shellcheck disable=SC2016
+          # The default profile decides acceptance; the constructive re-run only
+          # records whether the proof also avoids Classical.choice.
           env -u GITHUB_OUTPUT -u GITHUB_ENV -u GITHUB_PATH -u GITHUB_STEP_SUMMARY -u GITHUB_STATE \
             bash -euo pipefail -c '
               LEAN_PATH="$1" lake env leanchecker --fresh "$2"
               lake exe kernel-hash --path "$1" "$2" "$3" | sha256sum | cut -d" " -f1 > "$4"
-            ' bash "$olean" "$PID" "$DECL" "$RUNNER_TEMP/kernel_hash"
+              if lake exe kernel-hash --axioms constructive --path "$1" "$2" "$3" >/dev/null 2>&1; then
+                echo constructive > "$5"
+              else
+                echo default > "$5"
+              fi
+            ' bash "$olean" "$PID" "$DECL" "$RUNNER_TEMP/kernel_hash" "$RUNNER_TEMP/axiom_profile"
           echo "::$stop::"
           kh=$(cat "$RUNNER_TEMP/kernel_hash")
           [[ $kh =~ ^[0-9a-f]{64}$ ]] || { echo "::error::bad kernel hash"; exit 1; }
           echo "kernel_hash=$kh" | tee -a "$GITHUB_OUTPUT"
+          ap=$(cat "$RUNNER_TEMP/axiom_profile")
+          [[ $ap =~ ^(default|constructive)$ ]] || { echo "::error::bad axiom profile"; exit 1; }
+          echo "axiom_profile=$ap" | tee -a "$GITHUB_OUTPUT"
       - name: Check the pinned statement (if the base registry pins one)
         id: stmt
         env:
@@ -224,6 +234,7 @@ jobs:
           MODEL: ${{ steps.scope.outputs.model }}
           ISSUE: ${{ steps.scope.outputs.issue }}
           KH: ${{ steps.khash.outputs.kernel_hash }}
+          AXP: ${{ steps.khash.outputs.axiom_profile }}
           PINNED: ${{ steps.stmt.outputs.pinned }}
           TH: ${{ steps.stmt.outputs.type_hash }}
         run: |
@@ -235,6 +246,6 @@ jobs:
           python3 -I -B scripts/verify_attribution.py verify-reveal \
             --repo "$GITHUB_REPOSITORY" --issue "$ISSUE" \
             --pr-author "$PR_AUTHOR" --problem-id "$PID" --nonce "$NONCE" \
-            --file "$RUNNER_TEMP/src/$PID.lean" --kernel-expr-sha256 "$KH" \
+            --file "$RUNNER_TEMP/src/$PID.lean" --kernel-expr-sha256 "$KH" --axiom-profile "$AXP" \
             --agent "${AGENT:-}" --model "${MODEL:-}" "${extra[@]}" \
             --credits-dir "$RUNNER_TEMP/credits" --base-ref "$BASE_SHA" --check

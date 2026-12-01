@@ -4,6 +4,7 @@ importing or elaborating the submitted module.
 
   lake exe check-statement [--path DIR]... [--what type|kernel]
                            [--mode plain|reduction] [--hypotheses H1,H2,...]
+                           [--axioms default|constructive]
                            <StmtModule> <StmtDecl> <ProofModule> <ProofDecl>
 
 The statement module (e.g. `PGStatements.Foo` with `def Foo_target : Prop := ...`)
@@ -28,7 +29,8 @@ it reduces). These are kernel `isDefEq` checks, so `let`, `have`, ascriptions
 and definitional unfolding do not hide them.
 
 In both modes the proof declaration's full dependency closure is checked with
-KernelHash's trust policy (allowed axioms, no unsafe/opaque/partial/extern),
+KernelHash's trust policy (allowed axioms per `--axioms`, default
+`default`; no unsafe/opaque/partial/extern),
 then the requested serialization (`--what type` prints the type, default
 `kernel` prints the proof term) is printed in KernelHash's canonical form, so
 `check-statement … | sha256sum` equals `kernel-hash … | sha256sum` for the same
@@ -48,12 +50,14 @@ structure Args where
   what : String := "kernel"
   mode : String := "plain"
   hypotheses : Array String := #[]
+  axioms : KernelHash.AxiomProfile := .default
   paths : Array System.FilePath := #[]
   positional : Array String := #[]
 
 def usage : String :=
   "usage: check-statement [--path DIR]... [--what type|kernel] [--mode plain|reduction]\n" ++
-  "                       [--hypotheses H1,H2,...] <StmtModule> <StmtDecl> <ProofModule> <ProofDecl>"
+  "                       [--hypotheses H1,H2,...] [--axioms default|constructive]\n" ++
+  "                       <StmtModule> <StmtDecl> <ProofModule> <ProofDecl>"
 
 def parseArgs : List String → Except String Args
   | args => go args {}
@@ -71,6 +75,11 @@ where
     | "--hypotheses" :: hs :: rest, a =>
       go rest { a with hypotheses := hs.splitOn "," |>.filter (· != "") |>.toArray }
     | "--hypotheses" :: [], _ => .error "--hypotheses needs an argument"
+    | "--axioms" :: p :: rest, a =>
+      match KernelHash.AxiomProfile.ofString? p with
+      | some prof => go rest { a with axioms := prof }
+      | none => .error s!"--axioms must be default or constructive, got {p}"
+    | "--axioms" :: [], _ => .error "--axioms needs an argument"
     | "--path" :: d :: rest, a => go rest { a with paths := a.paths.push d }
     | "--path" :: [], _ => .error "--path needs a directory"
     | s :: rest, a =>
@@ -200,7 +209,7 @@ def main (argv : List String) : IO UInt32 := do
   let closure ← match KernelHash.reachable env #[proofDecl] with
     | .ok c => pure c
     | .error e => return (← fail 3 s!"proof {proofDecl}: {e}")
-  if let some why := KernelHash.policyViolation env trusted closure then
+  if let some why := KernelHash.policyViolation env trusted closure args.axioms then
     return (← fail 3 s!"proof {proofDecl} {why}")
   -- `--what type` prints the pinned statement's canonical form (the same
   -- serialization kernel-hash prints for the statement's value), so the
