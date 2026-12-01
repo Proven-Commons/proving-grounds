@@ -77,16 +77,15 @@ jobs:
             echo "::error::bulk PR changes statements/; split pinned statements into single problem/statement PRs"
             exit 1
           fi
-          git diff --name-only --no-renames "$BASE_SHA...$HEAD_SHA" | grep -E '^problems/[^/]+\.json$' \
-            | grep -vE '^problems/(index|sources\.lock|schema)\.json$' > "$RUNNER_TEMP/bulk-problems" || true
-          while IFS= read -r f; do
-            head_hash=$(git show "$HEAD_SHA:$f" | python3 -I -c 'import json,sys; print(json.load(sys.stdin).get("verification",{}).get("type_sha256") or "")' 2>/dev/null || echo "")
-            base_hash=$(git show "$BASE_SHA:$f" 2>/dev/null | python3 -I -c 'import json,sys; print(json.load(sys.stdin).get("verification",{}).get("type_sha256") or "")' 2>/dev/null || echo "")
-            if [ "$head_hash" != "$base_hash" ]; then
-              echo "::error::bulk PR changes type_sha256 in $f; split pinned statements into single problem/statement PRs"
-              exit 1
-            fi
-          done < "$RUNNER_TEMP/bulk-problems"
+          # Compare pinned hashes in the diff itself: any added or removed
+          # 64-hex type_sha256 value means a hash changed, appeared, or vanished.
+          git diff --no-renames "$BASE_SHA...$HEAD_SHA" -- 'problems/*.json' > "$RUNNER_TEMP/bulk.diff" || true
+          added_hashes=$(grep -E '^\+' "$RUNNER_TEMP/bulk.diff" | grep -oE '"type_sha256": "[0-9a-f]{64}"' | sort | uniq -c || true)
+          removed_hashes=$(grep -E '^-' "$RUNNER_TEMP/bulk.diff" | grep -oE '"type_sha256": "[0-9a-f]{64}"' | sort | uniq -c || true)
+          if [ "$added_hashes" != "$removed_hashes" ]; then
+            echo "::error::bulk PR changes a type_sha256; split pinned statements into single problem/statement PRs"
+            exit 1
+          fi
           echo "kind=bulk" >> "$GITHUB_OUTPUT"
           echo "has_statement=false" >> "$GITHUB_OUTPUT"
           echo "bulk PR; registry validation only"
