@@ -6,6 +6,7 @@ from __future__ import annotations
 import hashlib
 import importlib.util
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -282,6 +283,58 @@ class RegistryCheckTests(unittest.TestCase):
             (probs / "sources.lock.json").write_text(json.dumps({"totals": {"imported": 1}}))
             rc = cr.main(["--root", d])
             self.assertEqual(rc, 2)
+
+
+class PinnedStatementTests(unittest.TestCase):
+    """Registry side of the pinned statements. The kexpr-v3 hashes themselves
+    are recomputed with Lean by tests/pinned_statements_selftest.sh."""
+
+    PINNED = {
+        "uma_goldbach_conjecture":
+            "34320845e043f22a687406922caef57d7fef5c0f5bc0c10b995d7010c10f85b3",
+        "uma_twin_prime_conjecture":
+            "dc18936266a20a6735b4d662b5f45623945a0973983088702385b29ced66a2d7",
+        "uma_legendre_conjecture":
+            "9d7e16dc086a980bd9f10ff88f7060dbfff7ceb80f9d58395fc4c4bb1652b66b",
+    }
+
+    def test_pins_recorded_in_registry_and_index(self):
+        index = json.loads((ROOT / "problems" / "index.json").read_text(encoding="utf-8"))
+        by_id = {e["id"]: e for e in index["problems"]}
+        for pid, want in self.PINNED.items():
+            with self.subTest(pid=pid):
+                data = va.validate_problem(json.loads(
+                    (ROOT / "problems" / f"{pid}.json").read_text(encoding="utf-8")))
+                v = data["verification"]
+                self.assertEqual(v["mode"], "pinned-statement")
+                self.assertEqual(v["contract"], "lean-proof")
+                self.assertEqual(v["statement_decl"], f"{pid}_target")
+                self.assertEqual(v["type_sha256"], want)
+                self.assertEqual(data["status"], "open")
+                self.assertEqual(by_id[pid]["mode"], "pinned-statement")
+
+    def test_statement_files_are_pure_init_and_pass_source_gate(self):
+        for pid in self.PINNED:
+            with self.subTest(pid=pid):
+                path = ROOT / "statements" / "PGStatements" / f"{pid}.lean"
+                text = path.read_text(encoding="utf-8")
+                self.assertRegex(text, rf"(?m)^def {pid}_target : Prop :=")
+                self.assertNotRegex(text, r"(?m)^\s*import\b")
+                code = re.sub(r"(?s)/-.*?-/", " ", text)
+                code = re.sub(r"--[^\n]*", " ", code)
+                for banned in ("sorry", "axiom", "Classical", "Mathlib", "native_decide"):
+                    self.assertNotIn(banned, code)
+                va.check_source(text)
+
+    def test_pins_present_in_registry(self):
+        pinned = set()
+        for path in (ROOT / "problems").glob("*.json"):
+            if path.name in {"index.json", "sources.lock.json", "schema.json"}:
+                continue
+            if json.loads(path.read_text(encoding="utf-8"))["verification"]["mode"] \
+                    == "pinned-statement":
+                pinned.add(path.stem)
+        self.assertLessEqual(set(self.PINNED), pinned)
 
 
 class BundleTests(unittest.TestCase):
