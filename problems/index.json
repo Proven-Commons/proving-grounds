@@ -63973,7 +63973,7 @@
       "field": "Number Theory",
       "status": "open",
       "contract": "lean-proof",
-      "mode": "named-theorem",
+      "mode": "pinned-statement",
       "prize": null,
       "source_repo": "0thernes/unsolved-mathematics",
       "source_license": "CC BY 4.0",
